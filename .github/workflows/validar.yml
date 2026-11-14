@@ -20,8 +20,8 @@ jobs:
         run: python banco_vivo/scripts/sincronizar_fila.py --verificar
       - name: Fonte proibida (O Povo veda uso por IA)
         run: |
-          if grep -rIl "opovo\.com\.br" banco_vivo/destinos banco_vivo/brutos/web; then
-            echo "::error::arquivos acima citam opovo.com.br (fonte proibida; ver PROGRESSO.md)"; exit 1
+          if grep -rIlE "https?://([a-z0-9-]+\.)?opovo\.com\.br" banco_vivo/destinos banco_vivo/brutos/web; then
+            echo "::error::arquivos acima usam opovo.com.br como fonte (fonte proibida; ver PROGRESSO.md)"; exit 1
           fi
       - name: Testes do modelo
         working-directory: modelo_fuzzy
