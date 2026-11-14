@@ -1,0 +1,141 @@
+# Esquema do banco vivo de destinos (contrato entre as sessões)
+
+Este arquivo é **normativo**. A sessão de coleta escreve neste formato e a sessão do modelo lê
+neste formato. Mudanças no esquema só por decisão do grupo, e quem mudar deve registrar a data e o
+motivo em "Histórico" no fim deste arquivo.
+
+## Estrutura de pastas
+
+```
+banco_vivo/
+  ESQUEMA.md              <- este arquivo
+  exemplo_destino.json    <- exemplo do formato (valores ILUSTRATIVOS, não usar como dado)
+  PROGRESSO.md            <- diário da coleta: o que foi feito, o que falta, problemas
+  fila.csv                <- lista de destinos e status de coleta
+  destinos/<id>.json      <- UM arquivo por destino (o banco em si)
+  brutos/                 <- respostas cruas de APIs e downloads (cache, para reprocessar)
+  scripts/                <- scripts reexecutáveis de coleta e validação
+  snapshots/AAAA-MM-DD/   <- cópias datadas de destinos/ (para comparar o banco ao longo do tempo)
+```
+
+## Identificador
+
+`id` = `<UF>-<slug>`, com o slug em minúsculas, sem acentos e com hífens.
+Exemplos: `SC-florianopolis`, `BA-chapada-diamantina`, `PE-fernando-de-noronha`.
+O nome do arquivo é `destinos/<id>.json`.
+
+## Arquivo de um destino
+
+```json
+{
+  "id": "SC-florianopolis",
+  "nome": "Florianópolis",
+  "uf": "SC",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "4205407",
+  "municipios_ibge": ["4205407"],
+  "coordenadas": {"lat": -27.5954, "lon": -48.5480},
+  "mtur_categoria": "A",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-13",
+  "atributos": { "<nome do atributo>": <registro>, "...": "..." },
+  "observacoes": "texto livre opcional"
+}
+```
+
+- `tipo_destino`: `"municipio"` ou `"regiao"` (ex.: Chapada Diamantina, Lençóis Maranhenses).
+  Para regiões, `municipio_base_ibge` é o município usado para dados oficiais (ex.: Lençóis-BA,
+  Barreirinhas-MA) e `municipios_ibge` lista os municípios cobertos.
+- `mtur_categoria`: categoria no Mapa do Turismo Brasileiro (`A` a `E`) ou `null` se não encontrada.
+
+### Registro de um atributo
+
+```json
+{
+  "valor": 8,
+  "unidade": "nota_0_10",
+  "metodo": "estimado_llm",
+  "confianca": 0.6,
+  "fontes": [{"url": "https://...", "titulo": "...", "acesso": "2026-11-13"}],
+  "evidencia": "trecho curto (até ~25 palavras) ou descrição do cálculo",
+  "coletado_em": "2026-11-13",
+  "sessao": "coleta-01"
+}
+```
+
+- `metodo` é um destes:
+  - `oficial`: dado de órgão público (IBGE, Ipea/FBSP, Ministério do Turismo);
+  - `medido_api`: calculado por script a partir de API aberta (Open-Meteo, OpenStreetMap);
+  - `pesquisa_web`: número encontrado em páginas da web (ex.: preço de diária);
+  - `estimado_llm`: julgamento da LLM a partir de textos, seguindo a rubrica abaixo.
+- `confianca` vai de 0 a 1:
+
+  | Faixa | Quando usar |
+  |---|---|
+  | 0,9–1,0 | Oficial ou medido por API, sem ambiguidade |
+  | 0,6–0,8 | Duas ou mais fontes consistentes, ou cálculo com alguma aproximação |
+  | 0,3–0,5 | Uma única fonte, ou julgamento a partir de descrições |
+  | < 0,3 | Não registrar; preferir `valor: null` |
+
+- **Dado ausente:** `{"valor": null, "motivo": "por que não foi possível obter", "coletado_em": "..."}`.
+  Nunca inventar um valor para preencher.
+
+## Catálogo de atributos (nomes fixos)
+
+| Atributo | Unidade | Método esperado | Observação |
+|---|---|---|---|
+| `tipo.praia`, `tipo.serra`, `tipo.natureza`, `tipo.cidade` | nota_0_10 | estimado_llm | Rubrica R1 |
+| `beleza` | nota_0_10 | estimado_llm | Rubrica R2 |
+| `seguranca.taxa_homicidios` | por_100mil_hab | oficial | Do município base; registrar o ano em `evidencia` |
+| `seguranca.percepcao_turista` | nota_0_10 | estimado_llm | Rubrica R3 |
+| `populacao` | habitantes | oficial | IBGE, município base (ou soma, se for região) |
+| `infra.hospedagens_osm` | contagem | medido_api | tourism=hotel/hostel/guest_house/motel/apartment/camp_site |
+| `infra.restaurantes_osm` | contagem | medido_api | amenity=restaurant/cafe/bar/pub |
+| `infra.acomodacao_qualidade` | nota_0_10 | estimado_llm | Rubrica R4 |
+| `transporte.aeroporto_km` | km | medido_api | Distância em linha reta ao aeroporto com voos comerciais regulares mais próximo; nome do aeroporto em `evidencia` |
+| `transporte.acesso` | nota_0_10 | estimado_llm | Rubrica R5 |
+| `atividade.trilha`, `atividade.mergulho`, `atividade.barco`, `atividade.radical`, `atividade.noturna` | nota_0_10 | estimado_llm | Rubrica R1 (aplicada à atividade). `radical` = rapel, tirolesa, parapente, kitesurf, rafting etc. |
+| `passeio.sozinho`, `passeio.casal`, `passeio.familia`, `passeio.amigos` | nota_0_10 | estimado_llm | Rubrica R6 |
+| `clima.chuva_mm_mensal` | lista de 12 números, mm/mês (jan→dez) | medido_api | Open-Meteo, média de 10 anos ou mais; período em `evidencia` |
+| `clima.temp_media_mensal` | lista de 12 números, °C | medido_api | idem |
+| `temporada.meses_alta` | lista de meses (1–12) | pesquisa_web | |
+| `custo.diaria.economico.baixa`, `custo.diaria.economico.alta`, `custo.diaria.moderado.baixa`, `custo.diaria.moderado.alta`, `custo.diaria.luxo.baixa`, `custo.diaria.luxo.alta` | R$/pessoa/dia | pesquisa_web | Hospedagem (dividida por 2 pessoas) + alimentação + 1 passeio médio; detalhar a composição em `evidencia` |
+
+Contagens do OSM: dentro do limite municipal (área com a tag `IBGE:GEOCODIGO`, quando existir) ou,
+para regiões, num raio informado em `evidencia` (ex.: "raio 15 km de Lençóis").
+
+Atributos extras são permitidos com o prefixo `extra.` (ex.: `extra.patrimonio_unesco`). O modelo ignora
+o que não conhece.
+
+## Rubricas para notas estimadas (0 a 10)
+
+- **R1 — presença (tipos e atividades):** 10 = é o principal atrativo e abundante; 7 = presente e
+  relevante; 4 = existe, mas é secundário ou distante; 1 = quase inexistente; 0 = ausente.
+- **R2 — beleza:** 10 = reconhecimento internacional (Patrimônio Natural da UNESCO, presença
+  recorrente em listas internacionais); 8 = destaque nacional; 6 = destaque regional; 4 = interesse
+  local; 2 = pouco atrativo. Não confundir beleza com fama de vida noturna ou com infraestrutura.
+- **R3 — segurança percebida pelo turista:** 10 = sem relatos relevantes de problemas para turistas;
+  7 = cuidados comuns de cidade turística; 4 = alertas frequentes em guias e reportagens; 1 = alertas
+  graves e recorrentes. Considerar também riscos naturais (afogamento, trilhas perigosas).
+- **R4 — qualidade e variedade da hospedagem:** 10 = ampla oferta de todos os padrões, incluindo luxo;
+  7 = boa oferta, poucas opções de luxo; 4 = oferta limitada e simples; 1 = muito restrita.
+- **R5 — facilidade de acesso:** 10 = aeroporto próximo com muitos voos e boa malha viária; 7 = acesso
+  fácil por estrada a partir de um aeroporto; 4 = estrada ruim, travessia ou transfer obrigatório;
+  1 = acesso difícil (4x4, barco, poucas opções).
+- **R6 — adequação ao perfil de viagem:** 10 = destino muito procurado e estruturado para esse
+  perfil; 7 = funciona bem; 4 = possível, com restrições; 1 = inadequado.
+
+Cada nota estimada deve citar em `evidencia` o fato que a justifica e listar a fonte em `fontes`.
+
+## fila.csv
+
+Separador vírgula, UTF-8, com cabeçalho:
+
+`id,nome,uf,municipio_base_ibge,mtur_categoria,prioridade,status,sessao,atualizado_em,observacao`
+
+- `status` ∈ `pendente`, `em_andamento`, `parcial`, `completo`, `descartado`.
+- `prioridade`: número inteiro; quanto menor, antes é coletado.
+
+## Histórico
+
+- 2026-11-13 — versão inicial.

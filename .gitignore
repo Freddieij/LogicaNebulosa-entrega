@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node (gerador da apresentação da Parte 2)
+node_modules/
+
+# Editores e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Configuração local do Claude Code (a de projeto, .claude/settings.json, pode ir para o repo)
+.claude/settings.local.json

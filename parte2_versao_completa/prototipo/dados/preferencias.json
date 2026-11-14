@@ -1,0 +1,26 @@
+{
+  "_aviso": "Preferências INVENTADAS para teste. Para rodar com as preferências reais, edite os valores abaixo e execute: python experimentos.py",
+  "_campos": {
+    "tipos": "1 ou 2 entre: praia, serra, natureza, cidade",
+    "beleza / seguranca / acomodacao / transporte": "nota mínima desejada, 0 a 10",
+    "atividades": "lista entre: trilha, mergulho, barco, radical, noturna",
+    "orcamento": "orçamento total da viagem em R$",
+    "mes": "1 a 12",
+    "estilo": "economico, moderado ou luxo",
+    "tipo_passeio": "sozinho, casal, familia ou amigos"
+  },
+  "membros": [
+    {"nome": "Frederico", "tipos": ["praia", "natureza"], "beleza": 9, "seguranca": 7,
+     "acomodacao": 6, "transporte": 5, "atividades": ["mergulho", "barco"],
+     "orcamento": 7000, "dias": 5, "pessoas": 2, "mes": 1, "estilo": "moderado", "tipo_passeio": "casal"},
+    {"nome": "Guilherme", "tipos": ["serra"], "beleza": 8, "seguranca": 9,
+     "acomodacao": 8, "transporte": 7, "atividades": ["trilha"],
+     "orcamento": 8000, "dias": 4, "pessoas": 4, "mes": 7, "estilo": "moderado", "tipo_passeio": "familia"},
+    {"nome": "Luiz Henrique", "tipos": ["natureza"], "beleza": 9, "seguranca": 5,
+     "acomodacao": 4, "transporte": 4, "atividades": ["trilha", "radical"],
+     "orcamento": 3500, "dias": 6, "pessoas": 3, "mes": 9, "estilo": "economico", "tipo_passeio": "amigos"},
+    {"nome": "Maurício", "tipos": ["cidade", "praia"], "beleza": 7, "seguranca": 6,
+     "acomodacao": 7, "transporte": 8, "atividades": ["noturna"],
+     "orcamento": 4500, "dias": 4, "pessoas": 1, "mes": 2, "estilo": "luxo", "tipo_passeio": "sozinho"}
+  ]
+}

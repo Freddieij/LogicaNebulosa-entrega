@@ -1,0 +1,28 @@
+name: validar
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy matplotlib
+      - name: Banco vivo contra o ESQUEMA
+        run: python banco_vivo/scripts/validar.py
+      - name: Coerência da fila
+        run: python banco_vivo/scripts/sincronizar_fila.py --verificar
+      - name: Fonte proibida (O Povo veda uso por IA)
+        run: |
+          if grep -rIl "opovo\.com\.br" banco_vivo/destinos banco_vivo/brutos/web; then
+            echo "::error::arquivos acima citam opovo.com.br (fonte proibida; ver PROGRESSO.md)"; exit 1
+          fi
+      - name: Testes do modelo
+        working-directory: modelo_fuzzy
+        run: python testes/rodar_testes.py

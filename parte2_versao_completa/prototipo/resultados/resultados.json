@@ -1,0 +1,911 @@
+{
+  "replicacao": {
+    "casos": [
+      {
+        "experimento": 1,
+        "local": "Cox's Bazar",
+        "tipo": 5,
+        "beleza": 2,
+        "seguranca": 0,
+        "orcamento": -300,
+        "infraestrutura": 4,
+        "passeio": 9,
+        "score_artigo": 15.06,
+        "somas_dominantes": [
+          15
+        ]
+      },
+      {
+        "experimento": 1,
+        "local": "Goa",
+        "tipo": 10,
+        "beleza": 2,
+        "seguranca": 1,
+        "orcamento": -400,
+        "infraestrutura": 2,
+        "passeio": 10,
+        "score_artigo": 14.38,
+        "somas_dominantes": [
+          14,
+          15
+        ]
+      },
+      {
+        "experimento": 1,
+        "local": "Bandarban",
+        "tipo": 10,
+        "beleza": 1,
+        "seguranca": 3,
+        "orcamento": 300,
+        "infraestrutura": 9,
+        "passeio": 7,
+        "score_artigo": 11.54,
+        "somas_dominantes": [
+          14,
+          15
+        ]
+      },
+      {
+        "experimento": 1,
+        "local": "Kuakata",
+        "tipo": 10,
+        "beleza": 2,
+        "seguranca": 3,
+        "orcamento": 400,
+        "infraestrutura": 7,
+        "passeio": 8,
+        "score_artigo": 11.1,
+        "somas_dominantes": [
+          13,
+          14
+        ]
+      },
+      {
+        "experimento": 2,
+        "local": "Cox's Bazar",
+        "tipo": 1,
+        "beleza": 2,
+        "seguranca": 0,
+        "orcamento": -300,
+        "infraestrutura": 4,
+        "passeio": 9,
+        "score_artigo": 17.6,
+        "somas_dominantes": [
+          16
+        ]
+      },
+      {
+        "experimento": 2,
+        "local": "Goa",
+        "tipo": 1,
+        "beleza": 2,
+        "seguranca": 1,
+        "orcamento": -400,
+        "infraestrutura": 2,
+        "passeio": 10,
+        "score_artigo": 16.08,
+        "somas_dominantes": [
+          16,
+          17
+        ]
+      },
+      {
+        "experimento": 2,
+        "local": "Kuakata",
+        "tipo": 1,
+        "beleza": 2,
+        "seguranca": 3,
+        "orcamento": 400,
+        "infraestrutura": 7,
+        "passeio": 8,
+        "score_artigo": 13.53,
+        "somas_dominantes": [
+          15,
+          16
+        ]
+      },
+      {
+        "experimento": 2,
+        "local": "Bandarban",
+        "tipo": 10,
+        "beleza": 1,
+        "seguranca": 3,
+        "orcamento": 300,
+        "infraestrutura": 9,
+        "passeio": 7,
+        "score_artigo": 9.47,
+        "somas_dominantes": [
+          14,
+          15
+        ]
+      }
+    ],
+    "hipoteses": [
+      {
+        "nome": "Linear (soma 6..20 dividida em 5 faixas iguais)",
+        "mapeamento": {
+          "6": 0,
+          "7": 0,
+          "8": 1,
+          "9": 1,
+          "10": 1,
+          "11": 1,
+          "12": 2,
+          "13": 2,
+          "14": 2,
+          "15": 3,
+          "16": 3,
+          "17": 3,
+          "18": 3,
+          "19": 4,
+          "20": 4
+        },
+        "previsto": [
+          15.868691675080127,
+          14.000000000000004,
+          14.000000000000004,
+          12.001040798096454,
+          15.999999351599476,
+          15.999999999915492,
+          15.998959201819035,
+          14.000000000000004
+        ],
+        "rmse_8_casos": 2.1460696156089845,
+        "rmse_7_consistentes": 1.5270895922973746,
+        "ordem_exp1_igual": true,
+        "ordem_exp2_igual": false,
+        "kendall_exp1": 0.8333333333333334,
+        "kendall_exp2": 0.6666666666666666
+      },
+      {
+        "nome": "Soma = score (rótulo com pico mais próximo da soma)",
+        "mapeamento": {
+          "6": 0,
+          "7": 1,
+          "8": 1,
+          "9": 1,
+          "10": 1,
+          "11": 2,
+          "12": 2,
+          "13": 2,
+          "14": 2,
+          "15": 3,
+          "16": 3,
+          "17": 3,
+          "18": 3,
+          "19": 4,
+          "20": 4
+        },
+        "previsto": [
+          15.868691675080127,
+          14.000000000000004,
+          14.000000000000004,
+          12.001040798180966,
+          15.999999351599476,
+          15.999999999915492,
+          15.998959201819035,
+          14.000000000000004
+        ],
+        "rmse_8_casos": 2.14606961561342,
+        "rmse_7_consistentes": 1.5270895923044983,
+        "ordem_exp1_igual": true,
+        "ordem_exp2_igual": false,
+        "kendall_exp1": 0.8333333333333334,
+        "kendall_exp2": 0.6666666666666666
+      },
+      {
+        "nome": "Melhor ajuste (busca em 3876 mapeamentos)",
+        "mapeamento": {
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 2,
+          "14": 2,
+          "15": 3,
+          "16": 3,
+          "17": 3,
+          "18": 4,
+          "19": 4,
+          "20": 4
+        },
+        "previsto": [
+          15.868691675080125,
+          13.999999999825171,
+          13.999999999825171,
+          11.998268253409211,
+          15.999999351599476,
+          15.999999999915492,
+          15.998959201819035,
+          13.999999999825171
+        ],
+        "rmse_8_casos": 2.1459243257061167,
+        "rmse_7_consistentes": 1.5268562330507727,
+        "ordem_exp1_igual": true,
+        "ordem_exp2_igual": false,
+        "kendall_exp1": 0.8333333333333334,
+        "kendall_exp2": 0.6666666666666666
+      }
+    ],
+    "inconsistencia_bandarban": {
+      "mesma_entrada": true,
+      "score_exp1": 11.54,
+      "score_exp2": 9.47
+    }
+  },
+  "excedente": {
+    "m1_seg10_pct": 80.00498050623419,
+    "m1_seg6_pct": 92.24816796766305,
+    "m1_seg0_pct": 80.00000001082472,
+    "m2_seg10_pct": 93.36666289955777,
+    "m2_seg0_pct": 80.00000000811853,
+    "m4_seg10_pct": 90.74083570750237,
+    "m4_seg0_pct": 50.0,
+    "serie": {
+      "nota": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5,
+        7.0,
+        7.5,
+        8.0,
+        8.5,
+        9.0,
+        9.5,
+        10.0
+      ],
+      "M1": [
+        80.00000001082472,
+        80.00000049688708,
+        80.00001737860023,
+        80.0002265680154,
+        80.00498050623419,
+        80.13637851913019,
+        81.76785885414596,
+        87.76454287839884,
+        91.30029615424205,
+        92.14836863300879,
+        91.68811198075176,
+        92.24795289283306,
+        92.24816796766305,
+        92.24795289283306,
+        91.68811198075176,
+        92.14836863300879,
+        91.30029615424205,
+        87.76454287839884,
+        81.76785885414596,
+        80.13637851913019,
+        80.00498050623419
+      ],
+      "M2": [
+        80.00000000811853,
+        80.00000039256811,
+        80.00001737860023,
+        80.00017900161308,
+        80.00373561321467,
+        80.10790609728159,
+        81.76785885414596,
+        89.23544121633181,
+        92.6128472008506,
+        93.00397027320446,
+        91.68811198075176,
+        93.0856328290972,
+        93.36666289955777,
+        93.36666289955777,
+        93.36666289955777,
+        93.36666289955777,
+        93.36666289955777,
+        93.36666289955777,
+        93.36666289955777,
+        93.36666289955777,
+        93.36666289955777
+      ],
+      "M4": [
+        50.0,
+        53.91236330778463,
+        57.68573910313168,
+        61.37159039897264,
+        65.65589682590918,
+        71.66666666666669,
+        73.719577645974,
+        75.97149492863936,
+        78.9154617966538,
+        83.54167544295909,
+        90.74083570750237,
+        90.74083570750237,
+        90.74083570750237,
+        90.74083570750237,
+        90.74083570750237,
+        90.74083570750237,
+        90.74083570750237,
+        90.74083570750237,
+        90.74083570750237,
+        90.74083570750237,
+        90.74083570750237
+      ]
+    }
+  },
+  "orcamento": {
+    "orcamentos": [
+      600,
+      1780,
+      5000,
+      10000
+    ],
+    "m1": [
+      80.0,
+      80.0,
+      80.0,
+      80.0
+    ],
+    "m2": [
+      80.0,
+      80.0,
+      83.54236153377967,
+      86.94046920821116
+    ],
+    "m4": [
+      50.0,
+      50.0,
+      73.75185634350959,
+      79.07383087286041
+    ],
+    "estouro_pct": [
+      -50.0,
+      -16.853932584269664,
+      -6.0,
+      -3.0
+    ]
+  },
+  "regras_tempo": {
+    "regras": {
+      "M1": 1215,
+      "M2": 1215,
+      "M3": 729,
+      "M4": 54
+    },
+    "ms": {
+      "M1": 2.253824999934295,
+      "M2": 2.5951237499612034,
+      "M3": 1.5621325001120567,
+      "M4": 1.0145812499104068
+    }
+  },
+  "superficie": {
+    "fuzzy_lindo_impagavel": 5.0,
+    "media_lindo_impagavel": 6.033333333333334
+  },
+  "membros": [
+    {
+      "membro": {
+        "nome": "Frederico",
+        "tipos": [
+          "praia",
+          "natureza"
+        ],
+        "beleza": 9,
+        "seguranca": 7,
+        "acomodacao": 6,
+        "transporte": 5,
+        "atividades": [
+          "mergulho",
+          "barco"
+        ],
+        "orcamento": 7000,
+        "dias": 5,
+        "pessoas": 2,
+        "mes": 1,
+        "estilo": "moderado",
+        "tipo_passeio": "casal"
+      },
+      "filtro_sobreviventes": [
+        "Maragogi"
+      ],
+      "M1": [
+        {
+          "destino": "Porto de Galinhas",
+          "score": 9.252521123128561,
+          "problemas": []
+        },
+        {
+          "destino": "Arraial do Cabo",
+          "score": 8.92354412163318,
+          "problemas": []
+        },
+        {
+          "destino": "Maragogi",
+          "score": 8.176785885414596,
+          "problemas": []
+        }
+      ],
+      "empate_M1": 1,
+      "empate_problemas_M1": 0,
+      "M2": [
+        {
+          "destino": "Porto de Galinhas",
+          "score": 9.236271357881558,
+          "problemas": []
+        },
+        {
+          "destino": "Maragogi",
+          "score": 9.173447802686631,
+          "problemas": []
+        },
+        {
+          "destino": "Ilha Grande",
+          "score": 9.173447802686631,
+          "problemas": []
+        }
+      ],
+      "empate_M2": 1,
+      "empate_problemas_M2": 0,
+      "M3": [
+        {
+          "destino": "Ilha Grande",
+          "score": 8.961078669910787,
+          "problemas": []
+        },
+        {
+          "destino": "Jericoacoara",
+          "score": 8.256670558474411,
+          "problemas": []
+        },
+        {
+          "destino": "Arraial do Cabo",
+          "score": 7.968575630902617,
+          "problemas": []
+        }
+      ],
+      "empate_M3": 1,
+      "empate_problemas_M3": 0,
+      "M4": [
+        {
+          "destino": "Ilha Grande",
+          "score": 8.963804524366582,
+          "problemas": []
+        },
+        {
+          "destino": "Jericoacoara",
+          "score": 8.207671063794994,
+          "problemas": []
+        },
+        {
+          "destino": "Arraial do Cabo",
+          "score": 7.7686599897281425,
+          "problemas": []
+        }
+      ],
+      "empate_M4": 1,
+      "empate_problemas_M4": 0,
+      "kendall": {
+        "M1->M2": 0.7052631578947368,
+        "M2->M3": 0.5947368421052631,
+        "M3->M4": 0.9736842105263158,
+        "M1->M4": 0.5894736842105263
+      },
+      "explicacao": {
+        "destino": "Ilha Grande",
+        "atratividade": 8.1455111745126,
+        "viabilidade": 8.1455111745126,
+        "bemestar": 7.919614291514414,
+        "custo": 3900.0,
+        "folga_pct": 44.285714285714285
+      }
+    },
+    {
+      "membro": {
+        "nome": "Guilherme",
+        "tipos": [
+          "serra"
+        ],
+        "beleza": 8,
+        "seguranca": 9,
+        "acomodacao": 8,
+        "transporte": 7,
+        "atividades": [
+          "trilha"
+        ],
+        "orcamento": 8000,
+        "dias": 4,
+        "pessoas": 4,
+        "mes": 7,
+        "estilo": "moderado",
+        "tipo_passeio": "familia"
+      },
+      "filtro_sobreviventes": [],
+      "M1": [
+        {
+          "destino": "Monte Verde",
+          "score": 8.0,
+          "problemas": []
+        },
+        {
+          "destino": "Ouro Preto",
+          "score": 7.999999999957746,
+          "problemas": []
+        },
+        {
+          "destino": "Chapada Diamantina",
+          "score": 8.0,
+          "problemas": [
+            "segurança abaixo do pedido"
+          ]
+        }
+      ],
+      "empate_M1": 12,
+      "empate_problemas_M1": 9,
+      "M2": [
+        {
+          "destino": "Monte Verde",
+          "score": 8.067146668270624,
+          "problemas": []
+        },
+        {
+          "destino": "Ouro Preto",
+          "score": 8.062179603183278,
+          "problemas": []
+        },
+        {
+          "destino": "Chapada dos Veadeiros",
+          "score": 8.062179603183278,
+          "problemas": []
+        }
+      ],
+      "empate_M2": 1,
+      "empate_problemas_M2": 0,
+      "M3": [
+        {
+          "destino": "Monte Verde",
+          "score": 7.049973992197659,
+          "problemas": []
+        },
+        {
+          "destino": "Ouro Preto",
+          "score": 6.480384713260534,
+          "problemas": []
+        },
+        {
+          "destino": "Chapada Diamantina",
+          "score": 6.169034639409427,
+          "problemas": [
+            "segurança abaixo do pedido"
+          ]
+        }
+      ],
+      "empate_M3": 1,
+      "empate_problemas_M3": 0,
+      "M4": [
+        {
+          "destino": "Monte Verde",
+          "score": 6.928621749864899,
+          "problemas": []
+        },
+        {
+          "destino": "Ouro Preto",
+          "score": 6.565589682590918,
+          "problemas": []
+        },
+        {
+          "destino": "Chapada Diamantina",
+          "score": 6.2008188562129165,
+          "problemas": [
+            "segurança abaixo do pedido"
+          ]
+        }
+      ],
+      "empate_M4": 1,
+      "empate_problemas_M4": 0,
+      "kendall": {
+        "M1->M2": 0.531578947368421,
+        "M2->M3": 0.5578947368421052,
+        "M3->M4": 0.9421052631578948,
+        "M1->M4": 0.5842105263157895
+      },
+      "explicacao": {
+        "destino": "Monte Verde",
+        "atratividade": 6.668307398307397,
+        "viabilidade": 7.105392593940496,
+        "bemestar": 8.039426193604907,
+        "custo": 7200.0,
+        "folga_pct": 10.0
+      }
+    },
+    {
+      "membro": {
+        "nome": "Luiz Henrique",
+        "tipos": [
+          "natureza"
+        ],
+        "beleza": 9,
+        "seguranca": 5,
+        "acomodacao": 4,
+        "transporte": 4,
+        "atividades": [
+          "trilha",
+          "radical"
+        ],
+        "orcamento": 3500,
+        "dias": 6,
+        "pessoas": 3,
+        "mes": 9,
+        "estilo": "economico",
+        "tipo_passeio": "amigos"
+      },
+      "filtro_sobreviventes": [
+        "Chapada Diamantina"
+      ],
+      "M1": [
+        {
+          "destino": "Chapada Diamantina",
+          "score": 8.72733752917433,
+          "problemas": []
+        },
+        {
+          "destino": "Chapada dos Veadeiros",
+          "score": 8.17615618034483,
+          "problemas": []
+        },
+        {
+          "destino": "Ilha Grande",
+          "score": 7.9991281523189715,
+          "problemas": []
+        }
+      ],
+      "empate_M1": 1,
+      "empate_problemas_M1": 0,
+      "M2": [
+        {
+          "destino": "Chapada Diamantina",
+          "score": 9.336666289955776,
+          "problemas": []
+        },
+        {
+          "destino": "Chapada dos Veadeiros",
+          "score": 9.336666289955776,
+          "problemas": []
+        },
+        {
+          "destino": "Ilha Grande",
+          "score": 9.254388106352087,
+          "problemas": []
+        }
+      ],
+      "empate_M2": 2,
+      "empate_problemas_M2": 0,
+      "M3": [
+        {
+          "destino": "Chapada Diamantina",
+          "score": 9.074083570750238,
+          "problemas": []
+        },
+        {
+          "destino": "Chapada dos Veadeiros",
+          "score": 9.074083570750238,
+          "problemas": []
+        },
+        {
+          "destino": "Ilha Grande",
+          "score": 9.048506375227687,
+          "problemas": []
+        }
+      ],
+      "empate_M3": 2,
+      "empate_problemas_M3": 0,
+      "M4": [
+        {
+          "destino": "Chapada Diamantina",
+          "score": 9.074083570750238,
+          "problemas": []
+        },
+        {
+          "destino": "Chapada dos Veadeiros",
+          "score": 9.074083570750238,
+          "problemas": []
+        },
+        {
+          "destino": "Ilha Grande",
+          "score": 9.074083570750238,
+          "problemas": []
+        }
+      ],
+      "empate_M4": 3,
+      "empate_problemas_M4": 0,
+      "kendall": {
+        "M1->M2": 0.5526315789473685,
+        "M2->M3": 0.5842105263157895,
+        "M3->M4": 0.9578947368421052,
+        "M1->M4": 0.4
+      },
+      "explicacao": {
+        "destino": "Chapada Diamantina",
+        "atratividade": 8.1455111745126,
+        "viabilidade": 8.1455111745126,
+        "bemestar": 8.1455111745126,
+        "custo": 1980.0,
+        "folga_pct": 43.42857142857143
+      }
+    },
+    {
+      "membro": {
+        "nome": "Maurício",
+        "tipos": [
+          "cidade",
+          "praia"
+        ],
+        "beleza": 7,
+        "seguranca": 6,
+        "acomodacao": 7,
+        "transporte": 8,
+        "atividades": [
+          "noturna"
+        ],
+        "orcamento": 4500,
+        "dias": 4,
+        "pessoas": 1,
+        "mes": 2,
+        "estilo": "luxo",
+        "tipo_passeio": "sozinho"
+      },
+      "filtro_sobreviventes": [],
+      "M1": [
+        {
+          "destino": "Salvador",
+          "score": 8.176785885414596,
+          "problemas": []
+        },
+        {
+          "destino": "Paraty",
+          "score": 7.9999999953036465,
+          "problemas": []
+        },
+        {
+          "destino": "Ouro Preto",
+          "score": 7.999999738005229,
+          "problemas": [
+            "não é o tipo pedido"
+          ]
+        }
+      ],
+      "empate_M1": 1,
+      "empate_problemas_M1": 0,
+      "M2": [
+        {
+          "destino": "Salvador",
+          "score": 8.062693086605151,
+          "problemas": []
+        },
+        {
+          "destino": "Paraty",
+          "score": 8.040378582839697,
+          "problemas": []
+        },
+        {
+          "destino": "Ouro Preto",
+          "score": 8.044549393646738,
+          "problemas": [
+            "não é o tipo pedido"
+          ]
+        }
+      ],
+      "empate_M2": 1,
+      "empate_problemas_M2": 0,
+      "M3": [
+        {
+          "destino": "Salvador",
+          "score": 9.021006124234471,
+          "problemas": []
+        },
+        {
+          "destino": "Paraty",
+          "score": 6.631119990370112,
+          "problemas": []
+        },
+        {
+          "destino": "Jericoacoara",
+          "score": 5.741310185646695,
+          "problemas": []
+        }
+      ],
+      "empate_M3": 1,
+      "empate_problemas_M3": 0,
+      "M4": [
+        {
+          "destino": "Salvador",
+          "score": 9.074083570750238,
+          "problemas": []
+        },
+        {
+          "destino": "Paraty",
+          "score": 6.525536021057265,
+          "problemas": []
+        },
+        {
+          "destino": "Jericoacoara",
+          "score": 5.722915566911254,
+          "problemas": []
+        }
+      ],
+      "empate_M4": 1,
+      "empate_problemas_M4": 0,
+      "kendall": {
+        "M1->M2": 0.5684210526315789,
+        "M2->M3": 0.4789473684210526,
+        "M3->M4": 0.9736842105263158,
+        "M1->M4": 0.38421052631578945
+      },
+      "explicacao": {
+        "destino": "Salvador",
+        "atratividade": 8.1455111745126,
+        "viabilidade": 8.1455111745126,
+        "bemestar": 8.039426193604907,
+        "custo": 4420.0,
+        "folga_pct": 1.7777777777777777
+      }
+    }
+  ],
+  "simulados": {
+    "n": 300,
+    "transicoes": {
+      "M1->M2": {
+        "top1": 0.3933333333333333,
+        "top3": 0.5422222222222222,
+        "kendall": 0.4166842105263158
+      },
+      "M2->M3": {
+        "top1": 0.56,
+        "top3": 0.6477777777777777,
+        "kendall": 0.5033157894736843
+      },
+      "M3->M4": {
+        "top1": 0.94,
+        "top3": 0.9344444444444445,
+        "kendall": 0.9164912280701754
+      },
+      "M1->M4": {
+        "top1": 0.3233333333333333,
+        "top3": 0.5,
+        "kendall": 0.3577719298245614
+      }
+    },
+    "modelos": {
+      "M1": {
+        "pct_empate_topo": 58.666666666666664,
+        "media_empatados": 3.6566666666666667,
+        "pct_top1_problema": 41.66666666666667,
+        "pct_top1_evitavel": 24.333333333333336
+      },
+      "M2": {
+        "pct_empate_topo": 26.333333333333332,
+        "media_empatados": 1.66,
+        "pct_top1_problema": 30.333333333333336,
+        "pct_top1_evitavel": 13.0
+      },
+      "M3": {
+        "pct_empate_topo": 11.0,
+        "media_empatados": 1.1666666666666667,
+        "pct_top1_problema": 26.666666666666668,
+        "pct_top1_evitavel": 9.333333333333334
+      },
+      "M4": {
+        "pct_empate_topo": 7.666666666666666,
+        "media_empatados": 1.09,
+        "pct_top1_problema": 27.0,
+        "pct_top1_evitavel": 9.666666666666666
+      }
+    }
+  }
+}

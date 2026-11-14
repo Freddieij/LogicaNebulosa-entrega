@@ -1,0 +1,4 @@
+﻿id;nome;motivo
+BA-alagoinhas;Alagoinhas;3 atributos imputados: custo.luxo.baixa, custo.luxo.alta, temporada.meses_alta
+BA-teixeira-de-freitas;Teixeira de Freitas;4 atributos imputados: atividade.noturna, custo.luxo.baixa, custo.luxo.alta, temporada.meses_alta
+BA-una;Una;5 atributos imputados: custo.economico.baixa, custo.economico.alta, custo.moderado.baixa, custo.moderado.alta, custo.luxo.alta

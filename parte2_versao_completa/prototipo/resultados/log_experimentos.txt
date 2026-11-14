@@ -1,0 +1,81 @@
+
+## Frederico  (filtro: ['Maragogi'])
+  M1 [('Porto de Galinhas', 9.25, []), ('Arraial do Cabo', 8.92, []), ('Maragogi', 8.18, [])] | empate=1 (com problema: 0)
+  M2 [('Porto de Galinhas', 9.24, []), ('Maragogi', 9.17, []), ('Ilha Grande', 9.17, [])] | empate=1 (com problema: 0)
+  M3 [('Ilha Grande', 8.96, []), ('Jericoacoara', 8.26, []), ('Arraial do Cabo', 7.97, [])] | empate=1 (com problema: 0)
+  M4 [('Ilha Grande', 8.96, []), ('Jericoacoara', 8.21, []), ('Arraial do Cabo', 7.77, [])] | empate=1 (com problema: 0)
+  kendall {'M1->M2': np.float64(0.71), 'M2->M3': np.float64(0.59), 'M3->M4': np.float64(0.97), 'M1->M4': np.float64(0.59)}
+
+## Guilherme  (filtro: [])
+  M1 [('Monte Verde', 8.0, []), ('Ouro Preto', 8.0, []), ('Chapada Diamantina', 8.0, ['segurança abaixo do pedido'])] | empate=12 (com problema: 9)
+  M2 [('Monte Verde', 8.07, []), ('Ouro Preto', 8.06, []), ('Chapada dos Veadeiros', 8.06, [])] | empate=1 (com problema: 0)
+  M3 [('Monte Verde', 7.05, []), ('Ouro Preto', 6.48, []), ('Chapada Diamantina', 6.17, ['segurança abaixo do pedido'])] | empate=1 (com problema: 0)
+  M4 [('Monte Verde', 6.93, []), ('Ouro Preto', 6.57, []), ('Chapada Diamantina', 6.2, ['segurança abaixo do pedido'])] | empate=1 (com problema: 0)
+  kendall {'M1->M2': np.float64(0.53), 'M2->M3': np.float64(0.56), 'M3->M4': np.float64(0.94), 'M1->M4': np.float64(0.58)}
+
+## Luiz Henrique  (filtro: ['Chapada Diamantina'])
+  M1 [('Chapada Diamantina', 8.73, []), ('Chapada dos Veadeiros', 8.18, []), ('Ilha Grande', 8.0, [])] | empate=1 (com problema: 0)
+  M2 [('Chapada Diamantina', 9.34, []), ('Chapada dos Veadeiros', 9.34, []), ('Ilha Grande', 9.25, [])] | empate=2 (com problema: 0)
+  M3 [('Chapada Diamantina', 9.07, []), ('Chapada dos Veadeiros', 9.07, []), ('Ilha Grande', 9.05, [])] | empate=2 (com problema: 0)
+  M4 [('Chapada Diamantina', 9.07, []), ('Chapada dos Veadeiros', 9.07, []), ('Ilha Grande', 9.07, [])] | empate=3 (com problema: 0)
+  kendall {'M1->M2': np.float64(0.55), 'M2->M3': np.float64(0.58), 'M3->M4': np.float64(0.96), 'M1->M4': np.float64(0.4)}
+
+## Maurício  (filtro: [])
+  M1 [('Salvador', 8.18, []), ('Paraty', 8.0, []), ('Ouro Preto', 8.0, ['não é o tipo pedido'])] | empate=1 (com problema: 0)
+  M2 [('Salvador', 8.06, []), ('Paraty', 8.04, []), ('Ouro Preto', 8.04, ['não é o tipo pedido'])] | empate=1 (com problema: 0)
+  M3 [('Salvador', 9.02, []), ('Paraty', 6.63, []), ('Jericoacoara', 5.74, [])] | empate=1 (com problema: 0)
+  M4 [('Salvador', 9.07, []), ('Paraty', 6.53, []), ('Jericoacoara', 5.72, [])] | empate=1 (com problema: 0)
+  kendall {'M1->M2': np.float64(0.57), 'M2->M3': np.float64(0.48), 'M3->M4': np.float64(0.97), 'M1->M4': np.float64(0.38)}
+
+SIMULADOS: {
+ "n": 300,
+ "transicoes": {
+  "M1->M2": {
+   "top1": 0.3933333333333333,
+   "top3": 0.5422222222222222,
+   "kendall": 0.4166842105263158
+  },
+  "M2->M3": {
+   "top1": 0.56,
+   "top3": 0.6477777777777777,
+   "kendall": 0.5033157894736843
+  },
+  "M3->M4": {
+   "top1": 0.94,
+   "top3": 0.9344444444444445,
+   "kendall": 0.9164912280701754
+  },
+  "M1->M4": {
+   "top1": 0.3233333333333333,
+   "top3": 0.5,
+   "kendall": 0.3577719298245614
+  }
+ },
+ "modelos": {
+  "M1": {
+   "pct_empate_topo": 58.666666666666664,
+   "media_empatados": 3.6566666666666667,
+   "pct_top1_problema": 41.66666666666667,
+   "pct_top1_evitavel": 24.333333333333336
+  },
+  "M2": {
+   "pct_empate_topo": 26.333333333333332,
+   "media_empatados": 1.66,
+   "pct_top1_problema": 30.333333333333336,
+   "pct_top1_evitavel": 13.0
+  },
+  "M3": {
+   "pct_empate_topo": 11.0,
+   "media_empatados": 1.1666666666666667,
+   "pct_top1_problema": 26.666666666666668,
+   "pct_top1_evitavel": 9.333333333333334
+  },
+  "M4": {
+   "pct_empate_topo": 7.666666666666666,
+   "media_empatados": 1.09,
+   "pct_top1_problema": 27.0,
+   "pct_top1_evitavel": 9.666666666666666
+  }
+ }
+}
+{'excedente': {'m1_seg10_pct': 80.00498050623419, 'm1_seg6_pct': 92.24816796766305, 'm1_seg0_pct': 80.00000001082472, 'm2_seg10_pct': 93.36666289955777, 'm2_seg0_pct': 80.00000000811853, 'm4_seg10_pct': 90.74083570750237, 'm4_seg0_pct': 50.0, 'serie': {'nota': [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0, 8.5, 9.0, 9.5, 10.0], 'M1': [80.00000001082472, 80.00000049688708, 80.00001737860023, 80.0002265680154, 80.00498050623419, 80.13637851913019, 81.76785885414596, 87.76454287839884, 91.30029615424205, 92.14836863300879, 91.68811198075176, 92.24795289283306, 92.24816796766305, 92.24795289283306, 91.68811198075176, 92.14836863300879, 91.30029615424205, 87.76454287839884, 81.76785885414596, 80.13637851913019, 80.00498050623419], 'M2': [80.00000000811853, 80.00000039256811, 80.00001737860023, 80.00017900161308, 80.00373561321467, 80.10790609728159, 81.76785885414596, 89.23544121633181, 92.6128472008506, 93.00397027320446, 91.68811198075176, 93.0856328290972, 93.36666289955777, 93.36666289955777, 93.36666289955777, 93.36666289955777, 93.36666289955777, 93.36666289955777, 93.36666289955777, 93.36666289955777, 93.36666289955777], 'M4': [50.0, 53.91236330778463, 57.68573910313168, 61.37159039897264, 65.65589682590918, 71.66666666666669, 73.719577645974, 75.97149492863936, 78.9154617966538, 83.54167544295909, 90.74083570750237, 90.74083570750237, 90.74083570750237, 90.74083570750237, 90.74083570750237, 90.74083570750237, 90.74083570750237, 90.74083570750237, 90.74083570750237, 90.74083570750237, 90.74083570750237]}}, 'orcamento': {'orcamentos': [600, 1780, 5000, 10000], 'm1': [80.0, 80.0, 80.0, 80.0], 'm2': [80.0, 80.0, 83.54236153377967, 86.94046920821116], 'm4': [50.0, 50.0, 73.75185634350959, 79.07383087286041], 'estouro_pct': [-50.0, -16.853932584269664, -6.0, -3.0]}, 'regras_tempo': {'regras': {'M1': 1215, 'M2': 1215, 'M3': 729, 'M4': 54}, 'ms': {'M1': 2.253824999934295, 'M2': 2.5951237499612034, 'M3': 1.5621325001120567, 'M4': 1.0145812499104068}}, 'superficie': {'fuzzy_lindo_impagavel': 5.0, 'media_lindo_impagavel': 6.033333333333334}}
