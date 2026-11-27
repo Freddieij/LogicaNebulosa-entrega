@@ -595,10 +595,25 @@
       "sessao": "lote-13"
     },
     "custo.diaria.economico.alta": {
-      "valor": null,
-      "motivo": "sem tarifa de alta observada (issue #22)",
+      "valor": 245,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/lages",
+          "titulo": "Hotéis em Lages – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 190 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-13"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
       "valor": 330,
@@ -622,10 +637,25 @@
       "sessao": "lote-13"
     },
     "custo.diaria.moderado.alta": {
-      "valor": null,
-      "motivo": "sem tarifa de alta observada (issue #22)",
+      "valor": 425,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/lages",
+          "titulo": "Hotéis em Lages – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 330 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-13"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
       "valor": 530,
@@ -649,10 +679,25 @@
       "sessao": "lote-13"
     },
     "custo.diaria.luxo.alta": {
-      "valor": null,
-      "motivo": "sem tarifa de alta observada (issue #22)",
+      "valor": 683,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/lages",
+          "titulo": "Hotéis em Lages – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 530 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-13"
+      "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
       "valor": 23,

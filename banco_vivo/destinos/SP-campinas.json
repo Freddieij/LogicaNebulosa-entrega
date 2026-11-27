@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-27",
   "atributos": {
     "populacao": {
       "valor": 1189761,
@@ -605,9 +605,9 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 230,
+      "valor": 190,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -619,11 +619,16 @@
           "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
           "titulo": "Alimentação em Campinas - Quanto Custa Viajar",
           "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/o-que-fazer",
+          "titulo": "O que fazer em Campinas - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2024, Centro em semana de evento: quarto duplo simples R$ 260/2 (R$ 130) + comida R$ 75 + passeio R$ 25.",
-      "coletado_em": "2026-11-13",
-      "sessao": "coleta-02"
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (190). Valor anterior 230 (pesquisa_web, sessão coleta-02).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
       "valor": 430,
@@ -652,9 +657,9 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 500,
+      "valor": 430,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -663,19 +668,24 @@
           "acesso": "2026-11-13"
         },
         {
-          "url": "https://brasilturis.com.br/2023/10/11/campinas-fecha-setembro-com-6194-de-taxa-de-ocupacao-hoteleira",
-          "titulo": "Campinas fecha setembro com 61,94% de taxa de ocupação hoteleira - Brasilturis (2023)",
-          "acesso": "2026-11-13"
-        },
-        {
           "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
           "titulo": "Alimentação em Campinas - Quanto Custa Viajar",
           "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/o-que-fazer",
+          "titulo": "O que fazer em Campinas - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://brasilturis.com.br/2023/10/11/campinas-fecha-setembro-com-6194-de-taxa-de-ocupacao-hoteleira",
+          "titulo": "Campinas fecha setembro com 61,94% de taxa de ocupação hoteleira - Brasilturis (2023)",
+          "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2024, Cambuí em eventos corporativos (diária média regional chegou a R$ 400 em set/2023): R$ 480/2 (R$ 240) + comida R$ 170 + passeio R$ 90.",
-      "coletado_em": "2026-11-13",
-      "sessao": "coleta-02"
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (430). Valor anterior 500 (pesquisa_web, sessão coleta-02).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
       "valor": 1180,
@@ -704,14 +714,24 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1600,
+      "valor": 1180,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
+          "url": "https://www.viamichelin.at/web/Hotel/Campinas-13051_092-_-cstndzsu",
+          "titulo": "Royal Palm Plaza Resort - ViaMichelin",
+          "acesso": "2026-11-13"
+        },
+        {
           "url": "https://www.queroviajarmais.com/hoteis-em-campinas-em-sao-paulo/",
           "titulo": "Hotéis em Campinas - Quero Viajar Mais (preços Booking de jun/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/o-que-fazer",
+          "titulo": "O que fazer em Campinas - Quanto Custa Viajar",
           "acesso": "2026-11-13"
         },
         {
@@ -720,9 +740,9 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2024, Royal Palm Plaza em alta (QVM R$ 2.500; momondo média 5* ~R$ 2.285): R$ 2.000/2 (R$ 1.000) + comida R$ 320 + passeio R$ 280.",
-      "coletado_em": "2026-11-13",
-      "sessao": "coleta-02"
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (1180). Valor anterior 1600 (pesquisa_web, sessão coleta-02).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q171617 (P625)."

@@ -585,9 +585,9 @@
       "sessao": "lote-12"
     },
     "custo.diaria.economico.alta": {
-      "valor": 215,
+      "valor": 185,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -601,9 +601,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2025-26 em alta demanda/eventos: hotel econômico R$ 270/2 (R$ 135) + comida R$ 70 + museu/deslocamento R$ 10.",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (185). Valor anterior 215 (pesquisa_web, sessão lote-12).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-12"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
       "valor": 280,
@@ -627,9 +627,9 @@
       "sessao": "lote-12"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 325,
+      "valor": 280,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -643,9 +643,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2025-26 em alta demanda/eventos: hotel 4* R$ 350/2 (R$ 175) + comida R$ 125 + museus/transporte R$ 25.",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (280). Valor anterior 325 (pesquisa_web, sessão lote-12).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-12"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
       "valor": 395,
@@ -669,9 +669,9 @@
       "sessao": "lote-12"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 430,
+      "valor": 395,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -685,9 +685,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local, sem 5* (2025-26, alta demanda): quarto luxo Klein Ville R$ 415/2 (~R$ 210) + comida R$ 185 + museus/cervejaria R$ 35.",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (395). Valor anterior 430 (pesquisa_web, sessão lote-12).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-12"
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q688275 (P625)."

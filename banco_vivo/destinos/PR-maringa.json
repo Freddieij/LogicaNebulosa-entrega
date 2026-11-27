@@ -542,10 +542,30 @@
       "sessao": "lote-10"
     },
     "custo.diaria.economico.alta": {
-      "valor": null,
-      "motivo": "Sem temporada alta de lazer definida (ver temporada.meses_alta); não se estima valor de alta temporada.",
+      "valor": 195,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-maringa-no-parana/",
+          "titulo": "Hotéis em Maringá – Quero Viajar Mais (preços de abr/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/maringa",
+          "titulo": "Quanto Custa Viajar a Maringá (alimentação e transporte)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/maringa",
+          "titulo": "Hotéis em Maringá – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 195 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-10"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
       "valor": 270,
@@ -569,10 +589,25 @@
       "sessao": "lote-10"
     },
     "custo.diaria.moderado.alta": {
-      "valor": null,
-      "motivo": "Sem temporada alta de lazer definida (ver temporada.meses_alta); não se estima valor de alta temporada.",
+      "valor": 270,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-maringa-no-parana/",
+          "titulo": "Hotéis em Maringá – Quero Viajar Mais (preços de abr/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/maringa",
+          "titulo": "Quanto Custa Viajar a Maringá (alimentação e transporte)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 270 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-10"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
       "valor": 405,
@@ -601,10 +636,30 @@
       "sessao": "lote-10"
     },
     "custo.diaria.luxo.alta": {
-      "valor": null,
-      "motivo": "Sem temporada alta de lazer definida (ver temporada.meses_alta); não se estima valor de alta temporada.",
+      "valor": 405,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-maringa-no-parana/",
+          "titulo": "Hotéis em Maringá – Quero Viajar Mais (preços de abr/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/maringa",
+          "titulo": "Quanto Custa Viajar a Maringá (alimentação e transporte)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/maringa",
+          "titulo": "Hotéis em Maringá – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 405 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-10"
+      "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
       "valor": 24,

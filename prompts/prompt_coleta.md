@@ -75,12 +75,15 @@ Para cada destino da fila, em ordem de prioridade:
    - alimentação e um passeio médio.
 
    Descreva a composição do valor em `evidencia`. Custos costumam ter confiança de 0,4 a 0,6; não finja precisão.
+   Registre só preços **observados**: sem tarifa do mês de alta, a alta fica null (nunca um acréscimo percentual
+   estimado), e o `mesclar_web.py` completa os custos que faltam com a regra única de `scripts/derivar_custos.py`
+   (ESQUEMA, "Custos derivados").
 4. Marque o destino como `completo` ou `parcial` na fila, conforme os atributos obtidos.
 
 ## Etapa 3 — Controle de qualidade (a cada lote de cerca de 10 destinos)
 
 1. Rode `scripts/validar.py` e corrija os erros.
-2. **Reavaliação às cegas:** para 1 em cada 10 destinos já concluídos, reestime **sem olhar as notas anteriores** os atributos `estimado_llm`, a partir das fontes. Registre a comparação (nota antiga, nota nova, diferença) em `banco_vivo/qualidade/reavaliacao.csv`. Não sobrescreva o destino: isso mede a consistência das estimativas.
+2. **Reavaliação às cegas:** para 1 em cada 10 destinos já concluídos, reestime **sem olhar as notas anteriores** os atributos `estimado_llm`, a partir das fontes. Registre a comparação (nota antiga, nota nova, diferença) em `banco_vivo/qualidade/reavaliacao.csv`. Não sobrescreva o destino: isso mede a consistência das estimativas. Sorteie com a semente igual ao nome do lote (`random.Random("lote-NN").sample(ids, 2)`): uma semente fixa sorteia sempre as mesmas posições do lote. Exija do reavaliador fontes mínimas por destino (Wikipédia, Wikivoyage, portal oficial de turismo e uma reportagem ou guia).
 3. **Coerência com os dados medidos:** sinalize em `qualidade/alertas.csv` contradições como as abaixo, sem "corrigir" às cegas; revise as fontes.
    - `atividade.mergulho` alto em destino sem litoral nem rios ou grutas;
    - `infra.acomodacao_qualidade` alta com `infra.hospedagens_osm` muito baixo;

@@ -587,22 +587,67 @@
       "sessao": "lote-11"
     },
     "custo.diaria.economico.alta": {
-      "valor": null,
-      "motivo": "sem temporada de lazer definida (issue #22): o São João (junho) é a temporada, mas nenhuma fonte traz preço de diária nesse mês; Kayak só aponta pico em set./out. (não é lazer)",
+      "valor": 215,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Mossoro-Hoteis.53682.hotel.ksp",
+          "titulo": "Hotéis em Mossoró – Kayak",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza/alimentacao",
+          "titulo": "Alimentação em Fortaleza – Quanto Custa Viajar (abr/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 167 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-11"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.alta": {
-      "valor": null,
-      "motivo": "sem temporada de lazer definida (issue #22): o São João (junho) é a temporada, mas nenhuma fonte traz preço de diária nesse mês; Kayak só aponta pico em set./out. (não é lazer)",
+      "valor": 338,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Mossoro-Hoteis.53682.hotel.ksp",
+          "titulo": "Hotéis em Mossoró – Kayak",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza/alimentacao",
+          "titulo": "Alimentação em Fortaleza – Quanto Custa Viajar (abr/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 262 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-11"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.alta": {
-      "valor": null,
-      "motivo": "sem temporada de lazer definida (issue #22): o São João (junho) é a temporada, mas nenhuma fonte traz preço de diária nesse mês; Kayak só aponta pico em set./out. (não é lazer)",
+      "valor": 549,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Mossoro-Hoteis.53682.hotel.ksp",
+          "titulo": "Hotéis em Mossoró – Kayak",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza/alimentacao",
+          "titulo": "Alimentação em Fortaleza – Quanto Custa Viajar (abr/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 426 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-11"
+      "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
       "valor": 23,

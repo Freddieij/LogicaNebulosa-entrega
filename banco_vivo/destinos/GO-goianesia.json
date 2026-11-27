@@ -615,10 +615,35 @@
       "sessao": "lote-06"
     },
     "custo.diaria.economico.alta": {
-      "valor": null,
-      "motivo": "Sem temporada de lazer nem preços por temporada nas fontes (cidade de negócios).",
+      "valor": 155,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-goianesia-em-goias/",
+          "titulo": "Hotéis em Goianésia – Quero Viajar Mais (preços de abr/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/goianesia",
+          "titulo": "Hotéis em Goianésia – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/cidade-do-interior-de-goias-tem-lago-fazenda-historica-e-cachoeira-apaixonante/",
+          "titulo": "Cidade do interior de Goiás tem lago, fazenda histórica e cachoeira apaixonante – Curta Mais (03/04/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 155 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-06"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
       "valor": 235,
@@ -647,10 +672,30 @@
       "sessao": "lote-06"
     },
     "custo.diaria.moderado.alta": {
-      "valor": null,
-      "motivo": "Sem temporada de lazer nem preços por temporada nas fontes (cidade de negócios).",
+      "valor": 235,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/goianesia",
+          "titulo": "Hotéis em Goianésia – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/cidade-do-interior-de-goias-tem-lago-fazenda-historica-e-cachoeira-apaixonante/",
+          "titulo": "Cidade do interior de Goiás tem lago, fazenda histórica e cachoeira apaixonante – Curta Mais (03/04/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 235 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-06"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
       "valor": 395,
@@ -684,10 +729,35 @@
       "sessao": "lote-06"
     },
     "custo.diaria.luxo.alta": {
-      "valor": null,
-      "motivo": "Sem temporada de lazer nem preços por temporada; nenhum hotel acima do Kamur Plaza nas fontes.",
+      "valor": 395,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-goianesia-em-goias/",
+          "titulo": "Hotéis em Goianésia – Quero Viajar Mais (preços de abr/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/goianesia",
+          "titulo": "Hotéis em Goianésia – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/cidade-do-interior-de-goias-tem-lago-fazenda-historica-e-cachoeira-apaixonante/",
+          "titulo": "Cidade do interior de Goiás tem lago, fazenda histórica e cachoeira apaixonante – Curta Mais (03/04/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 395 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-06"
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q988771 (P625)."

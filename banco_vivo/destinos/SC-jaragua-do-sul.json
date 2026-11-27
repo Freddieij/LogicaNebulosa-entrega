@@ -615,22 +615,82 @@
       "sessao": "lote-13"
     },
     "custo.diaria.economico.alta": {
-      "valor": null,
-      "motivo": "sem temporada de lazer definida (issue #22)",
+      "valor": 115,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jaragua-do-sul",
+          "titulo": "Hotéis em Jaraguá do Sul – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville/alimentacao",
+          "titulo": "Alimentação em Joinville – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/jaragua-do-sul-sc/",
+          "titulo": "O que fazer em Jaraguá do Sul – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 115 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-13"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.alta": {
-      "valor": null,
-      "motivo": "sem temporada de lazer definida (issue #22)",
+      "valor": 246,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jaragua-do-sul",
+          "titulo": "Hotéis em Jaraguá do Sul – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville/alimentacao",
+          "titulo": "Alimentação em Joinville – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/jaragua-do-sul-sc/",
+          "titulo": "O que fazer em Jaraguá do Sul – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 246 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-13"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.alta": {
-      "valor": null,
-      "motivo": "sem temporada de lazer definida (issue #22)",
+      "valor": 396,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jaragua-do-sul",
+          "titulo": "Hotéis em Jaraguá do Sul – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville/alimentacao",
+          "titulo": "Alimentação em Joinville – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/jaragua-do-sul-sc/",
+          "titulo": "O que fazer em Jaraguá do Sul – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 396 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-13"
+      "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
       "valor": 35,

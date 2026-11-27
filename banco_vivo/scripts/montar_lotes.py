@@ -7,6 +7,7 @@ estável: lotes já criados nunca são renumerados nem alterados; destinos novos
 Uso (da pasta banco_vivo/):
   python scripts/montar_lotes.py                      # cria lotes para os pendentes da prioridade <= 3
   python scripts/montar_lotes.py --prioridade-max 4   # idem, até a prioridade 4
+  python scripts/montar_lotes.py --prioridade-max 4 --intercalar   # lotes que alternam UFs e regiões
   python scripts/montar_lotes.py --listar             # resumo dos lotes (status de cada um na fila)
   python scripts/montar_lotes.py --corpo 7            # imprime o corpo (markdown) da issue do lote 7
   python scripts/montar_lotes.py --ids 7              # imprime só os ids do lote 7, um por linha
@@ -44,13 +45,48 @@ def ids_do_lote(n):
     return ids
 
 
-def montar(prioridade_max, inicio, tamanho):
+REGIOES = {"N": ["AC", "AM", "AP", "PA", "RO", "RR", "TO"],
+           "NE": ["AL", "BA", "CE", "MA", "PB", "PE", "PI", "RN", "SE"],
+           "CO": ["DF", "GO", "MS", "MT"], "SE": ["ES", "MG", "RJ", "SP"], "S": ["PR", "RS", "SC"]}
+
+
+def intercalar(linhas):
+    """Reordena as linhas (já na ordem da fila) alternando UFs e regiões dentro de cada prioridade.
+
+    Cada lote passa a misturar estados e regiões (variedade de tipos de destino e de clima), em vez de
+    ~20 destinos do mesmo estado. A prioridade continua mandando: nenhuma linha de prioridade maior
+    entra antes de acabar a menor.
+    """
+    ordem_uf, filas = [], {}
+    maior = max(len(v) for v in REGIOES.values())
+    for j in range(maior):                       # N, NE, CO, SE, S, N, NE, ...: regiões alternadas
+        for ufs in REGIOES.values():
+            if j < len(ufs):
+                ordem_uf.append(ufs[j])
+    saida = []
+    for p in sorted({int(l["prioridade"]) for l in linhas}):
+        filas = {}
+        for l in linhas:
+            if int(l["prioridade"]) == p:
+                filas.setdefault(l["uf"], []).append(l)
+        extras = sorted(set(filas) - set(ordem_uf))
+        while any(filas.values()):
+            for uf in ordem_uf + extras:
+                if filas.get(uf):
+                    saida.append(filas[uf].pop(0))
+    return saida
+
+
+def montar(prioridade_max, inicio, tamanho, misturar=False):
     lotes = ler_lotes()
     ja = {i for _, i in lotes}
     proximo = max((n for n, _ in lotes), default=inicio - 1) + 1
-    candidatos = [l["id"] for l in ler_fila()
-                  if l["status"] in ("pendente", "em_andamento")
-                  and int(l["prioridade"]) <= prioridade_max and l["id"] not in ja]
+    linhas = [l for l in ler_fila()
+              if l["status"] in ("pendente", "em_andamento")
+              and int(l["prioridade"]) <= prioridade_max and l["id"] not in ja]
+    if misturar:
+        linhas = intercalar(linhas)
+    candidatos = [l["id"] for l in linhas]
     novos = []
     for k in range(0, len(candidatos), tamanho):
         for i in candidatos[k:k + tamanho]:
@@ -100,6 +136,8 @@ def main():
     ap.add_argument("--prioridade-max", type=int, default=3)
     ap.add_argument("--inicio", type=int, default=6, help="número do 1º lote se lotes.csv ainda não existe")
     ap.add_argument("--tamanho", type=int, default=TAMANHO)
+    ap.add_argument("--intercalar", action="store_true",
+                    help="alterna UFs e regiões dentro de cada prioridade (lotes variados)")
     ap.add_argument("--listar", action="store_true")
     ap.add_argument("--corpo", type=int)
     ap.add_argument("--ids", type=int)
@@ -111,7 +149,7 @@ def main():
     elif a.listar:
         listar()
     else:
-        montar(a.prioridade_max, a.inicio, a.tamanho)
+        montar(a.prioridade_max, a.inicio, a.tamanho, a.intercalar)
 
 
 if __name__ == "__main__":

@@ -542,10 +542,25 @@
       "sessao": "lote-10"
     },
     "custo.diaria.economico.alta": {
-      "valor": null,
-      "motivo": "Sem temporada de lazer definida; sem dado de preço em alta.",
+      "valor": 195,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-jose-dos-pinhais",
+          "titulo": "Hotéis em São José dos Pinhais – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+          "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 195 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-10"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
       "valor": 280,
@@ -569,10 +584,25 @@
       "sessao": "lote-10"
     },
     "custo.diaria.moderado.alta": {
-      "valor": null,
-      "motivo": "Sem temporada de lazer definida; ver economico.alta.",
+      "valor": 280,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-jose-dos-pinhais",
+          "titulo": "Hotéis em São José dos Pinhais – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+          "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 280 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-10"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
       "valor": 375,
@@ -596,10 +626,25 @@
       "sessao": "lote-10"
     },
     "custo.diaria.luxo.alta": {
-      "valor": null,
-      "motivo": "Sem temporada de lazer definida; ver economico.alta.",
+      "valor": 375,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-jose-dos-pinhais",
+          "titulo": "Hotéis em São José dos Pinhais – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+          "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 375 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-10"
+      "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
       "valor": 25,

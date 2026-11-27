@@ -624,10 +624,25 @@
       "sessao": "lote-13"
     },
     "custo.diaria.economico.alta": {
-      "valor": null,
-      "motivo": "sem tarifa de alta observada (issue #22)",
+      "valor": 275,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itapoa",
+          "titulo": "Hotéis em Itapoá – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville/alimentacao",
+          "titulo": "Alimentação em Joinville – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 178 × fator 1.55 (razão alta/baixa observada no próprio destino).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-13"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.alta": {
       "valor": 433,
@@ -651,10 +666,30 @@
       "sessao": "lote-13"
     },
     "custo.diaria.luxo.alta": {
-      "valor": null,
-      "motivo": "sem tarifa de alta observada (issue #22)",
+      "valor": 572,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itapoa",
+          "titulo": "Hotéis em Itapoá – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville/alimentacao",
+          "titulo": "Alimentação em Joinville – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=71806",
+          "titulo": "Guia de Itapoá – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 370 × fator 1.55 (razão alta/baixa observada no próprio destino).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-13"
+      "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
       "valor": 12,

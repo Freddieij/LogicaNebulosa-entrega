@@ -493,10 +493,25 @@
       "sessao": "lote-13"
     },
     "custo.diaria.economico.alta": {
-      "valor": null,
-      "motivo": "sem temporada de lazer definida (issue #22)",
+      "valor": 168,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/americana",
+          "titulo": "Hotéis em Americana – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 168 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-13"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
       "valor": 256,
@@ -520,10 +535,25 @@
       "sessao": "lote-13"
     },
     "custo.diaria.moderado.alta": {
-      "valor": null,
-      "motivo": "sem temporada de lazer definida (issue #22)",
+      "valor": 256,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/americana",
+          "titulo": "Hotéis em Americana – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 256 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-13"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
       "valor": 362,
@@ -547,10 +577,25 @@
       "sessao": "lote-13"
     },
     "custo.diaria.luxo.alta": {
-      "valor": null,
-      "motivo": "sem temporada de lazer definida (issue #22)",
+      "valor": 362,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/americana",
+          "titulo": "Hotéis em Americana – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 362 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-13"
+      "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
       "valor": 12,

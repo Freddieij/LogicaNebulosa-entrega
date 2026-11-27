@@ -614,10 +614,35 @@
       "sessao": "lote-13"
     },
     "custo.diaria.economico.alta": {
-      "valor": null,
-      "motivo": "sem tarifa de alta observada (issue #22)",
+      "valor": 334,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.mundi.com.br/hoteis/penha-304836.ksp",
+          "titulo": "Hotéis em Penha – Mundi (dados momondo/Kayak)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Penha-Hoteis.304836.hotel.ksp",
+          "titulo": "Hotéis em Penha – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/penha/alimentacao",
+          "titulo": "Alimentação em Penha – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/penha/o-que-fazer",
+          "titulo": "O que fazer em Penha – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 188 × fator 1.78 (razão alta/baixa observada no próprio destino).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-13"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
       "valor": 291,
@@ -708,10 +733,30 @@
       "sessao": "lote-13"
     },
     "custo.diaria.luxo.alta": {
-      "valor": null,
-      "motivo": "sem tarifa de alta observada (issue #22)",
+      "valor": 975,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.mundi.com.br/hoteis/penha-304836.ksp",
+          "titulo": "Hotéis em Penha – Mundi (dados momondo/Kayak)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/penha/alimentacao",
+          "titulo": "Alimentação em Penha – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/penha/o-que-fazer",
+          "titulo": "O que fazer em Penha – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 549 × fator 1.78 (razão alta/baixa observada no próprio destino).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-13"
+      "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
       "valor": 20,

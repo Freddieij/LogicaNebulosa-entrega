@@ -620,9 +620,9 @@
       "sessao": "lote-09"
     },
     "custo.diaria.economico.alta": {
-      "valor": 190,
+      "valor": 170,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -641,9 +641,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Alta = julho (mês mais caro no momondo): econômico ~R$ 220 p/2 (+25%, estimativa; R$ 110) + comida R$ 80 (Numbeo) + passeio gratuito.",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (170). Valor anterior 190 (pesquisa_web, sessão lote-09).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-09"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
       "valor": 260,
@@ -672,9 +672,9 @@
       "sessao": "lote-09"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 290,
+      "valor": 260,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -693,9 +693,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Alta = julho: hotel médio ~R$ 305 p/2 (+25%, estimativa; R$ 152) + comida R$ 140 (Numbeo) + passeio gratuito.",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (260). Valor anterior 290 (pesquisa_web, sessão lote-09).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-09"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
       "valor": 415,
@@ -724,9 +724,9 @@
       "sessao": "lote-09"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 465,
+      "valor": 415,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -745,9 +745,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Alta = julho: eSuites Vale dos Carajás ~R$ 490 p/2 (+25%, estimativa; R$ 245) + comida R$ 220 (Numbeo) + passeio gratuito.",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (415). Valor anterior 465 (pesquisa_web, sessão lote-09).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-09"
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q1806100 (P625)."

@@ -639,10 +639,25 @@
       "sessao": "lote-13"
     },
     "custo.diaria.economico.alta": {
-      "valor": null,
-      "motivo": "sem tarifa de alta observada (issue #22)",
+      "valor": 278,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/garopaba",
+          "titulo": "Hotéis em Garopaba – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Florianopolis",
+          "titulo": "Custo de vida em Florianópolis – Numbeo (atual. 25/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 216 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-13"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
       "valor": 347,
@@ -666,10 +681,25 @@
       "sessao": "lote-13"
     },
     "custo.diaria.moderado.alta": {
-      "valor": null,
-      "motivo": "sem tarifa de alta observada (issue #22)",
+      "valor": 447,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Garopaba",
+          "titulo": "Garopaba – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Florianopolis",
+          "titulo": "Custo de vida em Florianópolis – Numbeo (atual. 25/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 347 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-13"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
       "valor": null,

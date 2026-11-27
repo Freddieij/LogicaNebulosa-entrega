@@ -523,9 +523,9 @@
       "sessao": "lote-10"
     },
     "custo.diaria.economico.alta": {
-      "valor": 165,
+      "valor": 159,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -539,9 +539,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Studio/estúdio central R$ 149/2 (R$ 75) + comida R$ 90 (proxy Curitiba) + passeio gratuito; lado alto da faixa, sem temporada de lazer; 2026.",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (159). Valor anterior 165 (pesquisa_web, sessão lote-10).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-10"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
       "valor": 289,
@@ -565,9 +565,9 @@
       "sessao": "lote-10"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 295,
+      "valor": 289,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -581,9 +581,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "ibis Cascavel R$ 339/2 (R$ 170) + comida R$ 125 (proxy Curitiba); passeio não somado; 2026.",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (289). Valor anterior 295 (pesquisa_web, sessão lote-10).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-10"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
       "valor": 385,
@@ -607,9 +607,9 @@
       "sessao": "lote-10"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 511,
+      "valor": 385,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -623,9 +623,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local, não é luxo: R$ 655/2 (R$ 328, teto do filtro momondo, hotel não identificado) + comida R$ 183 (proxy Curitiba); 2026.",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (385). Valor anterior 511 (pesquisa_web, sessão lote-10).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-10"
+      "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
       "valor": 21,

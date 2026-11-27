@@ -658,16 +658,46 @@
       "sessao": "lote-09"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": null,
-      "motivo": "Sem hotel de luxo em Jaboatão e sem preço do melhor hotel local distinto do moderado; a hospedagem de luxo da região fica em Boa Viagem (Recife).",
+      "valor": 400,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-recife/",
+          "titulo": "Onde ficar em Recife: Boa Viagem, Pina ou Piedade? – Mala de Aventuras (26/05/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/jaboatao-dos-guararapes.ksp",
+          "titulo": "Hotéis em Jaboatão dos Guararapes – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (400).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-09"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.alta": {
-      "valor": null,
-      "motivo": "Sem hotel de luxo em Jaboatão e sem preço do melhor hotel local distinto do moderado; a hospedagem de luxo da região fica em Boa Viagem (Recife).",
+      "valor": 535,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-recife/",
+          "titulo": "Onde ficar em Recife: Boa Viagem, Pina ou Piedade? – Mala de Aventuras (26/05/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/jaboatao-dos-guararapes.ksp",
+          "titulo": "Hotéis em Jaboatão dos Guararapes – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 400 × fator 1.34 (razão alta/baixa observada no próprio destino).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-09"
+      "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
       "valor": 20,

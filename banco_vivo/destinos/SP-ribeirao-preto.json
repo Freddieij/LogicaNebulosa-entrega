@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-27",
   "atributos": {
     "populacao": {
       "valor": 734538,
@@ -600,16 +600,11 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 410,
+      "valor": 210,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
-        {
-          "url": "https://jornaldebrasilia.com.br/noticias/economia/hoteis-triplicam-preco-em-eventos-do-agro-e-geram-onda-de-queixas/",
-          "titulo": "Hotéis triplicam preço em eventos do agro e geram onda de queixas - Folha via Jornal de Brasília (02/05/2024)",
-          "acesso": "2026-11-13"
-        },
         {
           "url": "https://www.queroviajarmais.com/hoteis-em-ribeirao-preto-em-sao-paulo/",
           "titulo": "Hotéis em Ribeirão Preto - Quero Viajar Mais (preços de mai/2024)",
@@ -619,11 +614,16 @@
           "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
           "titulo": "Cost of Living in Ribeirão Preto - Numbeo (atualizado 05/11/2026)",
           "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://jornaldebrasilia.com.br/noticias/economia/hoteis-triplicam-preco-em-eventos-do-agro-e-geram-onda-de-queixas/",
+          "titulo": "Hotéis triplicam preço em eventos do agro e geram onda de queixas - Folha via Jornal de Brasília (02/05/2024)",
+          "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Semana da Agrishow (Folha, 2024: diárias 'em geral triplicam'), Centro: R$ 570/2 (R$ 285) + comida R$ 110 + passeio R$ 15.",
-      "coletado_em": "2026-11-13",
-      "sessao": "coleta-02"
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (210). Valor anterior 410 (pesquisa_web, sessão coleta-02).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
       "valor": 415,
@@ -647,16 +647,11 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 815,
+      "valor": 415,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
-        {
-          "url": "https://jornaldebrasilia.com.br/noticias/economia/hoteis-triplicam-preco-em-eventos-do-agro-e-geram-onda-de-queixas/",
-          "titulo": "Hotéis triplicam preço em eventos do agro e geram onda de queixas - Folha via Jornal de Brasília (02/05/2024)",
-          "acesso": "2026-11-13"
-        },
         {
           "url": "https://www.queroviajarmais.com/hoteis-em-ribeirao-preto-em-sao-paulo/",
           "titulo": "Hotéis em Ribeirão Preto - Quero Viajar Mais (preços de mai/2024)",
@@ -666,11 +661,16 @@
           "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
           "titulo": "Cost of Living in Ribeirão Preto - Numbeo (atualizado 05/11/2026)",
           "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://jornaldebrasilia.com.br/noticias/economia/hoteis-triplicam-preco-em-eventos-do-agro-e-geram-onda-de-queixas/",
+          "titulo": "Hotéis triplicam preço em eventos do agro e geram onda de queixas - Folha via Jornal de Brasília (02/05/2024)",
+          "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Semana da Agrishow (diárias triplicam, Folha 2024): hotel R$ 1.170/2 (R$ 585) + comida R$ 180 + passeio R$ 50.",
-      "coletado_em": "2026-11-13",
-      "sessao": "coleta-02"
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (415). Valor anterior 815 (pesquisa_web, sessão coleta-02).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
       "valor": 750,
@@ -694,25 +694,30 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1470,
+      "valor": 750,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
-        {
-          "url": "https://jornaldebrasilia.com.br/noticias/economia/hoteis-triplicam-preco-em-eventos-do-agro-e-geram-onda-de-queixas/",
-          "titulo": "Hotéis triplicam preço em eventos do agro e geram onda de queixas - Folha via Jornal de Brasília (02/05/2024)",
-          "acesso": "2026-11-13"
-        },
         {
           "url": "https://www.queroviajarmais.com/hoteis-em-ribeirao-preto-em-sao-paulo/",
           "titulo": "Hotéis em Ribeirão Preto - Quero Viajar Mais (preços de mai/2024)",
           "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+          "titulo": "Cost of Living in Ribeirão Preto - Numbeo (atualizado 05/11/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://jornaldebrasilia.com.br/noticias/economia/hoteis-triplicam-preco-em-eventos-do-agro-e-geram-onda-de-queixas/",
+          "titulo": "Hotéis triplicam preço em eventos do agro e geram onda de queixas - Folha via Jornal de Brasília (02/05/2024)",
+          "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Semana da Agrishow (diárias triplicam): 5* R$ 2.100/2 (R$ 1.050) + comida R$ 320 + passeio R$ 100.",
-      "coletado_em": "2026-11-13",
-      "sessao": "coleta-02"
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (750). Valor anterior 1470 (pesquisa_web, sessão coleta-02).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q188892 (P625)."

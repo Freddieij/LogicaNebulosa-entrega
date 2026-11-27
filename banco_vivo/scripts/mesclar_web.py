@@ -13,6 +13,8 @@ Uso:
 Só atributos de pesquisa (estimado_llm / pesquisa_web) são mesclados; atributos medidos por
 script (oficial / medido_api) nunca são sobrescritos por aqui.
 Status na fila: 'completo' se todos os atributos do catálogo têm valor não nulo; senão 'parcial'.
+Depois de mesclar, os custos que faltam são derivados (derivar_custos.py, issue #22) antes do status:
+um custo derivado conta como valor.
 """
 import argparse
 import json
@@ -22,6 +24,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from comum import HOJE, PASTA_BRUTOS, gravar_destino, gravar_fila, ler_destino, ler_fila  # noqa: E402
 from validar import CATALOGO, validar_registro  # noqa: E402
+from derivar_custos import derivar, fator_banco  # noqa: E402
+
+PASTA_DESTINOS = Path(__file__).resolve().parent.parent / "destinos"
 
 PASTA_WEB = PASTA_BRUTOS / "web"
 PESQUISA = {"estimado_llm", "pesquisa_web"}
@@ -71,6 +76,7 @@ def main():
         sys.exit(1 if total else 0)
 
     ids = a.ids or [p.stem for p in sorted(PASTA_WEB.glob("*.json"))]
+    F_BANCO, n_banco = fator_banco(PASTA_DESTINOS)
     fila = ler_fila()
     por_id = {l["id"]: l for l in fila}
     for i in ids:
@@ -90,12 +96,13 @@ def main():
                 continue
             d["atributos"][nome] = r
             n += 1
+        derivados = derivar(d, F_BANCO, n_banco)      # custos que faltam (issue #22; ver derivar_custos.py)
         gravar_destino(d)
         if i in por_id:
             por_id[i]["status"] = status(d)
             por_id[i]["sessao"] = bruto.get("sessao", por_id[i]["sessao"])
             por_id[i]["atualizado_em"] = HOJE
-        print(f"{i}: {n} atributo(s) mesclado(s); status {status(d)}")
+        print(f"{i}: {n} atributo(s) mesclado(s), {len(derivados)} custo(s) derivado(s); status {status(d)}")
     gravar_fila(fila)
 
 

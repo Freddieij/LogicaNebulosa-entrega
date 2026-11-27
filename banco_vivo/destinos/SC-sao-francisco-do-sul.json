@@ -604,10 +604,30 @@
       "sessao": "lote-13"
     },
     "custo.diaria.economico.alta": {
-      "valor": null,
-      "motivo": "sem tarifa de alta observada (issue #22)",
+      "valor": 392,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-francisco-do-sul",
+          "titulo": "Hotéis em São Francisco do Sul – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville/alimentacao",
+          "titulo": "Alimentação em Joinville – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/passeio-de-barco-em-sao-francisco-do-sul/",
+          "titulo": "Passeio de barco em São Francisco do Sul – Viagens e Caminhos (só resumo de busca)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 158 × fator 2.48 (razão alta/baixa observada no próprio destino).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-13"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.alta": {
       "valor": 558,
@@ -636,10 +656,30 @@
       "sessao": "lote-13"
     },
     "custo.diaria.luxo.alta": {
-      "valor": null,
-      "motivo": "sem tarifa de alta observada (issue #22)",
+      "valor": 1143,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-francisco-do-sul",
+          "titulo": "Hotéis em São Francisco do Sul – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville/alimentacao",
+          "titulo": "Alimentação em Joinville – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/passeio-de-barco-em-sao-francisco-do-sul/",
+          "titulo": "Passeio de barco em São Francisco do Sul – Viagens e Caminhos (só resumo de busca)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 461 × fator 2.48 (razão alta/baixa observada no próprio destino).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-13"
+      "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
       "valor": 32,

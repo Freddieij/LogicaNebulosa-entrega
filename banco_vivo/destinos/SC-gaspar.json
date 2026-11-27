@@ -542,10 +542,30 @@
       "sessao": "lote-13"
     },
     "custo.diaria.economico.alta": {
-      "valor": null,
-      "motivo": "sem tarifa de alta observada (issue #22)",
+      "valor": 348,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/gaspar",
+          "titulo": "Hotéis em Gaspar – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/navegantes/alimentacao",
+          "titulo": "Alimentação em Navegantes – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.grupodicas.com/?p=320346",
+          "titulo": "Ingresso para o Parque Aquático Cascanéia – Grupo Dicas",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 270 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-13"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
       "valor": 411,
@@ -574,10 +594,30 @@
       "sessao": "lote-13"
     },
     "custo.diaria.moderado.alta": {
-      "valor": null,
-      "motivo": "sem tarifa de alta observada (issue #22)",
+      "valor": 530,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/gaspar",
+          "titulo": "Hotéis em Gaspar – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/navegantes/alimentacao",
+          "titulo": "Alimentação em Navegantes – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.grupodicas.com/?p=320346",
+          "titulo": "Ingresso para o Parque Aquático Cascanéia – Grupo Dicas",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 411 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-13"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
       "valor": 698,
@@ -606,10 +646,30 @@
       "sessao": "lote-13"
     },
     "custo.diaria.luxo.alta": {
-      "valor": null,
-      "motivo": "sem tarifa de alta observada (issue #22)",
+      "valor": 900,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/gaspar",
+          "titulo": "Hotéis em Gaspar – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/navegantes/alimentacao",
+          "titulo": "Alimentação em Navegantes – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.grupodicas.com/?p=320346",
+          "titulo": "Ingresso para o Parque Aquático Cascanéia – Grupo Dicas",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 698 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-13"
+      "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
       "valor": 5,

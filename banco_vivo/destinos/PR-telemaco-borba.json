@@ -502,10 +502,25 @@
       "sessao": "lote-10"
     },
     "custo.diaria.economico.alta": {
-      "valor": null,
-      "motivo": "Sem temporada de lazer; momondo aponta janeiro como mais caro, mas sem explicação, e não há preço de quarto simples.",
+      "valor": 175,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/telemaco-borba",
+          "titulo": "Hotéis em Telêmaco Borba – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+          "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 175 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-10"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
       "valor": 235,
@@ -529,10 +544,25 @@
       "sessao": "lote-10"
     },
     "custo.diaria.moderado.alta": {
-      "valor": null,
-      "motivo": "Sem temporada de lazer definida; ver economico.alta.",
+      "valor": 235,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/telemaco-borba",
+          "titulo": "Hotéis em Telêmaco Borba – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+          "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 235 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-10"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
       "valor": 400,
@@ -556,10 +586,25 @@
       "sessao": "lote-10"
     },
     "custo.diaria.luxo.alta": {
-      "valor": null,
-      "motivo": "Sem temporada de lazer definida; ver economico.alta.",
+      "valor": 400,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/telemaco-borba",
+          "titulo": "Hotéis em Telêmaco Borba – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+          "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 400 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-10"
+      "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
       "valor": 19,

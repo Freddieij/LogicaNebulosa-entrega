@@ -67,7 +67,9 @@ O nome do arquivo é `destinos/<id>.json`.
   - `oficial`: dado de órgão público (IBGE, Ipea/FBSP, Ministério do Turismo);
   - `medido_api`: calculado por script a partir de API aberta (Open-Meteo, OpenStreetMap);
   - `pesquisa_web`: número encontrado em páginas da web (ex.: preço de diária);
-  - `estimado_llm`: julgamento da LLM a partir de textos, seguindo a rubrica abaixo.
+  - `estimado_llm`: julgamento da LLM a partir de textos, seguindo a rubrica abaixo;
+  - `derivado`: calculado por `scripts/derivar_custos.py` a partir de outros valores do próprio
+    destino, com uma regra única para o banco (só custos; ver "Custos derivados" abaixo).
 - `confianca` vai de 0 a 1:
 
   | Faixa | Quando usar |
@@ -136,6 +138,27 @@ Separador vírgula, UTF-8, com cabeçalho:
 - `status` ∈ `pendente`, `em_andamento`, `parcial`, `completo`, `descartado`.
 - `prioridade`: número inteiro; quanto menor, antes é coletado.
 
+## Custos derivados (desde 2026-11-27, issue #22)
+
+A pesquisa web registra só preços **observados** (nunca um acréscimo percentual estimado). Os custos
+que faltam são completados por `scripts/derivar_custos.py`, que o `mesclar_web.py` chama sozinho.
+A regra é a mesma para todos os destinos, para que a comparação entre eles seja justa:
+
+1. **Luxo inexistente:** se `custo.diaria.luxo.baixa` é null porque não há luxo distinto do moderado
+   (dito no `motivo`), luxo.baixa = moderado.baixa. Se há luxo, mas faltou o preço, continua null.
+2. **Fator de alta** `f` do destino: 1 se não há temporada de lazer (`temporada.meses_alta` null ou
+   vazia); senão, a mediana de alta/baixa nos pares observados do próprio destino; sem par observado,
+   a mediana desses fatores no banco (`F_BANCO`). `f` fica entre 1 e 3.
+3. **Alta ausente** = baixa × `f`.
+4. **Sem temporada de lazer**, a alta é igual à baixa, mesmo que uma alta tenha sido observada (o
+   modelo aplicaria esse preço nos meses de temporada imputados). O valor anterior fica na `evidencia`.
+
+Valores derivados: `metodo` "derivado", `confianca` 0,3, as fontes dos registros de origem e a conta em
+`evidencia`. Um destino com custos derivados pode ficar `completo` na fila.
+
 ## Histórico
 
 - 2026-11-13 — versão inicial.
+- 2026-11-27 — método `derivado` e seção "Custos derivados" (issue #22). Motivo: sem tarifa de alta
+  observada, 45 dos 231 destinos saíam dos rankings do modelo, e os que ficavam recebiam a mediana do
+  banco como preço. Aprovado pelo coordenador.

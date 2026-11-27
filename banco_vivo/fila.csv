@@ -32,7 +32,7 @@ CE-jijoca-de-jericoacoara,Jijoca de Jericoacoara,CE,2307254,A,2,descartado,,,eng
 DF-brasilia,Brasília,DF,5300108,A,2,completo,coleta-02,2026-11-13,fora do Mapa do Turismo 2026
 ES-vitoria,Vitória,ES,3205309,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 GO-caldas-novas,Caldas Novas,GO,5204508,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
-GO-goiania,Goiânia,GO,5208707,A,2,parcial,coleta-02,2026-11-13,MTur 2026: Município turístico
+GO-goiania,Goiânia,GO,5208707,A,2,parcial,coleta-02,2026-11-27,MTur 2026: Município turístico
 GO-rio-quente,Rio Quente,GO,5218789,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 MA-sao-luis,São Luís,MA,2111300,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 MG-belo-horizonte,Belo Horizonte,MG,3106200,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
@@ -46,27 +46,27 @@ PE-ipojuca,Ipojuca,PE,2607208,A,2,descartado,,,englobado por PE-porto-de-galinha
 PE-recife,Recife,PE,2611606,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 PI-teresina,Teresina,PI,2211001,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 PR-curitiba,Curitiba,PR,4106902,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
-PR-londrina,Londrina,PR,4113700,A,2,parcial,coleta-02,2026-11-13,MTur 2026: Município turístico
+PR-londrina,Londrina,PR,4113700,A,2,parcial,coleta-02,2026-11-27,MTur 2026: Município turístico
 RJ-angra-dos-reis,Angra dos Reis,RJ,3300100,A,2,completo,coleta-02,2026-11-13,sobrepõe RJ-ilha-grande (mesmo município base); mantido como destino do continente e da baía; MTur 2026: Município turístico
 RJ-armacao-dos-buzios,Armação dos Búzios,RJ,3300233,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 RJ-cabo-frio,Cabo Frio,RJ,3300704,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
-RJ-macae,Macaé,RJ,3302403,A,2,parcial,coleta-02,2026-11-13,MTur 2026: Município turístico
+RJ-macae,Macaé,RJ,3302403,A,2,completo,coleta-02,2026-11-27,MTur 2026: Município turístico
 RJ-petropolis,Petrópolis,RJ,3303906,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 RN-natal,Natal,RN,2408102,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 RN-tibau-do-sul,Tibau do Sul,RN,2414209,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 RO-porto-velho,Porto Velho,RO,1100205,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 RR-boa-vista,Boa Vista,RR,1400100,A,2,completo,coleta-02,2026-11-13,fora do Mapa do Turismo 2026
-RS-porto-alegre,Porto Alegre,RS,4314902,A,2,parcial,coleta-02,2026-11-13,MTur 2026: Município turístico
+RS-porto-alegre,Porto Alegre,RS,4314902,A,2,parcial,coleta-02,2026-11-27,MTur 2026: Município turístico
 SC-bombinhas,Bombinhas,SC,4202453,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 SC-itapema,Itapema,SC,4208302,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 SC-joinville,Joinville,SC,4209102,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 SE-aracaju,Aracaju,SE,2800308,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 SP-aparecida,Aparecida,SP,3502507,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
-SP-campinas,Campinas,SP,3509502,A,2,parcial,coleta-02,2026-11-13,MTur 2026: Município turístico
+SP-campinas,Campinas,SP,3509502,A,2,parcial,coleta-02,2026-11-27,MTur 2026: Município turístico
 SP-guaruja,Guarujá,SP,3518701,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 SP-ilhabela,Ilhabela,SP,3520400,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
-SP-praia-grande,Praia Grande,SP,3541000,A,2,parcial,coleta-02,2026-11-13,MTur 2026: Município turístico
-SP-ribeirao-preto,Ribeirão Preto,SP,3543402,A,2,parcial,coleta-02,2026-11-13,MTur 2026: Município turístico
+SP-praia-grande,Praia Grande,SP,3541000,A,2,completo,coleta-02,2026-11-27,MTur 2026: Município turístico
+SP-ribeirao-preto,Ribeirão Preto,SP,3543402,A,2,parcial,coleta-02,2026-11-27,MTur 2026: Município turístico
 SP-santos,Santos,SP,3548500,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 SP-sao-paulo,São Paulo,SP,3550308,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 SP-sao-sebastiao,São Sebastião,SP,3550704,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
@@ -74,24 +74,24 @@ SP-ubatuba,Ubatuba,SP,3555406,A,2,completo,coleta-02,2026-11-13,MTur 2026: Munic
 TO-palmas,Palmas,TO,1721000,A,2,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 AL-arapiraca,Arapiraca,AL,2700300,B,3,parcial,coleta-02,2026-11-13,MTur 2026: Município com oferta turística complementar
 AL-japaratinga,Japaratinga,AL,2703601,B,3,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
-BA-alagoinhas,Alagoinhas,BA,2900702,B,3,parcial,coleta-02,2026-11-13,MTur 2026: Município com oferta turística complementar
+BA-alagoinhas,Alagoinhas,BA,2900702,B,3,parcial,coleta-02,2026-11-27,MTur 2026: Município com oferta turística complementar
 BA-barreiras,Barreiras,BA,2903201,B,3,completo,coleta-02,2026-11-13,MTur 2026: Município com oferta turística complementar
 BA-bom-jesus-da-lapa,Bom Jesus da Lapa,BA,2903904,B,3,completo,coleta-02,2026-11-13,fora do Mapa do Turismo 2026
 BA-camacari,Camaçari,BA,2905701,B,3,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 BA-feira-de-santana,Feira de Santana,BA,2910800,B,3,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
-BA-itabuna,Itabuna,BA,2914802,B,3,parcial,coleta-02,2026-11-13,MTur 2026: Município com oferta turística complementar
+BA-itabuna,Itabuna,BA,2914802,B,3,parcial,coleta-02,2026-11-27,MTur 2026: Município com oferta turística complementar
 BA-itacare,Itacaré,BA,2914901,B,3,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 BA-itaparica,Itaparica,BA,2916104,B,3,completo,coleta-02,2026-11-13,MTur 2026: Município com oferta turística complementar
 BA-jequie,Jequié,BA,2918001,B,3,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 BA-juazeiro,Juazeiro,BA,2918407,B,3,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 BA-lencois,Lençóis,BA,2919306,B,3,descartado,,,englobado por BA-chapada-diamantina; MTur 2026: Município com oferta turística complementar
 BA-marau,Maraú,BA,2920700,B,3,completo,coleta-02,2026-11-13,MTur 2026: Município com oferta turística complementar
-BA-mucuri,Mucuri,BA,2922003,B,3,parcial,coleta-02,2026-11-13,fora do Mapa do Turismo 2026
+BA-mucuri,Mucuri,BA,2922003,B,3,completo,coleta-02,2026-11-27,fora do Mapa do Turismo 2026
 BA-paulo-afonso,Paulo Afonso,BA,2924009,B,3,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 BA-prado,Prado,BA,2925501,B,3,completo,coleta-02,2026-11-13,fora do Mapa do Turismo 2026
 BA-santa-cruz-cabralia,Santa Cruz Cabrália,BA,2927705,B,3,completo,coleta-02,2026-11-13,fora do Mapa do Turismo 2026
-BA-teixeira-de-freitas,Teixeira de Freitas,BA,2931350,B,3,parcial,coleta-02,2026-11-13,fora do Mapa do Turismo 2026
-BA-una,Una,BA,2932507,B,3,parcial,coleta-02,2026-11-13,MTur 2026: Município com oferta turística complementar
+BA-teixeira-de-freitas,Teixeira de Freitas,BA,2931350,B,3,parcial,coleta-02,2026-11-27,fora do Mapa do Turismo 2026
+BA-una,Una,BA,2932507,B,3,parcial,coleta-02,2026-11-27,MTur 2026: Município com oferta turística complementar
 BA-valenca,Valença,BA,2932903,B,3,completo,coleta-02,2026-11-13,MTur 2026: Município turístico
 BA-vera-cruz,Vera Cruz,BA,2933208,B,3,completo,coleta-03,2026-11-14,MTur 2026: Município com oferta turística complementar
 BA-vitoria-da-conquista,Vitória da Conquista,BA,2933307,B,3,completo,coleta-03,2026-11-14,MTur 2026: Município turístico
@@ -99,18 +99,18 @@ CE-aquiraz,Aquiraz,CE,2301000,B,3,completo,coleta-03,2026-11-14,fora do Mapa do 
 CE-aracati,Aracati,CE,2301109,B,3,completo,coleta-03,2026-11-14,MTur 2026: Município turístico
 CE-beberibe,Beberibe,CE,2302206,B,3,completo,coleta-03,2026-11-14,MTur 2026: Município com oferta turística complementar
 CE-camocim,Camocim,CE,2302602,B,3,completo,coleta-03,2026-11-14,MTur 2026: Município com oferta turística complementar
-CE-caninde,Canindé,CE,2302800,B,3,parcial,coleta-03,2026-11-14,MTur 2026: Município com oferta turística complementar
+CE-caninde,Canindé,CE,2302800,B,3,completo,coleta-03,2026-11-27,MTur 2026: Município com oferta turística complementar
 CE-cascavel,Cascavel,CE,2303501,B,3,completo,coleta-03,2026-11-14,MTur 2026: Município com oferta turística complementar
 CE-caucaia,Caucaia,CE,2303709,B,3,completo,coleta-03,2026-11-14,MTur 2026: Município turístico
 CE-juazeiro-do-norte,Juazeiro do Norte,CE,2307304,B,3,completo,coleta-03,2026-11-14,MTur 2026: Município turístico
 CE-paracuru,Paracuru,CE,2310209,B,3,completo,coleta-03,2026-11-14,MTur 2026: Município com oferta turística complementar
-CE-quixada,Quixadá,CE,2311306,B,3,parcial,coleta-03,2026-11-14,MTur 2026: Município com oferta turística complementar
-CE-sobral,Sobral,CE,2312908,B,3,parcial,coleta-03,2026-11-14,MTur 2026: Município turístico
+CE-quixada,Quixadá,CE,2311306,B,3,parcial,coleta-03,2026-11-27,MTur 2026: Município com oferta turística complementar
+CE-sobral,Sobral,CE,2312908,B,3,parcial,coleta-03,2026-11-27,MTur 2026: Município turístico
 CE-tiangua,Tianguá,CE,2313401,B,3,completo,coleta-03,2026-11-14,MTur 2026: Município com oferta turística complementar
 ES-anchieta,Anchieta,ES,3200409,B,3,completo,coleta-03,2026-11-14,MTur 2026: Município turístico
 ES-aracruz,Aracruz,ES,3200607,B,3,completo,coleta-03,2026-11-14,MTur 2026: Município turístico
-ES-cachoeiro-de-itapemirim,Cachoeiro de Itapemirim,ES,3201209,B,3,parcial,coleta-03,2026-11-14,MTur 2026: Município turístico
-ES-colatina,Colatina,ES,3201506,B,3,parcial,coleta-03,2026-11-14,MTur 2026: Município turístico
+ES-cachoeiro-de-itapemirim,Cachoeiro de Itapemirim,ES,3201209,B,3,parcial,coleta-03,2026-11-27,MTur 2026: Município turístico
+ES-colatina,Colatina,ES,3201506,B,3,parcial,coleta-03,2026-11-27,MTur 2026: Município turístico
 ES-domingos-martins,Domingos Martins,ES,3201902,B,3,completo,coleta-03,2026-11-14,MTur 2026: Município com oferta turística complementar
 ES-guarapari,Guarapari,ES,3202405,B,3,completo,coleta-03,2026-11-14,MTur 2026: Município turístico
 ES-linhares,Linhares,ES,3203205,B,3,completo,lote-06,2026-11-27,MTur 2026: Município turístico
@@ -118,7 +118,7 @@ ES-piuma,Piúma,ES,3204203,B,3,completo,lote-06,2026-11-27,MTur 2026: Município
 ES-serra,Serra,ES,3205002,B,3,completo,lote-06,2026-11-27,MTur 2026: Município turístico
 ES-sao-mateus,São Mateus,ES,3204906,B,3,completo,coleta-04,2026-11-27,MTur 2026: Município com oferta turística complementar
 ES-vila-velha,Vila Velha,ES,3205200,B,3,completo,coleta-04,2026-11-27,MTur 2026: Município turístico
-GO-abadiania,Abadiânia,GO,5200100,B,3,parcial,lote-06,2026-11-27,MTur 2026: Município com oferta turística complementar
+GO-abadiania,Abadiânia,GO,5200100,B,3,completo,lote-06,2026-11-27,MTur 2026: Município com oferta turística complementar
 GO-alto-paraiso-de-goias,Alto Paraíso de Goiás,GO,5200605,B,3,descartado,,,englobado por GO-chapada-dos-veadeiros; MTur 2026: Município turístico
 GO-anapolis,Anápolis,GO,5201108,B,3,parcial,coleta-04,2026-11-27,MTur 2026: Município turístico
 GO-catalao,Catalão,GO,5205109,B,3,parcial,coleta-04,2026-11-27,MTur 2026: Município turístico
@@ -129,8 +129,8 @@ GO-itumbiara,Itumbiara,GO,5211503,B,3,completo,lote-06,2026-11-27,MTur 2026: Mun
 GO-jatai,Jataí,GO,5211909,B,3,completo,lote-06,2026-11-27,MTur 2026: Município turístico
 GO-pirenopolis,Pirenópolis,GO,5217302,B,3,completo,lote-06,2026-11-27,MTur 2026: Município turístico
 GO-rio-verde,Rio Verde,GO,5218805,B,3,parcial,lote-06,2026-11-27,MTur 2026: Município turístico
-GO-trindade,Trindade,GO,5221403,B,3,parcial,lote-06,2026-11-27,MTur 2026: Município turístico
-GO-uruacu,Uruaçu,GO,5221601,B,3,parcial,lote-06,2026-11-27,MTur 2026: Município turístico
+GO-trindade,Trindade,GO,5221403,B,3,completo,lote-06,2026-11-27,MTur 2026: Município turístico
+GO-uruacu,Uruaçu,GO,5221601,B,3,completo,lote-06,2026-11-27,MTur 2026: Município turístico
 MA-balsas,Balsas,MA,2101400,B,3,completo,coleta-04,2026-11-27,MTur 2026: Município turístico
 MA-barreirinhas,Barreirinhas,MA,2101707,B,3,descartado,,,englobado por MA-lencois-maranhenses; fora do Mapa do Turismo 2026
 MA-caxias,Caxias,MA,2103000,B,3,parcial,lote-06,2026-11-27,MTur 2026: Município com oferta turística complementar
@@ -185,11 +185,11 @@ PA-salinopolis,Salinópolis,PA,1506203,B,3,completo,lote-09,2026-11-27,fora do M
 PA-santarem,Santarém,PA,1506807,B,3,completo,lote-09,2026-11-27,fora do Mapa do Turismo 2026
 PB-campina-grande,Campina Grande,PB,2504009,B,3,completo,lote-09,2026-11-27,MTur 2026: Município turístico
 PB-conde,Conde,PB,2504603,B,3,completo,lote-09,2026-11-27,MTur 2026: Município turístico
-PE-arcoverde,Arcoverde,PE,2601201,B,3,parcial,lote-09,2026-11-27,MTur 2026: Município turístico
+PE-arcoverde,Arcoverde,PE,2601201,B,3,completo,lote-09,2026-11-27,MTur 2026: Município turístico
 PE-cabo-de-santo-agostinho,Cabo de Santo Agostinho,PE,2602902,B,3,completo,lote-09,2026-11-27,MTur 2026: Município com oferta turística complementar
 PE-caruaru,Caruaru,PE,2604106,B,3,completo,lote-09,2026-11-27,MTur 2026: Município turístico
 PE-gravata,Gravatá,PE,2606408,B,3,completo,lote-09,2026-11-27,MTur 2026: Município turístico
-PE-jaboatao-dos-guararapes,Jaboatão dos Guararapes,PE,2607901,B,3,parcial,lote-09,2026-11-27,fora do Mapa do Turismo 2026
+PE-jaboatao-dos-guararapes,Jaboatão dos Guararapes,PE,2607901,B,3,completo,lote-09,2026-11-27,fora do Mapa do Turismo 2026
 PE-olinda,Olinda,PE,2609600,B,3,completo,lote-09,2026-11-27,MTur 2026: Município turístico
 PE-petrolina,Petrolina,PE,2611101,B,3,completo,lote-09,2026-11-27,MTur 2026: Município turístico
 PE-serra-talhada,Serra Talhada,PE,2613909,B,3,completo,lote-09,2026-11-27,MTur 2026: Município com oferta turística complementar
@@ -200,7 +200,7 @@ PI-parnaiba,Parnaíba,PI,2207702,B,3,completo,lote-10,2026-11-27,MTur 2026: Muni
 PR-campo-mourao,Campo Mourão,PR,4104303,B,3,parcial,lote-10,2026-11-27,MTur 2026: Município turístico
 PR-cascavel,Cascavel,PR,4104808,B,3,parcial,lote-10,2026-11-27,MTur 2026: Município turístico
 PR-guarapuava,Guarapuava,PR,4109401,B,3,parcial,lote-10,2026-11-27,MTur 2026: Município turístico
-PR-guaratuba,Guaratuba,PR,4109609,B,3,parcial,lote-10,2026-11-27,MTur 2026: Município turístico
+PR-guaratuba,Guaratuba,PR,4109609,B,3,completo,lote-10,2026-11-27,MTur 2026: Município turístico
 PR-maringa,Maringá,PR,4115200,B,3,parcial,lote-10,2026-11-27,MTur 2026: Município turístico
 PR-matinhos,Matinhos,PR,4115705,B,3,completo,lote-10,2026-11-27,MTur 2026: Município com oferta turística complementar
 PR-paranagua,Paranaguá,PR,4118204,B,3,completo,lote-10,2026-11-27,MTur 2026: Município turístico
@@ -217,18 +217,18 @@ RJ-duque-de-caxias,Duque de Caxias,RJ,3301702,B,3,parcial,lote-10,2026-11-27,MTu
 RJ-itaguai,Itaguaí,RJ,3302007,B,3,completo,lote-10,2026-11-27,fora do Mapa do Turismo 2026
 RJ-itaperuna,Itaperuna,RJ,3302205,B,3,parcial,lote-10,2026-11-27,MTur 2026: Município turístico
 RJ-itatiaia,Itatiaia,RJ,3302254,B,3,completo,lote-11,2026-11-27,MTur 2026: Município turístico
-RJ-mangaratiba,Mangaratiba,RJ,3302601,B,3,parcial,lote-11,2026-11-27,fora do Mapa do Turismo 2026
+RJ-mangaratiba,Mangaratiba,RJ,3302601,B,3,completo,lote-11,2026-11-27,fora do Mapa do Turismo 2026
 RJ-niteroi,Niterói,RJ,3303302,B,3,parcial,lote-11,2026-11-27,MTur 2026: Município turístico
 RJ-nova-friburgo,Nova Friburgo,RJ,3303401,B,3,completo,lote-11,2026-11-27,MTur 2026: Município turístico
 RJ-resende,Resende,RJ,3304201,B,3,completo,lote-11,2026-11-27,fora do Mapa do Turismo 2026
 RJ-rio-das-ostras,Rio das Ostras,RJ,3304524,B,3,completo,lote-11,2026-11-27,MTur 2026: Município turístico
-RJ-saquarema,Saquarema,RJ,3305505,B,3,parcial,lote-11,2026-11-27,MTur 2026: Município turístico
+RJ-saquarema,Saquarema,RJ,3305505,B,3,completo,lote-11,2026-11-27,MTur 2026: Município turístico
 RJ-sao-joao-de-meriti,São João de Meriti,RJ,3305109,B,3,parcial,lote-11,2026-11-27,fora do Mapa do Turismo 2026
 RJ-teresopolis,Teresópolis,RJ,3305802,B,3,completo,lote-11,2026-11-27,MTur 2026: Município turístico
 RJ-valenca,Valença,RJ,3306107,B,3,completo,lote-11,2026-11-27,MTur 2026: Município com oferta turística complementar
 RJ-volta-redonda,Volta Redonda,RJ,3306305,B,3,parcial,lote-11,2026-11-27,MTur 2026: Município turístico
-RN-caico,Caicó,RN,2402006,B,3,parcial,lote-11,2026-11-27,MTur 2026: Município com oferta turística complementar
-RN-mossoro,Mossoró,RN,2408003,B,3,parcial,lote-11,2026-11-27,MTur 2026: Município turístico
+RN-caico,Caicó,RN,2402006,B,3,completo,lote-11,2026-11-27,MTur 2026: Município com oferta turística complementar
+RN-mossoro,Mossoró,RN,2408003,B,3,completo,lote-11,2026-11-27,MTur 2026: Município turístico
 RN-sao-miguel-do-gostoso,São Miguel do Gostoso,RN,2412559,B,3,completo,lote-11,2026-11-27,MTur 2026: Município com oferta turística complementar
 RO-cacoal,Cacoal,RO,1100049,B,3,parcial,lote-11,2026-11-27,MTur 2026: Município com oferta turística complementar
 RO-vilhena,Vilhena,RO,1100304,B,3,parcial,lote-11,2026-11-27,fora do Mapa do Turismo 2026
@@ -239,7 +239,7 @@ RS-canoas,Canoas,RS,4304606,B,3,parcial,lote-11,2026-11-27,MTur 2026: Município
 RS-capao-da-canoa,Capão da Canoa,RS,4304630,B,3,completo,lote-12,2026-11-27,MTur 2026: Município turístico
 RS-caxias-do-sul,Caxias do Sul,RS,4305108,B,3,completo,lote-12,2026-11-27,MTur 2026: Município turístico
 RS-erechim,Erechim,RS,4307005,B,3,parcial,lote-12,2026-11-27,MTur 2026: Município turístico
-RS-ijui,Ijuí,RS,4310207,B,3,parcial,lote-12,2026-11-27,MTur 2026: Município turístico
+RS-ijui,Ijuí,RS,4310207,B,3,completo,lote-12,2026-11-27,MTur 2026: Município turístico
 RS-lajeado,Lajeado,RS,4311403,B,3,parcial,lote-12,2026-11-27,MTur 2026: Município turístico
 RS-novo-hamburgo,Novo Hamburgo,RS,4313409,B,3,parcial,lote-12,2026-11-27,MTur 2026: Município turístico
 RS-passo-fundo,Passo Fundo,RS,4314100,B,3,parcial,lote-12,2026-11-27,MTur 2026: Município turístico
@@ -258,24 +258,24 @@ SC-balneario-picarras,Balneário Piçarras,SC,4212809,B,3,completo,lote-12,2026-
 SC-blumenau,Blumenau,SC,4202404,B,3,completo,lote-12,2026-11-27,MTur 2026: Município turístico
 SC-chapeco,Chapecó,SC,4204202,B,3,parcial,lote-13,2026-11-27,MTur 2026: Município turístico
 SC-garopaba,Garopaba,SC,4205704,B,3,parcial,lote-13,2026-11-27,MTur 2026: Município turístico
-SC-gaspar,Gaspar,SC,4205902,B,3,parcial,lote-13,2026-11-27,MTur 2026: Município turístico
+SC-gaspar,Gaspar,SC,4205902,B,3,completo,lote-13,2026-11-27,MTur 2026: Município turístico
 SC-gravatal,Gravatal,SC,4206207,B,3,parcial,lote-13,2026-11-27,fora do Mapa do Turismo 2026
 SC-imbituba,Imbituba,SC,4207304,B,3,parcial,lote-13,2026-11-27,MTur 2026: Município turístico
-SC-itajai,Itajaí,SC,4208203,B,3,parcial,lote-13,2026-11-27,MTur 2026: Município turístico
-SC-itapoa,Itapoá,SC,4208450,B,3,parcial,lote-13,2026-11-27,MTur 2026: Município turístico
+SC-itajai,Itajaí,SC,4208203,B,3,completo,lote-13,2026-11-27,MTur 2026: Município turístico
+SC-itapoa,Itapoá,SC,4208450,B,3,completo,lote-13,2026-11-27,MTur 2026: Município turístico
 SC-jaragua-do-sul,Jaraguá do Sul,SC,4208906,B,3,parcial,lote-13,2026-11-27,MTur 2026: Município turístico
-SC-lages,Lages,SC,4209300,B,3,parcial,lote-13,2026-11-27,MTur 2026: Município turístico
-SC-laguna,Laguna,SC,4209409,B,3,parcial,lote-13,2026-11-27,MTur 2026: Município turístico
-SC-navegantes,Navegantes,SC,4211306,B,3,parcial,lote-13,2026-11-27,MTur 2026: Município turístico
+SC-lages,Lages,SC,4209300,B,3,completo,lote-13,2026-11-27,MTur 2026: Município turístico
+SC-laguna,Laguna,SC,4209409,B,3,completo,lote-13,2026-11-27,MTur 2026: Município turístico
+SC-navegantes,Navegantes,SC,4211306,B,3,completo,lote-13,2026-11-27,MTur 2026: Município turístico
 SC-palhoca,Palhoça,SC,4211900,B,3,parcial,lote-13,2026-11-27,MTur 2026: Município turístico
-SC-penha,Penha,SC,4212502,B,3,parcial,lote-13,2026-11-27,MTur 2026: Município turístico
-SC-piratuba,Piratuba,SC,4213104,B,3,parcial,lote-13,2026-11-27,MTur 2026: Município turístico
-SC-sao-francisco-do-sul,São Francisco do Sul,SC,4216206,B,3,parcial,lote-13,2026-11-27,MTur 2026: Município turístico
-SC-urubici,Urubici,SC,4218905,B,3,parcial,lote-13,2026-11-27,MTur 2026: Município turístico
+SC-penha,Penha,SC,4212502,B,3,completo,lote-13,2026-11-27,MTur 2026: Município turístico
+SC-piratuba,Piratuba,SC,4213104,B,3,completo,lote-13,2026-11-27,MTur 2026: Município turístico
+SC-sao-francisco-do-sul,São Francisco do Sul,SC,4216206,B,3,completo,lote-13,2026-11-27,MTur 2026: Município turístico
+SC-urubici,Urubici,SC,4218905,B,3,completo,lote-13,2026-11-27,MTur 2026: Município turístico
 SP-americana,Americana,SP,3501608,B,3,parcial,lote-13,2026-11-27,MTur 2026: Município turístico
 SP-araraquara,Araraquara,SP,3503208,B,3,parcial,lote-13,2026-11-27,MTur 2026: Município turístico
 SP-aracatuba,Araçatuba,SP,3502804,B,3,parcial,lote-13,2026-11-27,fora do Mapa do Turismo 2026
-SP-atibaia,Atibaia,SP,3504107,B,3,parcial,lote-13,2026-11-27,MTur 2026: Município turístico
+SP-atibaia,Atibaia,SP,3504107,B,3,completo,lote-13,2026-11-27,MTur 2026: Município turístico
 SP-avare,Avaré,SP,3504503,B,3,pendente,,,MTur 2026: Município turístico
 SP-barretos,Barretos,SP,3505500,B,3,pendente,,,MTur 2026: Município turístico
 SP-bauru,Bauru,SP,3506003,B,3,pendente,,,MTur 2026: Município turístico

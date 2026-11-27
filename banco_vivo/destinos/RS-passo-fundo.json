@@ -629,9 +629,9 @@
       "sessao": "lote-12"
     },
     "custo.diaria.economico.alta": {
-      "valor": 240,
+      "valor": 200,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -645,9 +645,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Período de eventos/dias úteis: hotel econômico R$ 290/2 (R$ 145) + alimentação R$ 75 (Numbeo PF) + transporte/passeio local R$ 20; 2026.",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (200). Valor anterior 240 (pesquisa_web, sessão lote-12).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-12"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
       "valor": 350,
@@ -671,9 +671,9 @@
       "sessao": "lote-12"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 410,
+      "valor": 350,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -687,9 +687,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Eventos/pico corporativo: hotel 3–4* R$ 460/2 (R$ 230) + alimentação R$ 140 + teatro/passeio cultural R$ 40; 2026.",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (350). Valor anterior 410 (pesquisa_web, sessão lote-12).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-12"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
       "valor": 505,
@@ -718,9 +718,9 @@
       "sessao": "lote-12"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 585,
+      "valor": 505,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -739,9 +739,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local (sem 5*) em eventos: suíte superior R$ 650/2 (R$ 325) + alimentação R$ 200 + teatro/cultural R$ 60; 2026.",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (505). Valor anterior 585 (pesquisa_web, sessão lote-12).",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-12"
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q525647 (P625)."

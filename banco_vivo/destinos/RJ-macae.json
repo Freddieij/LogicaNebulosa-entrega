@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-27",
   "atributos": {
     "populacao": {
       "valor": 264583,
@@ -728,10 +728,25 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": null,
-      "motivo": "Não há hotel de luxo em Macaé nas fontes; o topo (Hyatt Place, a partir de R$ 645) não tem preço de alta temporada publicado; não extrapolei.",
-      "coletado_em": "2026-11-13",
-      "sessao": "coleta-02"
+      "valor": 648,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.dicasdeviagem.com/hoteis-em-macae/",
+          "titulo": "Hotéis em Macaé – Dicas de Viagem (set/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cabo-frio",
+          "titulo": "Cabo Frio – Quanto Custa Viajar (proxy regional de alimentação)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 525 × fator 1.23 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q473250 (P625)."

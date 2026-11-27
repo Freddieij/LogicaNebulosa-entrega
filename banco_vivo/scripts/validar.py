@@ -26,7 +26,7 @@ CATALOGO = set(NOTAS + CUSTOS + [
     "temporada.meses_alta"])
 MENSAIS = {"clima.chuva_mm_mensal", "clima.temp_media_mensal"}
 CONTAGENS = {"infra.hospedagens_osm", "infra.restaurantes_osm", "populacao"}
-METODOS = {"oficial", "medido_api", "pesquisa_web", "estimado_llm"}
+METODOS = {"oficial", "medido_api", "pesquisa_web", "estimado_llm", "derivado"}  # derivado: derivar_custos.py
 CAMPOS_DESTINO = ["id", "nome", "uf", "tipo_destino", "municipio_base_ibge", "municipios_ibge",
                   "coordenadas", "mtur_categoria", "criado_em", "atualizado_em", "atributos"]
 CAMPOS_REGISTRO = ["valor", "unidade", "metodo", "confianca", "fontes", "evidencia",
