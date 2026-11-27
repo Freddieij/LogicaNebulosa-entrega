@@ -236,26 +236,26 @@ RS-bage,Bagé,RS,4301602,B,3,pendente,,,MTur 2026: Município turístico
 RS-bento-goncalves,Bento Gonçalves,RS,4302105,B,3,pendente,,,MTur 2026: Município turístico
 RS-canela,Canela,RS,4304408,B,3,pendente,,,MTur 2026: Município turístico
 RS-canoas,Canoas,RS,4304606,B,3,pendente,,,MTur 2026: Município turístico
-RS-capao-da-canoa,Capão da Canoa,RS,4304630,B,3,pendente,,,MTur 2026: Município turístico
-RS-caxias-do-sul,Caxias do Sul,RS,4305108,B,3,pendente,,,MTur 2026: Município turístico
-RS-erechim,Erechim,RS,4307005,B,3,pendente,,,MTur 2026: Município turístico
-RS-ijui,Ijuí,RS,4310207,B,3,pendente,,,MTur 2026: Município turístico
-RS-lajeado,Lajeado,RS,4311403,B,3,pendente,,,MTur 2026: Município turístico
-RS-novo-hamburgo,Novo Hamburgo,RS,4313409,B,3,pendente,,,MTur 2026: Município turístico
-RS-passo-fundo,Passo Fundo,RS,4314100,B,3,pendente,,,MTur 2026: Município turístico
-RS-pelotas,Pelotas,RS,4314407,B,3,pendente,,,MTur 2026: Município turístico
-RS-rio-grande,Rio Grande,RS,4315602,B,3,pendente,,,MTur 2026: Município turístico
-RS-santana-do-livramento,SantAna do Livramento,RS,4317103,B,3,pendente,,,MTur 2026: Município turístico
-RS-santa-cruz-do-sul,Santa Cruz do Sul,RS,4316808,B,3,pendente,,,MTur 2026: Município turístico
-RS-santa-maria,Santa Maria,RS,4316907,B,3,pendente,,,fora do Mapa do Turismo 2026
-RS-sao-gabriel,São Gabriel,RS,4318309,B,3,pendente,,,fora do Mapa do Turismo 2026
-RS-sao-leopoldo,São Leopoldo,RS,4318705,B,3,pendente,,,MTur 2026: Município turístico
-RS-torres,Torres,RS,4321501,B,3,pendente,,,MTur 2026: Município turístico
-RS-tramandai,Tramandaí,RS,4321600,B,3,pendente,,,MTur 2026: Município turístico
-RS-uruguaiana,Uruguaiana,RS,4322400,B,3,pendente,,,MTur 2026: Município turístico
-RS-vacaria,Vacaria,RS,4322509,B,3,pendente,,,fora do Mapa do Turismo 2026
-SC-balneario-picarras,Balneário Piçarras,SC,4212809,B,3,pendente,,,MTur 2026: Município turístico
-SC-blumenau,Blumenau,SC,4202404,B,3,pendente,,,MTur 2026: Município turístico
+RS-capao-da-canoa,Capão da Canoa,RS,4304630,B,3,completo,lote-12,2026-11-27,MTur 2026: Município turístico
+RS-caxias-do-sul,Caxias do Sul,RS,4305108,B,3,completo,lote-12,2026-11-27,MTur 2026: Município turístico
+RS-erechim,Erechim,RS,4307005,B,3,parcial,lote-12,2026-11-27,MTur 2026: Município turístico
+RS-ijui,Ijuí,RS,4310207,B,3,parcial,lote-12,2026-11-27,MTur 2026: Município turístico
+RS-lajeado,Lajeado,RS,4311403,B,3,parcial,lote-12,2026-11-27,MTur 2026: Município turístico
+RS-novo-hamburgo,Novo Hamburgo,RS,4313409,B,3,parcial,lote-12,2026-11-27,MTur 2026: Município turístico
+RS-passo-fundo,Passo Fundo,RS,4314100,B,3,parcial,lote-12,2026-11-27,MTur 2026: Município turístico
+RS-pelotas,Pelotas,RS,4314407,B,3,completo,lote-12,2026-11-27,MTur 2026: Município turístico
+RS-rio-grande,Rio Grande,RS,4315602,B,3,completo,lote-12,2026-11-27,MTur 2026: Município turístico
+RS-santana-do-livramento,SantAna do Livramento,RS,4317103,B,3,completo,lote-12,2026-11-27,MTur 2026: Município turístico
+RS-santa-cruz-do-sul,Santa Cruz do Sul,RS,4316808,B,3,completo,lote-12,2026-11-27,MTur 2026: Município turístico
+RS-santa-maria,Santa Maria,RS,4316907,B,3,completo,lote-12,2026-11-27,fora do Mapa do Turismo 2026
+RS-sao-gabriel,São Gabriel,RS,4318309,B,3,parcial,lote-12,2026-11-27,fora do Mapa do Turismo 2026
+RS-sao-leopoldo,São Leopoldo,RS,4318705,B,3,parcial,lote-12,2026-11-27,MTur 2026: Município turístico
+RS-torres,Torres,RS,4321501,B,3,completo,lote-12,2026-11-27,MTur 2026: Município turístico
+RS-tramandai,Tramandaí,RS,4321600,B,3,completo,lote-12,2026-11-27,MTur 2026: Município turístico
+RS-uruguaiana,Uruguaiana,RS,4322400,B,3,completo,lote-12,2026-11-27,MTur 2026: Município turístico
+RS-vacaria,Vacaria,RS,4322509,B,3,completo,lote-12,2026-11-27,fora do Mapa do Turismo 2026
+SC-balneario-picarras,Balneário Piçarras,SC,4212809,B,3,completo,lote-12,2026-11-27,MTur 2026: Município turístico
+SC-blumenau,Blumenau,SC,4202404,B,3,completo,lote-12,2026-11-27,MTur 2026: Município turístico
 SC-chapeco,Chapecó,SC,4204202,B,3,pendente,,,MTur 2026: Município turístico
 SC-garopaba,Garopaba,SC,4205704,B,3,pendente,,,MTur 2026: Município turístico
 SC-gaspar,Gaspar,SC,4205902,B,3,pendente,,,MTur 2026: Município turístico
