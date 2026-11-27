@@ -196,26 +196,26 @@ PE-serra-talhada,Serra Talhada,PE,2613909,B,3,completo,lote-09,2026-11-27,MTur 2
 PE-sao-jose-da-coroa-grande,São José da Coroa Grande,PE,2613404,B,3,completo,lote-09,2026-11-27,MTur 2026: Município de apoio ao turismo
 PE-tamandare,Tamandaré,PE,2614857,B,3,completo,lote-09,2026-11-27,MTur 2026: Município turístico
 PI-luis-correia,Luís Correia,PI,2205706,B,3,completo,lote-09,2026-11-27,MTur 2026: Município com oferta turística complementar
-PI-parnaiba,Parnaíba,PI,2207702,B,3,pendente,,,MTur 2026: Município turístico
-PR-campo-mourao,Campo Mourão,PR,4104303,B,3,pendente,,,MTur 2026: Município turístico
-PR-cascavel,Cascavel,PR,4104808,B,3,pendente,,,MTur 2026: Município turístico
-PR-guarapuava,Guarapuava,PR,4109401,B,3,pendente,,,MTur 2026: Município turístico
-PR-guaratuba,Guaratuba,PR,4109609,B,3,pendente,,,MTur 2026: Município turístico
-PR-maringa,Maringá,PR,4115200,B,3,pendente,,,MTur 2026: Município turístico
-PR-matinhos,Matinhos,PR,4115705,B,3,pendente,,,MTur 2026: Município com oferta turística complementar
-PR-paranagua,Paranaguá,PR,4118204,B,3,pendente,,,MTur 2026: Município turístico
-PR-pato-branco,Pato Branco,PR,4118501,B,3,pendente,,,fora do Mapa do Turismo 2026
-PR-ponta-grossa,Ponta Grossa,PR,4119905,B,3,pendente,,,MTur 2026: Município turístico
-PR-pontal-do-parana,Pontal do Paraná,PR,4119954,B,3,pendente,,,MTur 2026: Município turístico
-PR-sao-jose-dos-pinhais,São José dos Pinhais,PR,4125506,B,3,pendente,,,MTur 2026: Município turístico
-PR-telemaco-borba,Telêmaco Borba,PR,4127106,B,3,pendente,,,fora do Mapa do Turismo 2026
-PR-toledo,Toledo,PR,4127700,B,3,pendente,,,fora do Mapa do Turismo 2026
-PR-umuarama,Umuarama,PR,4128104,B,3,pendente,,,MTur 2026: Município com oferta turística complementar
-RJ-barra-do-pirai,Barra do Piraí,RJ,3300308,B,3,pendente,,,MTur 2026: Município turístico
-RJ-campos-dos-goytacazes,Campos dos Goytacazes,RJ,3301009,B,3,pendente,,,MTur 2026: Município turístico
-RJ-duque-de-caxias,Duque de Caxias,RJ,3301702,B,3,pendente,,,MTur 2026: Município turístico
-RJ-itaguai,Itaguaí,RJ,3302007,B,3,pendente,,,fora do Mapa do Turismo 2026
-RJ-itaperuna,Itaperuna,RJ,3302205,B,3,pendente,,,MTur 2026: Município turístico
+PI-parnaiba,Parnaíba,PI,2207702,B,3,completo,lote-10,2026-11-27,MTur 2026: Município turístico
+PR-campo-mourao,Campo Mourão,PR,4104303,B,3,parcial,lote-10,2026-11-27,MTur 2026: Município turístico
+PR-cascavel,Cascavel,PR,4104808,B,3,parcial,lote-10,2026-11-27,MTur 2026: Município turístico
+PR-guarapuava,Guarapuava,PR,4109401,B,3,parcial,lote-10,2026-11-27,MTur 2026: Município turístico
+PR-guaratuba,Guaratuba,PR,4109609,B,3,parcial,lote-10,2026-11-27,MTur 2026: Município turístico
+PR-maringa,Maringá,PR,4115200,B,3,parcial,lote-10,2026-11-27,MTur 2026: Município turístico
+PR-matinhos,Matinhos,PR,4115705,B,3,completo,lote-10,2026-11-27,MTur 2026: Município com oferta turística complementar
+PR-paranagua,Paranaguá,PR,4118204,B,3,completo,lote-10,2026-11-27,MTur 2026: Município turístico
+PR-pato-branco,Pato Branco,PR,4118501,B,3,parcial,lote-10,2026-11-27,fora do Mapa do Turismo 2026
+PR-ponta-grossa,Ponta Grossa,PR,4119905,B,3,parcial,lote-10,2026-11-27,MTur 2026: Município turístico
+PR-pontal-do-parana,Pontal do Paraná,PR,4119954,B,3,completo,lote-10,2026-11-27,MTur 2026: Município turístico
+PR-sao-jose-dos-pinhais,São José dos Pinhais,PR,4125506,B,3,parcial,lote-10,2026-11-27,MTur 2026: Município turístico
+PR-telemaco-borba,Telêmaco Borba,PR,4127106,B,3,parcial,lote-10,2026-11-27,fora do Mapa do Turismo 2026
+PR-toledo,Toledo,PR,4127700,B,3,parcial,lote-10,2026-11-27,fora do Mapa do Turismo 2026
+PR-umuarama,Umuarama,PR,4128104,B,3,parcial,lote-10,2026-11-27,MTur 2026: Município com oferta turística complementar
+RJ-barra-do-pirai,Barra do Piraí,RJ,3300308,B,3,parcial,lote-10,2026-11-27,MTur 2026: Município turístico
+RJ-campos-dos-goytacazes,Campos dos Goytacazes,RJ,3301009,B,3,completo,lote-10,2026-11-27,MTur 2026: Município turístico
+RJ-duque-de-caxias,Duque de Caxias,RJ,3301702,B,3,parcial,lote-10,2026-11-27,MTur 2026: Município turístico
+RJ-itaguai,Itaguaí,RJ,3302007,B,3,completo,lote-10,2026-11-27,fora do Mapa do Turismo 2026
+RJ-itaperuna,Itaperuna,RJ,3302205,B,3,parcial,lote-10,2026-11-27,MTur 2026: Município turístico
 RJ-itatiaia,Itatiaia,RJ,3302254,B,3,pendente,,,MTur 2026: Município turístico
 RJ-mangaratiba,Mangaratiba,RJ,3302601,B,3,pendente,,,fora do Mapa do Turismo 2026
 RJ-niteroi,Niterói,RJ,3303302,B,3,pendente,,,MTur 2026: Município turístico
