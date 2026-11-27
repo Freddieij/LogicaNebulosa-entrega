@@ -113,28 +113,28 @@ ES-cachoeiro-de-itapemirim,Cachoeiro de Itapemirim,ES,3201209,B,3,parcial,coleta
 ES-colatina,Colatina,ES,3201506,B,3,parcial,coleta-03,2026-11-14,MTur 2026: Município turístico
 ES-domingos-martins,Domingos Martins,ES,3201902,B,3,completo,coleta-03,2026-11-14,MTur 2026: Município com oferta turística complementar
 ES-guarapari,Guarapari,ES,3202405,B,3,completo,coleta-03,2026-11-14,MTur 2026: Município turístico
-ES-linhares,Linhares,ES,3203205,B,3,em_andamento,coleta-04,2026-11-14,MTur 2026: Município turístico
-ES-piuma,Piúma,ES,3204203,B,3,em_andamento,coleta-04,2026-11-14,MTur 2026: Município com oferta turística complementar
-ES-serra,Serra,ES,3205002,B,3,em_andamento,coleta-04,2026-11-14,MTur 2026: Município turístico
-ES-sao-mateus,São Mateus,ES,3204906,B,3,em_andamento,coleta-04,2026-11-14,MTur 2026: Município com oferta turística complementar
-ES-vila-velha,Vila Velha,ES,3205200,B,3,em_andamento,coleta-04,2026-11-14,MTur 2026: Município turístico
-GO-abadiania,Abadiânia,GO,5200100,B,3,em_andamento,coleta-04,2026-11-14,MTur 2026: Município com oferta turística complementar
+ES-linhares,Linhares,ES,3203205,B,3,completo,lote-06,2026-11-27,MTur 2026: Município turístico
+ES-piuma,Piúma,ES,3204203,B,3,completo,lote-06,2026-11-27,MTur 2026: Município com oferta turística complementar
+ES-serra,Serra,ES,3205002,B,3,completo,lote-06,2026-11-27,MTur 2026: Município turístico
+ES-sao-mateus,São Mateus,ES,3204906,B,3,completo,coleta-04,2026-11-27,MTur 2026: Município com oferta turística complementar
+ES-vila-velha,Vila Velha,ES,3205200,B,3,completo,coleta-04,2026-11-27,MTur 2026: Município turístico
+GO-abadiania,Abadiânia,GO,5200100,B,3,parcial,lote-06,2026-11-27,MTur 2026: Município com oferta turística complementar
 GO-alto-paraiso-de-goias,Alto Paraíso de Goiás,GO,5200605,B,3,descartado,,,englobado por GO-chapada-dos-veadeiros; MTur 2026: Município turístico
-GO-anapolis,Anápolis,GO,5201108,B,3,em_andamento,coleta-04,2026-11-14,MTur 2026: Município turístico
-GO-catalao,Catalão,GO,5205109,B,3,em_andamento,coleta-04,2026-11-14,MTur 2026: Município turístico
-GO-formosa,Formosa,GO,5208004,B,3,em_andamento,coleta-04,2026-11-14,MTur 2026: Município turístico
-GO-goianesia,Goianésia,GO,5208608,B,3,em_andamento,coleta-04,2026-11-14,MTur 2026: Município com oferta turística complementar
-GO-goias,Goiás,GO,5208905,B,3,em_andamento,coleta-04,2026-11-14,MTur 2026: Município com oferta turística complementar
-GO-itumbiara,Itumbiara,GO,5211503,B,3,em_andamento,coleta-04,2026-11-14,MTur 2026: Município turístico
-GO-jatai,Jataí,GO,5211909,B,3,em_andamento,coleta-04,2026-11-14,MTur 2026: Município turístico
-GO-pirenopolis,Pirenópolis,GO,5217302,B,3,em_andamento,coleta-04,2026-11-14,MTur 2026: Município turístico
-GO-rio-verde,Rio Verde,GO,5218805,B,3,em_andamento,coleta-04,2026-11-14,MTur 2026: Município turístico
-GO-trindade,Trindade,GO,5221403,B,3,em_andamento,coleta-04,2026-11-14,MTur 2026: Município turístico
-GO-uruacu,Uruaçu,GO,5221601,B,3,em_andamento,coleta-04,2026-11-14,MTur 2026: Município turístico
-MA-balsas,Balsas,MA,2101400,B,3,em_andamento,coleta-04,2026-11-14,MTur 2026: Município turístico
+GO-anapolis,Anápolis,GO,5201108,B,3,parcial,coleta-04,2026-11-27,MTur 2026: Município turístico
+GO-catalao,Catalão,GO,5205109,B,3,parcial,coleta-04,2026-11-27,MTur 2026: Município turístico
+GO-formosa,Formosa,GO,5208004,B,3,completo,coleta-04,2026-11-27,MTur 2026: Município turístico
+GO-goianesia,Goianésia,GO,5208608,B,3,parcial,lote-06,2026-11-27,MTur 2026: Município com oferta turística complementar
+GO-goias,Goiás,GO,5208905,B,3,completo,coleta-04,2026-11-27,MTur 2026: Município com oferta turística complementar
+GO-itumbiara,Itumbiara,GO,5211503,B,3,completo,lote-06,2026-11-27,MTur 2026: Município turístico
+GO-jatai,Jataí,GO,5211909,B,3,completo,lote-06,2026-11-27,MTur 2026: Município turístico
+GO-pirenopolis,Pirenópolis,GO,5217302,B,3,completo,lote-06,2026-11-27,MTur 2026: Município turístico
+GO-rio-verde,Rio Verde,GO,5218805,B,3,parcial,lote-06,2026-11-27,MTur 2026: Município turístico
+GO-trindade,Trindade,GO,5221403,B,3,parcial,lote-06,2026-11-27,MTur 2026: Município turístico
+GO-uruacu,Uruaçu,GO,5221601,B,3,parcial,lote-06,2026-11-27,MTur 2026: Município turístico
+MA-balsas,Balsas,MA,2101400,B,3,completo,coleta-04,2026-11-27,MTur 2026: Município turístico
 MA-barreirinhas,Barreirinhas,MA,2101707,B,3,descartado,,,englobado por MA-lencois-maranhenses; fora do Mapa do Turismo 2026
-MA-caxias,Caxias,MA,2103000,B,3,em_andamento,coleta-04,2026-11-14,MTur 2026: Município com oferta turística complementar
-MA-imperatriz,Imperatriz,MA,2105302,B,3,em_andamento,coleta-04,2026-11-14,MTur 2026: Município turístico
+MA-caxias,Caxias,MA,2103000,B,3,parcial,lote-06,2026-11-27,MTur 2026: Município com oferta turística complementar
+MA-imperatriz,Imperatriz,MA,2105302,B,3,completo,lote-06,2026-11-27,MTur 2026: Município turístico
 MG-araxa,Araxá,MG,3104007,B,3,pendente,,,MTur 2026: Município turístico
 MG-barbacena,Barbacena,MG,3105608,B,3,pendente,,,MTur 2026: Município turístico
 MG-bocaina-de-minas,Bocaina de Minas,MG,3107208,B,3,pendente,,,MTur 2026: Município com oferta turística complementar
