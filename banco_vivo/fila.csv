@@ -316,15 +316,15 @@ SP-socorro,Socorro,SP,3552106,B,3,pendente,,,MTur 2026: Município turístico
 SP-sorocaba,Sorocaba,SP,3552205,B,3,pendente,,,MTur 2026: Município turístico
 SP-sumare,Sumaré,SP,3552403,B,3,pendente,,,MTur 2026: Município com oferta turística complementar
 SP-sao-bernardo-do-campo,São Bernardo do Campo,SP,3548708,B,3,pendente,,,MTur 2026: Município turístico
-SP-sao-carlos,São Carlos,SP,3548906,B,3,pendente,,,MTur 2026: Município turístico
-SP-sao-jose-dos-campos,São José dos Campos,SP,3549904,B,3,pendente,,,MTur 2026: Município turístico
-SP-sao-pedro,São Pedro,SP,3550407,B,3,pendente,,,MTur 2026: Município turístico
-SP-sao-roque,São Roque,SP,3550605,B,3,pendente,,,MTur 2026: Município turístico
-SP-sao-vicente,São Vicente,SP,3551009,B,3,pendente,,,MTur 2026: Município turístico
-SP-taubate,Taubaté,SP,3554102,B,3,pendente,,,MTur 2026: Município turístico
-SP-aguas-de-lindoia,Águas de Lindóia,SP,3500501,B,3,pendente,,,MTur 2026: Município turístico
-TO-araguaina,Araguaína,TO,1702109,B,3,pendente,,,MTur 2026: Município com oferta turística complementar
-TO-gurupi,Gurupi,TO,1709500,B,3,pendente,,,MTur 2026: Município turístico
+SP-sao-carlos,São Carlos,SP,3548906,B,3,parcial,lote-16,2026-11-27,MTur 2026: Município turístico
+SP-sao-jose-dos-campos,São José dos Campos,SP,3549904,B,3,parcial,lote-16,2026-11-27,MTur 2026: Município turístico
+SP-sao-pedro,São Pedro,SP,3550407,B,3,completo,lote-16,2026-11-27,MTur 2026: Município turístico
+SP-sao-roque,São Roque,SP,3550605,B,3,completo,lote-16,2026-11-27,MTur 2026: Município turístico
+SP-sao-vicente,São Vicente,SP,3551009,B,3,completo,lote-16,2026-11-27,MTur 2026: Município turístico
+SP-taubate,Taubaté,SP,3554102,B,3,parcial,lote-16,2026-11-27,MTur 2026: Município turístico
+SP-aguas-de-lindoia,Águas de Lindóia,SP,3500501,B,3,completo,lote-16,2026-11-27,MTur 2026: Município turístico
+TO-araguaina,Araguaína,TO,1702109,B,3,completo,lote-16,2026-11-27,MTur 2026: Município com oferta turística complementar
+TO-gurupi,Gurupi,TO,1709500,B,3,parcial,lote-16,2026-11-27,MTur 2026: Município turístico
 AC-cruzeiro-do-sul,Cruzeiro do Sul,AC,1200203,C,4,pendente,,,MTur 2026: Município turístico
 AC-tarauaca,Tarauacá,AC,1200609,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
 AL-barra-de-sao-miguel,Barra de São Miguel,AL,2700607,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
