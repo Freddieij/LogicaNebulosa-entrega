@@ -701,7 +701,7 @@
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 348,
+      "valor": 340,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -712,17 +712,12 @@
           "acesso": "2026-11-27"
         },
         {
-          "url": "https://www.kayak.com.br/Hoteis-Hotel-Nossa-Casa-Ijui.2844082.ksp",
-          "titulo": "Hotel Nossa Casa Ijuí – KAYAK",
-          "acesso": "2026-11-27"
-        },
-        {
           "url": "https://www.numbeo.com/cost-of-living/admin1Unit?country=Brazil&unit=Rio+Grande+do+Sul",
           "titulo": "Cost of Living in Rio Grande do Sul – Numbeo",
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 295 × fator 1.18 (razão alta/baixa observada no próprio destino).",
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (340).",
       "coletado_em": "2026-11-27",
       "sessao": "derivar_custos"
     }

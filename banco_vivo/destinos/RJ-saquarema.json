@@ -672,13 +672,13 @@
       "confianca": 0.3,
       "fontes": [
         {
-          "url": "https://www.queroviajarmais.com/onde-ficar-em-saquarema-rj/",
-          "titulo": "Onde ficar em Saquarema – Quero Viajar Mais (atual. 30/09/2026)",
+          "url": "https://www.kayak.com.br/Hoteis-Pousada-Paraiso-de-Itauna-Saquarema.3724600.ksp",
+          "titulo": "Pousada Paraíso de Itaúna – Kayak",
           "acesso": "2026-11-27"
         },
         {
-          "url": "https://www.kayak.com.br/Hoteis-Pousada-Paraiso-de-Itauna-Saquarema.3724600.ksp",
-          "titulo": "Pousada Paraíso de Itaúna – Kayak",
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-saquarema-rj/",
+          "titulo": "Onde ficar em Saquarema – Quero Viajar Mais (atual. 30/09/2026)",
           "acesso": "2026-11-27"
         },
         {
@@ -687,7 +687,7 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 320 × fator 1.47 (razão alta/baixa observada no próprio destino).",
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (470).",
       "coletado_em": "2026-11-27",
       "sessao": "derivar_custos"
     },

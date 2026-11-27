@@ -708,7 +708,7 @@
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 378,
+      "valor": 385,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -719,8 +719,8 @@
           "acesso": "2026-11-13"
         },
         {
-          "url": "https://guia.melhoresdestinos.com.br/blog/praia-grande.html",
-          "titulo": "Praia Grande – Melhores Destinos",
+          "url": "https://www.momondo.com.br/hoteis/praia-grande",
+          "titulo": "Hotéis em Praia Grande – momondo",
           "acesso": "2026-11-13"
         },
         {
@@ -729,7 +729,7 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 285 × fator 1.33 (razão alta/baixa observada no próprio destino).",
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (385).",
       "coletado_em": "2026-11-27",
       "sessao": "derivar_custos"
     }

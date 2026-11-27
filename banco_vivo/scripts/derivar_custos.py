@@ -8,9 +8,10 @@ rankings (mais de 2 atributos imputados). A regra abaixo usa só o que foi obser
 
 Regras, nesta ordem (só preenchem valores nulos ou já derivados; um valor observado nunca é tocado):
 
-  R1. Luxo inexistente: se custo.diaria.luxo.<t> é null e o motivo diz que não há luxo distinto do
-      moderado, luxo.<t> = moderado.<t> (o melhor padrão disponível no destino é o moderado). Se o motivo
-      diz só que faltou preço (há luxo, sem tarifa), continua null.
+  R1. Luxo inexistente: se custo.diaria.luxo.baixa é null e o motivo diz que não há luxo distinto do
+      moderado, luxo.baixa = moderado.baixa e luxo.alta = moderado.alta (observada ou derivada): o melhor
+      padrão disponível no destino é o moderado. Se o motivo diz só que faltou preço (há luxo, sem
+      tarifa), continua null.
   R2. Fator de alta f do destino:
         - sem temporada de lazer (temporada.meses_alta null ou []): f = 1 (sem sobrepreço sazonal);
         - com temporada e pares observados (baixa e alta da mesma faixa, nenhum derivado): f = mediana
@@ -145,7 +146,14 @@ def derivar(d, F_BANCO, n_banco):
                   f"Valor anterior {al['valor']} ({al.get('metodo')}, sessão {al.get('sessao')}).")
         elif (al or {}).get("metodo") == "derivado" and "R4" in al.get("evidencia", ""):
             continue                                   # R4 já aplicado: mantém o registro do valor anterior
-        novo = _derivado(b["valor"] * f, b.get("unidade", "R$_pessoa_dia"), _fontes(b, al if r4 else None), ev)
+        valor, fontes = b["valor"] * f, _fontes(b, al if r4 else None)
+        md_alta = a.get(k("moderado", "alta")) or {}
+        if (fx == "luxo" and not r4 and "R1" in b.get("evidencia", "") and b.get("metodo") == "derivado"
+                and md_alta.get("valor") is not None):
+            # luxo inexistente: a alta do luxo acompanha a alta do moderado (mantém luxo >= moderado)
+            valor, fontes = md_alta["valor"], _fontes(md_alta)
+            ev = f"Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado ({md_alta['valor']})."
+        novo = _derivado(valor, b.get("unidade", "R$_pessoa_dia"), fontes, ev)
         if a.get(na) != novo:
             a[na] = novo
             mudou.append(na)
