@@ -16,7 +16,8 @@ Regras, nesta ordem (só preenchem valores nulos ou já derivados; um valor obse
         - sem temporada de lazer (temporada.meses_alta null ou []): f = 1 (sem sobrepreço sazonal);
         - com temporada e pares observados (baixa e alta da mesma faixa, nenhum derivado): f = mediana
           de alta/baixa nesses pares;
-        - com temporada e sem par observado: f = F_BANCO, a mediana dos f próprios do banco.
+        - com temporada e sem par observado: f = F_BANCO, a mediana dos f próprios do banco, FIXADA
+          em F_BANCO_FIXO (assim um lote não reescreve destinos de outros lotes).
       f é limitado a [1, 3].
   R3. Alta ausente: custo.diaria.<faixa>.alta = <faixa>.baixa × f.
   R4. Sem temporada de lazer, uma alta observada (o "preço alto da faixa" ou o pico de feira dos lotes
@@ -27,9 +28,9 @@ Os valores derivados têm metodo "derivado", confianca 0.3, as fontes dos regist
 na evidência. Rodar de novo recalcula só os derivados.
 
 Uso (da pasta banco_vivo/):
-  python scripts/derivar_custos.py                 # todos os destinos
-  python scripts/derivar_custos.py --ids SC-laguna # só estes (F_BANCO continua vindo do banco inteiro)
-  python scripts/derivar_custos.py --resumo        # só imprime F_BANCO e quantos valores seriam derivados
+  python scripts/derivar_custos.py --ids <ids>     # só estes (num lote: só os ids do lote)
+  python scripts/derivar_custos.py --todos         # todos (coordenador, em PR de infra)
+  python scripts/derivar_custos.py --todos --recalcular-fator --resumo   # mostra a mediana atual do banco
 """
 import argparse
 import json
@@ -74,7 +75,14 @@ def fator_proprio(a):
     return statistics.median(razoes) if razoes else None
 
 
+# F_BANCO fixado: recalculá-lo a cada execução faria um lote novo reescrever destinos de outros lotes
+# (a mediana muda com cada destino). Só o coordenador o atualiza, num PR de infra, com
+# `python scripts/derivar_custos.py --recalcular-fator --todos` (ver ESQUEMA, "Custos derivados").
+F_BANCO_FIXO, N_BANCO_FIXO, DATA_FATOR = 1.2891812865497077, 168, "2026-11-27"
+
+
 def fator_banco(pasta):
+    """Mediana do fator próprio nos destinos com temporada (para o coordenador recalcular F_BANCO_FIXO)."""
     fs = []
     for p in sorted(pasta.glob("*.json")):
         a = json.loads(p.read_text(encoding="utf-8"))["atributos"]
@@ -163,11 +171,20 @@ def derivar(d, F_BANCO, n_banco):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--ids", nargs="*")
+    ap.add_argument("--todos", action="store_true", help="todos os destinos (só o coordenador, em PR de infra)")
     ap.add_argument("--resumo", action="store_true")
+    ap.add_argument("--recalcular-fator", action="store_true",
+                    help="usa a mediana atual do banco em vez de F_BANCO_FIXO (atualize a constante depois)")
     a = ap.parse_args()
+    if not a.ids and not a.todos:
+        sys.exit("passe --ids <ids do seu lote> (ou --todos, só o coordenador)")
     pasta = RAIZ / "destinos"
-    F_BANCO, n = fator_banco(pasta)
-    print(f"F_BANCO = {F_BANCO:.3f} (mediana de {n} destinos com temporada e par baixa/alta observado)")
+    if a.recalcular_fator:
+        F_BANCO, n = fator_banco(pasta)
+        print(f"F_BANCO recalculado = {F_BANCO:.3f} (mediana de {n} destinos); atualize F_BANCO_FIXO e N_BANCO_FIXO")
+    else:
+        F_BANCO, n = F_BANCO_FIXO, N_BANCO_FIXO
+        print(f"F_BANCO = {F_BANCO:.3f} (fixado em {DATA_FATOR}, mediana de {n} destinos)")
     ids = a.ids or [p.stem for p in sorted(pasta.glob("*.json"))]
     total, destinos = 0, 0
     for i in ids:

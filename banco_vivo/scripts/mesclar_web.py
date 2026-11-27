@@ -24,7 +24,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from comum import HOJE, PASTA_BRUTOS, gravar_destino, gravar_fila, ler_destino, ler_fila  # noqa: E402
 from validar import CATALOGO, validar_registro  # noqa: E402
-from derivar_custos import derivar, fator_banco  # noqa: E402
+from derivar_custos import F_BANCO_FIXO, N_BANCO_FIXO, derivar  # noqa: E402
 
 PASTA_DESTINOS = Path(__file__).resolve().parent.parent / "destinos"
 
@@ -76,7 +76,7 @@ def main():
         sys.exit(1 if total else 0)
 
     ids = a.ids or [p.stem for p in sorted(PASTA_WEB.glob("*.json"))]
-    F_BANCO, n_banco = fator_banco(PASTA_DESTINOS)
+    F_BANCO, n_banco = F_BANCO_FIXO, N_BANCO_FIXO      # fixo: um lote não reescreve outros lotes
     fila = ler_fila()
     por_id = {l["id"]: l for l in fila}
     for i in ids:

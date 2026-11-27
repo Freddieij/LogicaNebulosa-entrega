@@ -148,7 +148,9 @@ A regra é a mesma para todos os destinos, para que a comparação entre eles se
    (dito no `motivo`), luxo.baixa = moderado.baixa. Se há luxo, mas faltou o preço, continua null.
 2. **Fator de alta** `f` do destino: 1 se não há temporada de lazer (`temporada.meses_alta` null ou
    vazia); senão, a mediana de alta/baixa nos pares observados do próprio destino; sem par observado,
-   a mediana desses fatores no banco (`F_BANCO`). `f` fica entre 1 e 3.
+   a mediana desses fatores no banco (`F_BANCO`, **fixada** em 1,289 em 2026-11-27, de 168 destinos; só o
+   coordenador a recalcula, num PR de infra, para que um lote não reescreva destinos de outros lotes).
+   `f` fica entre 1 e 3. Num lote, rode o script só com `--ids` do lote (o `mesclar_web.py` já faz isso).
 3. **Alta ausente** = baixa × `f`.
 4. **Sem temporada de lazer**, a alta é igual à baixa, mesmo que uma alta tenha sido observada (o
    modelo aplicaria esse preço nos meses de temporada imputados). O valor anterior fica na `evidencia`.
