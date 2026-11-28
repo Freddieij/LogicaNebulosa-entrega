@@ -3049,19 +3049,245 @@
    }
   ]
  },
+ "e6v": {
+  "notas": true,
+  "n_personas": 8,
+  "n_itens": 113,
+  "medias": [
+   {
+    "avaliador": "haiku",
+    "grupo": "top-5 do ajustado",
+    "n": 40,
+    "nota_media": 3.35,
+    "desvio": 1.231009591914139
+   },
+   {
+    "avaliador": "haiku",
+    "grupo": "top-5 do artigo",
+    "n": 40,
+    "nota_media": 3.525,
+    "desvio": 1.154422932764378
+   },
+   {
+    "avaliador": "haiku",
+    "grupo": "sorteados",
+    "n": 40,
+    "nota_media": 1.6,
+    "desvio": 0.7778998683173852
+   },
+   {
+    "avaliador": "sonnet",
+    "grupo": "top-5 do ajustado",
+    "n": 40,
+    "nota_media": 3.225,
+    "desvio": 1.0738738884082843
+   },
+   {
+    "avaliador": "sonnet",
+    "grupo": "top-5 do artigo",
+    "n": 40,
+    "nota_media": 3.125,
+    "desvio": 1.0423715563744347
+   },
+   {
+    "avaliador": "sonnet",
+    "grupo": "sorteados",
+    "n": 40,
+    "nota_media": 1.375,
+    "desvio": 0.627877989127481
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "grupo": "top-5 do ajustado",
+    "n": 40,
+    "nota_media": 3.2875,
+    "desvio": 1.0735007434342307
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "grupo": "top-5 do artigo",
+    "n": 40,
+    "nota_media": 3.325,
+    "desvio": 1.0349656255904571
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "grupo": "sorteados",
+    "n": 40,
+    "nota_media": 1.4875,
+    "desvio": 0.6745131197522765
+   }
+  ],
+  "comparacoes": [
+   {
+    "avaliador": "haiku",
+    "comparacao": "ajustado − sorteado",
+    "dif_media": 1.75,
+    "personas_a_favor": 8,
+    "personas_contra": 0,
+    "n_personas": 8,
+    "p_permutacao": 0.0078125
+   },
+   {
+    "avaliador": "haiku",
+    "comparacao": "artigo − sorteado",
+    "dif_media": 1.9249999999999998,
+    "personas_a_favor": 8,
+    "personas_contra": 0,
+    "n_personas": 8,
+    "p_permutacao": 0.0078125
+   },
+   {
+    "avaliador": "haiku",
+    "comparacao": "ajustado − artigo",
+    "dif_media": -0.175,
+    "personas_a_favor": 4,
+    "personas_contra": 4,
+    "n_personas": 8,
+    "p_permutacao": 0.6171875
+   },
+   {
+    "avaliador": "sonnet",
+    "comparacao": "ajustado − sorteado",
+    "dif_media": 1.8499999999999999,
+    "personas_a_favor": 8,
+    "personas_contra": 0,
+    "n_personas": 8,
+    "p_permutacao": 0.0078125
+   },
+   {
+    "avaliador": "sonnet",
+    "comparacao": "artigo − sorteado",
+    "dif_media": 1.75,
+    "personas_a_favor": 8,
+    "personas_contra": 0,
+    "n_personas": 8,
+    "p_permutacao": 0.0078125
+   },
+   {
+    "avaliador": "sonnet",
+    "comparacao": "ajustado − artigo",
+    "dif_media": 0.10000000000000003,
+    "personas_a_favor": 4,
+    "personas_contra": 3,
+    "n_personas": 8,
+    "p_permutacao": 0.8125
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "comparacao": "ajustado − sorteado",
+    "dif_media": 1.8,
+    "personas_a_favor": 8,
+    "personas_contra": 0,
+    "n_personas": 8,
+    "p_permutacao": 0.0078125
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "comparacao": "artigo − sorteado",
+    "dif_media": 1.8375000000000001,
+    "personas_a_favor": 8,
+    "personas_contra": 0,
+    "n_personas": 8,
+    "p_permutacao": 0.0078125
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "comparacao": "ajustado − artigo",
+    "dif_media": -0.03750000000000003,
+    "personas_a_favor": 4,
+    "personas_contra": 4,
+    "n_personas": 8,
+    "p_permutacao": 0.9296875
+   }
+  ],
+  "ordem": [
+   {
+    "avaliador": "haiku",
+    "variante": "ajustado",
+    "tau_medio": 0.44652270805329464
+   },
+   {
+    "avaliador": "haiku",
+    "variante": "artigo",
+    "tau_medio": 0.4614755095592342
+   },
+   {
+    "avaliador": "sonnet",
+    "variante": "ajustado",
+    "tau_medio": 0.4924032521781171
+   },
+   {
+    "avaliador": "sonnet",
+    "variante": "artigo",
+    "tau_medio": 0.47418814803653725
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "variante": "ajustado",
+    "tau_medio": 0.4689123650445899
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "variante": "artigo",
+    "tau_medio": 0.4633461067977482
+   }
+  ],
+  "concordancia": [
+   {
+    "avaliadores": "haiku × sonnet",
+    "n": 113,
+    "kappa_quadratico": 0.8449931412894376,
+    "iguais_pct": 61.06194690265486,
+    "ate_1_ponto_pct": 96.46017699115043
+   }
+  ],
+  "conhece": [
+   {
+    "avaliador": "haiku",
+    "conhece": "bem",
+    "n": 50
+   },
+   {
+    "avaliador": "haiku",
+    "conhece": "pouco",
+    "n": 63
+   },
+   {
+    "avaliador": "haiku",
+    "conhece": "nao",
+    "n": 0
+   },
+   {
+    "avaliador": "sonnet",
+    "conhece": "bem",
+    "n": 58
+   },
+   {
+    "avaliador": "sonnet",
+    "conhece": "pouco",
+    "n": 55
+   },
+   {
+    "avaliador": "sonnet",
+    "conhece": "nao",
+    "n": 0
+   }
+  ]
+ },
  "e7": {
   "linhas": [
    {
     "sistema": "único (hierarquia desligada)",
     "n_regras": 3647,
-    "ms_por_destino_enumerando": 11.060779375020502,
-    "ms_por_destino_convolucao": 1.1555285259785564
+    "ms_por_destino_enumerando": 10.613553124994723,
+    "ms_por_destino_convolucao": 1.0664288572933305
    },
    {
     "sistema": "hierárquico (ligada)",
     "n_regras": 80,
-    "ms_por_destino_enumerando": 1.4119643750291289,
-    "ms_por_destino_convolucao": 1.2865208355275326
+    "ms_por_destino_enumerando": 1.24983937498655,
+    "ms_por_destino_convolucao": 1.2433014700720195
    }
   ],
   "mesmo_1o_pct": 52.77777777777778,

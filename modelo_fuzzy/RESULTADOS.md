@@ -41,7 +41,7 @@ As 8 personas de teste são **fictícias** (`dados/perfis_teste.json`), e os 100
 "Empates" = pares vizinhos no ranking com o mesmo score (até a 3ª casa), somados em todos os perfis; foram resolvidos pela maior confiança média e, depois, pela ordem alfabética.
 Com os vetos (`tipo_veto` e `luxo_veto`), os destinos vetados caem todos no score 4 e empatam: por isso os empates sobem, e o τ passa a comparar também a ordem desse bloco, que só o desempate define. O 1º lugar e o top-3 são as medidas mais limpas.
 
-**E6 (avaliação cega por LLM):** para cada uma das 8 personas, uma lista embaralhada com o top-5 do ajustado, o top-5 do artigo e 5 destinos sorteados (104 itens; um destino nos dois tops aparece uma vez). O avaliador vê só a persona, o nome e a UF, e dá uma nota de 1 a 5. É o único lugar onde há algo parecido com um gabarito.
+**E6 (avaliação cega por LLM):** para cada uma das 8 personas, uma lista embaralhada com o top-5 do ajustado, o top-5 do artigo e 5 destinos sorteados (104 itens; um destino nos dois tops aparece uma vez). O avaliador vê só a persona, o nome e a UF, e dá uma nota de 1 a 5. **Personas de ajuste** (`dados/perfis_teste.json`): as correções #80, #81, #84, #86 e #88 foram motivadas por erros vistos nelas, então o ganho do ajustado aqui está **inflado**. O número sem esse viés é o do E6-V, logo abaixo.
 
 | Avaliador | Top-5 ajustado | Top-5 artigo | Sorteados | ajustado − sorteado | artigo − sorteado | ajustado − artigo |
 |---|---|---|---|---|---|---|
@@ -53,6 +53,20 @@ Nas diferenças: média por persona, quantas personas a favor e o p de um teste 
 - **A ordem do modelo acompanha a nota?** τ-b de Kendall médio, dentro de cada persona, entre a posição no ranking e a nota: haiku: ajustado 0,67, artigo 0,49; sonnet: ajustado 0,66, artigo 0,45; média dos avaliadores: ajustado 0,67, artigo 0,48.
 - **Concordância entre avaliadores** (haiku × sonnet, 104 itens): κ quadrático 0,85; nota igual em 48% e diferença de até 1 ponto em 96%.
 - **Quanto o avaliador conhece os destinos** (bem / pouco / não): haiku: 57 / 47 / 0; sonnet: 77 / 27 / 0.
+- **Cuidado:** o avaliador é um LLM, não uma pessoa. Parte das notas do banco também foi estimada por LLM, então a concordância pode sair inflada (o juiz e o banco podem compartilhar o mesmo viés). O juiz não vê os dados do banco nem os scores.
+
+**E6-V (avaliação cega por LLM):** para cada uma das 8 personas, uma lista embaralhada com o top-5 do ajustado, o top-5 do artigo e 5 destinos sorteados (113 itens; um destino nos dois tops aparece uma vez). O avaliador vê só a persona, o nome e a UF, e dá uma nota de 1 a 5. **Personas de validação** (`dados/personas_validacao.json`, gravadas no commit 2f5f33b antes de o modelo rodar com elas; nada do modelo ou do banco foi ajustado com base nelas). **É o número para apresentar.**
+
+| Avaliador | Top-5 ajustado | Top-5 artigo | Sorteados | ajustado − sorteado | artigo − sorteado | ajustado − artigo |
+|---|---|---|---|---|---|---|
+| haiku | 3,35 | 3,52 | 1,60 | +1,75 (8/8; p = 0,008) | +1,92 (8/8; p = 0,008) | -0,17 (4/8; p = 0,617) |
+| sonnet | 3,23 | 3,12 | 1,38 | +1,85 (8/8; p = 0,008) | +1,75 (8/8; p = 0,008) | +0,10 (4/8; p = 0,812) |
+| média dos avaliadores | 3,29 | 3,33 | 1,49 | +1,80 (8/8; p = 0,008) | +1,84 (8/8; p = 0,008) | -0,04 (4/8; p = 0,930) |
+
+Nas diferenças: média por persona, quantas personas a favor e o p de um teste de permutação exato (troca de sinal entre as personas). Com 8 personas, o menor p possível é 0,008.
+- **A ordem do modelo acompanha a nota?** τ-b de Kendall médio, dentro de cada persona, entre a posição no ranking e a nota: haiku: ajustado 0,45, artigo 0,46; sonnet: ajustado 0,49, artigo 0,47; média dos avaliadores: ajustado 0,47, artigo 0,46.
+- **Concordância entre avaliadores** (haiku × sonnet, 113 itens): κ quadrático 0,84; nota igual em 61% e diferença de até 1 ponto em 96%.
+- **Quanto o avaliador conhece os destinos** (bem / pouco / não): haiku: 50 / 63 / 0; sonnet: 58 / 55 / 0.
 - **Cuidado:** o avaliador é um LLM, não uma pessoa. Parte das notas do banco também foi estimada por LLM, então a concordância pode sair inflada (o juiz e o banco podem compartilhar o mesmo viés). O juiz não vê os dados do banco nem os scores.
 
 ## O que depende do banco
@@ -73,8 +87,8 @@ Nas diferenças: média por persona, quantas personas a favor e o p de um teste 
 
 | Sistema | Regras | ms/destino (enumerando as regras) | ms/destino (convolução max-min) |
 |---|---|---|---|
-| único (hierarquia desligada) | 3647 | 11,06 | 1,16 |
-| hierárquico (ligada) | 80 | 1,41 | 1,29 |
+| único (hierarquia desligada) | 3647 | 10,61 | 1,07 |
+| hierárquico (ligada) | 80 | 1,25 | 1,24 |
 
 - Mesmo 1º lugar: **53%** dos perfis; top-3 em comum: **65%**; τ de Kendall médio: **0,97**.
 - Os scores não são iguais: diferença média de 0,13 ponto (média 6,81 no único × 6,77 no hierárquico; correlação 1,00). Por isso o que se compara é a **ordem**.
@@ -85,8 +99,8 @@ Nas diferenças: média por persona, quantas personas a favor e o p de um teste 
 ## Limitações
 
 - As regras do artigo são **inferidas**; a replicação mostra que reproduzimos o nosso modelo anterior, não os números publicados.
-- Personas **fictícias** (8) e perfis **sintéticos** (100). A avaliação do E6 é feita por **LLM**, não por pessoas; ainda não há avaliação humana.
+- Personas **fictícias** (8 de ajuste e 8 de validação) e perfis **sintéticos** (100). A avaliação do E6 e do E6-V é feita por **LLM**, não por pessoas; ainda não há avaliação humana.
 - Parte dos valores do banco vivo é **estimada** por LLM, seguindo rubricas; as conversões (log das hospedagens, 300 km do aeroporto, homicídios/10) são escolhas nossas, documentadas no README.
 - Dado ausente vira a mediana do banco, com confiança 0; destinos com mais de 2 atributos imputados saem dos rankings.
 - Custo em dólar com câmbio fixo (R$ 5,50) na variante artigo; temporada sim/não.
-- O E3 mede quanto as alterações mudam o ranking; se elas o melhoram, só o E6 responde, e com um juiz LLM.
+- O E3 mede quanto as alterações mudam o ranking; se elas o melhoram, só o E6-V responde sem o viés do ajuste, e com um juiz LLM.

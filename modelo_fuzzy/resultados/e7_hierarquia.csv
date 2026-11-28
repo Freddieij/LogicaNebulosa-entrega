@@ -1,3 +1,3 @@
 ﻿sistema;n_regras;ms_por_destino_enumerando;ms_por_destino_convolucao;mesmo_1o_pct;top3_pct;tau_medio
-único (hierarquia desligada);3647;11,0608;1,1555;52,7778;64,8148;0,9679
-hierárquico (ligada);80;1,4120;1,2865;52,7778;64,8148;0,9679
+único (hierarquia desligada);3647;10,6136;1,0664;52,7778;64,8148;0,9679
+hierárquico (ligada);80;1,2498;1,2433;52,7778;64,8148;0,9679
