@@ -781,20 +781,20 @@ SP-salto,Salto,SP,3545209,C,4,completo,lote-39,2026-11-28,MTur 2026: Município 
 SP-santa-barbara-doeste,Santa Bárbara dOeste,SP,3545803,C,4,completo,lote-39,2026-11-28,MTur 2026: Município turístico
 SP-santa-fe-do-sul,Santa Fé do Sul,SP,3546603,C,4,completo,lote-39,2026-11-28,MTur 2026: Município turístico
 SP-sertaozinho,Sertãozinho,SP,3551702,C,4,completo,lote-39,2026-11-28,MTur 2026: Município turístico
-SP-suzano,Suzano,SP,3552502,C,4,pendente,,,fora do Mapa do Turismo 2026
-SP-sao-bento-do-sapucai,São Bento do Sapucaí,SP,3548609,C,4,pendente,,,MTur 2026: Município turístico
-SP-sao-caetano-do-sul,São Caetano do Sul,SP,3548807,C,4,pendente,,,MTur 2026: Município turístico
-SP-sao-jose-do-rio-pardo,São José do Rio Pardo,SP,3549706,C,4,pendente,,,MTur 2026: Município turístico
-SP-sao-joao-da-boa-vista,São João da Boa Vista,SP,3549102,C,4,pendente,,,MTur 2026: Município turístico
-SP-sao-luis-do-paraitinga,São Luís do Paraitinga,SP,3550001,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
-SP-tatui,Tatuí,SP,3554003,C,4,pendente,,,MTur 2026: Município turístico
-SP-tupa,Tupã,SP,3555000,C,4,pendente,,,MTur 2026: Município turístico
-SP-valinhos,Valinhos,SP,3556206,C,4,pendente,,,MTur 2026: Município turístico
-SP-valparaiso,Valparaíso,SP,3556305,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
-SP-vargem-grande-paulista,Vargem Grande Paulista,SP,3556453,C,4,pendente,,,MTur 2026: Município turístico
-SP-vinhedo,Vinhedo,SP,3556701,C,4,pendente,,,MTur 2026: Município turístico
-SP-votuporanga,Votuporanga,SP,3557105,C,4,pendente,,,MTur 2026: Município turístico
-SP-aguas-de-sao-pedro,Águas de São Pedro,SP,3500600,C,4,pendente,,,MTur 2026: Município turístico
+SP-suzano,Suzano,SP,3552502,C,4,completo,lote-40,2026-11-28,fora do Mapa do Turismo 2026
+SP-sao-bento-do-sapucai,São Bento do Sapucaí,SP,3548609,C,4,completo,lote-40,2026-11-28,MTur 2026: Município turístico
+SP-sao-caetano-do-sul,São Caetano do Sul,SP,3548807,C,4,completo,lote-40,2026-11-28,MTur 2026: Município turístico
+SP-sao-jose-do-rio-pardo,São José do Rio Pardo,SP,3549706,C,4,parcial,lote-40,2026-11-28,MTur 2026: Município turístico
+SP-sao-joao-da-boa-vista,São João da Boa Vista,SP,3549102,C,4,completo,lote-40,2026-11-28,MTur 2026: Município turístico
+SP-sao-luis-do-paraitinga,São Luís do Paraitinga,SP,3550001,C,4,parcial,lote-40,2026-11-28,MTur 2026: Município com oferta turística complementar
+SP-tatui,Tatuí,SP,3554003,C,4,completo,lote-40,2026-11-28,MTur 2026: Município turístico
+SP-tupa,Tupã,SP,3555000,C,4,completo,lote-40,2026-11-28,MTur 2026: Município turístico
+SP-valinhos,Valinhos,SP,3556206,C,4,completo,lote-40,2026-11-28,MTur 2026: Município turístico
+SP-valparaiso,Valparaíso,SP,3556305,C,4,completo,lote-40,2026-11-28,MTur 2026: Município com oferta turística complementar
+SP-vargem-grande-paulista,Vargem Grande Paulista,SP,3556453,C,4,completo,lote-40,2026-11-28,MTur 2026: Município turístico
+SP-vinhedo,Vinhedo,SP,3556701,C,4,completo,lote-40,2026-11-28,MTur 2026: Município turístico
+SP-votuporanga,Votuporanga,SP,3557105,C,4,completo,lote-40,2026-11-28,MTur 2026: Município turístico
+SP-aguas-de-sao-pedro,Águas de São Pedro,SP,3500600,C,4,completo,lote-40,2026-11-28,MTur 2026: Município turístico
 TO-colinas-do-tocantins,Colinas do Tocantins,TO,1705508,C,4,completo,lote-18,2026-11-27,MTur 2026: Município de apoio ao turismo
 TO-dianopolis,Dianópolis,TO,1707009,C,4,completo,lote-19,2026-11-28,MTur 2026: Município de apoio ao turismo
 TO-guarai,Guaraí,TO,1709302,C,4,pendente,,,fora do Mapa do Turismo 2026
