@@ -190,8 +190,10 @@ def carregar_manual(arquivo=ARQ_MANUAL):
 # Perfis de usuário
 # ---------------------------------------------------------------------------
 def carregar_perfis(arquivo=ARQ_PERFIS):
-    """Os 4 perfis de teste (INVENTADOS; trocar pelos reais em dados/perfis_teste.json)."""
-    return json.loads(Path(arquivo).read_text(encoding="utf-8"))["membros"]
+    """As 8 personas de teste (FICTÍCIAS, em dados/perfis_teste.json). Além das preferências que o
+    modelo lê, cada uma tem retrato, história e personalidade, que o avaliador do E6 lê."""
+    dados = json.loads(Path(arquivo).read_text(encoding="utf-8"))
+    return dados["personas"] if "personas" in dados else dados["membros"]
 
 
 def perfis_sorteados(n=100, semente=2017):

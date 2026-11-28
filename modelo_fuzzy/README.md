@@ -26,7 +26,7 @@ python testes/rodar_testes.py             # testes (sem pytest; com pytest: pyth
 python experimentos.py                    # E1 a E7, CSVs, figuras e RESULTADOS.md
 python experimentos.py e2 e7              # só alguns experimentos
 python experimentos.py --fixture          # força a fixture fictícia
-python experimentos.py resumo_avaliacao   # resume as notas do E6, depois de preenchidas
+python experimentos.py resumo_avaliacao   # resume as notas do E6 (resultados/e6/notas_*.csv)
 ```
 
 Se `banco_vivo/destinos/` tiver arquivos, os experimentos usam o banco vivo; se não, usam os
@@ -40,7 +40,8 @@ Se `banco_vivo/destinos/` tiver arquivos, os experimentos usam o banco vivo; se 
 | `modelo.py` | Variáveis e pertinências do artigo, as 6 chaves (`CHAVES`, `ARTIGO`, `AJUSTADO`, `config`), equações de entrada, sistema único e hierárquico |
 | `banco.py` | Leitura do banco vivo e do banco manual, conversões, dados ausentes, perfis de teste e sorteados |
 | `experimentos.py` | E1 a E7; grava `resultados/*.csv`, `resultados/figuras/*.png` e `RESULTADOS.md` |
-| `dados/perfis_teste.json` | Os 4 perfis de teste (**inventados**; troque pelos reais aqui) |
+| `dados/perfis_teste.json` | As 8 personas de teste (**fictícias**), com história, personalidade e preferências |
+| `dados/personas/` | Os retratos das personas (`<id>.svg`) e o script que os gera (`gerar_retratos.cjs`) |
 | `testes/test_modelo.py` | Testes (E1, convolução = enumeração, conversões, c = 1 igual a singleton, contagem de regras, fixture...) |
 | `testes/fixtures/` | 3 destinos fictícios (UF "ZZ") no formato do ESQUEMA |
 | `RESULTADOS.md` | Resultados em linguagem simples (gerado por `experimentos.py`) |
@@ -169,8 +170,14 @@ entradas e, depois, pela ordem alfabética. O E3 informa quantos empates houve.
 
 ## Perfis
 
-- **4 perfis de teste:** `dados/perfis_teste.json`, **inventados** (copiados do protótipo anterior).
-  Troque pelas preferências reais e rode de novo.
+- **8 personas de teste:** `dados/perfis_teste.json`, **fictícias** (issue #77).
+  - Cada uma tem nome, idade, profissão, cidade, história, personalidade, o que evita e um retrato
+    (`dados/personas/<id>.svg`). O modelo lê só as preferências; o resto é para o avaliador do E6 e para a
+    apresentação.
+  - Juntas, cobrem os 4 tipos, os 3 estilos, os 4 tipos de passeio e as 5 atividades. Os orçamentos
+    partem das diárias medianas do banco (cerca de R$ 220, R$ 330 e R$ 460 por pessoa por dia).
+  - Os retratos são do estilo Avataaars, de Pablo Stanley (livre para uso pessoal e comercial), gerados
+    localmente com a biblioteca DiceBear 9.2.2.
 - **100 perfis sorteados** (`banco.perfis_sorteados`, semente 2017, sempre os mesmos):
   - 1 ou 2 tipos;
   - notas pedidas inteiras de 3 a 10;
@@ -184,16 +191,45 @@ entradas e, depois, pela ordem alfabética. O E3 informa quantos empates houve.
 | | O que faz | Saída |
 |---|---|---|
 | E1 | Variante artigo nos casos publicados; deve dar o M1 anterior (15,87; 14,00; 14,00; 12,00; 16,00; 16,00; 16,00; 14,00) ± 0,05. Também é teste automático | `e1_replicacao.csv`, `f2` |
-| E2 | Banco manual × banco vivo: ajustado sem clima, só destinos presentes nos dois, 4 perfis. Compara os rankings e as diferenças por atributo | `e2_*.csv`, `f3` |
-| E3 | Artigo × cada chave sozinha × ajustado, com 4 + 100 perfis | `e3_*.csv`, `f4` |
+| E2 | Banco manual × banco vivo: ajustado sem clima, só destinos presentes nos dois, 8 personas. Compara os rankings e as diferenças por atributo | `e2_*.csv`, `f3` |
+| E3 | Artigo × cada chave sozinha × ajustado, com 8 personas + 100 perfis | `e3_*.csv`, `f4` |
 | E4 | Ajustado com e sem `incerteza`: quem sobe, quem desce e com que confiança | `e4_incerteza.csv`, `f5` |
 | E5 | Compara os 2 snapshots mais recentes de `banco_vivo/snapshots/`; com menos de 2, avisa e sai | `e5_*.csv` |
-| E6 | `avaliacao_<membro>.csv` com o top-5 do perfil de cada membro e uma coluna `nota_1a5` vazia. Uma planilha que já tem notas não é sobrescrita | `avaliacao_*.csv` |
+| E6 | Avaliação cega (ver abaixo): para cada persona, o top-5 do ajustado, o top-5 do artigo e 5 sorteados, embaralhados | `e6/*`, `f7` |
 | E7 | Ajustado com `hierarquia` desligada (3645 regras) × ligada (78), nos mesmos destinos e perfis do E3 | `e7_hierarquia.csv`, `f6` |
 
 - O τ de Kendall é calculado sobre as posições finais, depois do desempate.
 - O "top-3 em comum" é a fração dos 3 primeiros que coincide.
 - `f1_pertinencias.png` mostra as funções de pertinência.
+
+### E6: avaliação cega
+
+O E3 mede quanto cada alteração muda o ranking, mas não diz se ela o melhora. O E6 tenta responder isso.
+
+1. `python experimentos.py e6` gera, em `resultados/e6/`, três arquivos:
+   - `fichas.md`: o que o avaliador lê, isto é, as instruções, a escala, cada persona e a sua lista;
+   - `planilha.csv`: em branco;
+   - `chave.csv`: o grupo de cada item, a posição e o score nas duas variantes.
+
+   Cada lista junta o top-5 do ajustado, o top-5 do artigo e 5 destinos sorteados fora dos dois. Um
+   destino que está nos dois tops aparece uma vez. A ordem é embaralhada, com semente = nome da persona.
+2. Cada avaliador lê só as fichas, sem a chave, e grava `resultados/e6/notas_<avaliador>.csv` (cópia da
+   planilha) com:
+   - `nota_1a5`;
+   - `conhece` (`bem`, `pouco` ou `nao`);
+   - um comentário.
+3. `python experimentos.py resumo_avaliacao` (ou a rodada completa) liga as notas à chave e calcula:
+   - a nota média de cada grupo;
+   - as diferenças ajustado − sorteado, artigo − sorteado e ajustado − artigo, por persona, com um teste
+     de permutação exato;
+   - o τ de Kendall entre a posição no ranking e a nota;
+   - a concordância entre avaliadores (κ quadrático).
+4. Enquanto existir algum `notas_*.csv`, a chave **não** é refeita, para as notas não perderem o par.
+   Para refazer com um banco novo, apague as notas.
+
+Os avaliadores atuais são **LLMs** (Sonnet e Haiku), cada um num subagente que lê só `fichas.md`. Não é
+uma avaliação humana. Como parte das notas do banco também foi estimada por LLM, a concordância entre o
+juiz e o modelo pode sair inflada. A planilha serve igualmente para avaliadores humanos.
 
 **Quando o banco crescer:** rode `python experimentos.py` de novo. O E2 só faz sentido quando a coleta
 cobrir os 20 destinos do protótipo, e o E5, quando houver dois snapshots datados.

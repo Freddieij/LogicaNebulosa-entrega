@@ -221,3 +221,35 @@ def test_kendall_e_desempate():
     assert c["mesmo_1o"] and c["top3"] == 1.0 and abs(c["tau"] - 4 / 6) < 1e-12
     linhas, empates = experimentos.rankear(Modelo(AJUSTADO), destinos_fixture(), banco.carregar_perfis()[0])
     assert len(linhas) == 3 and empates >= 0
+
+
+# --- Personas e E6 ---------------------------------------------------------------
+def test_personas_completas():
+    perfis = banco.carregar_perfis()
+    assert len(perfis) == 8 and len({p["nome"] for p in perfis}) == 8
+    for p in perfis:
+        for campo in ("tipos", "beleza", "seguranca", "acomodacao", "transporte", "atividades", "orcamento",
+                      "dias", "pessoas", "mes", "estilo", "tipo_passeio", "bio", "personalidade", "foto"):
+            assert campo in p, (p["nome"], campo)
+        assert (banco.ARQ_PERFIS.parent / p["foto"]).exists(), p["foto"]
+    assert {t for p in perfis for t in p["tipos"]} == {"praia", "serra", "natureza", "cidade"}
+    assert {p["estilo"] for p in perfis} == {"economico", "moderado", "luxo"}
+    assert {p["tipo_passeio"] for p in perfis} == {"sozinho", "casal", "familia", "amigos"}
+
+
+def test_e6_itens_cegos():
+    destinos, p = destinos_fixture(), banco.carregar_perfis()[0]
+    m_aj, m_ar = Modelo(AJUSTADO), Modelo(ARTIGO)
+    a = experimentos.itens_e6(destinos, p, m_aj, m_ar)
+    b = experimentos.itens_e6(destinos, p, m_aj, m_ar)
+    assert a == b                                          # mesma semente, mesma lista
+    ids = [x["id"] for x in a]
+    assert len(ids) == len(set(ids)) == len(destinos)      # 3 destinos: todos entram, sem repetição
+    assert all(x["ajustado"] or x["artigo"] or x["sorteado"] for x in a)
+    assert not any(x["sorteado"] and (x["ajustado"] or x["artigo"]) for x in a)
+
+
+def test_e6_estatisticas():
+    assert abs(experimentos._kappa_quadratico([1, 2, 3, 4, 5], [1, 2, 3, 4, 5]) - 1) < 1e-12
+    assert experimentos._p_permutacao([1.0] * 8) == 2 / 256
+    assert experimentos._p_permutacao([1.0, -1.0]) == 1.0

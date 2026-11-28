@@ -370,6 +370,10 @@ class Handler(BaseHTTPRequestHandler):
             caminho_fig = PASTA_MODELO / "resultados" / "figuras" / nome_fig
             return self._enviar_arquivo(caminho_fig, "image/png")
 
+        if rota.startswith("/personas/") and rota.endswith(".svg"):
+            caminho = PASTA_MODELO / "dados" / "personas" / Path(rota).name
+            return self._enviar_arquivo(caminho, "image/svg+xml")
+
         if rota == "/api/inicial":
             qs = parse_qs(parsed.query)
             if qs.get("recarregar") == ["1"]:

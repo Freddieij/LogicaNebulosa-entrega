@@ -269,6 +269,37 @@
       color: #fff;
       border-color: var(--navy);
     }
+    .chip-persona {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-align: left;
+      padding: 5px 10px 5px 5px;
+    }
+    .chip-persona img {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .persona-card {
+      display: none;
+      gap: 12px;
+      align-items: flex-start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      line-height: 1.45;
+    }
+    .persona-card.visivel { display: flex; }
+    .persona-card img { width: 56px; height: 56px; border-radius: 50%; flex-shrink: 0; }
+    .persona-card .persona-nome { font-weight: 700; color: var(--text); font-size: 13px; }
+    .persona-card .persona-meta { color: var(--muted); font-size: 11.5px; margin-bottom: 4px; }
+    .persona-card .persona-frase { font-style: italic; margin-bottom: 4px; }
 
     .profile-summary-box {
       background: var(--surface);
@@ -1298,11 +1329,12 @@
           <div class="card">
             <h2 class="card-title">
               <span>Perfil do Viajante</span>
-              <span class="subtle-tag blue" id="perfil-ativo-nome">Frederico</span>
+              <span class="subtle-tag blue" id="perfil-ativo-nome">—</span>
             </h2>
-            <p class="card-sub" style="margin-bottom:12px;">Selecione um integrante do grupo ou ajuste sob demanda.</p>
+            <p class="card-sub" style="margin-bottom:12px;">Selecione uma das 8 personas fictícias ou ajuste as preferências.</p>
 
             <div class="preset-grid" id="botoes-perfis"></div>
+            <div class="persona-card" id="cartao-persona"></div>
 
             <!-- Resumo compacto do perfil ativo -->
             <div class="profile-summary-box">
@@ -2067,7 +2099,9 @@
     function inicializarControlesSimulador() {
       const contPerfis = document.getElementById("botoes-perfis");
       contPerfis.innerHTML = DADOS.perfis_teste.map((p, idx) =>
-        `<button type="button" class="chip-btn" id="btn-preset-${idx}" onclick="selecionarPerfilPreset(${idx})">${escapaHtml(p.nome)}</button>`
+        `<button type="button" class="chip-btn chip-persona" id="btn-preset-${idx}" onclick="selecionarPerfilPreset(${idx})">`
+        + (p.foto ? `<img src="/${escapaHtml(p.foto)}" alt="" />` : "")
+        + `<span>${escapaHtml(p.nome)}</span></button>`
       ).join("");
 
       const contChaves = document.getElementById("lista-chaves");
@@ -2192,6 +2226,7 @@
         b.classList.toggle("active", i === idx);
       });
       document.getElementById("perfil-ativo-nome").textContent = p.nome;
+      mostrarCartaoPersona(p);
 
       document.getElementById("sl-beleza").value = p.beleza;
       document.getElementById("val-beleza").textContent = p.beleza;
@@ -2217,6 +2252,23 @@
     function marcarPerfilPersonalizado() {
       document.querySelectorAll("#botoes-perfis .chip-btn").forEach(b => b.classList.remove("active"));
       document.getElementById("perfil-ativo-nome").textContent = "Personalizado";
+      mostrarCartaoPersona(null);
+    }
+
+    function mostrarCartaoPersona(p) {
+      const cartao = document.getElementById("cartao-persona");
+      if (!p || !p.bio) {
+        cartao.classList.remove("visivel");
+        cartao.innerHTML = "";
+        return;
+      }
+      const meta = [p.idade ? `${p.idade} anos` : "", p.profissao || "", p.cidade || ""].filter(Boolean).join(" · ");
+      cartao.innerHTML = (p.foto ? `<img src="/${escapaHtml(p.foto)}" alt="Retrato ilustrado de ${escapaHtml(p.nome)}" />` : "")
+        + `<div><div class="persona-nome">${escapaHtml(p.nome_completo || p.nome)}</div>`
+        + `<div class="persona-meta">${escapaHtml(meta)}</div>`
+        + (p.frase ? `<div class="persona-frase">“${escapaHtml(p.frase)}”</div>` : "")
+        + `<div>${escapaHtml(p.bio)}</div></div>`;
+      cartao.classList.add("visivel");
     }
 
     function atualizarPerfilUI() {
