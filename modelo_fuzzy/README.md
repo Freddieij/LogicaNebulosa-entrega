@@ -37,7 +37,7 @@ Se `banco_vivo/destinos/` tiver arquivos, os experimentos usam o banco vivo; se 
 | Arquivo | O que faz |
 |---|---|
 | `fuzzy.py` | Motor Mamdani: funções de pertinência, fuzzificação singleton e não-singleton, regras pela soma dos pesos (enumeração e convolução max-min), agregação e centróide |
-| `modelo.py` | Variáveis e pertinências do artigo, as 6 chaves (`CHAVES`, `ARTIGO`, `AJUSTADO`, `config`), equações de entrada, sistema único e hierárquico |
+| `modelo.py` | Variáveis e pertinências do artigo, as 7 chaves (`CHAVES`, `ARTIGO`, `AJUSTADO`, `config`), equações de entrada, sistema único e hierárquico |
 | `banco.py` | Leitura do banco vivo e do banco manual, conversões, dados ausentes, perfis de teste e sorteados |
 | `experimentos.py` | E1 a E7; grava `resultados/*.csv`, `resultados/figuras/*.png` e `RESULTADOS.md` |
 | `dados/perfis_teste.json` | As 8 personas de teste (**fictícias**), com história, personalidade e preferências |
@@ -57,6 +57,7 @@ Se `banco_vivo/destinos/` tiver arquivos, os experimentos usam o banco vivo; se 
 | `pelo_menos` | beleza, segurança e infraestrutura usam `max(0, pedido − oferecido)`. Um destino melhor que o pedido não perde pontos. As pertinências não mudam | `\|pedido − oferecido\|` |
 | `orcamento_pct` | `(orçamento − custo)/orçamento`, universo de −0,5 a 0,5, com os termos do artigo ÷ 1000 | `(orçamento − custo)` em US$ (R$ 5,50), universo de −500 a 500 |
 | `tipo_min` | tipo composto = `10 − min(s1, s2)`, o E fuzzy: corrige a escala sem deixar um tipo ausente ser compensado pelo outro (issue #81; antes era a média, `tipo_media`) | `20 − (s1 + s2)`, que passa de 10 e é cortado |
+| `tipo_veto` | regra de veto (issue #84): toda regra ganha "E tipo NÃO é BaixaSim", e uma regra nova diz "SE tipo é BaixaSim ENTÃO score é MuitoBaixo". Um destino sem o tipo pedido (déficit de 7 a 10; com `tipo_min`, nota 3 ou menos no tipo mais fraco) vai para score ≈ 4, em vez de ser compensado pela soma dos pesos | (não existe: a soma dos pesos deixa beleza e segurança compensarem o tipo errado) |
 | `clima` | nova entrada `clip(10 − chuva_do_mês/30, 0, 10)`, com Ruim, Regular e Bom (pesos 1 a 3) | (não existe) |
 | `incerteza` | a confiança `c` vira a largura do número fuzzy de entrada (fuzzificação não-singleton) | entrada singleton |
 | `hierarquia` | 3 subsistemas + 1 final (78 regras) | sistema único (1215 regras; 3645 com clima) |
@@ -88,6 +89,7 @@ uma entrada derivada é a média das confianças dos atributos usados.
  passeio ───┘   "é seguro e combina comigo?"
 
  Total: 27 + 9 + 15 + 27 = 78 regras (60 sem clima), contra 3645 (1215 sem clima) num sistema único.
+ Com `tipo_veto`, mais 1 regra de veto, que age sobre o score final.
 ```
 
 - **A lógica é a mesma do artigo:** as pertinências são as do artigo, e o consequente vem da soma

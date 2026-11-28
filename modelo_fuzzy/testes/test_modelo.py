@@ -59,9 +59,10 @@ def test_convolucao_igual_enumeracao_no_modelo():
 # --- Contagem de regras --------------------------------------------------------
 def test_contagem_regras():
     assert Modelo(ARTIGO).n_regras == 1215
-    assert Modelo(config(AJUSTADO, hierarquia=False)).n_regras == 3645
-    assert Modelo(AJUSTADO).n_regras == 78
-    assert Modelo(config(AJUSTADO, clima=False)).n_regras == 60
+    assert Modelo(config(AJUSTADO, hierarquia=False)).n_regras == 3645 + 1     # + a regra de veto
+    assert Modelo(AJUSTADO).n_regras == 78 + 1
+    assert Modelo(config(AJUSTADO, clima=False)).n_regras == 60 + 1
+    assert Modelo(config(AJUSTADO, tipo_veto=False)).n_regras == 78
     m = Modelo(AJUSTADO)
     assert [s.n_regras for s in m.subsistemas.values()] == [27, 9, 15]
     assert m.final.n_regras == 27
@@ -142,7 +143,7 @@ def test_cada_chave_muda_so_o_que_deve():
     for k in CHAVES:
         e = calcular_entradas(d, perfil, config(ARTIGO, **{k: True}))
         mudou = {n for n in e if n not in base or abs(e[n][0] - base[n][0]) > 1e-12}
-        esperado = {"pelo_menos": {"beleza"}, "orcamento_pct": {"orcamento"}, "tipo_min": {"tipo"},
+        esperado = {"pelo_menos": {"beleza"}, "orcamento_pct": {"orcamento"}, "tipo_min": {"tipo"}, "tipo_veto": set(),
                     "clima": {"clima"}, "incerteza": set(), "hierarquia": set()}[k]
         assert mudou == esperado, (k, mudou)
 
@@ -223,6 +224,20 @@ def test_kendall_e_desempate():
     assert len(linhas) == 3 and empates >= 0
 
 
+# --- Veto do tipo (issue #84) ------------------------------------------------------
+def test_veto_do_tipo():
+    from fuzzy import aplicar_veto
+    f = np.array([0.0, 0.2, 0.9, 1.0, 0.3])
+    assert np.array_equal(aplicar_veto(f, 0.0), f)
+    assert np.allclose(aplicar_veto(f, 0.4), [0.4, 0.2, 0.6, 0.6, 0.3])
+    perfil = dict(PERFIL, tipos=["praia"])
+    sem, com = config(AJUSTADO, tipo_veto=False), AJUSTADO
+    ruim = _destino(tipo__praia=0, beleza=10, seguranca=10, passeio__casal=10)   # tudo bom, menos o tipo
+    bom = _destino(tipo__praia=9, beleza=10, seguranca=10, passeio__casal=10)
+    assert abs(Modelo(com).avaliar(ruim, perfil)[0] - 4.0) < 1e-6       # só o veto: centróide de MuitoBaixo
+    assert Modelo(sem).avaliar(ruim, perfil)[0] > 8                      # sem o veto, a soma compensa
+    assert Modelo(com).avaliar(bom, perfil)[0] == Modelo(sem).avaliar(bom, perfil)[0]
+    assert Modelo(com).n_regras == Modelo(sem).n_regras + 1
 # --- Personas e E6 ---------------------------------------------------------------
 def test_personas_completas():
     perfis = banco.carregar_perfis()

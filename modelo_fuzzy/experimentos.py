@@ -285,7 +285,7 @@ def e3():
         linhas.append({"variante": f"artigo + {k}", "n_regras": r["n_regras"], **comparar_execucoes(base, r),
                        "empates": r["empates"]})
     aj = rodar(AJUSTADO, destinos, perfis)
-    linhas.append({"variante": "ajustado (6 chaves)", "n_regras": aj["n_regras"], **comparar_execucoes(base, aj),
+    linhas.append({"variante": f"ajustado ({len(CHAVES)} chaves)", "n_regras": aj["n_regras"], **comparar_execucoes(base, aj),
                    "empates": aj["empates"]})
     gravar_csv("e3_efeito_chaves.csv", linhas)
     top = []
@@ -626,7 +626,12 @@ def e7():
                "ms_por_destino_convolucao": 1000 * hier["tempo"]}]
     gravar_csv("e7_hierarquia.csv", [{**ln, **comp} for ln in linhas])
     corr = float(np.corrcoef(su, sh)[0, 1]) if np.std(su) > 0 and np.std(sh) > 0 else float("nan")
-    RESUMO["e7"] = {"linhas": linhas, **comp, "corr": corr, "dif_media": float(np.mean(np.abs(su - sh))),
+    # Pares vetados pelo tipo (score 4 nos dois sistemas) empatam e inflam o τ e a correlação.
+    vetado = (np.abs(su - 4) < 1e-6) & (np.abs(sh - 4) < 1e-6)
+    a, b = su[~vetado], sh[~vetado]
+    corr_sem = float(np.corrcoef(a, b)[0, 1]) if len(a) > 2 and np.std(a) > 0 and np.std(b) > 0 else float("nan")
+    RESUMO["e7"] = {"linhas": linhas, **comp, "corr": corr, "pct_vetado": 100 * float(vetado.mean()),
+                    "corr_sem_veto": corr_sem, "dif_media": float(np.mean(np.abs(su - sh))),
                     "media_unico": float(su.mean()), "media_hier": float(sh.mean()),
                     "n_perfis": len(perfis), "n_destinos": len(destinos), "n_amostra_tempo": len(amostra)}
     print(f"E7: {unico['n_regras']} x {hier['n_regras']} regras; 1º igual em {comp['mesmo_1o_pct']:.0f}%; "
@@ -732,7 +737,12 @@ def escrever_resultados():
         L += [f"| {ln['variante']} | {ln['n_regras']} | {fmt(ln['mesmo_1o_pct'], 0)}% | {fmt(ln['top3_pct'], 0)}% | "
               f"{fmt(ln['tau_medio'], 2)} | {ln['empates']} |" for ln in r["linhas"]]
         L += ["", "\"Empates\" = pares vizinhos no ranking com o mesmo score (até a 3ª casa), somados em todos os "
-              "perfis; foram resolvidos pela maior confiança média e, depois, pela ordem alfabética.", ""]
+              "perfis; foram resolvidos pela maior confiança média e, depois, pela ordem alfabética."]
+        if "tipo_veto" in CHAVES:
+            L += ["Com `tipo_veto`, os destinos sem o tipo pedido caem todos no score 4 e empatam: por isso os empates "
+                  "sobem, e o τ passa a comparar também a ordem desse bloco, que só o desempate define. O 1º lugar e "
+                  "o top-3 são as medidas mais limpas."]
+        L += [""]
 
     L += secao_e6()
     L += ["## O que depende do banco", ""]
@@ -754,7 +764,7 @@ def escrever_resultados():
     if "e4" in RESUMO:
         r = RESUMO["e4"]
         lin = r["linhas"]
-        L += [f"- **E4 (incerteza):** ligar a chave `incerteza` (com as outras 5 ligadas) mantém o mesmo 1º lugar em "
+        L += [f"- **E4 (incerteza):** ligar a chave `incerteza` (com as outras {len(CHAVES) - 1} ligadas) mantém o mesmo 1º lugar em "
               f"{fmt(r['mesmo_1o_pct'], 0)}% dos perfis (τ médio {fmt(r['tau_medio'], 2)}); o score muda em média "
               f"{fmt(r['dscore_abs'], 2)} ponto. Correlação entre a confiança média do destino e a variação do score: "
               f"{fmt(r['corr'], 2)}.",
@@ -766,6 +776,7 @@ def escrever_resultados():
               f"para o meio da escala (10). Sem a incerteza, {fmt(r['pct_acima_meio'], 0)}% dos scores ficam acima "
               "de 10; para esses, o esperado é que a incerteza baixe mais o score dos destinos de menor confiança "
               + ("(não há destinos suficientes para medir)." if np.isnan(r["corr"]) else
+                 "(aqui a correlação é praticamente nula: o efeito esperado não aparece)." if abs(r["corr"]) < 0.1 else
                  "(é o que se vê aqui: correlação positiva)." if r["corr"] > 0 else
                  "(aqui isso NÃO aparece: a correlação não é positiva).")]
     r5 = RESUMO.get("e5", {})
@@ -789,10 +800,16 @@ def escrever_resultados():
               f"**{fmt(r['top3_pct'], 0)}%**; τ de Kendall médio: **{fmt(r['tau_medio'], 2)}**.",
               f"- Os scores não são iguais: diferença média de {fmt(r['dif_media'], 2)} ponto (média "
               f"{fmt(r['media_unico'], 2)} no único × {fmt(r['media_hier'], 2)} no hierárquico; correlação "
-              f"{fmt(r['corr'], 2)}). Por isso o que se compara é a **ordem**.",
+              f"{fmt(r['corr'], 2)}). Por isso o que se compara é a **ordem**."]
+        if r.get("pct_vetado", 0) > 0:
+            L += [f"- **Cuidado com o τ e a correlação:** {fmt(r['pct_vetado'], 0)}% dos pares destino-perfil caem no "
+                  "veto do tipo (score 4 nos dois sistemas). Eles empatam e ficam na mesma ordem no fim dos dois "
+                  "rankings, o que infla o τ e a correlação; sem esses pares, a correlação é "
+                  f"{fmt(r['corr_sem_veto'], 2)}. Compare pelo 1º lugar e pelo top-3."]
+        L += [
               f"- O tempo \"enumerando\" é o de um motor Mamdani comum, que percorre todas as regras (amostra de "
               f"{r['n_amostra_tempo']} pares). Com a convolução max-min, o sistema único também fica rápido: o "
-              "ganho da hierarquia é **legibilidade** (78 regras que dá para ler e explicar), não velocidade.",
+              f"ganho da hierarquia é **legibilidade** ({r['linhas'][1]['n_regras']} regras que dá para ler e explicar), não velocidade.",
               "- **O que se perde:** só há interação entre variáveis do mesmo grupo (não dá para escrever "
               "\"segurança baixa E orçamento folgado…\"); o agrupamento foi escolha do grupo; e cada etapa "
               "intermediária resume a informação em 3 níveis, além de o centróide nunca chegar às pontas da escala.", ""]

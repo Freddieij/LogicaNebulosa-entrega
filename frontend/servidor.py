@@ -52,6 +52,12 @@ DESCRICAO_CHAVES = [
         "detalhe": "Usa a série histórica Open-Meteo (2015–2024) para penalizar meses chuvosos com termos Ruim, Regular e Bom.",
     },
     {
+        "id": "tipo_veto",
+        "titulo": "Veto do tipo",
+        "resumo": "SE tipo é BaixaSim ENTÃO score é MuitoBaixo (e as outras regras ganham 'E tipo NÃO é BaixaSim')",
+        "detalhe": "Sem o veto, a soma dos pesos deixa beleza e segurança compensarem um destino sem o tipo pedido. Com ele, um destino com nota 3 ou menos no tipo pedido vai para score ≈ 4.",
+    },
+    {
         "id": "incerteza",
         "titulo": "Incerteza (não-singleton)",
         "resumo": "Largura do triângulo de entrada w = 30% · universo · (1 − c)",

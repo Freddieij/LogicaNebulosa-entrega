@@ -10,6 +10,8 @@ Alterações do grupo (uma chave liga/desliga para cada uma; ver CHAVES):
   pelo_menos    beleza, segurança e infraestrutura usam max(0, pedido - oferecido)
   orcamento_pct orçamento vira (orçamento - custo) / orçamento, universo -0,5 a 0,5
   tipo_min      tipo composto vira 10 - min(s1, s2) (E fuzzy), em vez de 20 - (s1 + s2)
+  tipo_veto     regra de veto: "SE tipo é BaixaSim ENTÃO score é MuitoBaixo", e toda regra
+                ganha "E tipo NÃO é BaixaSim" (sem isso, a soma dos pesos compensa o tipo errado)
   clima         nova entrada: chuva do mês da viagem
   incerteza     a confiança do dado vira a largura do número fuzzy de entrada
   hierarquia    3 subsistemas pequenos + 1 final, em vez de um sistema único
@@ -20,7 +22,7 @@ from fuzzy import SistemaPorSoma, Variavel, gauss, gauss_ombro_direito, trap, tr
 
 CAMBIO = 5.5        # R$ por US$ (fixo). O artigo trabalha em US$, universo -500 a 500.
 
-CHAVES = ["pelo_menos", "orcamento_pct", "tipo_min", "clima", "incerteza", "hierarquia"]
+CHAVES = ["pelo_menos", "orcamento_pct", "tipo_min", "tipo_veto", "clima", "incerteza", "hierarquia"]
 ARTIGO = {k: False for k in CHAVES}           # replicação: tudo desligado
 AJUSTADO = {k: True for k in CHAVES}          # padrão do grupo: tudo ligado
 
@@ -184,9 +186,18 @@ class Modelo:
 
     @property
     def n_regras(self):
+        veto = 1 if self.cfg["tipo_veto"] else 0          # a regra de veto conta como uma regra
         if self.cfg["hierarquia"]:
-            return sum(s.n_regras for s in self.subsistemas.values()) + self.final.n_regras
-        return self.unico.n_regras
+            return sum(s.n_regras for s in self.subsistemas.values()) + self.final.n_regras + veto
+        return self.unico.n_regras + veto
+
+    def grau_veto(self, entradas, larguras):
+        """Chave tipo_veto: grau em que o tipo é BaixaSim (déficit de tipo de 7 a 10 = 1; 6 ou menos = 0).
+        Com a chave incerteza, usa o mesmo número fuzzy de entrada das regras (issue #84)."""
+        if not self.cfg["tipo_veto"]:
+            return 0.0
+        tipo = self.entradas["tipo"]
+        return float(tipo.graus(entradas["tipo"][0], larguras.get("tipo", 0.0))[tipo.rotulos.index("BaixaSim")])
 
     def avaliar_entradas(self, entradas, enumerar=False):
         """entradas: {nome: (valor, confiança)}. Devolve (score, intermediários)."""
@@ -194,10 +205,11 @@ class Modelo:
         larguras = {}
         if self.cfg["incerteza"]:       # só na 1ª etapa; intermediários são números normais
             larguras = {n: largura_incerteza(self.entradas[n], c) for n, (_, c) in entradas.items()}
+        veto = self.grau_veto(entradas, larguras)          # o veto age sobre o score final
         if not self.cfg["hierarquia"]:
-            return self.unico.avaliar(valores, larguras, enumerar)[0], {}
+            return self.unico.avaliar(valores, larguras, enumerar, veto=veto)[0], {}
         inter = {g: s.avaliar(valores, larguras, enumerar)[0] for g, s in self.subsistemas.items()}
-        return self.final.avaliar(inter, enumerar=enumerar)[0], inter
+        return self.final.avaliar(inter, enumerar=enumerar, veto=veto)[0], inter
 
     def avaliar(self, dest, perfil, enumerar=False):
         e = calcular_entradas(dest, perfil, self.cfg)

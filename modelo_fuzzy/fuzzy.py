@@ -170,9 +170,24 @@ class SistemaPorSoma:
             return float(self.saida.minimo)
         return float((self.saida.universo * agregado).sum() / agregado.sum())
 
-    def avaliar(self, valores, larguras=None, enumerar=False):
-        """valores: {nome_da_entrada: número}; larguras: {nome: largura} (0 = singleton)."""
+    def avaliar(self, valores, larguras=None, enumerar=False, veto=0.0):
+        """valores: {nome_da_entrada: número}; larguras: {nome: largura} (0 = singleton);
+        veto: grau (0 a 1) da condição de veto (ver aplicar_veto)."""
         larguras = larguras or {}
         graus = [v.graus(valores[v.nome], larguras.get(v.nome, 0.0)) for v in self.entradas]
-        forca = self.forca_saida(graus, enumerar)
+        forca = aplicar_veto(self.forca_saida(graus, enumerar), veto)
         return self.defuzzificar(forca), forca
+
+
+def aplicar_veto(forca, g):
+    """Regra de veto num sistema Mamdani, com g = grau da condição de veto (0 a 1).
+
+    Equivale a (1) acrescentar "E NÃO <condição>" ao antecedente de TODAS as regras (complemento
+    1 - g; o E é o mínimo, então a força de cada termo de saída fica min(f, 1 - g)) e (2) acrescentar
+    a regra "SE <condição> ENTÃO <pior termo de saída>", com força g. Com g = 0, nada muda; com
+    g = 1, só a regra de veto dispara."""
+    if g <= 0:
+        return forca
+    forca = np.minimum(forca, 1.0 - g)
+    forca[0] = max(forca[0], g)
+    return forca
