@@ -12,6 +12,8 @@ Alterações do grupo (uma chave liga/desliga para cada uma; ver CHAVES):
   tipo_min      tipo composto vira 10 - min(s1, s2) (E fuzzy), em vez de 20 - (s1 + s2)
   tipo_veto     regra de veto: "SE tipo é BaixaSim ENTÃO score é MuitoBaixo", e toda regra
                 ganha "E tipo NÃO é BaixaSim" (sem isso, a soma dos pesos compensa o tipo errado)
+  luxo_veto     2ª condição de veto, só para o estilo luxo: "SE o destino não tem oferta de luxo ENTÃO
+                score é MuitoBaixo" (sem isso, luxo inexistente parece luxo barato e sobra orçamento)
   clima         nova entrada: chuva do mês da viagem
   incerteza     a confiança do dado vira a largura do número fuzzy de entrada
   hierarquia    3 subsistemas pequenos + 1 final, em vez de um sistema único
@@ -22,7 +24,7 @@ from fuzzy import SistemaPorSoma, Variavel, gauss, gauss_ombro_direito, trap, tr
 
 CAMBIO = 5.5        # R$ por US$ (fixo). O artigo trabalha em US$, universo -500 a 500.
 
-CHAVES = ["pelo_menos", "orcamento_pct", "tipo_min", "tipo_veto", "clima", "incerteza", "hierarquia"]
+CHAVES = ["pelo_menos", "orcamento_pct", "tipo_min", "tipo_veto", "luxo_veto", "clima", "incerteza", "hierarquia"]
 ARTIGO = {k: False for k in CHAVES}           # replicação: tudo desligado
 AJUSTADO = {k: True for k in CHAVES}          # padrão do grupo: tudo ligado
 
@@ -63,6 +65,10 @@ TERMOS_CLIMA = {"Ruim": trap(0, 0, 3, 4), "Regular": trap(3, 4, 6, 7), "Bom": tr
 SAIDA = Variavel("score", 0, 20, {
     "MuitoBaixo": tri(0, 4, 8), "Baixo": tri(4, 8, 12), "Medio": tri(8, 12, 16),
     "Alto": tri(12, 16, 20), "MuitoAlto": tri(16, 20, 24)})
+
+# Alteração luxo_veto (nossa): oferta de luxo do destino, de 0 a 10 (ver banco.converter_vivo). As âncoras
+# vêm da rubrica R4 da hospedagem: até 6, sem luxo (grau 1); 7 = "poucas opções de luxo" (0,5); 8 ou mais, 0.
+OFERTA_LUXO = Variavel("oferta_luxo", 0, 10, {"SemLuxo": trap(0, 0, 6, 8)})
 
 # Hierarquia (nossa): saída de cada subsistema da 1ª etapa, de 0 a 10.
 TERMOS_INTERMEDIARIOS = {"Baixa": trap(0, 0, 2, 5), "Media": tri(2, 5, 8), "Alta": trap(5, 8, 10, 10)}
@@ -186,7 +192,7 @@ class Modelo:
 
     @property
     def n_regras(self):
-        veto = 1 if self.cfg["tipo_veto"] else 0          # a regra de veto conta como uma regra
+        veto = int(self.cfg["tipo_veto"]) + int(self.cfg["luxo_veto"])   # cada regra de veto conta como uma
         if self.cfg["hierarquia"]:
             return sum(s.n_regras for s in self.subsistemas.values()) + self.final.n_regras + veto
         return self.unico.n_regras + veto
@@ -199,13 +205,25 @@ class Modelo:
         tipo = self.entradas["tipo"]
         return float(tipo.graus(entradas["tipo"][0], larguras.get("tipo", 0.0))[tipo.rotulos.index("BaixaSim")])
 
-    def avaliar_entradas(self, entradas, enumerar=False):
-        """entradas: {nome: (valor, confiança)}. Devolve (score, intermediários)."""
+    def grau_veto_luxo(self, dest, perfil):
+        """Chave luxo_veto: grau em que o destino NÃO tem oferta de luxo, só para quem pede estilo luxo.
+        Com a chave incerteza, a confiança do dado vira a largura do número fuzzy, como nas entradas (issue #88)."""
+        if not self.cfg["luxo_veto"] or perfil.get("estilo") != "luxo":
+            return 0.0
+        reg = dest["valores"].get("oferta_luxo")
+        if reg is None:
+            return 0.0
+        largura = largura_incerteza(OFERTA_LUXO, reg[1]) if self.cfg["incerteza"] else 0.0
+        return float(OFERTA_LUXO.graus(reg[0], largura)[0])
+
+    def avaliar_entradas(self, entradas, enumerar=False, veto_extra=0.0):
+        """entradas: {nome: (valor, confiança)}; veto_extra: grau de outra condição de veto (luxo_veto),
+        combinado com o do tipo pelo OU fuzzy (máximo). Devolve (score, intermediários)."""
         valores = {n: v for n, (v, _) in entradas.items()}
         larguras = {}
         if self.cfg["incerteza"]:       # só na 1ª etapa; intermediários são números normais
             larguras = {n: largura_incerteza(self.entradas[n], c) for n, (_, c) in entradas.items()}
-        veto = self.grau_veto(entradas, larguras)          # o veto age sobre o score final
+        veto = max(self.grau_veto(entradas, larguras), veto_extra)   # o veto age sobre o score final
         if not self.cfg["hierarquia"]:
             return self.unico.avaliar(valores, larguras, enumerar, veto=veto)[0], {}
         inter = {g: s.avaliar(valores, larguras, enumerar)[0] for g, s in self.subsistemas.items()}
@@ -213,6 +231,6 @@ class Modelo:
 
     def avaliar(self, dest, perfil, enumerar=False):
         e = calcular_entradas(dest, perfil, self.cfg)
-        score, inter = self.avaliar_entradas(e, enumerar)
+        score, inter = self.avaliar_entradas(e, enumerar, veto_extra=self.grau_veto_luxo(dest, perfil))
         return score, {"entradas": e, "intermediarios": inter,
                        "confianca": media([c for _, c in e.values()])}

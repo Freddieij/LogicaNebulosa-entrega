@@ -102,6 +102,15 @@ def converter_vivo(bruto):
                 conf = (diaria[0] * diaria[1] + passeio[0] * passeio[1]) / total if total > 0 else diaria[1]
                 diaria = (total, conf)
             val[f"custo.{e}.{t}"] = diaria
+    # Oferta de luxo (chave luxo_veto, issue #88): 0 se não há luxo distinto do moderado (diária de luxo
+    # <= moderada, como a regra R1 dos custos deixa); senão, a nota R4 da hospedagem (10 = "incluindo luxo",
+    # 7 = "poucas opções de luxo", 4 = "limitada e simples"). Opcional: sem ela, não há veto.
+    lux, mod = _registro(a, "custo.diaria.luxo.baixa"), _registro(a, "custo.diaria.moderado.baixa")
+    r4 = _registro(a, "infra.acomodacao_qualidade")
+    if lux is not None and mod is not None and lux[0] <= mod[0]:
+        val["oferta_luxo"] = (0.0, lux[1])
+    else:
+        val["oferta_luxo"] = r4
     val["temporada.meses_alta"] = _registro(a, "temporada.meses_alta")
     chuva = _registro(a, "clima.chuva_mm_mensal")
     val["clima.chuva_mm_mensal"] = chuva if chuva is not None and len(chuva[0]) == 12 else None

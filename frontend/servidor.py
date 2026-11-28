@@ -58,6 +58,12 @@ DESCRICAO_CHAVES = [
         "detalhe": "Sem o veto, a soma dos pesos deixa beleza e segurança compensarem um destino sem o tipo pedido. Com ele, um destino com nota 3 ou menos no tipo pedido vai para score ≈ 4.",
     },
     {
+        "id": "luxo_veto",
+        "titulo": "Veto de luxo",
+        "resumo": "Estilo luxo: SE o destino não tem oferta de luxo ENTÃO score é MuitoBaixo",
+        "detalhe": "Oferta de luxo = 0 quando a diária de luxo é igual à moderada (luxo inexistente) e, nos outros casos, a nota R4 da hospedagem (até 6 veta; 7 veta pela metade; 8 ou mais não veta).",
+    },
+    {
         "id": "incerteza",
         "titulo": "Incerteza (não-singleton)",
         "resumo": "Largura do triângulo de entrada w = 30% · universo · (1 − c)",

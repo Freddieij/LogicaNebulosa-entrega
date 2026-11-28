@@ -739,7 +739,7 @@ def escrever_resultados():
         L += ["", "\"Empates\" = pares vizinhos no ranking com o mesmo score (até a 3ª casa), somados em todos os "
               "perfis; foram resolvidos pela maior confiança média e, depois, pela ordem alfabética."]
         if "tipo_veto" in CHAVES:
-            L += ["Com `tipo_veto`, os destinos sem o tipo pedido caem todos no score 4 e empatam: por isso os empates "
+            L += ["Com os vetos (`tipo_veto` e `luxo_veto`), os destinos vetados caem todos no score 4 e empatam: por isso os empates "
                   "sobem, e o τ passa a comparar também a ordem desse bloco, que só o desempate define. O 1º lugar e "
                   "o top-3 são as medidas mais limpas."]
         L += [""]
@@ -803,7 +803,7 @@ def escrever_resultados():
               f"{fmt(r['corr'], 2)}). Por isso o que se compara é a **ordem**."]
         if r.get("pct_vetado", 0) > 0:
             L += [f"- **Cuidado com o τ e a correlação:** {fmt(r['pct_vetado'], 0)}% dos pares destino-perfil caem no "
-                  "veto do tipo (score 4 nos dois sistemas). Eles empatam e ficam na mesma ordem no fim dos dois "
+                  "veto (score 4 nos dois sistemas). Eles empatam e ficam na mesma ordem no fim dos dois "
                   "rankings, o que infla o τ e a correlação; sem esses pares, a correlação é "
                   f"{fmt(r['corr_sem_veto'], 2)}. Compare pelo 1º lugar e pelo top-3."]
         L += [

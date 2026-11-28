@@ -59,10 +59,10 @@ def test_convolucao_igual_enumeracao_no_modelo():
 # --- Contagem de regras --------------------------------------------------------
 def test_contagem_regras():
     assert Modelo(ARTIGO).n_regras == 1215
-    assert Modelo(config(AJUSTADO, hierarquia=False)).n_regras == 3645 + 1     # + a regra de veto
-    assert Modelo(AJUSTADO).n_regras == 78 + 1
-    assert Modelo(config(AJUSTADO, clima=False)).n_regras == 60 + 1
-    assert Modelo(config(AJUSTADO, tipo_veto=False)).n_regras == 78
+    assert Modelo(config(AJUSTADO, hierarquia=False)).n_regras == 3645 + 2     # + as 2 regras de veto
+    assert Modelo(AJUSTADO).n_regras == 78 + 2
+    assert Modelo(config(AJUSTADO, clima=False)).n_regras == 60 + 2
+    assert Modelo(config(AJUSTADO, tipo_veto=False, luxo_veto=False)).n_regras == 78
     m = Modelo(AJUSTADO)
     assert [s.n_regras for s in m.subsistemas.values()] == [27, 9, 15]
     assert m.final.n_regras == 27
@@ -143,7 +143,7 @@ def test_cada_chave_muda_so_o_que_deve():
     for k in CHAVES:
         e = calcular_entradas(d, perfil, config(ARTIGO, **{k: True}))
         mudou = {n for n in e if n not in base or abs(e[n][0] - base[n][0]) > 1e-12}
-        esperado = {"pelo_menos": {"beleza"}, "orcamento_pct": {"orcamento"}, "tipo_min": {"tipo"}, "tipo_veto": set(),
+        esperado = {"pelo_menos": {"beleza"}, "orcamento_pct": {"orcamento"}, "tipo_min": {"tipo"}, "tipo_veto": set(), "luxo_veto": set(),
                     "clima": {"clima"}, "incerteza": set(), "hierarquia": set()}[k]
         assert mudou == esperado, (k, mudou)
 
@@ -238,6 +238,21 @@ def test_veto_do_tipo():
     assert Modelo(sem).avaliar(ruim, perfil)[0] > 8                      # sem o veto, a soma compensa
     assert Modelo(com).avaliar(bom, perfil)[0] == Modelo(sem).avaliar(bom, perfil)[0]
     assert Modelo(com).n_regras == Modelo(sem).n_regras + 1
+
+
+def test_veto_de_luxo():
+    from modelo import OFERTA_LUXO
+    assert [float(OFERTA_LUXO.graus(x)[0]) for x in (0, 6, 7, 8, 10)] == [1.0, 1.0, 0.5, 0.0, 0.0]
+    luxo = dict(PERFIL, tipos=["praia"], estilo="luxo")
+    sem, com = config(AJUSTADO, luxo_veto=False), AJUSTADO
+    sem_luxo = _destino(tipo__praia=9, beleza=10, seguranca=10, passeio__casal=10, oferta_luxo=0)
+    com_luxo = _destino(tipo__praia=9, beleza=10, seguranca=10, passeio__casal=10, oferta_luxo=9)
+    assert abs(Modelo(com).avaliar(sem_luxo, luxo)[0] - 4.0) < 1e-6         # só o veto dispara
+    assert Modelo(com).avaliar(com_luxo, luxo)[0] == Modelo(sem).avaliar(com_luxo, luxo)[0]
+    moderado = dict(luxo, estilo="moderado")                                  # só vale para o estilo luxo
+    assert Modelo(com).avaliar(sem_luxo, moderado)[0] == Modelo(sem).avaliar(sem_luxo, moderado)[0]
+    sem_dado = _destino(tipo__praia=9)                                        # sem oferta_luxo: sem veto
+    assert Modelo(com).avaliar(sem_dado, luxo)[0] == Modelo(sem).avaliar(sem_dado, luxo)[0]
 # --- Personas e E6 ---------------------------------------------------------------
 def test_personas_completas():
     perfis = banco.carregar_perfis()
