@@ -1,0 +1,3133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lógica Nebulosa — Recomendação Turística Fuzzy & Banco Vivo</title>
+  <style>
+    :root {
+      --navy: #0f172a;
+      --navy-soft: #1e293b;
+      --blue: #0284c7;
+      --blue-soft: #e0f2fe;
+      --blue-border: #bae6fd;
+      --teal: #0d9488;
+      --teal-soft: #ccfbf1;
+      --amber: #d97706;
+      --amber-soft: #fef3c7;
+      --red: #dc2626;
+      --red-soft: #fee2e2;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --surface: #f1f5f9;
+      --text: #0f172a;
+      --text-secondary: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --radius: 12px;
+      --radius-sm: 8px;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow: 0 4px 12px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.03);
+      --shadow-drawer: -12px 0 36px rgba(15, 23, 42, 0.16);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 14px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* =========================================================================
+       HEADER & GLOBAL NAVIGATION
+       ========================================================================= */
+    header {
+      background: var(--navy);
+      color: #fff;
+      padding: 14px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.2);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-badge {
+      background: #38bdf8;
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 11px;
+      padding: 4px 8px;
+      border-radius: 6px;
+      letter-spacing: 0.05em;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .brand small {
+      display: block;
+      color: #94a3b8;
+      font-size: 12px;
+      font-weight: 400;
+    }
+
+    .nav-tabs {
+      display: flex;
+      gap: 4px;
+      background: rgba(255, 255, 255, 0.07);
+      padding: 4px;
+      border-radius: 10px;
+    }
+    .nav-btn {
+      background: transparent;
+      color: #cbd5e1;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .nav-btn:hover { color: #fff; background: rgba(255, 255, 255, 0.08); }
+    .nav-btn.active {
+      background: #38bdf8;
+      color: var(--navy);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 12px;
+      color: #94a3b8;
+    }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.08);
+      color: #f8fafc;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 7px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    .btn-ghost:hover { background: rgba(255, 255, 255, 0.16); }
+
+    /* =========================================================================
+       CONTAINERS & CARDS
+       ========================================================================= */
+    main {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 28px 28px 64px;
+    }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      box-shadow: var(--shadow-sm);
+    }
+    .card-title {
+      margin: 0 0 6px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .card-sub {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0 0 18px;
+    }
+
+    /* =========================================================================
+       COMPACT SUMMARY STRIP
+       ========================================================================= */
+    .summary-strip {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 22px;
+      margin-bottom: 22px;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1.1fr 0.9fr;
+      gap: 20px;
+      align-items: center;
+      box-shadow: var(--shadow-sm);
+    }
+    @media (max-width: 980px) {
+      .summary-strip { grid-template-columns: 1fr 1fr; gap: 14px; }
+    }
+    @media (max-width: 560px) {
+      .summary-strip { grid-template-columns: 1fr; }
+    }
+    .strip-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      border-right: 1px solid var(--border);
+      padding-right: 16px;
+    }
+    .strip-item:last-child {
+      border-right: none;
+      padding-right: 0;
+    }
+    @media (max-width: 980px) {
+      .strip-item { border-right: none; padding-right: 0; }
+    }
+    .strip-label {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    .strip-val {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .strip-sub {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* =========================================================================
+       ABA 1: SIMULADOR (2 COLUMNS)
+       ========================================================================= */
+    .sim-layout {
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 960px) {
+      .sim-layout { grid-template-columns: 1fr; }
+    }
+
+    .sidebar-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .preset-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .chip-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      border-radius: var(--radius-sm);
+      padding: 7px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-align: center;
+    }
+    .chip-btn:hover {
+      background: #e2e8f0;
+      border-color: var(--border-strong);
+    }
+    .chip-btn.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+
+    .profile-summary-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+    .profile-summary-main {
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.45;
+    }
+    .profile-summary-reqs {
+      margin-top: 6px;
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+
+    .btn-outline-toggle {
+      width: 100%;
+      background: #fff;
+      border: 1px solid var(--border-strong);
+      color: var(--navy-soft);
+      border-radius: var(--radius-sm);
+      padding: 8px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .btn-outline-toggle:hover {
+      background: var(--surface);
+    }
+    .btn-outline-toggle.open {
+      background: var(--blue-soft);
+      border-color: #7dd3fc;
+      color: #0369a1;
+    }
+
+    .prefs-collapsible {
+      display: none;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+    .prefs-collapsible.open {
+      display: block;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+    .form-group:last-child {
+      margin-bottom: 0;
+    }
+    .form-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text-secondary);
+    }
+    .check-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .pill-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.12s;
+    }
+    .pill-label input { display: none; }
+    .pill-label:hover { border-color: var(--border-strong); }
+    .pill-label.checked {
+      background: var(--blue-soft);
+      border-color: #38bdf8;
+      color: #0369a1;
+      font-weight: 600;
+    }
+
+    .slider-row {
+      display: grid;
+      grid-template-columns: 88px 1fr 24px;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--blue);
+      cursor: pointer;
+    }
+    .input-grid-3 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 8px;
+    }
+    input[type="number"], input[type="text"], select {
+      width: 100%;
+      padding: 7px 10px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      background: #fff;
+      color: var(--text);
+      transition: border-color 0.15s;
+    }
+    input[type="number"]:focus, input[type="text"]:focus, select:focus {
+      outline: none;
+      border-color: var(--blue);
+    }
+
+    /* Compact Toggle Switches for the 6 Keys */
+    .keys-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .key-row-wrap {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .key-row-wrap.active {
+      background: #f8fbff;
+      border-color: #bae6fd;
+    }
+    .key-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 9px 12px;
+      gap: 10px;
+    }
+    .key-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      flex: 1;
+      min-width: 0;
+    }
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 36px;
+      height: 20px;
+      flex-shrink: 0;
+    }
+    .switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+    .switch-slider {
+      position: absolute;
+      inset: 0;
+      background-color: #cbd5e1;
+      border-radius: 999px;
+      transition: 0.2s;
+    }
+    .switch-slider::before {
+      position: absolute;
+      content: "";
+      height: 14px;
+      width: 14px;
+      left: 3px;
+      bottom: 3px;
+      background-color: #fff;
+      border-radius: 50%;
+      transition: 0.2s;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+    }
+    .switch input:checked + .switch-slider {
+      background-color: var(--blue);
+    }
+    .switch input:checked + .switch-slider::before {
+      transform: translateX(16px);
+    }
+    .key-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--navy);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .help-btn {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      background: #fff;
+      color: var(--muted);
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.15s;
+    }
+    .help-btn:hover, .help-btn.open {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+    .key-detail-box {
+      display: none;
+      padding: 0 12px 10px 12px;
+      font-size: 12px;
+      color: var(--text-secondary);
+      border-top: 1px dashed var(--border);
+      margin-top: 2px;
+      padding-top: 8px;
+    }
+    .key-detail-box.open {
+      display: block;
+    }
+    .key-detail-formula {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11.5px;
+      color: #0369a1;
+      background: var(--blue-soft);
+      padding: 3px 7px;
+      border-radius: 5px;
+      display: inline-block;
+      margin-bottom: 4px;
+    }
+
+    /* =========================================================================
+       TOP-3 PODIUM CARDS
+       ========================================================================= */
+    .podium-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+    @media (max-width: 820px) {
+      .podium-grid { grid-template-columns: 1fr; }
+    }
+    .podium-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .podium-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+      border-color: #7dd3fc;
+    }
+    .podium-card.rank-1 {
+      border-top: 3px solid var(--blue);
+      background: linear-gradient(180deg, #f8fcff 0%, #ffffff 45%);
+    }
+    .podium-card.rank-2 {
+      border-top: 3px solid var(--teal);
+    }
+    .podium-card.rank-3 {
+      border-top: 3px solid #64748b;
+    }
+    .podium-Card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .podium-rank {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    .rank-1 .podium-rank { color: var(--blue); }
+    .rank-2 .podium-rank { color: var(--teal); }
+    .podium-dest {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.25;
+    }
+    .podium-uf {
+      font-weight: 500;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+    .podium-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--muted);
+      padding-top: 6px;
+      border-top: 1px solid var(--surface);
+    }
+    .podium-cta {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--blue);
+    }
+
+    /* =========================================================================
+       TABLES & CLEAN VISUAL BARS
+       ========================================================================= */
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: #fff;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    th {
+      position: sticky;
+      top: 0;
+      background: #f8fafc;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      z-index: 2;
+      white-space: nowrap;
+    }
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid #f1f5f9;
+      vertical-align: middle;
+    }
+    tbody tr:last-child td { border-bottom: none; }
+    tr.clickable-row { cursor: pointer; transition: background 0.12s; }
+    tr.clickable-row:hover { background: #f8fafc; }
+    tr.clickable-row.selected { background: #f0f9ff; }
+
+    .bar-inline {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .bar-track {
+      width: 76px;
+      height: 7px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+    .bar-track.sm { width: 52px; height: 6px; }
+    .bar-track.lg { width: 100%; height: 9px; }
+    .bar-fill-score {
+      height: 100%;
+      background: linear-gradient(90deg, #0284c7, #0d9488);
+      border-radius: 999px;
+    }
+    .bar-fill-conf {
+      height: 100%;
+      background: #64748b;
+      border-radius: 999px;
+    }
+    .bar-fill-conf.high { background: #0d9488; }
+    .bar-fill-conf.mid { background: #0284c7; }
+    .bar-fill-conf.low { background: #d97706; }
+
+    .status-dot {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+    .status-dot::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #94a3b8;
+      flex-shrink: 0;
+    }
+    .status-dot.green::before { background: var(--teal); }
+    .status-dot.amber::before { background: var(--amber); }
+    .status-dot.blue::before { background: var(--blue); }
+    .status-dot.red::before { background: var(--red); }
+
+    .subtle-tag {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+    .subtle-tag.blue { background: var(--blue-soft); color: #0369a1; }
+    .subtle-tag.green { background: var(--teal-soft); color: #0f766e; }
+    .subtle-tag.amber { background: var(--amber-soft); color: #b45309; }
+    .subtle-tag.red { background: var(--red-soft); color: #b91c1c; }
+
+    .delta-pos { font-weight: 600; font-size: 12.5px; white-space: nowrap; }
+    .delta-up { color: #0f766e; }
+    .delta-down { color: #dc2626; }
+    .delta-same { color: #94a3b8; }
+
+    .table-footer-action {
+      margin-top: 14px;
+      display: flex;
+      justify-content: center;
+    }
+
+    /* =========================================================================
+       ABA 2: SUB-TABS & EXPERIMENT LAYOUT
+       ========================================================================= */
+    .subtabs-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .subtab-pill {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .subtab-pill:hover {
+      border-color: var(--border-strong);
+      background: var(--surface);
+    }
+    .subtab-pill.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+
+    .exp-pane { display: none; }
+    .exp-pane.active { display: block; }
+
+    .conclusion-callout {
+      background: #f0f9ff;
+      border: 1px solid var(--blue-border);
+      border-left: 4px solid var(--blue);
+      border-radius: var(--radius-sm);
+      padding: 14px 18px;
+      margin-bottom: 20px;
+      font-size: 13.5px;
+      color: var(--navy-soft);
+    }
+    .conclusion-callout strong {
+      color: var(--navy);
+    }
+
+    .exp-side-by-side {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 1024px) {
+      .exp-side-by-side { grid-template-columns: 1fr; }
+    }
+
+    .overview-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .overview-kpi-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      cursor: pointer;
+      transition: border-color 0.15s, transform 0.15s;
+    }
+    .overview-kpi-card:hover {
+      border-color: #7dd3fc;
+      transform: translateY(-1px);
+    }
+    .overview-kpi-val {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 6px 0 4px;
+    }
+
+    .fig-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .fig-card img {
+      width: 100%;
+      height: auto;
+      border-radius: var(--radius-sm);
+      cursor: zoom-in;
+      border: 1px solid var(--surface);
+      display: block;
+    }
+    .fig-caption {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 12px;
+      line-height: 1.45;
+    }
+
+    /* =========================================================================
+       ABA 3: EXPLORADOR DO BANCO VIVO
+       ========================================================================= */
+    .banco-layout {
+      display: grid;
+      grid-template-columns: 370px 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 980px) {
+      .banco-layout { grid-template-columns: 1fr; }
+    }
+
+    .map-container {
+      width: 100%;
+      background: #f0f9ff;
+      border: 1px solid var(--blue-border);
+      border-radius: var(--radius-sm);
+      padding: 10px;
+      text-align: center;
+    }
+    .map-container svg {
+      width: 100%;
+      max-height: 330px;
+      display: block;
+    }
+
+    /* Collapsible Accordion / Details */
+    details.accordion-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      margin-top: 22px;
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+    details.accordion-card > summary {
+      list-style: none;
+      padding: 16px 22px;
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--navy);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      user-select: none;
+      transition: background 0.15s;
+    }
+    details.accordion-card > summary::-webkit-details-marker { display: none; }
+    details.accordion-card > summary:hover { background: #f8fafc; }
+    details.accordion-card > summary::after {
+      content: "▾";
+      font-size: 14px;
+      color: var(--muted);
+      transition: transform 0.2s;
+    }
+    details.accordion-card[open] > summary {
+      border-bottom: 1px solid var(--border);
+      background: #f8fafc;
+    }
+    details.accordion-card[open] > summary::after {
+      transform: rotate(180deg);
+    }
+    .accordion-body {
+      padding: 20px 22px;
+    }
+
+    /* =========================================================================
+       SLIDE-OVER DRAWERS (RAIO-X & FICHA AUDITÁVEL)
+       ========================================================================= */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.42);
+      backdrop-filter: blur(2px);
+      z-index: 90;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease;
+    }
+    .drawer-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: min(560px, 95vw);
+      background: var(--card);
+      z-index: 100;
+      box-shadow: var(--shadow-drawer);
+      transform: translateX(100%);
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      display: flex;
+      flex-direction: column;
+    }
+    .drawer.open {
+      transform: translateX(0);
+    }
+
+    .drawer-header {
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      background: #fff;
+    }
+    .drawer-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.25;
+    }
+    .drawer-subtitle {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .drawer-close {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background 0.15s;
+    }
+    .drawer-close:hover {
+      background: #e2e8f0;
+      color: var(--navy);
+    }
+
+    .drawer-body {
+      padding: 22px 24px;
+      overflow-y: auto;
+      flex: 1;
+    }
+    .drawer-footer {
+      padding: 14px 24px;
+      border-top: 1px solid var(--border);
+      background: #f8fafc;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    /* Raio-X Sections inside Drawer */
+    .xray-summary-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    @media (max-width: 520px) {
+      .xray-summary-grid { grid-template-columns: 1fr; }
+    }
+    .xray-stat-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 13px 14px;
+    }
+    .xray-stat-label {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    .xray-stat-val {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 4px 0 2px;
+    }
+    .xray-stat-foot {
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+
+    .xray-section-box {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      background: #fff;
+    }
+    .xray-section-title {
+      margin: 0 0 12px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .subsys-row {
+      margin-bottom: 14px;
+    }
+    .subsys-row:last-child { margin-bottom: 0; }
+    .subsys-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      margin-bottom: 6px;
+    }
+
+    details.xray-math-details {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      overflow: hidden;
+    }
+    details.xray-math-details > summary {
+      list-style: none;
+      padding: 13px 16px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy-soft);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      user-select: none;
+    }
+    details.xray-math-details > summary::-webkit-details-marker { display: none; }
+    details.xray-math-details > summary::after {
+      content: "Expandir ▾";
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--blue);
+    }
+    details.xray-math-details[open] > summary {
+      border-bottom: 1px solid var(--border);
+      background: #fff;
+    }
+    details.xray-math-details[open] > summary::after {
+      content: "Recolher ▴";
+    }
+    .xray-math-body {
+      padding: 16px;
+    }
+    .math-var-row {
+      padding: 10px 0;
+      border-bottom: 1px dashed var(--border-strong);
+    }
+    .math-var-row:first-child { padding-top: 0; }
+    .math-var-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .term-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 6px;
+    }
+    .term-chip {
+      font-size: 11.5px;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: #e2e8f0;
+      color: #475569;
+    }
+    .term-chip.active {
+      background: var(--blue);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    /* Ficha Auditável Tabs & Expandable Attributes */
+    .drawer-tabs {
+      display: flex;
+      gap: 4px;
+      padding: 10px 24px 0;
+      border-bottom: 1px solid var(--border);
+      background: #f8fafc;
+      overflow-x: auto;
+    }
+    .drawer-tab-btn {
+      background: transparent;
+      border: none;
+      border-bottom: 2px solid transparent;
+      padding: 9px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    .drawer-tab-btn:hover { color: var(--navy); }
+    .drawer-tab-btn.active {
+      color: var(--blue);
+      border-bottom-color: var(--blue);
+    }
+
+    details.attr-item {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      margin-bottom: 8px;
+      background: #fff;
+      transition: border-color 0.15s;
+    }
+    details.attr-item:hover { border-color: var(--border-strong); }
+    details.attr-item > summary {
+      list-style: none;
+      padding: 11px 14px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      user-select: none;
+    }
+    details.attr-item > summary::-webkit-details-marker { display: none; }
+    .attr-name-wrap {
+      min-width: 0;
+      flex: 1;
+    }
+    .attr-label {
+      font-weight: 600;
+      font-size: 13px;
+      color: var(--navy);
+      display: block;
+    }
+    .attr-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .attr-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+    .attr-val {
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--navy);
+      text-align: right;
+    }
+    .attr-val.is-null {
+      color: var(--muted);
+      font-weight: 500;
+      font-style: italic;
+    }
+    .attr-chevron {
+      color: var(--muted);
+      font-size: 12px;
+      transition: transform 0.18s;
+    }
+    details.attr-item[open] .attr-chevron {
+      transform: rotate(180deg);
+    }
+    .attr-body {
+      padding: 12px 14px;
+      border-top: 1px solid var(--surface);
+      background: var(--bg);
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+    }
+    .month-mini-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .month-cell {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 4px 6px;
+      text-align: center;
+      font-size: 11px;
+    }
+    .month-cell span { display: block; color: var(--muted); font-size: 10px; }
+    .month-cell b { color: var(--navy); }
+
+    /* Lightbox modal */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.85);
+      z-index: 200;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+      cursor: zoom-out;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-backdrop img {
+      max-width: 95vw;
+      max-height: 90vh;
+      background: #fff;
+      border-radius: 12px;
+      padding: 10px;
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.45);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <span class="brand-badge">FIS · MAMDANI</span>
+      <div>
+        <h1>Lógica Nebulosa — Recomendação Turística & Banco Vivo</h1>
+        <small>Khan et al. (2017) estendido · 6 chaves modulares · Banco auditável de destinos brasileiros</small>
+      </div>
+    </div>
+
+    <nav class="nav-tabs">
+      <button class="nav-btn active" id="nav-btn-simulador" onclick="trocarAba('simulador', this)">1. Simulador Fuzzy</button>
+      <button class="nav-btn" id="nav-btn-experimentos" onclick="trocarAba('experimentos', this)">2. Experimentos (E1–E7)</button>
+      <button class="nav-btn" id="nav-btn-banco" onclick="trocarAba('banco', this)">3. Banco Vivo</button>
+    </nav>
+
+    <div class="header-actions">
+      <span id="status-servidor">Carregando dados...</span>
+      <button class="btn-ghost" onclick="recarregarDados(true)" title="Reler JSONs e CSVs do disco">↻ Recarregar</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         ABA 1: SIMULADOR INTERATIVO EM TEMPO REAL (2 COLUNAS + DRAWER RAIO-X)
+         ===================================================================== -->
+    <section id="aba-simulador" class="tab-pane active">
+      <!-- Barra compacta de resumo em linha única -->
+      <div class="summary-strip" id="sim-kpis">
+        <div class="strip-item">
+          <span class="strip-label">1º Colocado</span>
+          <div class="strip-val">
+            <span id="kpi-sim-top1">—</span>
+            <button type="button" class="subtle-tag blue" style="border:none;cursor:pointer;" onclick="abrirRaioXTop1()">Raio-X →</button>
+          </div>
+          <span class="strip-sub" id="kpi-sim-top1-sub">Score —</span>
+        </div>
+        <div class="strip-item">
+          <span class="strip-label">Regras Ativas</span>
+          <div class="strip-val" id="kpi-sim-regras">78 regras</div>
+          <span class="strip-sub" id="kpi-sim-arquitetura">Hierárquico (3 subsistemas)</span>
+        </div>
+        <div class="strip-item">
+          <span class="strip-label">Concordância × Artigo</span>
+          <div class="strip-val" id="kpi-sim-tau-art">τ = —</div>
+          <span class="strip-sub" id="kpi-sim-top3-art">Top-3 em comum: —</span>
+        </div>
+        <div class="strip-item">
+          <span class="strip-label">Tempo de Inferência</span>
+          <div class="strip-val" id="kpi-sim-tempo">— ms</div>
+          <span class="strip-sub" id="kpi-sim-destinos">Avaliando — destinos</span>
+        </div>
+      </div>
+
+      <div class="sim-layout">
+        <!-- Coluna Esquerda Enxuta: Perfil + 6 Chaves -->
+        <aside class="sidebar-stack">
+          <div class="card">
+            <h2 class="card-title">
+              <span>Perfil do Viajante</span>
+              <span class="subtle-tag blue" id="perfil-ativo-nome">Frederico</span>
+            </h2>
+            <p class="card-sub" style="margin-bottom:12px;">Selecione um integrante do grupo ou ajuste sob demanda.</p>
+
+            <div class="preset-grid" id="botoes-perfis"></div>
+
+            <!-- Resumo compacto do perfil ativo -->
+            <div class="profile-summary-box">
+              <div class="profile-summary-main" id="resumo-perfil-texto">—</div>
+              <div class="profile-summary-reqs" id="resumo-perfil-notas">—</div>
+            </div>
+
+            <button type="button" class="btn-outline-toggle" id="btn-toggle-prefs" onclick="alternarPainelPreferencias()">
+              <span>Editar preferências</span>
+              <span id="icone-toggle-prefs">▾</span>
+            </button>
+
+            <!-- Controles completos sob demanda -->
+            <div class="prefs-collapsible" id="painel-preferencias">
+              <div class="form-group">
+                <div class="form-label">
+                  <span>Tipos de destino (1 ou 2)</span>
+                </div>
+                <div class="check-pills" id="pills-tipos"></div>
+              </div>
+
+              <div class="form-group">
+                <div class="form-label"><span>Exigências mínimas (0 a 10)</span></div>
+                <div class="slider-row">
+                  <span>Beleza</span>
+                  <input type="range" id="sl-beleza" min="0" max="10" step="1" value="9" oninput="atualizarPerfilUI()" />
+                  <b id="val-beleza">9</b>
+                </div>
+                <div class="slider-row">
+                  <span>Segurança</span>
+                  <input type="range" id="sl-seguranca" min="0" max="10" step="1" value="7" oninput="atualizarPerfilUI()" />
+                  <b id="val-seguranca">7</b>
+                </div>
+                <div class="slider-row">
+                  <span>Acomodação</span>
+                  <input type="range" id="sl-acomodacao" min="0" max="10" step="1" value="6" oninput="atualizarPerfilUI()" />
+                  <b id="val-acomodacao">6</b>
+                </div>
+                <div class="slider-row">
+                  <span>Transporte</span>
+                  <input type="range" id="sl-transporte" min="0" max="10" step="1" value="5" oninput="atualizarPerfilUI()" />
+                  <b id="val-transporte">5</b>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <div class="form-label"><span>Atividades desejadas (0 a 5)</span></div>
+                <div class="check-pills" id="pills-atividades"></div>
+              </div>
+
+              <div class="form-group input-grid-3">
+                <div>
+                  <label class="form-label">Orçamento (R$)</label>
+                  <input type="number" id="in-orcamento" min="200" step="250" value="7000" onchange="atualizarPerfilUI()" />
+                </div>
+                <div>
+                  <label class="form-label">Dias</label>
+                  <input type="number" id="in-dias" min="1" max="30" value="5" onchange="atualizarPerfilUI()" />
+                </div>
+                <div>
+                  <label class="form-label">Pessoas</label>
+                  <input type="number" id="in-pessoas" min="1" max="15" value="2" onchange="atualizarPerfilUI()" />
+                </div>
+              </div>
+
+              <div class="form-group input-grid-3">
+                <div>
+                  <label class="form-label">Mês</label>
+                  <select id="sel-mes" onchange="atualizarPerfilUI()">
+                    <option value="1">Jan</option>
+                    <option value="2">Fev</option>
+                    <option value="3">Mar</option>
+                    <option value="4">Abr</option>
+                    <option value="5">Mai</option>
+                    <option value="6">Jun</option>
+                    <option value="7">Jul</option>
+                    <option value="8">Ago</option>
+                    <option value="9">Set</option>
+                    <option value="10">Out</option>
+                    <option value="11">Nov</option>
+                    <option value="12">Dez</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="form-label">Estilo</label>
+                  <select id="sel-estilo" onchange="atualizarPerfilUI()">
+                    <option value="economico">Econômico</option>
+                    <option value="moderado" selected>Moderado</option>
+                    <option value="luxo">Luxo</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="form-label">Companhia</label>
+                  <select id="sel-passeio" onchange="atualizarPerfilUI()">
+                    <option value="sozinho">Sozinho</option>
+                    <option value="casal" selected>Casal</option>
+                    <option value="familia">Família</option>
+                    <option value="amigos">Amigos</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card enxuto das 6 Chaves -->
+          <div class="card">
+            <h2 class="card-title">
+              <span>Chaves do Modelo (6)</span>
+              <span class="subtle-tag" id="contador-chaves-ativas">6/6 ativas</span>
+            </h2>
+            <p class="card-sub" style="margin-bottom:12px;">Clique em <b>?</b> para ver a formulação matemática de cada alteração.</p>
+
+            <div class="preset-grid" style="margin-bottom:10px;">
+              <button type="button" class="chip-btn active" id="btn-cfg-ajustado" onclick="definirTodasChaves(true)">Ajustada (6)</button>
+              <button type="button" class="chip-btn" id="btn-cfg-artigo" onclick="definirTodasChaves(false)">Artigo (0)</button>
+            </div>
+
+            <div class="keys-list" id="lista-chaves"></div>
+          </div>
+        </aside>
+
+        <!-- Área Central: Pódio Top-3 + Tabela de Ranking -->
+        <div>
+          <div class="podium-grid" id="podium-top3"></div>
+
+          <div class="card">
+            <div class="card-title" style="flex-wrap:wrap;">
+              <div>
+                <span>Ranking de Destinos Recomendados</span>
+                <div style="font-size:12.5px;font-weight:400;color:var(--muted);margin-top:2px;">
+                  Clique em qualquer destino para abrir a gaveta lateral com o <b>Raio-X da Inferência Mamdani</b>.
+                </div>
+              </div>
+              <div style="display:flex;gap:8px;align-items:center;">
+                <input type="text" id="busca-ranking" placeholder="Filtrar destino ou UF..." style="width:220px;" oninput="renderizarTabelaRanking()" />
+              </div>
+            </div>
+
+            <div class="table-wrap" style="margin-top:14px;">
+              <table>
+                <thead>
+                  <tr>
+                    <th style="width:52px;">#</th>
+                    <th>Destino</th>
+                    <th>Score (0–20)</th>
+                    <th>Confiança</th>
+                    <th>Custo Viagem</th>
+                    <th>Chuva Mês</th>
+                    <th>Δ Artigo</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody-ranking"></tbody>
+              </table>
+            </div>
+
+            <div class="table-footer-action" id="rodape-tabela-ranking"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         ABA 2: PAINEL DOS EXPERIMENTOS E1 A E7 (NAVEGAÇÃO POR SUB-ABAS)
+         ===================================================================== -->
+    <section id="aba-experimentos" class="tab-pane">
+      <div class="subtabs-bar" id="subtabs-experimentos">
+        <button type="button" class="subtab-pill active" data-exp="visao-geral" onclick="trocarSubAbaExp('visao-geral', this)">Visão Geral</button>
+        <button type="button" class="subtab-pill" data-exp="e1" onclick="trocarSubAbaExp('e1', this)">E1: Replicação</button>
+        <button type="button" class="subtab-pill" data-exp="e2" onclick="trocarSubAbaExp('e2', this)">E2: Manual vs Vivo</button>
+        <button type="button" class="subtab-pill" data-exp="e3" onclick="trocarSubAbaExp('e3', this)">E3: Ablação das Chaves</button>
+        <button type="button" class="subtab-pill" data-exp="e4" onclick="trocarSubAbaExp('e4', this)">E4: Incerteza</button>
+        <button type="button" class="subtab-pill" data-exp="e7" onclick="trocarSubAbaExp('e7', this)">E7: Hierarquia & Desempenho</button>
+      </div>
+
+      <!-- Sub-aba: Visão Geral -->
+      <div id="exp-pane-visao-geral" class="exp-pane active">
+        <div class="overview-kpi-grid" id="exp-kpis"></div>
+
+        <div class="exp-side-by-side">
+          <div class="card">
+            <h2 class="card-title"><span>Arquitetura Experimental (E1 a E7)</span></h2>
+            <p class="card-sub">
+              Selecione qualquer experimento acima (ou nos cartões de resumo) para inspecionar sua tabela de resultados ao lado da figura correspondente.
+            </p>
+            <div style="display:flex;flex-direction:column;gap:12px;font-size:13.5px;color:var(--text-secondary);">
+              <div style="padding:12px 14px;background:var(--bg);border-radius:var(--radius-sm);border:1px solid var(--border);">
+                <b style="color:var(--navy);">1. Validação de Base (E1 & E2):</b>
+                Confirma a reprodução fiel do motor Mamdani de Khan et al. (2017) e mede o impacto real de substituir notas manuais por dados auditáveis do Banco Vivo.
+              </div>
+              <div style="padding:12px 14px;background:var(--bg);border-radius:var(--radius-sm);border:1px solid var(--border);">
+                <b style="color:var(--navy);">2. Evolução da Modelagem (E3 & E4):</b>
+                Isola o efeito de cada uma das 6 alterações propostas em 104 perfis sintéticos + 4 perfis reais do grupo, além da abertura não-singleton guiada pela confiança <code>c</code>.
+              </div>
+              <div style="padding:12px 14px;background:var(--bg);border-radius:var(--radius-sm);border:1px solid var(--border);">
+                <b style="color:var(--navy);">3. Escalabilidade e Interpretabilidade (E7):</b>
+                Demonstra como a decomposição hierárquica reduz a base de 3.645 para 78 regras mantendo alta concordância de ranking, acelerada por convolução max-min.
+              </div>
+            </div>
+          </div>
+
+          <div class="fig-card">
+            <img src="/figuras/f1_pertinencias.png" alt="Figura 1 — Funções de pertinência" onclick="abrirModalImg(this.src)" />
+            <div class="fig-caption">
+              <b>Figura 1 — Funções de pertinência do modelo:</b> variáveis de entrada, subsistemas intermediários (0–10) e score de recomendação na saída (0–20). Clique na imagem para ampliar.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-aba: E1 -->
+      <div id="exp-pane-e1" class="exp-pane">
+        <div class="conclusion-callout">
+          <strong>O que este experimento mostra:</strong> Na variante <code>artigo</code> (1.215 regras geradas por soma de pesos), nosso motor reproduz <b>8 de 8 casos</b> do modelo de referência M1 (±0,05 ponto). A diferença residual frente ao texto original decorre de uma inconsistência nos dados publicados por Khan et al. (2017), onde <i>Bandarban</i> recebe 11,54 e 9,47 sob entradas idênticas.
+        </div>
+        <div class="exp-side-by-side">
+          <div class="card">
+            <h2 class="card-title">
+              <span>E1 — Casos Publicados em Khan et al. (2017)</span>
+              <span class="subtle-tag green">8/8 casos M1</span>
+            </h2>
+            <p class="card-sub">Comparação direta entre scores publicados no artigo, implementação M1 anterior e motor atual.</p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Exp.</th>
+                    <th>Destino (Artigo)</th>
+                    <th>Publicado</th>
+                    <th>M1 (Parte 2)</th>
+                    <th>Nosso</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody-e1"></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="fig-card">
+            <img src="/figuras/f2_e1_replicacao.png" alt="Figura 2 — Replicação E1" onclick="abrirModalImg(this.src)" />
+            <div class="fig-caption">
+              <b>Figura 2 (E1) —</b> Comparação entre os scores publicados no artigo original, a replicação M1 da Parte 2 e nosso motor fuzzy atual. Clique para ampliar.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-aba: E2 -->
+      <div id="exp-pane-e2" class="exp-pane">
+        <div class="conclusion-callout" id="conclusao-e2">
+          <strong>O que este experimento mostra:</strong> Ao substituir as notas estimadas manualmente no protótipo pelos dados medidos e documentados no Banco Vivo nos 20 destinos em comum, o ranking muda de forma expressiva, evidenciando que dados auditáveis alteram recomendações concretas.
+        </div>
+        <div class="exp-side-by-side">
+          <div class="card">
+            <h2 class="card-title">
+              <span>E2 — Maiores Discrepâncias: Manual × Banco Vivo</span>
+              <span class="subtle-tag blue">20 destinos comuns</span>
+            </h2>
+            <p class="card-sub">Atributos em que as notas manuais da Parte 2 mais divergiram dos valores apurados com fontes primárias.</p>
+            <div class="table-wrap" style="max-height:460px;">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Destino</th>
+                    <th>Atributo</th>
+                    <th>Manual</th>
+                    <th>Banco Vivo</th>
+                    <th>Diferença</th>
+                    <th>Confiança</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody-e2"></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="fig-card">
+            <img src="/figuras/f3_e2_diferencas.png" alt="Figura 3 — Diferenças E2" onclick="abrirModalImg(this.src)" />
+            <div class="fig-caption">
+              <b>Figura 3 (E2) —</b> Diferenças médias por atributo entre o banco manual (Parte 2) e o Banco Vivo nos 20 destinos do protótipo. Clique para ampliar.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-aba: E3 -->
+      <div id="exp-pane-e3" class="exp-pane">
+        <div class="conclusion-callout">
+          <strong>O que este experimento mostra:</strong> A ablação individual revela que a reformulação do <b>orçamento em %</b>, a <b>assimetria ("pelo menos")</b> e a inclusão do <b>clima mensal</b> são as chaves que mais corrigem distorções do artigo original (como punir destinos melhores que o exigido ou truncar a escala de tipos), eliminando empates artificiais.
+        </div>
+        <div class="exp-side-by-side">
+          <div class="card">
+            <h2 class="card-title">
+              <span>E3 — Estudo de Ablação das 6 Chaves</span>
+              <span class="subtle-tag blue" id="badge-e3-escopo">104 perfis</span>
+            </h2>
+            <p class="card-sub">Cada chave ativada isoladamente sobre a variante <code>artigo</code>, mais a combinação completa <code>ajustado</code>.</p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Variante</th>
+                    <th>Regras</th>
+                    <th>Mesmo 1º</th>
+                    <th>Top-3 Comum</th>
+                    <th>τ de Kendall</th>
+                    <th>Empates</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody-e3"></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="fig-card">
+            <img src="/figuras/f4_e3_chaves.png" alt="Figura 4 — Ablação das Chaves E3" onclick="abrirModalImg(this.src)" />
+            <div class="fig-caption">
+              <b>Figura 4 (E3) —</b> Impacto individual de cada chave sobre a correlação de ordem (τ de Kendall) e concordância no topo do ranking frente à variante artigo. Clique para ampliar.
+            </div>
+          </div>
+        </div>
+
+        <details class="accordion-card">
+          <summary>Ver mudança do Top-3 nos 4 perfis reais do grupo (Variante Artigo × Variante Ajustada)</summary>
+          <div class="accordion-body">
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th style="width:160px;">Integrante</th>
+                    <th>Top-3 Variante Artigo (1.215 regras)</th>
+                    <th>Top-3 Variante Ajustada (78 regras)</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody-e3-perfis"></tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <!-- Sub-aba: E4 -->
+      <div id="exp-pane-e4" class="exp-pane">
+        <div class="conclusion-callout">
+          <strong>O que este experimento mostra:</strong> A fuzzificação não-singleton converte menor confiança nos dados (<code>c &lt; 1</code>) em maior abertura <code>w</code> do triângulo de entrada, ativando regras vizinhas de forma conservadora e evitando que estimativas incertas dominem indevidamente destinos bem medidos.
+        </div>
+        <div class="exp-side-by-side">
+          <div class="card">
+            <h2 class="card-title">
+              <span>E4 — Destinos Mais Sensíveis à Incerteza</span>
+              <span class="subtle-tag">Extremos nos 104 perfis</span>
+            </h2>
+            <p class="card-sub">Destinos que mais sobem ou descem em média quando a largura <code>w = 30% · U · (1 − c)</code> é ativada.</p>
+            <div class="table-wrap" style="max-height:460px;">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Destino</th>
+                    <th>Posições Ganhas (Média)</th>
+                    <th>Δ Score Médio</th>
+                    <th>Confiança Média</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody-e4"></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="fig-card">
+            <img src="/figuras/f5_e4_incerteza.png" alt="Figura 5 — Incerteza E4" onclick="abrirModalImg(this.src)" />
+            <div class="fig-caption">
+              <b>Figura 5 (E4) —</b> Relação entre a confiança média dos atributos do destino e o deslocamento provocado pela fuzzificação não-singleton. Clique para ampliar.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sub-aba: E7 -->
+      <div id="exp-pane-e7" class="exp-pane">
+        <div class="conclusion-callout">
+          <strong>O que este experimento mostra:</strong> Agrupar as 7 entradas em 3 subsistemas interpretáveis (<i>Atratividade</i>, <i>Viabilidade</i> e <i>Bem-Estar</i>) reduz a base de <b>3.645 para 78 regras</b> mantendo forte concordância com o sistema monolítico, enquanto a avaliação por convolução max-min acelera drasticamente a inferência em tempo real.
+        </div>
+        <div class="exp-side-by-side">
+          <div class="card">
+            <h2 class="card-title">
+              <span>E7 — Sistema Único (3.645) × Hierárquico (78)</span>
+            </h2>
+            <p class="card-sub">Tempo por destino avaliado (enumeração explícita de regras vs convolução max-min) e fidelidade do ranking.</p>
+            <div class="table-wrap" style="margin-bottom:16px;">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Arquitetura</th>
+                    <th>Regras</th>
+                    <th>Enumerando</th>
+                    <th>Convolução</th>
+                    <th>Aceleração</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody-e7"></tbody>
+              </table>
+            </div>
+            <div id="resumo-e7-extra" style="padding:12px 14px;background:var(--bg);border:1px solid var(--border);border-radius:var(--radius-sm);font-size:13px;color:var(--text-secondary);"></div>
+          </div>
+          <div class="fig-card">
+            <img src="/figuras/f6_e7_hierarquia.png" alt="Figura 6 — Hierarquia E7" onclick="abrirModalImg(this.src)" />
+            <div class="fig-caption">
+              <b>Figura 6 (E7) —</b> Dispersão de scores e concordância de ranking entre o sistema plano (3.645 regras) e o sistema hierárquico (78 regras). Clique para ampliar.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         ABA 3: EXPLORADOR DO BANCO VIVO (MAPA + TABELA + FICHA EM DRAWER)
+         ===================================================================== -->
+    <section id="aba-banco" class="tab-pane">
+      <div class="summary-strip" id="banco-kpis"></div>
+
+      <div class="banco-layout">
+        <!-- Coluna Esquerda: Mapa Interativo -->
+        <div class="card">
+          <h2 class="card-title">
+            <span id="titulo-mapa-banco">Mapa dos Destinos Coletados</span>
+          </h2>
+          <p class="card-sub">Clique em qualquer ponto do mapa para abrir a <b>Ficha Auditável</b> do destino.</p>
+          <div class="map-container" id="mapa-brasil"></div>
+          <div style="display:flex;justify-content:center;flex-wrap:wrap;gap:16px;margin-top:14px;">
+            <span class="status-dot green" id="legenda-completo">Completo</span>
+            <span class="status-dot amber" id="legenda-parcial">Parcial</span>
+            <span class="status-dot blue" id="legenda-andamento">Em andamento</span>
+          </div>
+        </div>
+
+        <!-- Coluna Direita: Busca + Tabela Limpa de Destinos -->
+        <div class="card">
+          <div class="card-title" style="flex-wrap:wrap;margin-bottom:14px;">
+            <div>
+              <span id="titulo-tabela-banco">Destinos no Banco Vivo</span>
+              <div style="font-size:12.5px;font-weight:400;color:var(--muted);margin-top:2px;">
+                Clique em uma linha para inspecionar atributos, barras de confiança, evidências e fontes originais.
+              </div>
+            </div>
+          </div>
+
+          <div style="display:grid;grid-template-columns:1fr 165px 185px;gap:10px;margin-bottom:16px;">
+            <input type="text" id="busca-banco" placeholder="Buscar por nome, ID ou UF..." oninput="renderizarTabelaBanco()" />
+            <select id="filtro-status-banco" onchange="renderizarTabelaBanco()">
+              <option value="">Todos os status</option>
+              <option value="completo">Completo</option>
+              <option value="parcial">Parcial</option>
+              <option value="em_andamento">Em andamento</option>
+            </select>
+            <select id="filtro-modelo-banco" onchange="renderizarTabelaBanco()">
+              <option value="">Situação no modelo</option>
+              <option value="valido">Válidos no Modelo</option>
+              <option value="incompleto">Com ≤2 imputados</option>
+              <option value="excluido">Excluídos (&gt;2 nulos)</option>
+            </select>
+          </div>
+
+          <div class="table-wrap" style="max-height:540px;overflow-y:auto;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Destino</th>
+                  <th>Prio / MTur</th>
+                  <th>Status Coleta</th>
+                  <th>No Modelo</th>
+                  <th>Confiança Média</th>
+                </tr>
+              </thead>
+              <tbody id="tbody-banco"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card Colapsável: Andamento da Coleta & Lotes (3.726 municípios) -->
+      <details class="accordion-card" id="acordeao-fila-lotes">
+        <summary>
+          <span>Andamento da Coleta & Lotes — Fila Nacional MTur (3.726 municípios)</span>
+        </summary>
+        <div class="accordion-body">
+          <div class="exp-side-by-side">
+            <div>
+              <h3 style="margin:0 0 10px;font-size:14px;color:var(--navy);">Progresso por Prioridade (Mapa do Turismo)</h3>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Prioridade</th>
+                      <th>Completo</th>
+                      <th>Parcial</th>
+                      <th>Andamento</th>
+                      <th>Pendente</th>
+                      <th>Total</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tbody-prioridades"></tbody>
+                </table>
+              </div>
+            </div>
+            <div>
+              <h3 style="margin:0 0 10px;font-size:14px;color:var(--navy);">Andamento dos Lotes (Prioridade 3)</h3>
+              <div class="table-wrap" style="max-height:300px;overflow-y:auto;">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Lote</th>
+                      <th>Intervalo de IDs</th>
+                      <th>Situação</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tbody-lotes"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <!-- =======================================================================
+       BACKDROP COMPARTILHADO DAS GAVETAS (DRAWERS)
+       ======================================================================= -->
+  <div class="drawer-backdrop" id="drawer-backdrop" onclick="fecharDrawers()"></div>
+
+  <!-- =======================================================================
+       DRAWER 1: RAIO-X DA INFERÊNCIA FUZZY (SOB DEMANDA)
+       ======================================================================= -->
+  <aside class="drawer" id="drawer-raiox" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <span class="subtle-tag blue" id="xray-pos-badge">#1 no Ranking</span>
+        <h2 class="drawer-title" id="xray-titulo-destino" style="margin-top:6px;">—</h2>
+        <div class="drawer-subtitle" id="xray-subtitulo-destino">Inferência Nebulosa de Mamdani</div>
+      </div>
+      <button type="button" class="drawer-close" onclick="fecharDrawers()" title="Fechar (Esc)">✕</button>
+    </div>
+
+    <div class="drawer-body" id="xray-conteudo"></div>
+
+    <div class="drawer-footer">
+      <div style="display:flex;gap:6px;">
+        <button type="button" class="chip-btn" id="btn-xray-ant" onclick="navegarRaioX(-1)">◀ Anterior</button>
+        <button type="button" class="chip-btn" id="btn-xray-prox" onclick="navegarRaioX(1)">Próximo ▶</button>
+      </div>
+      <button type="button" class="chip-btn active" id="btn-xray-abrir-ficha">Ver Ficha Auditável →</button>
+    </div>
+  </aside>
+
+  <!-- =======================================================================
+       DRAWER 2: FICHA AUDITÁVEL DO DESTINO (COM ABAS CATEGORIZADAS)
+       ======================================================================= -->
+  <aside class="drawer" id="drawer-ficha" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <span class="subtle-tag" id="ficha-id-badge">—</span>
+        <h2 class="drawer-title" id="ficha-titulo-destino" style="margin-top:6px;">—</h2>
+        <div class="drawer-subtitle" id="ficha-subtitulo-destino">—</div>
+      </div>
+      <button type="button" class="drawer-close" onclick="fecharDrawers()" title="Fechar (Esc)">✕</button>
+    </div>
+
+    <div class="drawer-tabs" id="ficha-abas">
+      <button type="button" class="drawer-tab-btn active" data-ficha-tab="geral" onclick="trocarAbaFicha('geral', this)">Visão Geral & Alertas</button>
+      <button type="button" class="drawer-tab-btn" data-ficha-tab="notas" onclick="trocarAbaFicha('notas', this)">Notas Turísticas</button>
+      <button type="button" class="drawer-tab-btn" data-ficha-tab="custos" onclick="trocarAbaFicha('custos', this)">Custos & Temporada</button>
+      <button type="button" class="drawer-tab-btn" data-ficha-tab="clima" onclick="trocarAbaFicha('clima', this)">Clima & Infra Medida</button>
+    </div>
+
+    <div class="drawer-body" id="ficha-destino-conteudo"></div>
+
+    <div class="drawer-footer">
+      <button type="button" class="chip-btn" id="btn-ficha-expandir-todos" onclick="alternarTodosAtributosFicha()">Expandir evidências</button>
+      <button type="button" class="chip-btn active" id="btn-ficha-simular" style="display:none;">Ver Raio-X no Simulador →</button>
+    </div>
+  </aside>
+
+  <!-- Modal para zoom das figuras -->
+  <div class="modal-backdrop" id="modal-img" onclick="fecharModalImg()">
+    <img id="modal-img-el" src="" alt="Figura ampliada" />
+  </div>
+
+  <script>
+    const TIPOS_DISPONIVEIS = [
+      { id: "praia", rotulo: "Praia" },
+      { id: "serra", rotulo: "Serra" },
+      { id: "natureza", rotulo: "Natureza" },
+      { id: "cidade", rotulo: "Cidade / Cultura" },
+    ];
+    const ATIVIDADES_DISPONIVEIS = [
+      { id: "trilha", rotulo: "Trilha" },
+      { id: "mergulho", rotulo: "Mergulho" },
+      { id: "barco", rotulo: "Passeio de Barco" },
+      { id: "radical", rotulo: "Esporte Radical" },
+      { id: "noturna", rotulo: "Vida Noturna" },
+    ];
+    const MESES_ROTULO = ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez"];
+    const ESTILOS_ROTULO = { economico: "Econômico", moderado: "Moderado", luxo: "Luxo" };
+    const COMPANHIA_ROTULO = { sozinho: "Sozinho", casal: "Casal", familia: "Família", amigos: "Amigos" };
+
+    const ROTULOS_ATRIBUTOS = {
+      "tipo.praia": "Vocação: Praia",
+      "tipo.serra": "Vocação: Serra",
+      "tipo.natureza": "Vocação: Natureza / Ecoturismo",
+      "tipo.cidade": "Vocação: Cidade / Cultura",
+      "beleza": "Beleza Cênica e Paisagística",
+      "seguranca.percepcao_turista": "Segurança Percebida pelo Turista",
+      "infra.acomodacao_qualidade": "Qualidade de Hospedagem",
+      "transporte.acesso": "Facilidade de Acesso Terrestre/Aéreo",
+      "atividade.trilha": "Oferta de Trilhas",
+      "atividade.mergulho": "Oferta de Mergulho",
+      "atividade.barco": "Passeios de Barco / Náuticos",
+      "atividade.radical": "Esportes de Aventura / Radicais",
+      "atividade.noturna": "Vida Noturna e Gastronomia",
+      "passeio.sozinho": "Adequação: Viajante Solo",
+      "passeio.casal": "Adequação: Casal",
+      "passeio.familia": "Adequação: Família",
+      "passeio.amigos": "Adequação: Grupo de Amigos",
+      "temporada.meses_alta": "Meses de Alta Temporada",
+      "custo.diaria.economico.baixa": "Diária Econômica (Baixa Temp.)",
+      "custo.diaria.economico.alta": "Diária Econômica (Alta Temp.)",
+      "custo.diaria.moderado.baixa": "Diária Moderada (Baixa Temp.)",
+      "custo.diaria.moderado.alta": "Diária Moderada (Alta Temp.)",
+      "custo.diaria.luxo.baixa": "Diária Luxo (Baixa Temp.)",
+      "custo.diaria.luxo.alta": "Diária Luxo (Alta Temp.)",
+      "populacao": "População Residente (IBGE)",
+      "clima.chuva_mm_mensal": "Precipitação Mensal (Open-Meteo 10a)",
+      "clima.temp_media_mensal": "Temperatura Média Mensal",
+      "extra.chuva_normal_inmet_mm_mensal": "Normal Climatológica INMET",
+      "transporte.aeroporto_km": "Distância ao Aeroporto Comercial",
+      "seguranca.taxa_homicidios": "Taxa de Homicídios (por 100 mil)",
+      "extra.taxa_homicidios_media_3a": "Taxa de Homicídios (Média 3 anos)",
+      "infra.hospedagens_osm": "Meios de Hospedagem Mapeados (OSM)",
+      "infra.restaurantes_osm": "Restaurantes Mapeados (OSM)",
+      "extra.mtur_categoria_2026": "Categoria Mapa do Turismo (2026)",
+    };
+
+    let DADOS = null;
+    let PERFIL_ATUAL = null;
+    let CFG_ATUAL = {
+      pelo_menos: true,
+      orcamento_pct: true,
+      tipo_media: true,
+      clima: true,
+      incerteza: true,
+      hierarquia: true,
+    };
+    let ULTIMA_SIMULACAO = null;
+    let DESTINO_SIM_SELECIONADO = null;
+    let DESTINO_BANCO_SELECIONADO = null;
+    let MOSTRAR_TODOS_RANKING = false;
+    let ABA_FICHA_ATUAL = "geral";
+
+    function fmtNum(v, casas = 2) {
+      if (v === null || v === undefined || Number.isNaN(Number(v))) return "—";
+      return Number(v).toFixed(casas).replace(".", ",");
+    }
+    function fmtReais(v) {
+      if (v === null || v === undefined || Number.isNaN(Number(v))) return "—";
+      return "R$ " + Math.round(Number(v)).toLocaleString("pt-BR");
+    }
+    function classeBarraConf(c) {
+      if (c >= 0.75) return "high";
+      if (c >= 0.5) return "mid";
+      return "low";
+    }
+    function escapaHtml(str) {
+      if (str === null || str === undefined) return "";
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    // =========================================================================
+    // NAVEGAÇÃO GLOBAL, DRAWERS E MODAIS
+    // =========================================================================
+    function trocarAba(nome, btn) {
+      fecharDrawers();
+      document.querySelectorAll(".tab-pane").forEach(el => el.classList.remove("active"));
+      document.querySelectorAll(".nav-btn").forEach(el => el.classList.remove("active"));
+      document.getElementById(`aba-${nome}`).classList.add("active");
+      if (btn) btn.classList.add("active");
+    }
+
+    function trocarSubAbaExp(idExp, btn) {
+      document.querySelectorAll("#subtabs-experimentos .subtab-pill").forEach(b => b.classList.remove("active"));
+      document.querySelectorAll("#aba-experimentos .exp-pane").forEach(p => p.classList.remove("active"));
+      const pane = document.getElementById(`exp-pane-${idExp}`);
+      if (pane) pane.classList.add("active");
+      if (btn) {
+        btn.classList.add("active");
+      } else {
+        const pill = document.querySelector(`#subtabs-experimentos .subtab-pill[data-exp="${idExp}"]`);
+        if (pill) pill.classList.add("active");
+      }
+    }
+
+    function abrirDrawer(idDrawer) {
+      document.querySelectorAll(".drawer").forEach(d => {
+        const ativo = d.id === idDrawer;
+        d.classList.toggle("open", ativo);
+        d.setAttribute("aria-hidden", ativo ? "false" : "true");
+      });
+      document.getElementById("drawer-backdrop").classList.add("open");
+    }
+
+    function fecharDrawers() {
+      document.querySelectorAll(".drawer").forEach(d => {
+        d.classList.remove("open");
+        d.setAttribute("aria-hidden", "true");
+      });
+      document.getElementById("drawer-backdrop").classList.remove("open");
+    }
+
+    function abrirModalImg(src) {
+      document.getElementById("modal-img-el").src = src;
+      document.getElementById("modal-img").classList.add("open");
+    }
+    function fecharModalImg() {
+      document.getElementById("modal-img").classList.remove("open");
+    }
+
+    window.addEventListener("keydown", (ev) => {
+      if (ev.key === "Escape") {
+        if (document.getElementById("modal-img").classList.contains("open")) {
+          fecharModalImg();
+        } else {
+          fecharDrawers();
+        }
+      }
+    });
+
+    async function recarregarDados(forcarDisco = false) {
+      const statusEl = document.getElementById("status-servidor");
+      statusEl.textContent = "Sincronizando...";
+      const url = forcarDisco ? "/api/inicial?recarregar=1" : "/api/inicial";
+      const resp = await fetch(url);
+      DADOS = await resp.json();
+
+      const nValidos = DADOS.destinos.filter(d => d.no_modelo).length;
+      statusEl.textContent = `${DADOS.destinos.length} destinos · ${nValidos} no modelo`;
+      document.getElementById("nav-btn-banco").textContent = `3. Banco Vivo (${DADOS.destinos.length})`;
+
+      inicializarControlesSimulador();
+      renderizarPainelExperimentos();
+      renderizarExploradorBanco();
+
+      if (!PERFIL_ATUAL && DADOS.perfis_teste.length > 0) {
+        selecionarPerfilPreset(0);
+      } else {
+        atualizarResumoPerfilUI();
+        await executarSimulacao();
+      }
+    }
+
+    // =========================================================================
+    // ABA 1: SIMULADOR FUZZY
+    // =========================================================================
+    function inicializarControlesSimulador() {
+      const contPerfis = document.getElementById("botoes-perfis");
+      contPerfis.innerHTML = DADOS.perfis_teste.map((p, idx) =>
+        `<button type="button" class="chip-btn" id="btn-preset-${idx}" onclick="selecionarPerfilPreset(${idx})">${escapaHtml(p.nome)}</button>`
+      ).join("");
+
+      const contChaves = document.getElementById("lista-chaves");
+      contChaves.innerHTML = DADOS.chaves.map(ch => `
+        <div class="key-row-wrap ${CFG_ATUAL[ch.id] ? 'active' : ''}" id="card-key-${ch.id}">
+          <div class="key-row">
+            <label class="key-left" for="chk-key-${ch.id}">
+              <span class="switch">
+                <input type="checkbox" id="chk-key-${ch.id}" ${CFG_ATUAL[ch.id] ? "checked" : ""} onchange="alternarChave('${ch.id}', this.checked)" />
+                <span class="switch-slider"></span>
+              </span>
+              <span class="key-title">${escapaHtml(ch.titulo)}</span>
+            </label>
+            <button type="button" class="help-btn" id="help-btn-${ch.id}"
+              title="${escapaHtml(ch.resumo)} — ${escapaHtml(ch.detalhe)}"
+              onclick="alternarDetalheChave('${ch.id}', event)">?</button>
+          </div>
+          <div class="key-detail-box" id="detail-key-${ch.id}">
+            <div class="key-detail-formula">${escapaHtml(ch.resumo)}</div>
+            <div>${escapaHtml(ch.detalhe)}</div>
+          </div>
+        </div>
+      `).join("");
+      atualizarBotoesPresetChaves();
+    }
+
+    function alternarPainelPreferencias() {
+      const painel = document.getElementById("painel-preferencias");
+      const btn = document.getElementById("btn-toggle-prefs");
+      const icone = document.getElementById("icone-toggle-prefs");
+      const aberto = painel.classList.toggle("open");
+      btn.classList.toggle("open", aberto);
+      btn.firstElementChild.textContent = aberto ? "Ocultar preferências" : "Editar preferências";
+      icone.textContent = aberto ? "▴" : "▾";
+    }
+
+    function alternarDetalheChave(id, ev) {
+      ev.stopPropagation();
+      const box = document.getElementById(`detail-key-${id}`);
+      const btn = document.getElementById(`help-btn-${id}`);
+      const aberto = box.classList.toggle("open");
+      btn.classList.toggle("open", aberto);
+    }
+
+    function atualizarResumoPerfilUI() {
+      if (!PERFIL_ATUAL) return;
+      const nomesTipos = PERFIL_ATUAL.tipos.map(id => {
+        const achado = TIPOS_DISPONIVEIS.find(t => t.id === id);
+        return achado ? achado.rotulo : id;
+      }).join(" + ");
+      const mesTxt = MESES_ROTULO[(Number(PERFIL_ATUAL.mes) || 1) - 1] || "Jan";
+      const estiloTxt = ESTILOS_ROTULO[PERFIL_ATUAL.estilo] || PERFIL_ATUAL.estilo;
+      const compTxt = COMPANHIA_ROTULO[PERFIL_ATUAL.tipo_passeio] || PERFIL_ATUAL.tipo_passeio;
+
+      document.getElementById("resumo-perfil-texto").textContent =
+        `${nomesTipos} · ${PERFIL_ATUAL.dias} ${PERFIL_ATUAL.dias === 1 ? "dia" : "dias"} · ${PERFIL_ATUAL.pessoas} ${PERFIL_ATUAL.pessoas === 1 ? "pessoa" : "pessoas"} · ${fmtReais(PERFIL_ATUAL.orcamento)} · ${mesTxt}`;
+      document.getElementById("resumo-perfil-notas").textContent =
+        `${estiloTxt} · ${compTxt} · Mín.: Bel ${PERFIL_ATUAL.beleza}, Seg ${PERFIL_ATUAL.seguranca}, Acom ${PERFIL_ATUAL.acomodacao}, Transp ${PERFIL_ATUAL.transporte}`;
+    }
+
+    function renderizarPillsTiposAtividades() {
+      const contTipos = document.getElementById("pills-tipos");
+      contTipos.innerHTML = TIPOS_DISPONIVEIS.map(t => {
+        const marcado = PERFIL_ATUAL.tipos.includes(t.id);
+        return `
+          <label class="pill-label ${marcado ? 'checked' : ''}" onclick="alternarTipo('${t.id}', event)">
+            <input type="checkbox" ${marcado ? "checked" : ""} />
+            <span>${t.rotulo}</span>
+          </label>
+        `;
+      }).join("");
+
+      const contAtiv = document.getElementById("pills-atividades");
+      contAtiv.innerHTML = ATIVIDADES_DISPONIVEIS.map(a => {
+        const marcado = PERFIL_ATUAL.atividades.includes(a.id);
+        return `
+          <label class="pill-label ${marcado ? 'checked' : ''}" onclick="alternarAtividade('${a.id}', event)">
+            <input type="checkbox" ${marcado ? "checked" : ""} />
+            <span>${a.rotulo}</span>
+          </label>
+        `;
+      }).join("");
+    }
+
+    function alternarTipo(id, ev) {
+      ev.preventDefault();
+      const idx = PERFIL_ATUAL.tipos.indexOf(id);
+      if (idx >= 0) {
+        if (PERFIL_ATUAL.tipos.length > 1) {
+          PERFIL_ATUAL.tipos.splice(idx, 1);
+        }
+      } else {
+        if (PERFIL_ATUAL.tipos.length >= 2) {
+          PERFIL_ATUAL.tipos.shift();
+        }
+        PERFIL_ATUAL.tipos.push(id);
+      }
+      marcarPerfilPersonalizado();
+      renderizarPillsTiposAtividades();
+      atualizarResumoPerfilUI();
+      executarSimulacao();
+    }
+
+    function alternarAtividade(id, ev) {
+      ev.preventDefault();
+      const idx = PERFIL_ATUAL.atividades.indexOf(id);
+      if (idx >= 0) {
+        PERFIL_ATUAL.atividades.splice(idx, 1);
+      } else {
+        PERFIL_ATUAL.atividades.push(id);
+      }
+      marcarPerfilPersonalizado();
+      renderizarPillsTiposAtividades();
+      atualizarResumoPerfilUI();
+      executarSimulacao();
+    }
+
+    function selecionarPerfilPreset(idx) {
+      const p = DADOS.perfis_teste[idx];
+      PERFIL_ATUAL = JSON.parse(JSON.stringify(p));
+      document.querySelectorAll("#botoes-perfis .chip-btn").forEach((b, i) => {
+        b.classList.toggle("active", i === idx);
+      });
+      document.getElementById("perfil-ativo-nome").textContent = p.nome;
+
+      document.getElementById("sl-beleza").value = p.beleza;
+      document.getElementById("val-beleza").textContent = p.beleza;
+      document.getElementById("sl-seguranca").value = p.seguranca;
+      document.getElementById("val-seguranca").textContent = p.seguranca;
+      document.getElementById("sl-acomodacao").value = p.acomodacao;
+      document.getElementById("val-acomodacao").textContent = p.acomodacao;
+      document.getElementById("sl-transporte").value = p.transporte;
+      document.getElementById("val-transporte").textContent = p.transporte;
+
+      document.getElementById("in-orcamento").value = p.orcamento;
+      document.getElementById("in-dias").value = p.dias;
+      document.getElementById("in-pessoas").value = p.pessoas;
+      document.getElementById("sel-mes").value = p.mes;
+      document.getElementById("sel-estilo").value = p.estilo;
+      document.getElementById("sel-passeio").value = p.tipo_passeio;
+
+      renderizarPillsTiposAtividades();
+      atualizarResumoPerfilUI();
+      executarSimulacao();
+    }
+
+    function marcarPerfilPersonalizado() {
+      document.querySelectorAll("#botoes-perfis .chip-btn").forEach(b => b.classList.remove("active"));
+      document.getElementById("perfil-ativo-nome").textContent = "Personalizado";
+    }
+
+    function atualizarPerfilUI() {
+      marcarPerfilPersonalizado();
+      PERFIL_ATUAL.beleza = Number(document.getElementById("sl-beleza").value);
+      PERFIL_ATUAL.seguranca = Number(document.getElementById("sl-seguranca").value);
+      PERFIL_ATUAL.acomodacao = Number(document.getElementById("sl-acomodacao").value);
+      PERFIL_ATUAL.transporte = Number(document.getElementById("sl-transporte").value);
+
+      document.getElementById("val-beleza").textContent = PERFIL_ATUAL.beleza;
+      document.getElementById("val-seguranca").textContent = PERFIL_ATUAL.seguranca;
+      document.getElementById("val-acomodacao").textContent = PERFIL_ATUAL.acomodacao;
+      document.getElementById("val-transporte").textContent = PERFIL_ATUAL.transporte;
+
+      PERFIL_ATUAL.orcamento = Math.max(100, Number(document.getElementById("in-orcamento").value) || 3000);
+      PERFIL_ATUAL.dias = Math.max(1, Number(document.getElementById("in-dias").value) || 4);
+      PERFIL_ATUAL.pessoas = Math.max(1, Number(document.getElementById("in-pessoas").value) || 2);
+      PERFIL_ATUAL.mes = Number(document.getElementById("sel-mes").value);
+      PERFIL_ATUAL.estilo = document.getElementById("sel-estilo").value;
+      PERFIL_ATUAL.tipo_passeio = document.getElementById("sel-passeio").value;
+
+      atualizarResumoPerfilUI();
+      executarSimulacao();
+    }
+
+    function alternarChave(id, valor) {
+      CFG_ATUAL[id] = Boolean(valor);
+      document.getElementById(`card-key-${id}`).classList.toggle("active", Boolean(valor));
+      atualizarBotoesPresetChaves();
+      executarSimulacao();
+    }
+
+    function definirTodasChaves(valor) {
+      Object.keys(CFG_ATUAL).forEach(k => {
+        CFG_ATUAL[k] = valor;
+        const chk = document.getElementById(`chk-key-${k}`);
+        const card = document.getElementById(`card-key-${k}`);
+        if (chk) chk.checked = valor;
+        if (card) card.classList.toggle("active", valor);
+      });
+      atualizarBotoesPresetChaves();
+      executarSimulacao();
+    }
+
+    function atualizarBotoesPresetChaves() {
+      const nAtivas = Object.values(CFG_ATUAL).filter(Boolean).length;
+      document.getElementById("contador-chaves-ativas").textContent = `${nAtivas}/6 ativas`;
+      document.getElementById("btn-cfg-ajustado").classList.toggle("active", nAtivas === 6);
+      document.getElementById("btn-cfg-artigo").classList.toggle("active", nAtivas === 0);
+    }
+
+    async function executarSimulacao() {
+      const resp = await fetch("/api/simular", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ perfil: PERFIL_ATUAL, cfg: CFG_ATUAL }),
+      });
+      ULTIMA_SIMULACAO = await resp.json();
+
+      const top1 = ULTIMA_SIMULACAO.ranking[0];
+      document.getElementById("kpi-sim-top1").textContent = top1 ? `${top1.nome} (${top1.uf})` : "—";
+      document.getElementById("kpi-sim-top1-sub").textContent = top1
+        ? `Score ${fmtNum(top1.score, 2)} / 20 · Confiança ${fmtNum(top1.confianca, 2)}`
+        : "—";
+
+      document.getElementById("kpi-sim-regras").textContent = `${ULTIMA_SIMULACAO.n_regras.toLocaleString("pt-BR")} regras`;
+      document.getElementById("kpi-sim-arquitetura").textContent = CFG_ATUAL.hierarquia
+        ? "Hierárquico (3 subsistemas)"
+        : `Bloco único (${ULTIMA_SIMULACAO.empates} empate${ULTIMA_SIMULACAO.empates === 1 ? "" : "s"})`;
+
+      const cArt = ULTIMA_SIMULACAO.comparacao_artigo;
+      document.getElementById("kpi-sim-tau-art").textContent = `τ = ${fmtNum(cArt.tau, 2)}`;
+      document.getElementById("kpi-sim-top3-art").textContent =
+        `Top-3 comum: ${fmtNum(cArt.top3_pct, 0)}% · 1º Artigo: ${cArt.primeiro_artigo}`;
+
+      document.getElementById("kpi-sim-tempo").textContent = `${fmtNum(ULTIMA_SIMULACAO.tempo_ms, 1)} ms`;
+      document.getElementById("kpi-sim-destinos").textContent = `${ULTIMA_SIMULACAO.n_destinos} destinos avaliados`;
+
+      if (DESTINO_SIM_SELECIONADO && !ULTIMA_SIMULACAO.ranking.some(r => r.id === DESTINO_SIM_SELECIONADO)) {
+        DESTINO_SIM_SELECIONADO = top1 ? top1.id : null;
+      }
+
+      renderizarTop3Cards();
+      renderizarTabelaRanking();
+      if (document.getElementById("drawer-raiox").classList.contains("open")) {
+        renderizarRaioX();
+      }
+    }
+
+    function formatarDeltaArtigo(d) {
+      if (d.delta_pos_artigo > 0) {
+        return `<span class="delta-pos delta-up" title="Era ${d.pos_artigo}º na variante Artigo">▲ +${d.delta_pos_artigo}</span>`;
+      }
+      if (d.delta_pos_artigo < 0) {
+        return `<span class="delta-pos delta-down" title="Era ${d.pos_artigo}º na variante Artigo">▼ ${d.delta_pos_artigo}</span>`;
+      }
+      return `<span class="delta-pos delta-same" title="Mesma posição na variante Artigo">= (${d.pos_artigo}º)</span>`;
+    }
+
+    function renderizarTop3Cards() {
+      const cont = document.getElementById("podium-top3");
+      if (!ULTIMA_SIMULACAO || !ULTIMA_SIMULACAO.ranking.length) {
+        cont.innerHTML = "";
+        return;
+      }
+      const top3 = ULTIMA_SIMULACAO.ranking.slice(0, 3);
+      const rotulos = ["1º Colocado", "2º Colocado", "3º Colocado"];
+
+      cont.innerHTML = top3.map((d, idx) => {
+        const pctScore = Math.min(100, Math.max(0, (d.score / 20) * 100));
+        const dentroOrc = d.custo_total <= PERFIL_ATUAL.orcamento;
+        return `
+          <div class="podium-card rank-${idx + 1}" onclick="selecionarDestinoSim('${d.id}')">
+            <div class="podium-Card-top">
+              <span class="podium-rank">${rotulos[idx]}</span>
+              <span class="podium-cta">Raio-X →</span>
+            </div>
+            <div class="podium-dest">
+              ${escapaHtml(d.nome)} <span class="podium-uf">(${escapaHtml(d.uf)})</span>
+            </div>
+            <div class="bar-inline">
+              <div class="bar-track" style="flex:1;"><div class="bar-fill-score" style="width:${pctScore}%;"></div></div>
+              <b style="font-size:15px;color:var(--navy);">${fmtNum(d.score, 2)}</b>
+            </div>
+            <div class="podium-meta">
+              <span style="color:${dentroOrc ? '#0f766e' : '#dc2626'};font-weight:600;">${fmtReais(d.custo_total)}</span>
+              <span>· ${fmtNum(d.chuva_mes_mm, 0)} mm</span>
+              <span>· ${formatarDeltaArtigo(d)}</span>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function alternarMostrarTodosRanking() {
+      MOSTRAR_TODOS_RANKING = !MOSTRAR_TODOS_RANKING;
+      renderizarTabelaRanking();
+    }
+
+    function renderizarTabelaRanking() {
+      if (!ULTIMA_SIMULACAO) return;
+      const termo = (document.getElementById("busca-ranking").value || "").trim().toLowerCase();
+      const tbody = document.getElementById("tbody-ranking");
+      const rodape = document.getElementById("rodape-tabela-ranking");
+
+      const filtrados = ULTIMA_SIMULACAO.ranking.filter(d =>
+        !termo || d.nome.toLowerCase().includes(termo) || d.uf.toLowerCase().includes(termo) || d.id.toLowerCase().includes(termo)
+      );
+
+      const limite = (!termo && !MOSTRAR_TODOS_RANKING) ? 15 : filtrados.length;
+      const visiveis = filtrados.slice(0, limite);
+
+      tbody.innerHTML = visiveis.map(d => {
+        const pctScore = Math.min(100, Math.max(0, (d.score / 20) * 100));
+        const pctConf = Math.min(100, Math.max(0, d.confianca * 100));
+        const sel = d.id === DESTINO_SIM_SELECIONADO && document.getElementById("drawer-raiox").classList.contains("open") ? "selected" : "";
+        const dentroOrc = d.custo_total <= PERFIL_ATUAL.orcamento;
+
+        return `
+          <tr class="clickable-row ${sel}" onclick="selecionarDestinoSim('${d.id}')">
+            <td style="color:var(--muted);font-weight:700;">${d.posicao}º</td>
+            <td>
+              <b style="color:var(--navy);">${escapaHtml(d.nome)}</b>
+              <span style="color:var(--muted);">(${escapaHtml(d.uf)})</span>
+              ${d.incompleto ? `<span style="font-size:11px;color:var(--amber);margin-left:4px;" title="Atributos imputados: ${escapaHtml(d.imputados.join(', '))}">· imputado</span>` : ""}
+            </td>
+            <td>
+              <div class="bar-inline">
+                <div class="bar-track"><div class="bar-fill-score" style="width:${pctScore}%;"></div></div>
+                <b>${fmtNum(d.score, 2)}</b>
+              </div>
+            </td>
+            <td>
+              <div class="bar-inline">
+                <div class="bar-track sm"><div class="bar-fill-conf ${classeBarraConf(d.confianca)}" style="width:${pctConf}%;"></div></div>
+                <span style="color:var(--text-secondary);font-size:12.5px;">${fmtNum(d.confianca, 2)}</span>
+              </div>
+            </td>
+            <td>
+              <span style="color:${dentroOrc ? '#0f766e' : '#dc2626'};font-weight:600;">${fmtReais(d.custo_total)}</span>
+              <span style="color:var(--muted);font-size:11.5px;margin-left:4px;">${d.alta_temporada ? "Alta" : "Baixa"}</span>
+            </td>
+            <td style="color:var(--text-secondary);">${fmtNum(d.chuva_mes_mm, 0)} mm</td>
+            <td>${formatarDeltaArtigo(d)}</td>
+          </tr>
+        `;
+      }).join("");
+
+      if (!termo && filtrados.length > 15) {
+        rodape.innerHTML = `
+          <button type="button" class="chip-btn" onclick="alternarMostrarTodosRanking()">
+            ${MOSTRAR_TODOS_RANKING
+              ? "Mostrar apenas os Top-15 destinos"
+              : `Mostrar todos os ${filtrados.length} destinos`}
+          </button>
+        `;
+      } else {
+        rodape.innerHTML = "";
+      }
+    }
+
+    function abrirRaioXTop1() {
+      if (!ULTIMA_SIMULACAO || !ULTIMA_SIMULACAO.ranking.length) return;
+      selecionarDestinoSim(ULTIMA_SIMULACAO.ranking[0].id);
+    }
+
+    function selecionarDestinoSim(id) {
+      DESTINO_SIM_SELECIONADO = id;
+      renderizarRaioX();
+      abrirDrawer("drawer-raiox");
+      renderizarTabelaRanking();
+    }
+
+    function navegarRaioX(delta) {
+      if (!ULTIMA_SIMULACAO || !DESTINO_SIM_SELECIONADO) return;
+      const idx = ULTIMA_SIMULACAO.ranking.findIndex(r => r.id === DESTINO_SIM_SELECIONADO);
+      if (idx < 0) return;
+      const novoIdx = idx + delta;
+      if (novoIdx >= 0 && novoIdx < ULTIMA_SIMULACAO.ranking.length) {
+        selecionarDestinoSim(ULTIMA_SIMULACAO.ranking[novoIdx].id);
+      }
+    }
+
+    function renderizarRaioX() {
+      const cont = document.getElementById("xray-conteudo");
+      if (!ULTIMA_SIMULACAO || !DESTINO_SIM_SELECIONADO) return;
+      const idx = ULTIMA_SIMULACAO.ranking.findIndex(r => r.id === DESTINO_SIM_SELECIONADO);
+      const item = ULTIMA_SIMULACAO.ranking[idx];
+      if (!item) return;
+
+      document.getElementById("xray-pos-badge").textContent = `#${item.posicao} de ${ULTIMA_SIMULACAO.n_destinos}`;
+      document.getElementById("xray-titulo-destino").textContent = `${item.nome} (${item.uf})`;
+      document.getElementById("xray-subtitulo-destino").textContent =
+        `Confiança média nas entradas: ${fmtNum(item.confianca, 2)} · Variante com ${ULTIMA_SIMULACAO.n_regras.toLocaleString("pt-BR")} regras`;
+
+      document.getElementById("btn-xray-ant").disabled = idx <= 0;
+      document.getElementById("btn-xray-prox").disabled = idx >= ULTIMA_SIMULACAO.ranking.length - 1;
+      document.getElementById("btn-xray-abrir-ficha").onclick = () => abrirDestinoNoBanco(item.id);
+
+      const diffOrc = PERFIL_ATUAL.orcamento - item.custo_total;
+      const orcStatusTxt = diffOrc >= 0
+        ? `Folga de ${fmtReais(diffOrc)}`
+        : `Excede em ${fmtReais(Math.abs(diffOrc))}`;
+      const mesNome = MESES_ROTULO[(Number(PERFIL_ATUAL.mes) || 1) - 1] || "";
+
+      // Etapa 2: Subsistemas Hierárquicos (barras 0-10)
+      let subsistemasHtml = "";
+      if (CFG_ATUAL.hierarquia && item.intermediarios && Object.keys(item.intermediarios).length > 0) {
+        const rotulosGrupo = {
+          atratividade: { nome: "Atratividade", comp: "Tipo + Beleza + Clima" },
+          viabilidade: { nome: "Viabilidade", comp: "Orçamento + Infraestrutura" },
+          bem_estar: { nome: "Bem-Estar", comp: "Segurança + Passeio" },
+        };
+        subsistemasHtml = `
+          <div class="xray-section-box">
+            <h3 class="xray-section-title">
+              <span>Subsistemas Hierárquicos (0 a 10)</span>
+              <span class="subtle-tag">1ª Etapa</span>
+            </h3>
+            ${Object.entries(item.intermediarios).map(([g, gInfo]) => {
+              const meta = rotulosGrupo[g] || { nome: g, comp: "" };
+              const pct = Math.min(100, Math.max(0, (gInfo.score / 10) * 100));
+              return `
+                <div class="subsys-row">
+                  <div class="subsys-head">
+                    <span><b style="color:var(--navy);">${meta.nome}</b> <small style="color:var(--muted);">(${meta.comp})</small></span>
+                    <b style="color:var(--navy);">${fmtNum(gInfo.score, 2)} / 10</b>
+                  </div>
+                  <div class="bar-track lg"><div class="bar-fill-score" style="width:${pct}%;"></div></div>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        `;
+      } else {
+        subsistemasHtml = `
+          <div class="xray-section-box" style="background:var(--bg);">
+            <h3 class="xray-section-title" style="margin-bottom:4px;"><span>Subsistemas Hierárquicos</span></h3>
+            <div style="font-size:12.5px;color:var(--muted);">
+              A chave <b>Hierarquia</b> está desligada: todas as entradas disparam diretamente no bloco monolítico de ${ULTIMA_SIMULACAO.n_regras.toLocaleString("pt-BR")} regras.
+            </div>
+          </div>
+        `;
+      }
+
+      // Etapa 3: Acordeão fechado por padrão com detalhes matemáticos
+      const nomesEntradas = {
+        tipo: "Tipo de destino (falta 0–10)",
+        beleza: "Beleza cênica (falta 0–10)",
+        seguranca: "Segurança (falta 0–10)",
+        orcamento: CFG_ATUAL.orcamento_pct ? "Orçamento (folga relativa)" : "Orçamento (folga em US$)",
+        infraestrutura: "Infraestrutura (falta 0–10)",
+        passeio: "Passeio & atividades (nota 0–10)",
+        clima: "Clima no mês (nota 0–10)",
+      };
+
+      const entradasHtml = Object.entries(item.entradas).map(([chave, info]) => {
+        const termosHtml = Object.entries(info.termos).map(([rot, grau]) =>
+          `<span class="term-chip ${grau > 0.01 ? 'active' : ''}">${escapaHtml(rot)}: ${fmtNum(grau, 2)}</span>`
+        ).join("");
+        return `
+          <div class="math-var-row">
+            <div style="display:flex;justify-content:space-between;gap:8px;font-size:12.5px;">
+              <b style="color:var(--navy);">${nomesEntradas[chave] || chave}</b>
+              <span style="color:var(--muted);">
+                x = <b style="color:var(--text);">${fmtNum(info.valor, 2)}</b> · c = ${fmtNum(info.confianca, 2)}${info.largura > 0 ? ` · w = ±${fmtNum(info.largura, 2)}` : ""}
+              </span>
+            </div>
+            <div class="term-chips">${termosHtml}</div>
+          </div>
+        `;
+      }).join("");
+
+      const saidaHtml = Object.entries(item.saida_termos).map(([rot, f]) =>
+        `<span class="term-chip ${f > 0.01 ? 'active' : ''}">${escapaHtml(rot)}: ${fmtNum(f, 2)}</span>`
+      ).join("");
+
+      cont.innerHTML = `
+        <!-- 1. Resumo aberto por padrão -->
+        <div class="xray-summary-grid">
+          <div class="xray-stat-card">
+            <div class="xray-stat-label">Score Final</div>
+            <div class="xray-stat-val">${fmtNum(item.score, 2)} <small style="font-size:12px;font-weight:500;color:var(--muted);">/ 20</small></div>
+            <div class="xray-stat-foot">Artigo: ${fmtNum(item.score_artigo, 2)} (${item.pos_artigo}º)</div>
+          </div>
+          <div class="xray-stat-card">
+            <div class="xray-stat-label">Custo × Orçamento</div>
+            <div class="xray-stat-val" style="color:${diffOrc >= 0 ? '#0f766e' : '#dc2626'};">${fmtReais(item.custo_total)}</div>
+            <div class="xray-stat-foot">${orcStatusTxt} (${item.alta_temporada ? "Alta" : "Baixa"})</div>
+          </div>
+          <div class="xray-stat-card">
+            <div class="xray-stat-label">Clima em ${mesNome}</div>
+            <div class="xray-stat-val">${fmtNum(item.chuva_mes_mm, 0)} <small style="font-size:12px;font-weight:500;color:var(--muted);">mm</small></div>
+            <div class="xray-stat-foot">Diária: ${fmtReais(item.diaria_pessoa)}/pessoa</div>
+          </div>
+        </div>
+
+        <!-- 2. Subsistemas Hierárquicos -->
+        ${subsistemasHtml}
+
+        <!-- 3. Detalhes matemáticos sob demanda -->
+        <details class="xray-math-details">
+          <summary>Ver detalhes matemáticos da inferência</summary>
+          <div class="xray-math-body">
+            <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;color:var(--muted);margin-bottom:8px;">
+              Fuzzificação das Entradas (${CFG_ATUAL.incerteza ? "Não-Singleton com abertura w" : "Singleton"})
+            </div>
+            ${entradasHtml}
+
+            <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;color:var(--muted);margin:18px 0 8px;">
+              Força dos Termos de Saída & Centróide [0, 20]
+            </div>
+            <div class="term-chips">${saidaHtml}</div>
+            <div style="margin-top:10px;font-size:12px;color:var(--muted);">
+              Agregação por máximo e defuzzificação por centróide → <b>${fmtNum(item.score, 4)}</b>.
+            </div>
+          </div>
+        </details>
+      `;
+    }
+
+    function abrirDestinoNoBanco(id) {
+      DESTINO_BANCO_SELECIONADO = id;
+      ABA_FICHA_ATUAL = "geral";
+      trocarAba("banco", document.getElementById("nav-btn-banco"));
+      renderizarMapaBrasil();
+      renderizarTabelaBanco();
+      renderizarFichaDestino();
+      abrirDrawer("drawer-ficha");
+    }
+
+    function abrirDestinoNoSimulador(id) {
+      DESTINO_SIM_SELECIONADO = id;
+      trocarAba("simulador", document.getElementById("nav-btn-simulador"));
+      selecionarDestinoSim(id);
+    }
+
+    // =========================================================================
+    // ABA 2: PAINEL DOS EXPERIMENTOS (E1 A E7)
+    // =========================================================================
+    function renderizarPainelExperimentos() {
+      const res = DADOS.resumo_experimentos;
+      if (!res || !res.e1) return;
+
+      const linhaAjustado = res.e3.linhas[res.e3.linhas.length - 1];
+      document.getElementById("exp-kpis").innerHTML = `
+        <div class="overview-kpi-card" onclick="trocarSubAbaExp('e1')">
+          <div class="strip-label">E1 · Replicação M1</div>
+          <div class="overview-kpi-val">${res.e1.bate} / ${res.e1.n}</div>
+          <div class="strip-sub">RMSE vs publicado: ${fmtNum(res.e1.rmse_artigo, 2)} pt →</div>
+        </div>
+        <div class="overview-kpi-card" onclick="trocarSubAbaExp('e2')">
+          <div class="strip-label">E2 · Manual × Vivo</div>
+          <div class="overview-kpi-val">τ = ${fmtNum(res.e2.tau_medio, 2)}</div>
+          <div class="strip-sub">Top-3 comum: ${fmtNum(res.e2.top3_pct, 0)}% (${res.e2.n_comuns} destinos) →</div>
+        </div>
+        <div class="overview-kpi-card" onclick="trocarSubAbaExp('e3')">
+          <div class="strip-label">E3 · Artigo × Ajustado</div>
+          <div class="overview-kpi-val">τ = ${fmtNum(linhaAjustado.tau_medio, 2)}</div>
+          <div class="strip-sub">Mesmo 1º em ${fmtNum(linhaAjustado.mesmo_1o_pct, 0)}% dos ${res.e3.n_perfis} perfis →</div>
+        </div>
+        <div class="overview-kpi-card" onclick="trocarSubAbaExp('e4')">
+          <div class="strip-label">E4 · Incerteza</div>
+          <div class="overview-kpi-val">τ = ${fmtNum(res.e4.tau_medio, 2)}</div>
+          <div class="strip-sub">|Δ score| médio: ${fmtNum(res.e4.dscore_abs, 2)} pt →</div>
+        </div>
+        <div class="overview-kpi-card" onclick="trocarSubAbaExp('e7')">
+          <div class="strip-label">E7 · Hierarquia</div>
+          <div class="overview-kpi-val">78 vs 3.645</div>
+          <div class="strip-sub">τ = ${fmtNum(res.e7.tau_medio, 2)} · Corr. = ${fmtNum(res.e7.corr, 2)} →</div>
+        </div>
+      `;
+
+      // E1
+      document.getElementById("tbody-e1").innerHTML = res.e1.linhas.map(ln => `
+        <tr>
+          <td>Exp. ${ln.experimento}</td>
+          <td><b>${escapaHtml(ln.local)}</b></td>
+          <td>${fmtNum(ln.score_artigo, 2)}</td>
+          <td>${fmtNum(ln.m1_anterior, 2)}</td>
+          <td><b>${fmtNum(ln.nosso, 2)}</b></td>
+          <td><span class="status-dot ${ln.bate_m1 ? 'green' : 'red'}">${ln.bate_m1 ? "Reproduz M1" : "Diverge"}</span></td>
+        </tr>
+      `).join("");
+
+      // E2
+      document.getElementById("tbody-e2").innerHTML = res.e2.top_notas.map(ln => {
+        const pctConf = Math.min(100, Math.max(0, Number(ln.confianca_vivo || 0) * 100));
+        return `
+          <tr>
+            <td><b>${escapaHtml(ln.destino)}</b></td>
+            <td><code style="font-size:12px;">${escapaHtml(ln.atributo)}</code></td>
+            <td>${fmtNum(ln.manual, 1)}</td>
+            <td><b>${fmtNum(ln.vivo, 1)}</b></td>
+            <td><span class="delta-pos ${ln.diferenca >= 0 ? 'delta-up' : 'delta-down'}">${ln.diferenca >= 0 ? "+" : ""}${fmtNum(ln.diferenca, 1)}</span></td>
+            <td>
+              <div class="bar-inline">
+                <div class="bar-track sm"><div class="bar-fill-conf ${classeBarraConf(ln.confianca_vivo)}" style="width:${pctConf}%;"></div></div>
+                <span>${fmtNum(ln.confianca_vivo, 2)}</span>
+              </div>
+            </td>
+          </tr>
+        `;
+      }).join("");
+
+      // E3
+      document.getElementById("badge-e3-escopo").textContent = `${res.e3.n_perfis} perfis × ${res.e3.n_destinos} destinos`;
+      document.getElementById("tbody-e3").innerHTML = res.e3.linhas.map(ln => `
+        <tr>
+          <td><b>${escapaHtml(ln.variante)}</b></td>
+          <td>${ln.n_regras.toLocaleString("pt-BR")}</td>
+          <td>${fmtNum(ln.mesmo_1o_pct, 0)}%</td>
+          <td>${fmtNum(ln.top3_pct, 0)}%</td>
+          <td><b>${fmtNum(ln.tau_medio, 2)}</b></td>
+          <td>${ln.empates.toLocaleString("pt-BR")}</td>
+        </tr>
+      `).join("");
+
+      const porPerfil = {};
+      (DADOS.e3_top3_teste || []).forEach(ln => {
+        if (!porPerfil[ln.perfil]) porPerfil[ln.perfil] = { artigo: [], ajustado: [] };
+        porPerfil[ln.perfil][ln.variante].push(`${ln.posicao}º ${escapaHtml(ln.destino)} (${ln.score})`);
+      });
+      document.getElementById("tbody-e3-perfis").innerHTML = Object.entries(porPerfil).map(([nome, obj]) => `
+        <tr>
+          <td><b>${escapaHtml(nome)}</b></td>
+          <td style="color:var(--text-secondary);">${obj.artigo.join("<br/>")}</td>
+          <td><b>${obj.ajustado.join("<br/>")}</b></td>
+        </tr>
+      `).join("");
+
+      // E4
+      const lnsE4 = res.e4.linhas || [];
+      const recorteE4 = [...lnsE4.slice(0, 6), ...lnsE4.slice(-6)];
+      document.getElementById("tbody-e4").innerHTML = recorteE4.map(ln => {
+        const pctConf = Math.min(100, Math.max(0, Number(ln.confianca_media || 0) * 100));
+        return `
+          <tr>
+            <td><b>${escapaHtml(ln.destino)}</b></td>
+            <td>
+              <span class="delta-pos ${ln.posicoes_ganhas_media >= 0 ? 'delta-up' : 'delta-down'}">
+                ${ln.posicoes_ganhas_media >= 0 ? "▲ +" : "▼ "}${fmtNum(ln.posicoes_ganhas_media, 2)} pos.
+              </span>
+            </td>
+            <td>${fmtNum(ln.delta_score_medio, 2)}</td>
+            <td>
+              <div class="bar-inline">
+                <div class="bar-track sm"><div class="bar-fill-conf ${classeBarraConf(ln.confianca_media)}" style="width:${pctConf}%;"></div></div>
+                <span>${fmtNum(ln.confianca_media, 2)}</span>
+              </div>
+            </td>
+          </tr>
+        `;
+      }).join("");
+
+      // E7
+      document.getElementById("tbody-e7").innerHTML = res.e7.linhas.map(ln => {
+        const ganho = ln.ms_por_destino_enumerando / ln.ms_por_destino_convolucao;
+        return `
+          <tr>
+            <td><b>${escapaHtml(ln.sistema)}</b></td>
+            <td>${ln.n_regras.toLocaleString("pt-BR")}</td>
+            <td>${fmtNum(ln.ms_por_destino_enumerando, 2)} ms</td>
+            <td><b>${fmtNum(ln.ms_por_destino_convolucao, 2)} ms</b></td>
+            <td><span class="subtle-tag green">${fmtNum(ganho, 1)}× mais rápido</span></td>
+          </tr>
+        `;
+      }).join("");
+      document.getElementById("resumo-e7-extra").innerHTML =
+        `Concordância entre sistema único e hierárquico nos ${res.e7.n_perfis} perfis: mesmo 1º colocado em <b>${fmtNum(res.e7.mesmo_1o_pct, 0)}%</b> · Top-3 em comum: <b>${fmtNum(res.e7.top3_pct, 0)}%</b> · τ de Kendall médio: <b>${fmtNum(res.e7.tau_medio, 2)}</b> · Diferença média absoluta de score: <b>${fmtNum(res.e7.dif_media, 2)} pt</b>.`;
+    }
+
+    // =========================================================================
+    // ABA 3: EXPLORADOR DO BANCO VIVO
+    // =========================================================================
+    function renderizarExploradorBanco() {
+      const rf = DADOS.resumo_fila;
+      const st = rf.por_status || {};
+      const nValidos = DADOS.destinos.filter(d => d.no_modelo).length;
+
+      document.getElementById("titulo-mapa-banco").textContent = `Mapa dos ${DADOS.destinos.length} Destinos Coletados`;
+      document.getElementById("titulo-tabela-banco").textContent = `Destinos com Arquivo JSON (${DADOS.destinos.length})`;
+      document.getElementById("legenda-completo").textContent = `Completo (${st.completo || 0})`;
+      document.getElementById("legenda-parcial").textContent = `Parcial (${st.parcial || 0})`;
+      document.getElementById("legenda-andamento").textContent = `Em andamento (${st.em_andamento || 0})`;
+
+      document.getElementById("banco-kpis").innerHTML = `
+        <div class="strip-item">
+          <span class="strip-label">Elegíveis no Modelo</span>
+          <div class="strip-val">${nValidos} destinos</div>
+          <span class="strip-sub">De ${DADOS.destinos.length} arquivos JSON no banco</span>
+        </div>
+        <div class="strip-item">
+          <span class="strip-label">Coleta Completa / Parcial</span>
+          <div class="strip-val" style="color:var(--teal);">${st.completo || 0} completos</div>
+          <span class="strip-sub">${st.parcial || 0} parciais · ${st.em_andamento || 0} em andamento</span>
+        </div>
+        <div class="strip-item">
+          <span class="strip-label">Fila Nacional MTur</span>
+          <div class="strip-val">${rf.total.toLocaleString("pt-BR")} municípios</div>
+          <span class="strip-sub">Clique abaixo para ver lotes e prioridades</span>
+        </div>
+        <div class="strip-item">
+          <span class="strip-label">Auditoria de Qualidade</span>
+          <div class="strip-val">${DADOS.alertas.length} alertas</div>
+          <span class="strip-sub">100% revisados em alertas.csv</span>
+        </div>
+      `;
+
+      document.getElementById("tbody-prioridades").innerHTML = rf.por_prioridade.map(p => `
+        <tr>
+          <td><b>Prioridade ${p.prioridade}</b></td>
+          <td>${p.completo || "—"}</td>
+          <td>${p.parcial || "—"}</td>
+          <td>${p.em_andamento || "—"}</td>
+          <td>${p.pendente.toLocaleString("pt-BR")}</td>
+          <td><b>${p.total.toLocaleString("pt-BR")}</b></td>
+        </tr>
+      `).join("");
+
+      document.getElementById("tbody-lotes").innerHTML = rf.lotes.map(l => {
+        const stTxt = Object.entries(l.status).map(([k, v]) => `${k}: ${v}`).join(", ");
+        const cls = l.status.em_andamento ? "blue" : (l.status.completo ? "green" : "");
+        return `
+          <tr>
+            <td><b>Lote ${String(l.lote).padStart(2, "0")}</b></td>
+            <td><code style="font-size:11.5px;color:var(--muted);">${escapaHtml(l.primeiro)} … ${escapaHtml(l.ultimo)}</code></td>
+            <td><span class="subtle-tag ${cls}">${escapaHtml(stTxt)}</span></td>
+          </tr>
+        `;
+      }).join("");
+
+      renderizarMapaBrasil();
+      renderizarTabelaBanco();
+    }
+
+    function renderizarMapaBrasil() {
+      const larg = 340, alt = 310;
+      const lonMin = -74, lonMax = -32;
+      const latMin = -34, latMax = 5.5;
+      const drawerAberto = document.getElementById("drawer-ficha").classList.contains("open");
+
+      const pontos = DADOS.destinos
+        .filter(d => d.coordenadas && d.coordenadas.lat != null && d.coordenadas.lon != null)
+        .map(d => {
+          const x = ((d.coordenadas.lon - lonMin) / (lonMax - lonMin)) * (larg - 28) + 14;
+          const y = ((latMax - d.coordenadas.lat) / (latMax - latMin)) * (alt - 28) + 14;
+          let cor = "#0284c7";
+          if (d.status_fila === "completo") cor = "#0d9488";
+          else if (d.status_fila === "parcial") cor = "#d97706";
+          const sel = drawerAberto && d.id === DESTINO_BANCO_SELECIONADO;
+          return `
+            <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${sel ? 7 : 4.3}"
+              fill="${cor}" stroke="${sel ? '#0f172a' : '#ffffff'}" stroke-width="${sel ? 2.4 : 1.1}"
+              style="cursor:pointer;" onclick="selecionarDestinoBanco('${d.id}')">
+              <title>${escapaHtml(d.nome)} (${escapaHtml(d.uf)}) — ${escapaHtml(d.status_fila)}</title>
+            </circle>
+          `;
+        }).join("");
+
+      document.getElementById("mapa-brasil").innerHTML = `
+        <svg viewBox="0 0 ${larg} ${alt}">
+          <rect width="${larg}" height="${alt}" rx="8" fill="#e0f2fe" />
+          ${pontos}
+        </svg>
+      `;
+    }
+
+    function renderizarTabelaBanco() {
+      const busca = (document.getElementById("busca-banco").value || "").trim().toLowerCase();
+      const fStatus = document.getElementById("filtro-status-banco").value;
+      const fModelo = document.getElementById("filtro-modelo-banco").value;
+      const drawerAberto = document.getElementById("drawer-ficha").classList.contains("open");
+
+      const filtrados = DADOS.destinos.filter(d => {
+        if (busca && !d.nome.toLowerCase().includes(busca) && !d.id.toLowerCase().includes(busca) && !d.uf.toLowerCase().includes(busca)) {
+          return false;
+        }
+        if (fStatus && d.status_fila !== fStatus) return false;
+        if (fModelo === "valido" && !d.no_modelo) return false;
+        if (fModelo === "incompleto" && !d.incompleto_no_modelo) return false;
+        if (fModelo === "excluido" && d.no_modelo) return false;
+        return true;
+      });
+
+      document.getElementById("tbody-banco").innerHTML = filtrados.map(d => {
+        const sel = drawerAberto && d.id === DESTINO_BANCO_SELECIONADO ? "selected" : "";
+        let clsSt = "blue";
+        let txtSt = "Em andamento";
+        if (d.status_fila === "completo") { clsSt = "green"; txtSt = "Completo"; }
+        else if (d.status_fila === "parcial") { clsSt = "amber"; txtSt = "Parcial"; }
+
+        let txtMod = `<span style="color:#0f766e;font-weight:600;">Válido</span>`;
+        if (!d.no_modelo) {
+          txtMod = `<span style="color:var(--muted);" title="${escapaHtml(d.motivo_exclusao || '')}">Excluído (${d.n_atributos_nulos} nulos)</span>`;
+        } else if (d.incompleto_no_modelo) {
+          txtMod = `<span style="color:var(--amber);font-weight:600;" title="Imputados: ${escapaHtml(d.imputados_no_modelo.join(', '))}">Imputado (${d.imputados_no_modelo.length})</span>`;
+        }
+
+        const pctConf = Math.min(100, Math.max(0, d.confianca_media_bruta * 100));
+
+        return `
+          <tr class="clickable-row ${sel}" onclick="selecionarDestinoBanco('${d.id}')">
+            <td>
+              <b style="color:var(--navy);">${escapaHtml(d.nome)}</b>
+              <span style="color:var(--muted);">(${escapaHtml(d.uf)})</span>
+            </td>
+            <td style="color:var(--text-secondary);">P${d.prioridade || "—"} · Cat. ${escapaHtml(d.mtur_categoria || "—")}</td>
+            <td><span class="status-dot ${clsSt}">${txtSt}</span></td>
+            <td style="font-size:12.5px;">${txtMod}</td>
+            <td>
+              <div class="bar-inline">
+                <div class="bar-track sm"><div class="bar-fill-conf ${classeBarraConf(d.confianca_media_bruta)}" style="width:${pctConf}%;"></div></div>
+                <span>${fmtNum(d.confianca_media_bruta, 2)}</span>
+              </div>
+            </td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    function selecionarDestinoBanco(id) {
+      DESTINO_BANCO_SELECIONADO = id;
+      renderizarFichaDestino();
+      abrirDrawer("drawer-ficha");
+      renderizarMapaBrasil();
+      renderizarTabelaBanco();
+    }
+
+    function trocarAbaFicha(aba, btn) {
+      ABA_FICHA_ATUAL = aba;
+      document.querySelectorAll("#ficha-abas .drawer-tab-btn").forEach(b => {
+        b.classList.toggle("active", b.getAttribute("data-ficha-tab") === aba);
+      });
+      renderizarConteudoAbaFicha();
+    }
+
+    function categorizarAtributo(chave) {
+      if (
+        chave.startsWith("tipo.") ||
+        chave === "beleza" ||
+        chave === "seguranca.percepcao_turista" ||
+        chave === "infra.acomodacao_qualidade" ||
+        chave === "transporte.acesso" ||
+        chave.startsWith("atividade.") ||
+        chave.startsWith("passeio.")
+      ) {
+        return "notas";
+      }
+      if (chave.startsWith("custo.") || chave.startsWith("temporada.")) {
+        return "custos";
+      }
+      return "clima";
+    }
+
+    function formatarValorResumoAtributo(chave, reg) {
+      if (!reg || reg.valor === null || reg.valor === undefined) {
+        return { texto: "Não disponível (nulo)", nulo: true, extraHtml: "" };
+      }
+      const val = reg.valor;
+      if (chave === "temporada.meses_alta" && Array.isArray(val)) {
+        if (val.length === 0) return { texto: "Sem alta definida", nulo: false, extraHtml: "" };
+        const nomes = val.map(m => MESES_ROTULO[(Number(m) || 1) - 1] || m).join(", ");
+        return { texto: nomes, nulo: false, extraHtml: "" };
+      }
+      if (Array.isArray(val) && val.length === 12) {
+        const nums = val.map(Number).filter(n => !Number.isNaN(n));
+        const gradeHtml = `
+          <div class="month-mini-grid">
+            ${val.map((v, idx) => `
+              <div class="month-cell">
+                <span>${MESES_ROTULO[idx]}</span>
+                <b>${v === null ? "—" : fmtNum(v, 0)}</b>
+              </div>
+            `).join("")}
+          </div>
+        `;
+        if (chave.includes("chuva")) {
+          const soma = nums.reduce((a, b) => a + b, 0);
+          return { texto: `${Math.round(soma).toLocaleString("pt-BR")} mm/ano`, nulo: false, extraHtml: gradeHtml };
+        }
+        const media = nums.length ? nums.reduce((a, b) => a + b, 0) / nums.length : 0;
+        return { texto: `Média ${fmtNum(media, 1)} ${reg.unidade || "°C"}`, nulo: false, extraHtml: gradeHtml };
+      }
+      if (Array.isArray(val)) {
+        return { texto: val.join(", "), nulo: false, extraHtml: "" };
+      }
+      if (chave.startsWith("custo.")) {
+        return { texto: `${fmtReais(val)} / dia`, nulo: false, extraHtml: "" };
+      }
+      if (chave === "populacao") {
+        return { texto: `${Math.round(Number(val)).toLocaleString("pt-BR")} hab.`, nulo: false, extraHtml: "" };
+      }
+      if (typeof val === "number") {
+        const casas = Number.isInteger(val) ? 0 : 1;
+        const sufixo = reg.unidade ? ` ${reg.unidade}` : "";
+        return { texto: `${fmtNum(val, casas)}${sufixo}`, nulo: false, extraHtml: "" };
+      }
+      return { texto: String(val), nulo: false, extraHtml: "" };
+    }
+
+    function renderizarListaAtributosCategoria(d, categoria) {
+      const entradas = Object.entries(d.atributos || {}).filter(([k, reg]) =>
+        reg && typeof reg === "object" && categorizarAtributo(k) === categoria
+      );
+      if (entradas.length === 0) {
+        return `<p style="color:var(--muted);">Nenhum atributo registrado nesta categoria.</p>`;
+      }
+
+      return entradas.map(([nomeAtr, reg]) => {
+        const rotulo = ROTULOS_ATRIBUTOS[nomeAtr] || nomeAtr;
+        const { texto, nulo, extraHtml } = formatarValorResumoAtributo(nomeAtr, reg);
+        const conf = (!nulo && reg.confianca != null) ? Number(reg.confianca) : null;
+        const pctConf = conf !== null ? Math.min(100, Math.max(0, conf * 100)) : 0;
+
+        const fontesHtml = (reg.fontes || []).map(f =>
+          `<div style="margin-top:4px;">
+            <a href="${escapaHtml(f.url)}" target="_blank" rel="noopener" style="color:var(--blue);text-decoration:none;font-weight:500;">
+              🔗 ${escapaHtml(f.titulo || f.url)}
+            </a>
+          </div>`
+        ).join("");
+
+        return `
+          <details class="attr-item">
+            <summary>
+              <div class="attr-name-wrap">
+                <span class="attr-label">${escapaHtml(rotulo)}</span>
+                <span class="attr-code">${escapaHtml(nomeAtr)}</span>
+              </div>
+              <div class="attr-right">
+                <div>
+                  <div class="attr-val ${nulo ? 'is-null' : ''}">${escapaHtml(texto)}</div>
+                  ${conf !== null ? `
+                    <div class="bar-inline" style="justify-content:flex-end;margin-top:3px;">
+                      <div class="bar-track sm"><div class="bar-fill-conf ${classeBarraConf(conf)}" style="width:${pctConf}%;"></div></div>
+                      <span style="font-size:11px;color:var(--muted);">${fmtNum(conf, 2)}</span>
+                    </div>
+                  ` : ""}
+                </div>
+                <span class="attr-chevron">▾</span>
+              </div>
+            </summary>
+            <div class="attr-body">
+              ${extraHtml}
+              <div>
+                ${nulo
+                  ? `<b>Motivo do nulo:</b> ${escapaHtml(reg.motivo || "Ainda não coletado nesta etapa.")}`
+                  : (reg.evidencia ? escapaHtml(reg.evidencia) : `<span style="color:var(--muted);">Sem observação textual adicional.</span>`)}
+              </div>
+              ${fontesHtml ? `<div style="margin-top:8px;padding-top:8px;border-top:1px dashed var(--border-strong);">${fontesHtml}</div>` : ""}
+            </div>
+          </details>
+        `;
+      }).join("");
+    }
+
+    function renderizarFichaDestino() {
+      const d = DADOS.destinos.find(x => x.id === DESTINO_BANCO_SELECIONADO);
+      if (!d) return;
+
+      const tagEl = document.getElementById("ficha-id-badge");
+      tagEl.textContent = `${d.id} · ${d.status_fila}`;
+      tagEl.className = "subtle-tag " + (d.status_fila === "completo" ? "green" : (d.status_fila === "parcial" ? "amber" : "blue"));
+
+      document.getElementById("ficha-titulo-destino").textContent = `${d.nome} (${d.uf})`;
+      document.getElementById("ficha-subtitulo-destino").textContent =
+        `Prioridade ${d.prioridade || "—"} · Categoria MTur ${d.mtur_categoria || "—"} · Confiança média ${fmtNum(d.confianca_media_bruta, 2)}`;
+
+      document.querySelectorAll("#ficha-abas .drawer-tab-btn").forEach(b => {
+        b.classList.toggle("active", b.getAttribute("data-ficha-tab") === ABA_FICHA_ATUAL);
+      });
+
+      const btnSim = document.getElementById("btn-ficha-simular");
+      if (d.no_modelo) {
+        btnSim.style.display = "inline-block";
+        btnSim.onclick = () => abrirDestinoNoSimulador(d.id);
+      } else {
+        btnSim.style.display = "none";
+      }
+
+      renderizarConteudoAbaFicha();
+    }
+
+    function renderizarConteudoAbaFicha() {
+      const cont = document.getElementById("ficha-destino-conteudo");
+      const d = DADOS.destinos.find(x => x.id === DESTINO_BANCO_SELECIONADO);
+      if (!d) return;
+
+      const btnExp = document.getElementById("btn-ficha-expandir-todos");
+      btnExp.style.visibility = ABA_FICHA_ATUAL === "geral" ? "hidden" : "visible";
+      btnExp.textContent = "Expandir evidências";
+
+      if (ABA_FICHA_ATUAL === "geral") {
+        const alertasDest = (DADOS.alertas || []).filter(a => a.id === d.id);
+        const alertasHtml = alertasDest.length > 0 ? `
+          <div class="xray-section-box" style="background:#fffbeb;border-color:#fde68a;">
+            <h3 class="xray-section-title" style="color:#b45309;">
+              <span>Alertas de Qualidade Revisados (${alertasDest.length})</span>
+            </h3>
+            ${alertasDest.map(a => `
+              <div style="font-size:12.5px;padding:8px 0;border-top:1px dashed #fcd34d;">
+                <div><span class="subtle-tag amber">${escapaHtml(a.regra)}</span> <b>${escapaHtml(a.detalhe)}</b></div>
+                <div style="color:var(--text-secondary);margin-top:4px;"><b>Resolução (${escapaHtml(a.status)}):</b> ${escapaHtml(a.resolucao)}</div>
+              </div>
+            `).join("")}
+          </div>
+        ` : `
+          <div class="xray-section-box" style="background:var(--bg);">
+            <span class="status-dot green">Nenhum alerta de anomalia pendente em <code>alertas.csv</code> para este destino.</span>
+          </div>
+        `;
+
+        cont.innerHTML = `
+          <div class="xray-summary-grid">
+            <div class="xray-stat-card">
+              <div class="xray-stat-label">Preenchimento</div>
+              <div class="xray-stat-val">${d.n_atributos_preenchidos} <small style="font-size:12px;color:var(--muted);">atrs</small></div>
+              <div class="xray-stat-foot">${d.n_atributos_nulos} nulo(s) no JSON</div>
+            </div>
+            <div class="xray-stat-card">
+              <div class="xray-stat-label">Confiança Bruta</div>
+              <div class="xray-stat-val">${fmtNum(d.confianca_media_bruta, 2)}</div>
+              <div class="xray-stat-foot">Escala normativa [0, 1]</div>
+            </div>
+            <div class="xray-stat-card">
+              <div class="xray-stat-label">Uso no Modelo</div>
+              <div class="xray-stat-val" style="font-size:16px;color:${d.no_modelo ? '#0f766e' : '#dc2626'};">
+                ${d.no_modelo ? (d.incompleto_no_modelo ? "Válido (Imput.)" : "Válido (100%)") : "Excluído"}
+              </div>
+              <div class="xray-stat-foot">Sessão: ${escapaHtml(d.sessao || "—")}</div>
+            </div>
+          </div>
+
+          <div class="xray-section-box">
+            <h3 class="xray-section-title"><span>Metadados & Notas de Coleta</span></h3>
+            <div style="font-size:13px;color:var(--text-secondary);display:grid;gap:6px;">
+              <div><b>Tipo geográfico:</b> ${escapaHtml(d.tipo_destino)} · <b>Atualizado em:</b> ${escapaHtml(d.atualizado_em || "—")}</div>
+              ${d.coordenadas && d.coordenadas.lat != null ? `<div><b>Coordenadas:</b> ${d.coordenadas.lat}, ${d.coordenadas.lon}</div>` : ""}
+              ${d.incompleto_no_modelo ? `<div style="color:var(--amber);"><b>Atributos imputados no modelo:</b> ${escapaHtml(d.imputados_no_modelo.join(", "))}</div>` : ""}
+              ${d.motivo_exclusao ? `<div style="color:var(--red);"><b>Motivo de exclusão do ranking:</b> ${escapaHtml(d.motivo_exclusao)}</div>` : ""}
+              ${d.observacao_fila ? `<div><b>Observação na fila:</b> ${escapaHtml(d.observacao_fila)}</div>` : ""}
+              ${d.notas ? `<div style="margin-top:6px;padding-top:10px;border-top:1px solid var(--border);line-height:1.55;">${escapaHtml(d.notas)}</div>` : ""}
+            </div>
+          </div>
+
+          ${alertasHtml}
+        `;
+        return;
+      }
+
+      cont.innerHTML = `
+        <div style="font-size:12.5px;color:var(--muted);margin-bottom:12px;">
+          Clique em qualquer atributo abaixo para revelar a evidência textual e os links das fontes primárias.
+        </div>
+        ${renderizarListaAtributosCategoria(d, ABA_FICHA_ATUAL)}
+      `;
+    }
+
+    function alternarTodosAtributosFicha() {
+      const itens = Array.from(document.querySelectorAll("#ficha-destino-conteudo details.attr-item"));
+      if (!itens.length) return;
+      const algumFechado = itens.some(el => !el.open);
+      itens.forEach(el => { el.open = algumFechado; });
+      document.getElementById("btn-ficha-expandir-todos").textContent =
+        algumFechado ? "Recolher evidências" : "Expandir evidências";
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      recarregarDados(false);
+    });
+  </script>
+</body>
+</html>
