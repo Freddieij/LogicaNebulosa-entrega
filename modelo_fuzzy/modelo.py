@@ -9,7 +9,7 @@ iguais (ver fuzzy.SistemaPorSoma).
 Alterações do grupo (uma chave liga/desliga para cada uma; ver CHAVES):
   pelo_menos    beleza, segurança e infraestrutura usam max(0, pedido - oferecido)
   orcamento_pct orçamento vira (orçamento - custo) / orçamento, universo -0,5 a 0,5
-  tipo_media    tipo composto vira 10 - média(s1, s2), em vez de 20 - (s1 + s2)
+  tipo_min      tipo composto vira 10 - min(s1, s2) (E fuzzy), em vez de 20 - (s1 + s2)
   clima         nova entrada: chuva do mês da viagem
   incerteza     a confiança do dado vira a largura do número fuzzy de entrada
   hierarquia    3 subsistemas pequenos + 1 final, em vez de um sistema único
@@ -20,7 +20,7 @@ from fuzzy import SistemaPorSoma, Variavel, gauss, gauss_ombro_direito, trap, tr
 
 CAMBIO = 5.5        # R$ por US$ (fixo). O artigo trabalha em US$, universo -500 a 500.
 
-CHAVES = ["pelo_menos", "orcamento_pct", "tipo_media", "clima", "incerteza", "hierarquia"]
+CHAVES = ["pelo_menos", "orcamento_pct", "tipo_min", "clima", "incerteza", "hierarquia"]
 ARTIGO = {k: False for k in CHAVES}           # replicação: tudo desligado
 AJUSTADO = {k: True for k in CHAVES}          # padrão do grupo: tudo ligado
 
@@ -115,13 +115,15 @@ def calcular_entradas(dest, perfil, cfg):
         return max(0.0, pedido - oferecido) if cfg["pelo_menos"] else abs(pedido - oferecido)
 
     e = {}
-    # Tipo: 10 - s (simples); 20 - (s1 + s2) (composto, artigo); 10 - média (tipo_media)
+    # Tipo: 10 - s (simples); 20 - (s1 + s2) (composto, artigo, cortado em 10); 10 - min (tipo_min).
+    # O min é o E fuzzy: quem pede praia E natureza quer os dois, e um tipo ausente não é compensado
+    # pelo outro (com a média, praia 0 e natureza 10 davam 5, "Moderada"; issue #81).
     tipos = [val[f"tipo.{t}"] for t in perfil["tipos"]]
     notas = [v for v, _ in tipos]
     if len(notas) == 1:
         tipo = 10 - notas[0]
-    elif cfg["tipo_media"]:
-        tipo = 10 - media(notas)
+    elif cfg["tipo_min"]:
+        tipo = 10 - min(notas)
     else:
         tipo = 10 * len(notas) - sum(notas)
     e["tipo"] = (tipo, media([c for _, c in tipos]))

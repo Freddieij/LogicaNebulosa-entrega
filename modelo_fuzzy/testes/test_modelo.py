@@ -127,7 +127,7 @@ def test_equacoes_de_entrada():
     assert abs(art["orcamento"][0] - (2000 - 200 * 5 * 2) / 5.5) < 1e-9   # janeiro = alta temporada
     assert art["passeio"][0] == 8 and "clima" not in art
     aj = calcular_entradas(d, PERFIL, AJUSTADO)
-    assert aj["tipo"][0] == 10 - 6                            # tipo_media
+    assert aj["tipo"][0] == 10 - 3                            # tipo_min: o tipo mais fraco (serra 3)
     assert aj["beleza"][0] == 0 and aj["seguranca"][0] == 0   # pelo_menos: destino melhor não perde
     assert aj["orcamento"][0] == (2000 - 2000) / 2000         # orcamento_pct
     assert aj["clima"][0] == 10 - 150 / 30                    # clima
@@ -142,7 +142,7 @@ def test_cada_chave_muda_so_o_que_deve():
     for k in CHAVES:
         e = calcular_entradas(d, perfil, config(ARTIGO, **{k: True}))
         mudou = {n for n in e if n not in base or abs(e[n][0] - base[n][0]) > 1e-12}
-        esperado = {"pelo_menos": {"beleza"}, "orcamento_pct": {"orcamento"}, "tipo_media": {"tipo"},
+        esperado = {"pelo_menos": {"beleza"}, "orcamento_pct": {"orcamento"}, "tipo_min": {"tipo"},
                     "clima": {"clima"}, "incerteza": set(), "hierarquia": set()}[k]
         assert mudou == esperado, (k, mudou)
 

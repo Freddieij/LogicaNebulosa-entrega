@@ -22,7 +22,7 @@ python3 frontend/servidor.py --porta 8080
 
 1. **Simulador Fuzzy em Tempo Real (2 colunas + Gaveta de Raio-X):**
    - Barra lateral enxuta com seleção rápida dos 4 perfis do grupo (`Frederico`, `Guilherme`, `Luiz Henrique`, `Maurício`), resumo compacto do perfil ativo e controles detalhados expansíveis sob demanda (*"Editar preferências"*).
-   - Chaveamento em tempo real das **6 alterações do modelo** (`pelo_menos`, `orcamento_pct`, `tipo_media`, `clima`, `incerteza`, `hierarquia`) com switches compactos e explicação matemática sob demanda (`?`).
+   - Chaveamento em tempo real das **6 alterações do modelo** (`pelo_menos`, `orcamento_pct`, `tipo_min`, `clima`, `incerteza`, `hierarquia`) com switches compactos e explicação matemática sob demanda (`?`).
    - Barra resumida de indicadores, destaque visual para o **Top-3 destinos** e tabela limpa (Top-15 inicial com expansão para todos os destinos válidos).
    - **Gaveta Lateral (Drawer) com Raio-X Mamdani:** ao clicar em qualquer destino, exibe o resumo executivo (score, custo × orçamento, clima), barras horizontais dos 3 subsistemas hierárquicos (0–10) e acordeão com os detalhes matemáticos de fuzzificação e defuzzificação centróide.
 2. **Painel dos Experimentos (E1 a E7 por Sub-abas):**

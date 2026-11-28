@@ -40,10 +40,10 @@ DESCRICAO_CHAVES = [
         "detalhe": "Substitui a diferença absoluta em US$ (câmbio fixo R$ 5,50) pela folga relativa ao orçamento total da viagem.",
     },
     {
-        "id": "tipo_media",
-        "titulo": "Média nos tipos",
-        "resumo": "10 − média(s₁, s₂) quando o viajante escolhe 2 tipos",
-        "detalhe": "Corrige a fórmula 20 − (s₁ + s₂) do artigo, que estourava o limite de 10 e truncava metade da escala.",
+        "id": "tipo_min",
+        "titulo": "Mínimo nos tipos (E fuzzy)",
+        "resumo": "10 − min(s₁, s₂) quando o viajante escolhe 2 tipos",
+        "detalhe": "Corrige a fórmula 20 − (s₁ + s₂) do artigo, que estourava o limite de 10, e exige os dois tipos ao mesmo tempo: um tipo ausente não é compensado pelo outro.",
     },
     {
         "id": "clima",

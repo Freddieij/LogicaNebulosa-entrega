@@ -56,7 +56,7 @@ Se `banco_vivo/destinos/` tiver arquivos, os experimentos usam o banco vivo; se 
 |---|---|---|
 | `pelo_menos` | beleza, segurança e infraestrutura usam `max(0, pedido − oferecido)`. Um destino melhor que o pedido não perde pontos. As pertinências não mudam | `\|pedido − oferecido\|` |
 | `orcamento_pct` | `(orçamento − custo)/orçamento`, universo de −0,5 a 0,5, com os termos do artigo ÷ 1000 | `(orçamento − custo)` em US$ (R$ 5,50), universo de −500 a 500 |
-| `tipo_media` | tipo composto = `10 − média(s1, s2)` (corrige a escala) | `20 − (s1 + s2)`, que passa de 10 e é cortado |
+| `tipo_min` | tipo composto = `10 − min(s1, s2)`, o E fuzzy: corrige a escala sem deixar um tipo ausente ser compensado pelo outro (issue #81; antes era a média, `tipo_media`) | `20 − (s1 + s2)`, que passa de 10 e é cortado |
 | `clima` | nova entrada `clip(10 − chuva_do_mês/30, 0, 10)`, com Ruim, Regular e Bom (pesos 1 a 3) | (não existe) |
 | `incerteza` | a confiança `c` vira a largura do número fuzzy de entrada (fuzzificação não-singleton) | entrada singleton |
 | `hierarquia` | 3 subsistemas + 1 final (78 regras) | sistema único (1215 regras; 3645 com clima) |
