@@ -245,7 +245,7 @@
       "sessao": "lote-19"
     },
     "tipo.praia": {
-      "valor": 7,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.5,
@@ -266,9 +266,9 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Praias fluviais de areia no Araguaia (Quarto Crescente na Beira-Rio, Cipó, Orlei) e praia das Thermas; auge em julho. Rio, sem mar nem ondas.",
+      "evidencia": "Praias fluviais de areia no Araguaia (Quarto Crescente na Beira-Rio, Cipó, Orlei) e praia das Thermas; auge em julho. Rio, sem mar nem ondas. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (7) está em extra.praia_fluvial.",
       "coletado_em": "2026-11-28",
-      "sessao": "lote-19"
+      "sessao": "migrar_praia_fluvial"
     },
     "tipo.serra": {
       "valor": 2,
@@ -808,6 +808,32 @@
         }
       ],
       "evidencia": "Day-use das Thermas, R$ 30 por pessoa, sem almoço (2019). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "extra.praia_fluvial": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/brasilia/2023/07/17/cidade-goiana-na-divisa-com-o-mato-grosso-tem-belissimas-praias-aguas-termais-e-muita-aventura/",
+          "titulo": "Cidade goiana na divisa com o Mato Grosso tem belíssimas praias, águas termais e aventura – Curta Mais (jul/2023)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://diariodoturismo.com.br/temporada-no-rio-araguaia-ganha-mais-conforto-e-atracoes/",
+          "titulo": "Temporada no Rio Araguaia ganha mais conforto e atrações – Diário do Turismo (jul/2019)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://goias.gov.br/observatoriodoturismo/wp-content/uploads/sites/64/2026/01/Aragarcas-Pesquisa-Demanda-Temporada-Araguaia-2013.pdf",
+          "titulo": "Pesquisa de demanda, Temporada Araguaia – Aragarças – Goiás Turismo (2013)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Praias fluviais de areia no Araguaia (Quarto Crescente na Beira-Rio, Cipó, Orlei) e praia das Thermas; auge em julho. Rio, sem mar nem ondas.",
       "coletado_em": "2026-11-28",
       "sessao": "lote-19"
     }

@@ -195,7 +195,7 @@
       "sessao": "coleta-02"
     },
     "tipo.praia": {
-      "valor": 5,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.4,
@@ -216,9 +216,9 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Praias de rio (Praia Grande, Ilha do Caju) surgem no Rio Branco na seca (out-mar/abr), a R$ 2-2,50 de barco do centro; sazonais.",
+      "evidencia": "Praias de rio (Praia Grande, Ilha do Caju) surgem no Rio Branco na seca (out-mar/abr), a R$ 2-2,50 de barco do centro; sazonais. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (5) está em extra.praia_fluvial.",
       "coletado_em": "2026-11-13",
-      "sessao": "coleta-02"
+      "sessao": "migrar_praia_fluvial"
     },
     "tipo.serra": {
       "valor": 1,
@@ -799,6 +799,32 @@
         }
       ],
       "evidencia": "Passeio de barco ao pôr do sol (Civitatis), R$ 300 por pessoa (2022-26). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.praia_fluvial": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.essemundoenosso.com.br/o-que-fazer-em-boa-vista",
+          "titulo": "O que fazer em Boa Vista: a Praia Grande no Rio Branco - Esse Mundo é Nosso (atualizado out/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/o-que-fazer-no-rio-branco-em-boa-vista/",
+          "titulo": "O que fazer no rio Branco em Boa Vista - Portal Amazônia (mai/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Boa_Vista",
+          "titulo": "Boa Vista - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Praias de rio (Praia Grande, Ilha do Caju) surgem no Rio Branco na seca (out-mar/abr), a R$ 2-2,50 de barco do centro; sazonais.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

@@ -211,7 +211,7 @@
       "sessao": "lote-38"
     },
     "tipo.praia": {
-      "valor": 5,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.5,
@@ -227,9 +227,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Praia artificial de água doce (Prainha) às margens do Rio Grande a 2 km do centro, muito procurada por banhistas; não é litoral.",
+      "evidencia": "Praia artificial de água doce (Prainha) às margens do Rio Grande a 2 km do centro, muito procurada por banhistas; não é litoral. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (5) está em extra.praia_fluvial.",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-38"
+      "sessao": "migrar_praia_fluvial"
     },
     "tipo.serra": {
       "valor": 0,
@@ -694,6 +694,27 @@
         }
       ],
       "evidencia": "Prainha gratuita (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "extra.praia_fluvial": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/SP/124/miguelopolis",
+          "titulo": "Miguelópolis (SP) – Guia do Turismo Brasil",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2022/12/12/familia-se-despede-de-jovem-que-morreu-afogado-durante-festa-na-praia-artificial-de-miguelopolis-sp.ghtml",
+          "titulo": "Afogamento na praia artificial de Miguelópolis – g1 (12/12/2022)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praia artificial de água doce (Prainha) às margens do Rio Grande a 2 km do centro, muito procurada por banhistas; não é litoral.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-38"
     }

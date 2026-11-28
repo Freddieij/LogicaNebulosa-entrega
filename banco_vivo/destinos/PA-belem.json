@@ -211,7 +211,7 @@
       "sessao": "coleta-02"
     },
     "tipo.praia": {
-      "valor": 5,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.5,
@@ -232,9 +232,9 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Praias de rio no próprio município: ilha de Mosqueiro (~70 km do centro, 15 praias liberadas em 2025) e Outeiro; lotam em julho, mas são secundárias para o turista.",
+      "evidencia": "Praias de rio no próprio município: ilha de Mosqueiro (~70 km do centro, 15 praias liberadas em 2025) e Outeiro; lotam em julho, mas são secundárias para o turista. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (5) está em extra.praia_fluvial.",
       "coletado_em": "2026-11-13",
-      "sessao": "coleta-02"
+      "sessao": "migrar_praia_fluvial"
     },
     "tipo.serra": {
       "valor": 0,
@@ -824,6 +824,32 @@
         }
       ],
       "evidencia": "Tour Belém colonial, R$ 180 por pessoa (Civitatis, 2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.praia_fluvial": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Belém",
+          "titulo": "Belém - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://diariodopara.com.br/belem/mosqueiro-deve-liderar-procura-no-veraneio-com-ferias-escolares-mais-curtas-em-2025/",
+          "titulo": "Mosqueiro deve liderar procura no veraneio - Diário do Pará (2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://dol.com.br/noticias/para/912872/outeiro-e-mosqueiro-estao-na-expectativa-para-o-mes-de-julho",
+          "titulo": "Outeiro e Mosqueiro estão na expectativa para o mês de julho - DOL",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Praias de rio no próprio município: ilha de Mosqueiro (~70 km do centro, 15 praias liberadas em 2025) e Outeiro; lotam em julho, mas são secundárias para o turista.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

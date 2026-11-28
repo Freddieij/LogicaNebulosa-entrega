@@ -211,7 +211,7 @@
       "sessao": "lote-09"
     },
     "tipo.praia": {
-      "valor": 6,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.4,
@@ -232,9 +232,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Praias fluviais sazonais em ilhas e margens do Xingu (Massanori, Cajueiro, Tucunaré, Pedral), com banho, pesca e acampamento na seca.",
+      "evidencia": "Praias fluviais sazonais em ilhas e margens do Xingu (Massanori, Cajueiro, Tucunaré, Pedral), com banho, pesca e acampamento na seca. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (6) está em extra.praia_fluvial.",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-09"
+      "sessao": "migrar_praia_fluvial"
     },
     "tipo.serra": {
       "valor": 2,
@@ -796,6 +796,32 @@
         }
       ],
       "evidencia": "Visita à UHE Belo Monte gratuita (nov/2026); não há preço de barco. (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "extra.praia_fluvial": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://diariodopara.com.br/encartes/na-estrada-com-o-diario/altamira-a-capital-da-transamazonica-e-suas-experiencias-incriveis/",
+          "titulo": "Altamira, a capital da Transamazônica, e suas experiências incríveis – Diário do Pará (14/07/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kupi.com/en/explore/brazil/altamira",
+          "titulo": "Altamira – Kupi (guia de viagem)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/turismo/altamira-curiosidades-para/",
+          "titulo": "6 curiosidades que vão fazer você querer visitar Altamira – Portal Amazônia (27/11/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praias fluviais sazonais em ilhas e margens do Xingu (Massanori, Cajueiro, Tucunaré, Pedral), com banho, pesca e acampamento na seca.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     }

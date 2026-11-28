@@ -245,7 +245,7 @@
       "sessao": "lote-08"
     },
     "tipo.praia": {
-      "valor": 7,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.7,
@@ -261,9 +261,9 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Praias de água doce de areia branca no Rio Araguaia (Praia do Bosque, Quarto Crescente) na seca (maio–setembro), com barracas, shows e grande procura em julho.",
+      "evidencia": "Praias de água doce de areia branca no Rio Araguaia (Praia do Bosque, Quarto Crescente) na seca (maio–setembro), com barracas, shows e grande procura em julho. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (7) está em extra.praia_fluvial.",
       "coletado_em": "2026-11-26",
-      "sessao": "lote-08"
+      "sessao": "migrar_praia_fluvial"
     },
     "tipo.serra": {
       "valor": 9,
@@ -759,6 +759,27 @@
       "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio de barco ou cachoeiras de ~R$ 120, sem serviço específico nomeado (2025/2026); não é preço observado.",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "extra.praia_fluvial": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/barra-do-garcas/",
+          "titulo": "Barra do Garças – Viagens e Caminhos",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://agazetadovale.com.br/2025/07/11/ferias-barra-do-garcas-tem-uma-vasta-programacao-para-receber-os-turistas-no-mes-de-julho/",
+          "titulo": "Férias: Barra do Garças tem vasta programação em julho – A Gazeta do Vale (jul/2025)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Praias de água doce de areia branca no Rio Araguaia (Praia do Bosque, Quarto Crescente) na seca (maio–setembro), com barracas, shows e grande procura em julho.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q577720 (P625)."

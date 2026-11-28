@@ -245,7 +245,7 @@
       "sessao": "coleta-02"
     },
     "tipo.praia": {
-      "valor": 7,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.6,
@@ -266,9 +266,9 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Seis praias de água doce no lago da UHE Lajeado (Graciosa, Prata, Arnos, Buritis...) com estrutura, abertas o ano todo; doce, não mar: âncora 7, não 10.",
+      "evidencia": "Seis praias de água doce no lago da UHE Lajeado (Graciosa, Prata, Arnos, Buritis...) com estrutura, abertas o ano todo; doce, não mar: âncora 7, não 10. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (7) está em extra.praia_fluvial.",
       "coletado_em": "2026-11-13",
-      "sessao": "coleta-02"
+      "sessao": "migrar_praia_fluvial"
     },
     "tipo.serra": {
       "valor": 5,
@@ -874,6 +874,32 @@
         }
       ],
       "evidencia": "Ilha do Canela R$ 50 mais cachoeira R$ 25 por pessoa (2022–26). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.praia_fluvial": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/tchibum-conheca-seis-praias-de-palmas-para-espantar-o-calor/",
+          "titulo": "Tchibum: conheça seis praias de Palmas - Portal Amazônia (07/11/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://conexaoto.com.br/2025/08/14/temporada-de-praia-2025-injeta-quase-r-1-bilhao-na-economia-tocantinense",
+          "titulo": "Temporada de Praia 2025 injeta quase R$ 1 bilhão na economia tocantinense - Conexão Tocantins (14/08/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fuiserviajante.com/?p=32031",
+          "titulo": "O que fazer em Palmas TO - Fui Ser Viajante (atualizado 12/09/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Seis praias de água doce no lago da UHE Lajeado (Graciosa, Prata, Arnos, Buritis...) com estrutura, abertas o ano todo; doce, não mar: âncora 7, não 10.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

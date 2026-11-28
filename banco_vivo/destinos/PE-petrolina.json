@@ -213,7 +213,7 @@
       "sessao": "lote-09"
     },
     "tipo.praia": {
-      "valor": 5,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.4,
@@ -229,9 +229,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Praias de rio: Ilha do Fogo junto à ponte, Rodeadouro (barco R$ 5) e Balneário de Pedrinhas a 30 km; lazer relevante, sem mar.",
+      "evidencia": "Praias de rio: Ilha do Fogo junto à ponte, Rodeadouro (barco R$ 5) e Balneário de Pedrinhas a 30 km; lazer relevante, sem mar. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (5) está em extra.praia_fluvial.",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-09"
+      "sessao": "migrar_praia_fluvial"
     },
     "tipo.serra": {
       "valor": 2,
@@ -809,6 +809,27 @@
         }
       ],
       "evidencia": "Passeio Vapor do Vinho, R$ 160 rateado em 2 dias, R$ 80 por dia (2023-26). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "extra.praia_fluvial": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.360meridianos.com/petrolina-juazeiro-o-que-fazer",
+          "titulo": "Petrolina e Juazeiro: o que fazer e onde ficar – 360meridianos (atual. 09/03/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Petrolina",
+          "titulo": "Petrolina – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praias de rio: Ilha do Fogo junto à ponte, Rodeadouro (barco R$ 5) e Balneário de Pedrinhas a 30 km; lazer relevante, sem mar.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     }

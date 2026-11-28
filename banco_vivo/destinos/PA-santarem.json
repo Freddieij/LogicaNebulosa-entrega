@@ -163,7 +163,7 @@
       "sessao": "lote-09"
     },
     "tipo.praia": {
-      "valor": 8,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.6,
@@ -184,9 +184,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Alter do Chão (distrito): praias de rio de areia branca no Tapajós (Ilha do Amor, Ponta do Cururu, Pindobal), só na seca (ago–dez).",
+      "evidencia": "Alter do Chão (distrito): praias de rio de areia branca no Tapajós (Ilha do Amor, Ponta do Cururu, Pindobal), só na seca (ago–dez). Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (8) está em extra.praia_fluvial.",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-09"
+      "sessao": "migrar_praia_fluvial"
     },
     "tipo.serra": {
       "valor": 2,
@@ -837,6 +837,32 @@
         }
       ],
       "evidencia": "Tour de barco completo em Alter do Chão, R$ 325 por pessoa (Civitatis, 2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "extra.praia_fluvial": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Alter_do_Chão",
+          "titulo": "Alter do Chão – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/alter-do-chao-para.html",
+          "titulo": "Alter do Chão – Guia Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/o-caribe-amazonico-esta-entre-as-praias-mais-bonitas-do-mundo-segundo-o-the-guardian-e-encanta-com-aguas-cristalinas-em-plena-amazonia/",
+          "titulo": "O Caribe Amazônico está entre as praias mais bonitas do mundo segundo o The Guardian – Correio Braziliense (03/06/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Alter do Chão (distrito): praias de rio de areia branca no Tapajós (Ilha do Amor, Ponta do Cururu, Pindobal), só na seca (ago–dez).",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     }

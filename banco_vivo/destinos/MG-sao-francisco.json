@@ -211,7 +211,7 @@
       "sessao": "lote-38"
     },
     "tipo.praia": {
-      "valor": 5,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.5,
@@ -222,9 +222,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Praia fluvial sazonal formada na margem esquerda do Rio São Francisco entre junho e outubro, com bares e fluxo regional; não é litoral.",
+      "evidencia": "Praia fluvial sazonal formada na margem esquerda do Rio São Francisco entre junho e outubro, com bares e fluxo regional; não é litoral. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (5) está em extra.praia_fluvial.",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-38"
+      "sessao": "migrar_praia_fluvial"
     },
     "tipo.serra": {
       "valor": 1,
@@ -713,6 +713,22 @@
         }
       ],
       "evidencia": "Orla e praia fluvial gratuitas; sem passeio pago na conta (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "extra.praia_fluvial": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Francisco_(Minas_Gerais)",
+          "titulo": "São Francisco (Minas Gerais) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praia fluvial sazonal formada na margem esquerda do Rio São Francisco entre junho e outubro, com bares e fluxo regional; não é litoral.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-38"
     }

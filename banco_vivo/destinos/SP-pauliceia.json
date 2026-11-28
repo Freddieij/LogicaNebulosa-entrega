@@ -211,7 +211,7 @@
       "sessao": "lote-39"
     },
     "tipo.praia": {
-      "valor": 5,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.4,
@@ -227,9 +227,9 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Balneário Municipal às margens do Rio Paraná (3 km do centro) usado para recreação e eventos, com praia fluvial; não há litoral oceânico.",
+      "evidencia": "Balneário Municipal às margens do Rio Paraná (3 km do centro) usado para recreação e eventos, com praia fluvial; não há litoral oceânico. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (5) está em extra.praia_fluvial.",
       "coletado_em": "2026-11-28",
-      "sessao": "lote-39"
+      "sessao": "migrar_praia_fluvial"
     },
     "tipo.serra": {
       "valor": 0,
@@ -682,6 +682,27 @@
         }
       ],
       "evidencia": "Pesca com barco, motor e guia na Pousada do Sol, R$ 200 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "extra.praia_fluvial": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.pauliceia.sp.gov.br/site/turismo/",
+          "titulo": "Portal do Turismo – Prefeitura Municipal de Paulicéia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pousadaaram.com.br/",
+          "titulo": "Pousada Aram – Paulicéia-SP",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Balneário Municipal às margens do Rio Paraná (3 km do centro) usado para recreação e eventos, com praia fluvial; não há litoral oceânico.",
       "coletado_em": "2026-11-28",
       "sessao": "lote-39"
     }

@@ -195,7 +195,7 @@
       "sessao": "lote-38"
     },
     "tipo.praia": {
-      "valor": 6,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.5,
@@ -206,9 +206,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Balneário Municipal às margens do Rio Paraná com ampla faixa de areia, área delimitada para natação, tobogã, quiosques e camping; água doce.",
+      "evidencia": "Balneário Municipal às margens do Rio Paraná com ampla faixa de areia, área delimitada para natação, tobogã, quiosques e camping; água doce. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (6) está em extra.praia_fluvial.",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-38"
+      "sessao": "migrar_praia_fluvial"
     },
     "tipo.serra": {
       "valor": 0,
@@ -705,6 +705,22 @@
         }
       ],
       "evidencia": "Balneário gratuito (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "extra.praia_fluvial": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.panorama.sp.gov.br/?pag=T1RVPU9EZz1PV0k9T1RrPU9UUT1OMlE9T0dNPU9XST1PR1U9T0dNPU9HWT1PV009T1dZPQ==&id=1150&idmenu=327",
+          "titulo": "Balneário Municipal – Prefeitura de Panorama (SP)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Balneário Municipal às margens do Rio Paraná com ampla faixa de areia, área delimitada para natação, tobogã, quiosques e camping; água doce.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-38"
     }

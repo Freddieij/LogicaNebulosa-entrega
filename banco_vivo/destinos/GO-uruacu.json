@@ -211,7 +211,7 @@
       "sessao": "coleta-04"
     },
     "tipo.praia": {
-      "valor": 5,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.4,
@@ -232,9 +232,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Sem litoral: praia de lago (Generosa, ~7–8 km do centro, às margens da Serra da Mesa), cheia no carnaval, feriados e férias de julho.",
+      "evidencia": "Sem litoral: praia de lago (Generosa, ~7–8 km do centro, às margens da Serra da Mesa), cheia no carnaval, feriados e férias de julho. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (5) está em extra.praia_fluvial.",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-06"
+      "sessao": "migrar_praia_fluvial"
     },
     "tipo.serra": {
       "valor": 3,
@@ -798,6 +798,32 @@
       "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio de lancha ~R$ 50 marcado como estimado no texto; não é preço observado (2026).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "extra.praia_fluvial": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti56-948.pdf",
+          "titulo": "Município de Uruaçu – estudo Destino Turístico Inteligente, Observatório do Turismo Goiás Turismo/Sebrae-GO (2021)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/lago-gigante-no-estado-de-goias-e-uma-otima-opcao-para-quem-busca-sossego-e-contato-com-a-natureza/",
+          "titulo": "Lago gigante no estado de Goiás é uma ótima opção para quem busca sossego – Curta Mais",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Uruaçu",
+          "titulo": "Uruaçu – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem litoral: praia de lago (Generosa, ~7–8 km do centro, às margens da Serra da Mesa), cheia no carnaval, feriados e férias de julho.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q22067078 (P625)."

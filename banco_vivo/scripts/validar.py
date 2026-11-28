@@ -33,6 +33,8 @@ CAMPOS_DESTINO = ["id", "nome", "uf", "tipo_destino", "municipio_base_ibge", "mu
 CAMPOS_REGISTRO = ["valor", "unidade", "metodo", "confianca", "fontes", "evidencia",
                    "coletado_em", "sessao"]
 UFS = set("AC AL AP AM BA CE DF ES GO MA MT MS MG PA PB PR PE PI RJ RN RS RO RR SC SP SE TO".split())
+SEM_LITORAL = set("AC AM RO RR TO MT MS GO DF MG".split())
+TETO_PRAIA_FLUVIAL = 4        # issue #80: tipo.praia mede praia de mar
 DATA = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 ID = re.compile(r"^[A-Z]{2}-[a-z0-9]+(-[a-z0-9]+)*$")
 
@@ -144,6 +146,10 @@ def validar_destino(arq):
         erro = sem_passeio(d["atributos"])
         if erro:
             erros.append(erro)
+        praia = (d["atributos"].get("tipo.praia") or {}).get("valor")
+        if d["uf"] in SEM_LITORAL and num(praia) and praia > TETO_PRAIA_FLUVIAL:
+            erros.append(f"tipo.praia = {praia} numa UF sem litoral: praia de rio, lago ou represa vale no máximo "
+                         f"{TETO_PRAIA_FLUVIAL}, e a nota dela vai em extra.praia_fluvial (issue #80)")
     return erros, avisos
 
 

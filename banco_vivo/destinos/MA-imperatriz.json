@@ -213,7 +213,7 @@
       "sessao": "coleta-04"
     },
     "tipo.praia": {
-      "valor": 5,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.5,
@@ -239,9 +239,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Praias fluviais sazonais no Tocantins (Cacau, do Meio): surgem na seca (jul–set), 130 mil visitantes em 2026; não é praia de mar.",
+      "evidencia": "Praias fluviais sazonais no Tocantins (Cacau, do Meio): surgem na seca (jul–set), 130 mil visitantes em 2026; não é praia de mar. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (5) está em extra.praia_fluvial.",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-06"
+      "sessao": "migrar_praia_fluvial"
     },
     "tipo.serra": {
       "valor": 1,
@@ -856,6 +856,37 @@
         }
       ],
       "evidencia": "Praia gratuita; nenhum passeio pago na conta (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "extra.praia_fluvial": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://folhadobico.com.br/imperatriz-praias-recebem-130-mil-pessoas-durante-temporada-oficial-no-rio-tocantins/",
+          "titulo": "Imperatriz: praias recebem 130 mil pessoas durante temporada oficial no Rio Tocantins – Folha do Bico (15/09/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://imperatriz.ma.gov.br/noticias/praia-do-cacau-sera-inaugurada-oficialmente-nesta-quinta-feira-30.html",
+          "titulo": "Praia do Cacau será inaugurada oficialmente nesta quinta-feira (30) – Prefeitura de Imperatriz (29/07/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://blog.jamjoy.com.br/blog/o-que-fazer-em-imperatriz-12-pontos-turisticos-da-segunda-maior-cidade-do-maranhao",
+          "titulo": "O que fazer em Imperatriz: 12 pontos turísticos – Jamjoy (04/05/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Imperatriz_(Maranhão)",
+          "titulo": "Imperatriz (Maranhão) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praias fluviais sazonais no Tocantins (Cacau, do Meio): surgem na seca (jul–set), 130 mil visitantes em 2026; não é praia de mar.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-06"
     }

@@ -211,7 +211,7 @@
       "sessao": "lote-14"
     },
     "tipo.praia": {
-      "valor": 5,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.4,
@@ -227,9 +227,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Praias de água doce da represa de Jurumirim (Balneário Costa Azul, 'prainhas' artificiais): principal cartão-postal, mas de represa, sem mar.",
+      "evidencia": "Praias de água doce da represa de Jurumirim (Balneário Costa Azul, 'prainhas' artificiais): principal cartão-postal, mas de represa, sem mar. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (5) está em extra.praia_fluvial.",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-14"
+      "sessao": "migrar_praia_fluvial"
     },
     "tipo.serra": {
       "valor": 1,
@@ -723,6 +723,27 @@
       "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Passeio de R$ 0 sem motivo no registro; nenhum preço de passeio observado (2026).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "extra.praia_fluvial": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-avare-interior-de-sp/",
+          "titulo": "O que fazer em Avaré - São Paulo Secreto (16/05/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Avaré",
+          "titulo": "Avaré - Wikipedia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praias de água doce da represa de Jurumirim (Balneário Costa Azul, 'prainhas' artificiais): principal cartão-postal, mas de represa, sem mar.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q782812 (P625)."

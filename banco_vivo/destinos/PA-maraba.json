@@ -245,7 +245,7 @@
       "sessao": "lote-09"
     },
     "tipo.praia": {
-      "valor": 6,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.5,
@@ -266,9 +266,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Praia fluvial do Tucunaré (banco de areia de ~5 km2 no Tocantins, maio–out), o ponto mais visitado, e Praia do Geladinho; sazonais.",
+      "evidencia": "Praia fluvial do Tucunaré (banco de areia de ~5 km2 no Tocantins, maio–out), o ponto mais visitado, e Praia do Geladinho; sazonais. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (6) está em extra.praia_fluvial.",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-09"
+      "sessao": "migrar_praia_fluvial"
     },
     "tipo.serra": {
       "valor": 2,
@@ -828,6 +828,32 @@
         }
       ],
       "evidencia": "Travessia de barco ida e volta à praia, R$ 14 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "extra.praia_fluvial": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://diariodopara.com.br/cotidiano/praias-de-rio-e-grandes-shows-por-que-maraba-a-terra-da-castanha-virou-destino-de-ferias/",
+          "titulo": "Praias de rio e grandes shows: por que Marabá virou destino de férias – Diário do Pará",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/encartes/na-estrada-com-o-diario/conheca-maraba-a-princesa-do-rio-tocantins/",
+          "titulo": "Conheça Marabá, a princesa do Rio Tocantins – Diário do Pará (29/06/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.oliberal.com/para/periodo-de-ferias-e-calor-intenso-levam-turistas-a-praia-do-tucunare-em-maraba-1.1145144",
+          "titulo": "Período de férias e calor intenso levam turistas à Praia do Tucunaré – O Liberal (18/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praia fluvial do Tucunaré (banco de areia de ~5 km2 no Tocantins, maio–out), o ponto mais visitado, e Praia do Geladinho; sazonais.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     }

@@ -195,7 +195,7 @@
       "sessao": "lote-39"
     },
     "tipo.praia": {
-      "valor": 6,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.5,
@@ -211,9 +211,9 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Balneário Municipal no Rio Paraná com píer e passarela, além de bancos de areia e ilhas de águas cristalinas ('Jurerê Nacional'); praia fluvial.",
+      "evidencia": "Balneário Municipal no Rio Paraná com píer e passarela, além de bancos de areia e ilhas de águas cristalinas ('Jurerê Nacional'); praia fluvial. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (6) está em extra.praia_fluvial.",
       "coletado_em": "2026-11-28",
-      "sessao": "lote-39"
+      "sessao": "migrar_praia_fluvial"
     },
     "tipo.serra": {
       "valor": 0,
@@ -717,6 +717,27 @@
       "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Barco com guia no Rio Paraná, R$ 200 por pessoa (proxy regional: R$ 400 para 2 em Paulicéia, 2026); preço de outro município, não observado",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "extra.praia_fluvial": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://g1.globo.com/sp/presidente-prudente-regiao/especial-publicitario/prefeitura-municipal-de-rosana/noticia/2022/11/01/cercada-de-belezas-naturais-rosana-completa-32-anos-de-historia-e-locais-turisticos-marcantes-do-oeste-paulista.ghtml",
+          "titulo": "Cercada de belezas naturais, Rosana completa 32 anos – g1 / Prefeitura de Rosana",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.pousadadoisrios.com.br/",
+          "titulo": "Hotel Pousada Dois Rios – Rosana-SP",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Balneário Municipal no Rio Paraná com píer e passarela, além de bancos de areia e ilhas de águas cristalinas ('Jurerê Nacional'); praia fluvial.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q1795604 (P625)."

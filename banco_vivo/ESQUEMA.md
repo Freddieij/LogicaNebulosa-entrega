@@ -114,6 +114,9 @@ o que não conhece.
 
 - **R1 — presença (tipos e atividades):** 10 = é o principal atrativo e abundante; 7 = presente e
   relevante; 4 = existe, mas é secundário ou distante; 1 = quase inexistente; 0 = ausente.
+  - `tipo.praia` mede **praia de mar**. Se o destino só tem praia de rio, lago ou represa, `tipo.praia` vale no
+    máximo 4, e a nota que a praia fluvial teria vai em `extra.praia_fluvial` (nota_0_10, R1, com as mesmas
+    fontes). Numa UF sem litoral (AC, AM, RO, RR, TO, MT, MS, GO, DF, MG), o `validar.py` recusa `tipo.praia` > 4.
 - **R2 — beleza:** 10 = reconhecimento internacional (Patrimônio Natural da UNESCO, presença
   recorrente em listas internacionais); 8 = destaque nacional; 6 = destaque regional; 4 = interesse
   local; 2 = pouco atrativo. Não confundir beleza com fama de vida noturna ou com infraestrutura.
@@ -189,3 +192,6 @@ A `evidencia` traz o valor original e a conta; a confiança é 0,3. Só o coorde
   preço lido, o passeio entrava como R$ 0 (cerca de 23% da diária moderada mediana) ou era estimado, contra a regra de só
   preço observado. Os 434 destinos foram migrados (`scripts/migrar_passeio.py`, com a separação de cada registro em
   `brutos/migracao_passeio.json`).
+- 2026-11-28 — praia fluvial (issue #80): `tipo.praia` mede praia de mar; só praia de rio, lago ou represa vale no
+  máximo 4, com a nota anterior em `extra.praia_fluvial`. Motivo: o E6 (issue #77) mostrou Barra do Garças (praias do
+  Araguaia, nota 7) no top-5 de quem pede praia. 23 destinos migrados (`scripts/migrar_praia_fluvial.py`).

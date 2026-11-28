@@ -211,7 +211,7 @@
       "sessao": "lote-39"
     },
     "tipo.praia": {
-      "valor": 7,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.6,
@@ -232,9 +232,9 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Praia Municipal Pôr do Sol (água doce, reservatório de Três Irmãos) é o principal ponto turístico, com quiosques, camping, cantinas e Carnapraia.",
+      "evidencia": "Praia Municipal Pôr do Sol (água doce, reservatório de Três Irmãos) é o principal ponto turístico, com quiosques, camping, cantinas e Carnapraia. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (7) está em extra.praia_fluvial.",
       "coletado_em": "2026-11-28",
-      "sessao": "lote-39"
+      "sessao": "migrar_praia_fluvial"
     },
     "tipo.serra": {
       "valor": 0,
@@ -603,6 +603,32 @@
       "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): sem custo observado no destino.",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "extra.praia_fluvial": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pereirabarreto.sp.gov.br/noticias/prefeitura-de-pereira-barreto-abre-reservas-online-para-a-alta-temporada-da-praia-por-do-sol",
+          "titulo": "Prefeitura abre reservas online para a Alta Temporada da Praia Pôr do Sol – Prefeitura de Pereira Barreto (18/11/2026)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://reservas.pereirabarreto.sp.gov.br/",
+          "titulo": "Reservas Pereira Barreto na Praia Pôr do Sol – Prefeitura de Pereira Barreto",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Pereira_Barreto",
+          "titulo": "Pereira Barreto – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Praia Municipal Pôr do Sol (água doce, reservatório de Três Irmãos) é o principal ponto turístico, com quiosques, camping, cantinas e Carnapraia.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q928154 (P625)."

@@ -211,7 +211,7 @@
       "sessao": "lote-39"
     },
     "tipo.praia": {
-      "valor": 6,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.5,
@@ -227,9 +227,9 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Prainha de Três Marias (Praia Mar de Minas) com faixa de areia, águas calmas e quiosques no Lago de Três Marias; praia lacustre, não oceânica.",
+      "evidencia": "Prainha de Três Marias (Praia Mar de Minas) com faixa de areia, águas calmas e quiosques no Lago de Três Marias; praia lacustre, não oceânica. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (6) está em extra.praia_fluvial.",
       "coletado_em": "2026-11-28",
-      "sessao": "lote-39"
+      "sessao": "migrar_praia_fluvial"
     },
     "tipo.serra": {
       "valor": 2,
@@ -757,6 +757,27 @@
         }
       ],
       "evidencia": "Pesca em barco compartilhado, R$ 317 por pessoa (PescaConnect, 2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "extra.praia_fluvial": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://mardeminas.com.br/tresmarias/detalhes.php?id_busca=3",
+          "titulo": "Prainha de Três Marias – Mar de Minas",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.em.com.br/trends/2026/06/7440994-o-que-fazer-em-tres-marias-um-roteiro-pela-doce-praia-de-minas.html",
+          "titulo": "O que fazer em Três Marias: um roteiro pela 'doce praia de Minas' – Estado de Minas (jun/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Prainha de Três Marias (Praia Mar de Minas) com faixa de areia, águas calmas e quiosques no Lago de Três Marias; praia lacustre, não oceânica.",
       "coletado_em": "2026-11-28",
       "sessao": "lote-39"
     }

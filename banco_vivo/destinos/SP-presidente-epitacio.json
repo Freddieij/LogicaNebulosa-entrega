@@ -211,7 +211,7 @@
       "sessao": "lote-39"
     },
     "tipo.praia": {
-      "valor": 7,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.6,
@@ -232,9 +232,9 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Destino consolidado de praias de água doce no Rio Paraná / Lago Sérgio Motta: Parque Municipal O Figueiral e prainha da Orla Fluvial.",
+      "evidencia": "Destino consolidado de praias de água doce no Rio Paraná / Lago Sérgio Motta: Parque Municipal O Figueiral e prainha da Orla Fluvial. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (7) está em extra.praia_fluvial.",
       "coletado_em": "2026-11-28",
-      "sessao": "lote-39"
+      "sessao": "migrar_praia_fluvial"
     },
     "tipo.serra": {
       "valor": 0,
@@ -741,6 +741,32 @@
         }
       ],
       "evidencia": "Lancha compartilhada, R$ 175 por pessoa (R$ 700 para 4, portal oficial, 2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "extra.praia_fluvial": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://vivapresidenteepitacio.sp.gov.br/item-experiencia/passeio-de-caiaque-no-parque-o-figueiral/",
+          "titulo": "Passeio de caiaque no Parque O Figueiral – Viva Presidente Epitácio",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2025/12/22/jovem-morre-afogado-na-prainha-da-orla-de-presidente-epitacio.ghtml",
+          "titulo": "Jovem morre afogado na prainha da orla de Presidente Epitácio – g1 (dez/2025)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Presidente_Epit%C3%A1cio",
+          "titulo": "Presidente Epitácio – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Destino consolidado de praias de água doce no Rio Paraná / Lago Sérgio Motta: Parque Municipal O Figueiral e prainha da Orla Fluvial.",
       "coletado_em": "2026-11-28",
       "sessao": "lote-39"
     }
