@@ -2796,16 +2796,16 @@
   "pct_acima_meio": 94.42216551221291
  },
  "e5": {
-  "n_snapshots": 2,
-  "antes": "2026-11-13",
-  "depois": "2026-11-14",
-  "novos": 17,
+  "n_snapshots": 3,
+  "antes": "2026-11-14",
+  "depois": "2026-11-28",
+  "novos": 317,
   "removidos": 0,
-  "comuns": 88,
-  "atributos_mudados": 5,
-  "mesmo_1o_pct": 100.0,
-  "top3_pct": 100.0,
-  "tau_medio": 0.9995729844867776
+  "comuns": 105,
+  "atributos_mudados": 429,
+  "mesmo_1o_pct": 74.03846153846155,
+  "top3_pct": 82.05128205128204,
+  "tau_medio": 0.9153599605522682
  },
  "e6": {
   "gerados": [
@@ -2821,14 +2821,14 @@
    {
     "sistema": "único (hierarquia desligada)",
     "n_regras": 3645,
-    "ms_por_destino_enumerando": 11.342398750002758,
-    "ms_por_destino_convolucao": 1.033876171162979
+    "ms_por_destino_enumerando": 10.364215000026888,
+    "ms_por_destino_convolucao": 1.0713735531352782
    },
    {
     "sistema": "hierárquico (ligada)",
     "n_regras": 78,
-    "ms_por_destino_enumerando": 1.2217874999805645,
-    "ms_por_destino_convolucao": 1.1486100551403238
+    "ms_por_destino_enumerando": 1.305238750001081,
+    "ms_por_destino_convolucao": 1.2866328107910787
    }
   ],
   "mesmo_1o_pct": 33.65384615384615,

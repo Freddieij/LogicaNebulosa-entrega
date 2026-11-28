@@ -48,7 +48,7 @@ Os perfis de teste (4) são **inventados**, e os 100 perfis sorteados são sint�
 - **E4 (incerteza):** ligar a chave `incerteza` (com as outras 5 ligadas) mantém o mesmo 1º lugar em 43% dos perfis (τ médio 0,61); o score muda em média 1,19 ponto. Correlação entre a confiança média do destino e a variação do score: -0,27.
   Mais sobe: Afogados da Ingazeira (96,79 posição em média, confiança 0,45). Mais desce: Mongaguá (-64,40, confiança 0,53).
   Variação média do score (com − sem): -0,61. Mecanismo esperado: um dado incerto vira um número fuzzy largo, que "encosta" em termos vizinhos; mais regras disparam e o centróide vai para o meio da escala (10). Sem a incerteza, 94% dos scores ficam acima de 10; para esses, o esperado é que a incerteza baixe mais o score dos destinos de menor confiança (aqui isso NÃO aparece: a correlação não é positiva).
-- **E5 (banco ao longo do tempo):** 2026-11-13 → 2026-11-14: 17 destinos novos, 0 removidos, 5 valores alterados nos 88 comuns. Mesmo 1º lugar em 100% dos perfis.
+- **E5 (banco ao longo do tempo):** 2026-11-14 → 2026-11-28: 317 destinos novos, 0 removidos, 429 valores alterados nos 105 comuns. Mesmo 1º lugar em 74% dos perfis.
 - **E6 (avaliação humana):** planilhas `resultados/avaliacao_<membro>.csv` com o top-5 de cada perfil; depois de preenchidas, `python experimentos.py resumo_avaliacao`.
 
 ## O custo da hierarquia
@@ -57,8 +57,8 @@ Os perfis de teste (4) são **inventados**, e os 100 perfis sorteados são sint�
 
 | Sistema | Regras | ms/destino (enumerando as regras) | ms/destino (convolução max-min) |
 |---|---|---|---|
-| único (hierarquia desligada) | 3645 | 11,34 | 1,03 |
-| hierárquico (ligada) | 78 | 1,22 | 1,15 |
+| único (hierarquia desligada) | 3645 | 10,36 | 1,07 |
+| hierárquico (ligada) | 78 | 1,31 | 1,29 |
 
 - Mesmo 1º lugar: **34%** dos perfis; top-3 em comum: **44%**; τ de Kendall médio: **0,64**.
 - Os scores não são iguais: diferença média de 0,62 ponto (média 14,08 no único × 13,99 no hierárquico; correlação 0,87). Por isso o que se compara é a **ordem**.
