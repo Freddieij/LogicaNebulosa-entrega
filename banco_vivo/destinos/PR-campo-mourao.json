@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 104881,
@@ -579,11 +579,11 @@
         }
       ],
       "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Cidade regional de serviços e agronegócio: o único evento turístico é o Festival do Carneiro no Buraco (julho) e o momondo dá outubro como mês mais caro (R$ 493) e agosto como mais barato; sem tempora",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 180,
+      "valor": 170,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -599,12 +599,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel/pousada simples ~R$ 150 (momondo: mínimo R$ 129, agosto R$ 135)/2=R$ 75 + comida R$ 95 (proxy QCV Maringá R$ 93–163, 2026) + passeio R$ 10 (entrada do Lago Azul é gratuita).",
+      "evidencia": "Hotel/pousada simples ~R$ 150 (momondo: mínimo R$ 129, agosto R$ 135)/2=R$ 75 + comida R$ 95 (proxy QCV Maringá R$ 93–163, 2026) + passeio R$ 10 (entrada do Lago Azul é gratuita). Sem o passeio (issue #67): 180 − 10 = 170.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-10"
     },
     "custo.diaria.economico.alta": {
-      "valor": 180,
+      "valor": 170,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -620,12 +620,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 180 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 170 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 295,
+      "valor": 275,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -641,12 +641,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel 3 estrelas ~R$ 290 (momondo: média R$ 232; 3 estrelas R$ 343)/2=R$ 145 + comida R$ 130 (proxy QCV Maringá) + passeio R$ 20; 2026.",
+      "evidencia": "Hotel 3 estrelas ~R$ 290 (momondo: média R$ 232; 3 estrelas R$ 343)/2=R$ 145 + comida R$ 130 (proxy QCV Maringá) + passeio R$ 20; 2026. Sem o passeio (issue #67): 295 − 20 = 275.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-10"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 295,
+      "valor": 275,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -662,12 +662,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 295 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 275 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 405,
+      "valor": 385,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -683,12 +683,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local, não é luxo: Riva Apart Hotel R$ 447 (momondo; média de 4 estrelas R$ 478)/2=R$ 224 + comida R$ 160 (proxy QCV Maringá) + passeio R$ 20; 2026.",
+      "evidencia": "Topo local, não é luxo: Riva Apart Hotel R$ 447 (momondo; média de 4 estrelas R$ 478)/2=R$ 224 + comida R$ 160 (proxy QCV Maringá) + passeio R$ 20; 2026. Sem o passeio (issue #67): 405 − 20 = 385.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-10"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 405,
+      "valor": 385,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -704,8 +704,34 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 405 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 385 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/campo-mourao",
+          "titulo": "Hotéis em Campo Mourão – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/maringa",
+          "titulo": "Quanto Custa Viajar a Maringá (alimentação e transporte)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Campo_Mourão",
+          "titulo": "Campo Mourão – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio de R$ 20 sem dizer qual; não é preço observado.",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     }
   },

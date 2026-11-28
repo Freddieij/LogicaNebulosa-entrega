@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-14",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 112835,
@@ -662,7 +662,7 @@
       "sessao": "lote-06"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 175,
+      "valor": 160,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -683,12 +683,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026, sede: hotel simples R$ 180/2 (R$ 90; momondo R$ 142–183) + comida R$ 70 (Numbeo Goiânia, proxy) + passeio R$ 15 (cachoeira/parque).",
+      "evidencia": "Preços 2026, sede: hotel simples R$ 180/2 (R$ 90; momondo R$ 142–183) + comida R$ 70 (Numbeo Goiânia, proxy) + passeio R$ 15 (cachoeira/parque). Sem o passeio (issue #67): 175 − 15 = 160.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-06"
     },
     "custo.diaria.economico.alta": {
-      "valor": 200,
+      "valor": 185,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -704,12 +704,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026, julho/feriados: hotel simples R$ 230/2 (R$ 115) + comida R$ 70 (Numbeo Goiânia, proxy) + passeio R$ 15.",
+      "evidencia": "Preços 2026, julho/feriados: hotel simples R$ 230/2 (R$ 115) + comida R$ 70 (Numbeo Goiânia, proxy) + passeio R$ 15. Sem o passeio (issue #67): 200 − 15 = 185.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-06"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 295,
+      "valor": 255,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -730,12 +730,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026: ibis/La Vitre R$ 310/2 (R$ 155; momondo R$ 313–366) + comida R$ 100 (jantar médio R$ 120 p/2, Numbeo Goiânia) + day use termas R$ 40 (valor antigo, R$ 30–60).",
+      "evidencia": "Preços 2026: ibis/La Vitre R$ 310/2 (R$ 155; momondo R$ 313–366) + comida R$ 100 (jantar médio R$ 120 p/2, Numbeo Goiânia) + day use termas R$ 40 (valor antigo, R$ 30–60). Sem o passeio (issue #67): 295 − 40 = 255.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-06"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 325,
+      "valor": 285,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -751,12 +751,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026, alta: hotel 3* R$ 370/2 (R$ 185; pico momondo abril R$ 426) + comida R$ 100 (Numbeo Goiânia) + day use termas R$ 40.",
+      "evidencia": "Preços 2026, alta: hotel 3* R$ 370/2 (R$ 185; pico momondo abril R$ 426) + comida R$ 100 (Numbeo Goiânia) + day use termas R$ 40. Sem o passeio (issue #67): 325 − 40 = 285.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-06"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 405,
+      "valor": 345,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -777,12 +777,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Sem luxo: melhor hotel local (Thermas Bonsucesso R$ 426 em 2023; Thile Park R$ 390 em 2026) R$ 430/2 (R$ 215) + comida R$ 130 + passeio guiado R$ 60 (estimado).",
+      "evidencia": "Sem luxo: melhor hotel local (Thermas Bonsucesso R$ 426 em 2023; Thile Park R$ 390 em 2026) R$ 430/2 (R$ 215) + comida R$ 130 + passeio guiado R$ 60 (estimado). Sem o passeio (issue #67): 405 − 60 = 345.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-06"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 440,
+      "valor": 380,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -803,13 +803,39 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Melhor hotel local na alta, R$ 500/2 (R$ 250, estimado a partir de 2023/2026) + comida R$ 130 (Numbeo Goiânia, proxy) + passeio guiado R$ 60 (estimado).",
+      "evidencia": "Melhor hotel local na alta, R$ 500/2 (R$ 250, estimado a partir de 2023/2026) + comida R$ 130 (Numbeo Goiânia, proxy) + passeio guiado R$ 60 (estimado). Sem o passeio (issue #67): 440 − 60 = 380.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-06"
     },
     "extra.taxas_obrigatorias": {
       "valor": null,
       "motivo": "Só taxas de entrada em atrativos privados (Ponte de Pedra R$ 5 em 2015); nenhuma taxa municipal de visitação por pessoa encontrada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.passeio": {
+      "valor": 40,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jatai",
+          "titulo": "Hotéis em Jataí – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://turismodenatureza.com.br/o-que-fazer-em-jatai/",
+          "titulo": "O que fazer em Jataí: um paraíso de ecoturismo no Sudoeste Goiano – Turismo de Natureza (19/12/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Goiania?displayCurrency=BRL",
+          "titulo": "Cost of Living in Goiânia – Numbeo (atual. 25/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Day use em termas, R$ 40 por pessoa (valor antigo; faixa R$ 30-60), 2026. (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-06"
     }

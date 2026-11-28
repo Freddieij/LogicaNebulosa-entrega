@@ -20,7 +20,8 @@ NOTAS = ([f"tipo.{t}" for t in TIPOS] + ["beleza", "seguranca.percepcao_turista"
          "infra.acomodacao_qualidade", "transporte.acesso"]
          + [f"atividade.{a}" for a in ATIVIDADES] + [f"passeio.{p}" for p in PASSEIOS])
 CUSTOS = [f"custo.diaria.{e}.{t}" for e in ("economico", "moderado", "luxo") for t in ("baixa", "alta")]
-CATALOGO = set(NOTAS + CUSTOS + [
+PASSEIO = "custo.passeio"     # desde a issue #67, fora da diária
+CATALOGO = set(NOTAS + CUSTOS + [PASSEIO,
     "seguranca.taxa_homicidios", "populacao", "infra.hospedagens_osm", "infra.restaurantes_osm",
     "transporte.aeroporto_km", "clima.chuva_mm_mensal", "clima.temp_media_mensal",
     "temporada.meses_alta"])
@@ -88,9 +89,17 @@ def validar_registro(nome, r, erros, avisos):
         if (not isinstance(v, list) or not all(isinstance(m, int) and 1 <= m <= 12 for m in v)
                 or len(set(v)) != len(v)):
             erros.append(f"{p}: precisa ser lista de meses distintos 1–12")
-    elif nome in CUSTOS or nome in CONTAGENS or nome in ("seguranca.taxa_homicidios", "transporte.aeroporto_km"):
+    elif nome in CUSTOS or nome == PASSEIO or nome in CONTAGENS or nome in ("seguranca.taxa_homicidios", "transporte.aeroporto_km"):
         if not num(v) or v < 0:
             erros.append(f"{p}: valor {v!r} deve ser número ≥ 0")
+
+
+def sem_passeio(atributos):
+    """Erro se há diária com valor e nenhum registro de custo.passeio (formato anterior à issue #67)."""
+    if PASSEIO not in atributos and any((atributos.get(c) or {}).get("valor") is not None for c in CUSTOS):
+        return (f"há custo.diaria.* com valor, mas falta '{PASSEIO}': desde a issue #67 a diária é só hospedagem "
+                f"÷ 2 + alimentação, e o passeio vai em '{PASSEIO}' (valor, 0 se gratuito, ou null com motivo)")
+    return None
 
 
 def validar_destino(arq):
@@ -132,6 +141,9 @@ def validar_destino(arq):
     else:
         for nome, r in d["atributos"].items():
             validar_registro(nome, r, erros, avisos)
+        erro = sem_passeio(d["atributos"])
+        if erro:
+            erros.append(erro)
     return erros, avisos
 
 

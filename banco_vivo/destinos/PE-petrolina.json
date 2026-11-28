@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 422461,
@@ -593,7 +593,7 @@
       "sessao": "lote-09"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 185,
+      "valor": 165,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -614,12 +614,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pousada/flat simples R$ 150/2 (R$ 75; 2 estrelas média R$ 218) + comida R$ 90 (Numbeo Petrolina) + barco e app R$ 20; 2023–26.",
+      "evidencia": "Pousada/flat simples R$ 150/2 (R$ 75; 2 estrelas média R$ 218) + comida R$ 90 (Numbeo Petrolina) + barco e app R$ 20; 2023–26. Sem o passeio (issue #67): 185 − 20 = 165.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.economico.alta": {
-      "valor": 265,
+      "valor": 245,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -640,12 +640,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "São João: simples R$ 300/2 (R$ 150; momondo prevê +108% em junho) + comida R$ 95 (Numbeo) + barco e app R$ 20; 2023–26.",
+      "evidencia": "São João: simples R$ 300/2 (R$ 150; momondo prevê +108% em junho) + comida R$ 95 (Numbeo) + barco e app R$ 20; 2023–26. Sem o passeio (issue #67): 265 − 20 = 245.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 350,
+      "valor": 270,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -666,12 +666,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel do Grande Rio R$ 225–260/2 (R$ 130) + comida R$ 140 (Numbeo) + Vapor do Vinho R$ 160 rateado em 2 dias (R$ 80); 2023–26.",
+      "evidencia": "Hotel do Grande Rio R$ 225–260/2 (R$ 130) + comida R$ 140 (Numbeo) + Vapor do Vinho R$ 160 rateado em 2 dias (R$ 80); 2023–26. Sem o passeio (issue #67): 350 − 80 = 270.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 505,
+      "valor": 425,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -692,12 +692,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "São João: hotel 3 estrelas ~R$ 550/2 (R$ 275; +108% no momondo) + comida R$ 150 + Vapor do Vinho rateado (R$ 80).",
+      "evidencia": "São João: hotel 3 estrelas ~R$ 550/2 (R$ 275; +108% no momondo) + comida R$ 150 + Vapor do Vinho rateado (R$ 80). Sem o passeio (issue #67): 505 − 80 = 425.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 525,
+      "valor": 405,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -718,12 +718,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Sem luxo: Nobile Suites Del Rio/ibis R$ 380–450/2 (R$ 225) + comida R$ 180 + Vapor do Vinho rateado (R$ 120); 2023–26.",
+      "evidencia": "Sem luxo: Nobile Suites Del Rio/ibis R$ 380–450/2 (R$ 225) + comida R$ 180 + Vapor do Vinho rateado (R$ 120); 2023–26. Sem o passeio (issue #67): 525 − 120 = 405.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 770,
+      "valor": 650,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -744,7 +744,7 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "São João: melhor hotel ~R$ 900/2 (R$ 450; extrapolação +108%) + comida R$ 200 + Vapor do Vinho rateado (R$ 120).",
+      "evidencia": "São João: melhor hotel ~R$ 900/2 (R$ 450; extrapolação +108%) + comida R$ 200 + Vapor do Vinho rateado (R$ 120). Sem o passeio (issue #67): 770 − 120 = 650.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
@@ -783,6 +783,32 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2611101. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.passeio": {
+      "valor": 80,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/petrolina",
+          "titulo": "Hotéis em Petrolina – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Petrolina-Brazil",
+          "titulo": "Cost of Living in Petrolina – Numbeo (dez/2025, 2 contribuintes)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.360meridianos.com/petrolina-juazeiro-o-que-fazer",
+          "titulo": "Petrolina e Juazeiro: o que fazer e onde ficar – 360meridianos (atual. 09/03/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeio Vapor do Vinho, R$ 160 rateado em 2 dias, R$ 80 por dia (2023-26). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     }

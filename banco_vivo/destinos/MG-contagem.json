@@ -566,7 +566,7 @@
       "sessao": "derivar_custos"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 175,
+      "valor": 155,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -587,12 +587,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Preços 2025-26: hotel econômico R$ 170/2 (R$ 85; faixa R$ 110–230) + comida R$ 70 (proxy BH/RMBH QCV) + transporte/parques gratuitos R$ 20.",
+      "evidencia": "Preços 2025-26: hotel econômico R$ 170/2 (R$ 85; faixa R$ 110–230) + comida R$ 70 (proxy BH/RMBH QCV) + transporte/parques gratuitos R$ 20. Sem o passeio (issue #67): 175 − 20 = 155.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-07"
     },
     "custo.diaria.economico.alta": {
-      "valor": 175,
+      "valor": 155,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -613,12 +613,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (175). Valor anterior 210 (pesquisa_web, sessão lote-07).",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (175). Valor anterior 210 (pesquisa_web, sessão lote-07). Sem o passeio (issue #67): alta = baixa (155).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 300,
+      "valor": 260,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -639,12 +639,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Preços 2025-26: hotel 3* R$ 300/2 (R$ 150; Ibis/Go Inn/Transamerica Fit R$ 250–390) + comida R$ 110 (proxy RMBH) + passeio/deslocamento R$ 40.",
+      "evidencia": "Preços 2025-26: hotel 3* R$ 300/2 (R$ 150; Ibis/Go Inn/Transamerica Fit R$ 250–390) + comida R$ 110 (proxy RMBH) + passeio/deslocamento R$ 40. Sem o passeio (issue #67): 300 − 40 = 260.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-07"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 300,
+      "valor": 260,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -665,12 +665,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (300). Valor anterior 360 (pesquisa_web, sessão lote-07).",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (300). Valor anterior 360 (pesquisa_web, sessão lote-07). Sem o passeio (issue #67): alta = baixa (260).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 470,
+      "valor": 390,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -686,12 +686,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Topo local, não é luxo 5*: Actuall Convention/superior R$ 460/2 (R$ 230; faixa R$ 400–550) + comida R$ 160 (proxy RMBH) + passeio/day use R$ 80; 2025-26.",
+      "evidencia": "Topo local, não é luxo 5*: Actuall Convention/superior R$ 460/2 (R$ 230; faixa R$ 400–550) + comida R$ 160 (proxy RMBH) + passeio/day use R$ 80; 2025-26. Sem o passeio (issue #67): 470 − 80 = 390.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-07"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 470,
+      "valor": 390,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -707,7 +707,7 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (470). Valor anterior 560 (pesquisa_web, sessão lote-07).",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (470). Valor anterior 560 (pesquisa_web, sessão lote-07). Sem o passeio (issue #67): alta = baixa (390).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
@@ -742,6 +742,32 @@
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3118601. Dados OSM de 2026-11-26. A cobertura do OSM varia entre cidades (indicador, não censo).",
       "coletado_em": "2026-11-26",
       "sessao": "lote-07"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/contagem-minas-gerais.pt-br.html",
+          "titulo": "Hotéis em Contagem - Booking.com",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.kayak.com.br/Contagem-Hoteis.64428.hotel.ksp",
+          "titulo": "Hotéis em Contagem - KAYAK",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/",
+          "titulo": "Quanto custa viajar para Belo Horizonte - Quanto Custa Viajar (proxy alimentação RMBH)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio/deslocamento ~R$ 40 genérico, sem serviço nomeado; não é preço observado (2025-26).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q271333 (P625)."

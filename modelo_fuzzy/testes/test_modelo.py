@@ -168,6 +168,18 @@ def test_conversoes_banco_vivo():
                        (10.0, 0.5))
 
 
+def test_custo_do_dia_soma_o_passeio():
+    # issue #67: a diária do banco é hospedagem ÷ 2 + alimentação; o modelo soma o passeio
+    bruto = {"atributos": {"custo.diaria.moderado.baixa": _reg(300, 0.6), "custo.passeio": _reg(100, 0.3)}}
+    assert np.allclose(banco.converter_vivo(bruto)["custo.moderado.baixa"], (400, (300 * 0.6 + 100 * 0.3) / 400))
+    # passeio gratuito: o custo e a confiança da diária não mudam
+    bruto["atributos"]["custo.passeio"] = _reg(0, 0.5)
+    assert np.allclose(banco.converter_vivo(bruto)["custo.moderado.baixa"], (300, 0.6))
+    # formato antigo (sem custo.passeio): a diária já inclui o passeio
+    del bruto["atributos"]["custo.passeio"]
+    assert np.allclose(banco.converter_vivo(bruto)["custo.moderado.baixa"], (300, 0.6))
+
+
 def test_banco_manual():
     man = banco.carregar_manual()
     assert len(man) == 20

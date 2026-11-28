@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 442635,
@@ -584,7 +584,7 @@
       "sessao": "lote-15"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 165,
+      "valor": 145,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.5,
@@ -600,12 +600,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel 2* R$ 150/2 (R$ 75; momondo R$ 130–200) + alimentação R$ 70 (PF local R$ 30–45) + transporte/parques gratuitos R$ 20; 2026.",
+      "evidencia": "Hotel 2* R$ 150/2 (R$ 75; momondo R$ 130–200) + alimentação R$ 70 (PF local R$ 30–45) + transporte/parques gratuitos R$ 20; 2026. Sem o passeio (issue #67): 165 − 20 = 145.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.economico.alta": {
-      "valor": 195,
+      "valor": 175,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -621,12 +621,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Meses de grandes eventos (Festa das Nações/Salão de Humor): hotel 2* R$ 190/2 (R$ 95) + alimentação R$ 80 + transporte/parques R$ 20; 2026.",
+      "evidencia": "Meses de grandes eventos (Festa das Nações/Salão de Humor): hotel 2* R$ 190/2 (R$ 95) + alimentação R$ 80 + transporte/parques R$ 20; 2026. Sem o passeio (issue #67): 195 − 20 = 175.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 295,
+      "valor": 255,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.5,
@@ -642,12 +642,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel 3* (Nacional Inn/Class R$ 250/2 = R$ 125; KAYAK R$ 220–300) + alimentação R$ 130 (inclui Rua do Porto) + barco/transporte R$ 40; 2026.",
+      "evidencia": "Hotel 3* (Nacional Inn/Class R$ 250/2 = R$ 125; KAYAK R$ 220–300) + alimentação R$ 130 (inclui Rua do Porto) + barco/transporte R$ 40; 2026. Sem o passeio (issue #67): 295 − 40 = 255.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 345,
+      "valor": 305,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -663,12 +663,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Alta de eventos: hotel 3* R$ 310/2 (R$ 155) + alimentação R$ 150 + barco/transporte R$ 40; 2026.",
+      "evidencia": "Alta de eventos: hotel 3* R$ 310/2 (R$ 155) + alimentação R$ 150 + barco/transporte R$ 40; 2026. Sem o passeio (issue #67): 345 − 40 = 305.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 410,
+      "valor": 360,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -684,12 +684,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local 4*, não é luxo 5*: Cassino Tower/New Life R$ 360/2 (R$ 180; momondo R$ 320–450) + alimentação R$ 180 + passeio/transporte R$ 50; 2026.",
+      "evidencia": "Topo local 4*, não é luxo 5*: Cassino Tower/New Life R$ 360/2 (R$ 180; momondo R$ 320–450) + alimentação R$ 180 + passeio/transporte R$ 50; 2026. Sem o passeio (issue #67): 410 − 50 = 360.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 480,
+      "valor": 430,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -705,7 +705,28 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local 4* em eventos, não é luxo 5*: Cassino Tower/New Life R$ 450/2 (R$ 225) + alimentação R$ 205 + passeio/transporte R$ 50; 2026.",
+      "evidencia": "Topo local 4* em eventos, não é luxo 5*: Cassino Tower/New Life R$ 450/2 (R$ 225) + alimentação R$ 205 + passeio/transporte R$ 50; 2026. Sem o passeio (issue #67): 480 − 50 = 430.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "custo.passeio": {
+      "valor": 40,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Piracicaba-Hoteis.31327.hotel.ksp",
+          "titulo": "Hotéis em Piracicaba – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.custodevida.com.br/comparar/sp-piracicaba/sp-sao-paulo/",
+          "titulo": "Custo de vida em Piracicaba – Custo de Vida Brasil",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Barco/transporte, R$ 40 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     }

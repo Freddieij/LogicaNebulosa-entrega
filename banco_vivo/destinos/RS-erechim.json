@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 109610,
@@ -575,11 +575,11 @@
         }
       ],
       "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Cidade de perfil corporativo e de eventos periódicos (Frinape, Rally); fontes citam apenas clima ameno e Linha Turismo sazonal, sem alta temporada de lazer consolidada.",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 195,
+      "valor": 180,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -595,12 +595,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel econômico R$ 220/2 (R$ 110; Vivendas/DDC) + comida R$ 70 (proxy Numbeo RS) + atrações gratuitas e transporte R$ 15; 2026.",
+      "evidencia": "Hotel econômico R$ 220/2 (R$ 110; Vivendas/DDC) + comida R$ 70 (proxy Numbeo RS) + atrações gratuitas e transporte R$ 15; 2026. Sem o passeio (issue #67): 195 − 15 = 180.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     },
     "custo.diaria.economico.alta": {
-      "valor": 195,
+      "valor": 180,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -616,12 +616,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (195). Valor anterior 225 (pesquisa_web, sessão lote-12).",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (195). Valor anterior 225 (pesquisa_web, sessão lote-12). Sem o passeio (issue #67): alta = baixa (180).",
       "coletado_em": "2026-11-27",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 315,
+      "valor": 285,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -637,12 +637,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel 3* R$ 330/2 (R$ 165; ibis/Hayer) + comida R$ 120 (proxy Numbeo RS) + passeio cultural/cantina R$ 30; 2026.",
+      "evidencia": "Hotel 3* R$ 330/2 (R$ 165; ibis/Hayer) + comida R$ 120 (proxy Numbeo RS) + passeio cultural/cantina R$ 30; 2026. Sem o passeio (issue #67): 315 − 30 = 285.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 315,
+      "valor": 285,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -658,12 +658,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (315). Valor anterior 345 (pesquisa_web, sessão lote-12).",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (315). Valor anterior 345 (pesquisa_web, sessão lote-12). Sem o passeio (issue #67): alta = baixa (285).",
       "coletado_em": "2026-11-27",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 315,
+      "valor": 285,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -679,12 +679,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (315).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (285).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 315,
+      "valor": 285,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -700,9 +700,30 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (315).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (285).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 30,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Erechim-Hoteis.52506.hotel.ksp",
+          "titulo": "Hotéis em Erechim – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/admin1Unit?country=Brazil&unit=Rio+Grande+do+Sul",
+          "titulo": "Cost of Living in Rio Grande do Sul – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeio cultural/cantina, R$ 30 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q642088 (P625)."

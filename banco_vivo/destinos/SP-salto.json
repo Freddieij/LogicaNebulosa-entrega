@@ -702,6 +702,32 @@
       "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (262).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/salto-sao-paulo",
+          "titulo": "Hotéis em Salto – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://salto.sp.gov.br/parque-de-lavras/",
+          "titulo": "Parque de Lavras – Prefeitura de Salto",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Parques municipais gratuitos, R$ 0 (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q1994826 (P625)."

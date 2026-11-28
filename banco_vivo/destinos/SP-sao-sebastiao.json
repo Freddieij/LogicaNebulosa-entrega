@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 84514,
@@ -596,7 +596,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 290,
+      "valor": 240,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.35,
@@ -617,12 +617,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Maresias: pousada R$ 300/noite p/ 2 (R$ 150) + comida R$ 90 (PF ~R$ 30–45, ref. Litoral Norte) + passeio R$ 50 (barco às ilhas a partir de R$ 30 / guia de trilha R$ 50); preços 2026",
+      "evidencia": "Maresias: pousada R$ 300/noite p/ 2 (R$ 150) + comida R$ 90 (PF ~R$ 30–45, ref. Litoral Norte) + passeio R$ 50 (barco às ilhas a partir de R$ 30 / guia de trilha R$ 50); preços 2026 Sem o passeio (issue #67): 290 − 50 = 240.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 400,
+      "valor": 350,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -648,12 +648,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Maresias: pousada simples ~R$ 500/noite p/ 2 na alta (R$ 250; acréscimo estimado, sem tabela de alta) + comida R$ 100 + passeio R$ 50; preços 2026",
+      "evidencia": "Maresias: pousada simples ~R$ 500/noite p/ 2 na alta (R$ 250; acréscimo estimado, sem tabela de alta) + comida R$ 100 + passeio R$ 50; preços 2026 Sem o passeio (issue #67): 400 − 50 = 350.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 490,
+      "valor": 410,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.35,
@@ -679,12 +679,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Maresias: pousada média R$ 500/noite p/ 2 (R$ 250; faixa R$ 420–670) + comida R$ 160 (PF + jantar em restaurante) + passeio R$ 80 (barco/trilha guiada); preços 2026",
+      "evidencia": "Maresias: pousada média R$ 500/noite p/ 2 (R$ 250; faixa R$ 420–670) + comida R$ 160 (PF + jantar em restaurante) + passeio R$ 80 (barco/trilha guiada); preços 2026 Sem o passeio (issue #67): 490 − 80 = 410.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 660,
+      "valor": 580,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -705,12 +705,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Maresias/Juquehy: pousada média ~R$ 800/noite p/ 2 na alta (R$ 400; estimativa) + comida R$ 180 + passeio R$ 80; preços 2026",
+      "evidencia": "Maresias/Juquehy: pousada média ~R$ 800/noite p/ 2 na alta (R$ 400; estimativa) + comida R$ 180 + passeio R$ 80; preços 2026 Sem o passeio (issue #67): 660 − 80 = 580.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 1300,
+      "valor": 950,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.35,
@@ -726,12 +726,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Maresias: hotel de luxo (Amora R$ 1.400, Beach Hotel R$ 1.500, Maui ~R$ 1.300–1.800) R$ 1.400/noite p/ 2 (R$ 700) + comida R$ 250 + day use em beach club R$ 350; preços 2026",
+      "evidencia": "Maresias: hotel de luxo (Amora R$ 1.400, Beach Hotel R$ 1.500, Maui ~R$ 1.300–1.800) R$ 1.400/noite p/ 2 (R$ 700) + comida R$ 250 + day use em beach club R$ 350; preços 2026 Sem o passeio (issue #67): 1300 − 350 = 950.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1850,
+      "valor": 1500,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -747,7 +747,7 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Maresias: luxo (Duke a partir de R$ 1.900 na baixa) ~R$ 2.400/noite p/ 2 na alta (R$ 1.200; estimativa) + comida R$ 300 + day use R$ 350; preços 2026",
+      "evidencia": "Maresias: luxo (Duke a partir de R$ 1.900 na baixa) ~R$ 2.400/noite p/ 2 na alta (R$ 1.200; estimativa) + comida R$ 300 + day use R$ 350; preços 2026 Sem o passeio (issue #67): 1850 − 350 = 1500.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
@@ -782,6 +782,32 @@
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3550704. Dados OSM de 2026-07-15. A cobertura do OSM varia entre cidades (indicador, não censo).",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.essemundoenosso.com.br/?p=69845",
+          "titulo": "Onde ficar em Maresias: 24 hotéis e pousadas com preços – Esse Mundo É Nosso (set/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-maresias/",
+          "titulo": "Onde ficar em Maresias: guia de pousadas e hotéis para 2026 – Quero Viajar Mais (jun/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.seguroviagem.srv.br/blog/ilhabela-sao-paulo/",
+          "titulo": "Ilhabela SP: praias, trilhas, preços e roteiro – Real Seguro Viagem (ago/2026) [preço de refeição do Litoral Norte, usado como proxy]",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio de barco/trilha guiada a R$ 80 sem serviço único nomeado; não é preço observado (2026).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q587013 (P625)."

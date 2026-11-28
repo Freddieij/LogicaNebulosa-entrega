@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 673980,
@@ -641,7 +641,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 130,
+      "valor": 115,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -657,12 +657,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Centro: pousada/hostel R$ 110 (Pousada São José R$ 110) /2 = R$ 55 + comida R$ 60 (QCV R$ 57–136) + ônibus e atrativos gratuitos R$ 15.",
+      "evidencia": "Preços 2025-26, Centro: pousada/hostel R$ 110 (Pousada São José R$ 110) /2 = R$ 55 + comida R$ 60 (QCV R$ 57–136) + ônibus e atrativos gratuitos R$ 15. Sem o passeio (issue #67): 130 − 15 = 115.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 240,
+      "valor": 180,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -683,12 +683,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Centro em julho (Festival): quarto simples R$ 220/2 = R$ 110 + comida R$ 70 + ingresso do Festival ~R$ 60 (faixa R$ 12–110, sem data).",
+      "evidencia": "Preços 2025-26, Centro em julho (Festival): quarto simples R$ 220/2 = R$ 110 + comida R$ 70 + ingresso do Festival ~R$ 60 (faixa R$ 12–110, sem data). Sem o passeio (issue #67): 240 − 60 = 180.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 430,
+      "valor": 236,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -709,12 +709,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Centro: hotel 3* R$ 260 (QCV 2025; Hotel Mattes R$ 248) /2 = R$ 130 + comida R$ 110 + Barco Príncipe dia útil R$ 194 (promo 2026).",
+      "evidencia": "Preços 2025-26, Centro: hotel 3* R$ 260 (QCV 2025; Hotel Mattes R$ 248) /2 = R$ 130 + comida R$ 110 + Barco Príncipe dia útil R$ 194 (promo 2026). Sem o passeio (issue #67): 430 − 194 = 236.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 620,
+      "valor": 394,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -735,12 +735,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Centro em julho: hotel R$ 550 (média de julho R$ 656) /2 = R$ 275 + comida R$ 120 + Barco Príncipe fim de semana R$ 226.",
+      "evidencia": "Preços 2025-26, Centro em julho: hotel R$ 550 (média de julho R$ 656) /2 = R$ 275 + comida R$ 120 + Barco Príncipe fim de semana R$ 226. Sem o passeio (issue #67): 620 − 226 = 394.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 730,
+      "valor": 504,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -756,12 +756,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Centro/Glória: melhor hotel 4* R$ 500 (4* médio R$ 526; Le Canard R$ 413) /2 = R$ 250 + comida R$ 250 + Barco Príncipe R$ 226.",
+      "evidencia": "Preços 2025-26, Centro/Glória: melhor hotel 4* R$ 500 (4* médio R$ 526; Le Canard R$ 413) /2 = R$ 250 + comida R$ 250 + Barco Príncipe R$ 226. Sem o passeio (issue #67): 730 − 226 = 504.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 950,
+      "valor": 724,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -777,7 +777,33 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Centro/Glória em julho: 4* superior R$ 900/2 = R$ 450 + comida R$ 280 + Barco Príncipe R$ 226; julho custa ~2x fevereiro.",
+      "evidencia": "Preços 2025-26, Centro/Glória em julho: 4* superior R$ 900/2 = R$ 450 + comida R$ 280 + Barco Príncipe R$ 226; julho custa ~2x fevereiro. Sem o passeio (issue #67): 950 − 226 = 724.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 194,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville",
+          "titulo": "Quanto custa viajar para Joinville - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/joinville",
+          "titulo": "Hotéis em Joinville - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://barcoprincipe.com.br/",
+          "titulo": "Barco Príncipe - site oficial (preços promocionais válidos até 22/03/2027)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio no Barco Príncipe em dia útil, R$ 194 por pessoa (promoção 2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

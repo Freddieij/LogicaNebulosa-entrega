@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "C",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 99404,
@@ -533,11 +533,11 @@
         }
       ],
       "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Fontes lidas não definem temporada de lazer; jun-jan só aparece num resumo de busca (relato de 2014) e o 'mês mais caro' do momondo (agosto, média R$ 1.462, outlier) não basta como fonte única.",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 175,
+      "valor": 170,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -558,12 +558,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026 (momondo, sem data fixa): M&A Hospedagem R$ 129 p/2 (R$ 65) + comida R$ 105 + balneário João Machado R$ 5 (2023). Alimentação aproximada pela média nacional do Numbeo (nov/2026): refeição barata R$ 35 (3x = R$ 105/dia); refeição média R$ 170 p/2 (R$ 85 p/pessoa); moderado = café R$ 30 + almoço R$ 35 + jantar R$ 85 = R$ 150.",
+      "evidencia": "Preços 2026 (momondo, sem data fixa): M&A Hospedagem R$ 129 p/2 (R$ 65) + comida R$ 105 + balneário João Machado R$ 5 (2023). Alimentação aproximada pela média nacional do Numbeo (nov/2026): refeição barata R$ 35 (3x = R$ 105/dia); refeição média R$ 170 p/2 (R$ 85 p/pessoa); moderado = café R$ 30 + almoço R$ 35 + jantar R$ 85 = R$ 150. Sem o passeio (issue #67): 175 − 5 = 170.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-17"
     },
     "custo.diaria.economico.alta": {
-      "valor": 175,
+      "valor": 170,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -584,12 +584,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 175 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 170 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 357,
+      "valor": 337,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -610,12 +610,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026 (momondo): Swamy Hotel R$ 364-382 p/2 (R$ 187) + comida R$ 150 + barco Rio Croa R$ 20 (2023). Alimentação aproximada pela média nacional do Numbeo (nov/2026): refeição barata R$ 35 (3x = R$ 105/dia); refeição média R$ 170 p/2 (R$ 85 p/pessoa); moderado = café R$ 30 + almoço R$ 35 + jantar R$ 85 = R$ 150.",
+      "evidencia": "Preços 2026 (momondo): Swamy Hotel R$ 364-382 p/2 (R$ 187) + comida R$ 150 + barco Rio Croa R$ 20 (2023). Alimentação aproximada pela média nacional do Numbeo (nov/2026): refeição barata R$ 35 (3x = R$ 105/dia); refeição média R$ 170 p/2 (R$ 85 p/pessoa); moderado = café R$ 30 + almoço R$ 35 + jantar R$ 85 = R$ 150. Sem o passeio (issue #67): 357 − 20 = 337.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-17"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 357,
+      "valor": 337,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -636,8 +636,8 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 357 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 337 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
@@ -681,6 +681,32 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=1200203. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.passeio": {
+      "valor": 20,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/cruzeiro-do-sul",
+          "titulo": "Hotéis em Cruzeiro do Sul - momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil - Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeio de barco no Rio Croa, R$ 20 por pessoa (2023). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-17"
     }

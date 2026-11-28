@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 995134,
@@ -629,7 +629,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 260,
+      "valor": 215,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -650,12 +650,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Pajuçara: pousada 2 estrelas ~R$ 250/noite p/2 (R$ 125) + comida R$ 90 + passeio de van ao Gunga R$ 45.",
+      "evidencia": "Preços 2025-26, Pajuçara: pousada 2 estrelas ~R$ 250/noite p/2 (R$ 125) + comida R$ 90 + passeio de van ao Gunga R$ 45. Sem o passeio (issue #67): 260 − 45 = 215.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 350,
+      "valor": 290,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -676,12 +676,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Pajuçara: pousada simples ~R$ 380/noite p/2 (R$ 190) + comida R$ 100 + passeio R$ 60 (estimativa de alta).",
+      "evidencia": "Preços 2025-26, Pajuçara: pousada simples ~R$ 380/noite p/2 (R$ 190) + comida R$ 100 + passeio R$ 60 (estimativa de alta). Sem o passeio (issue #67): 350 − 60 = 290.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 500,
+      "valor": 385,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.5,
@@ -697,12 +697,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2026, Jatiúca: hotel Porto Kaeté R$ 475/noite p/2 com café (R$ 238) + comida R$ 160 (autora: R$ 172/dia) + lagoa Mundaú R$ 115.",
+      "evidencia": "Preços 2026, Jatiúca: hotel Porto Kaeté R$ 475/noite p/2 com café (R$ 238) + comida R$ 160 (autora: R$ 172/dia) + lagoa Mundaú R$ 115. Sem o passeio (issue #67): 500 − 115 = 385.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 670,
+      "valor": 550,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -723,12 +723,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Ponta Verde/Jatiúca: hotel médio ~R$ 750/noite p/2 (R$ 375) + comida R$ 170 + passeio R$ 120. Alta estimada.",
+      "evidencia": "Preços 2025-26, Ponta Verde/Jatiúca: hotel médio ~R$ 750/noite p/2 (R$ 375) + comida R$ 170 + passeio R$ 120. Alta estimada. Sem o passeio (issue #67): 670 − 120 = 550.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 1140,
+      "valor": 890,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -744,12 +744,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, orla de Ponta Verde/Cruz das Almas: 5 estrelas R$ 1.178/noite (momondo) p/2 (R$ 590) + comida R$ 300 + passeio privado R$ 250.",
+      "evidencia": "Preços 2025-26, orla de Ponta Verde/Cruz das Almas: 5 estrelas R$ 1.178/noite (momondo) p/2 (R$ 590) + comida R$ 300 + passeio privado R$ 250. Sem o passeio (issue #67): 1140 − 250 = 890.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1650,
+      "valor": 1350,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -765,7 +765,7 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, orla de Ponta Verde: 5 estrelas ~R$ 2.000/noite em dezembro p/2 (R$ 1.000) + comida R$ 350 + passeio R$ 300.",
+      "evidencia": "Preços 2025-26, orla de Ponta Verde: 5 estrelas ~R$ 2.000/noite em dezembro p/2 (R$ 1.000) + comida R$ 350 + passeio R$ 300. Sem o passeio (issue #67): 1650 − 300 = 1350.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
@@ -806,6 +806,27 @@
         }
       ],
       "evidencia": "Normal INMET 1991–2020, estação 82994 MACEIÓ-AL (alt. 84.12 m), a 13.3 km das coordenadas do destino. Anual 1808 mm; Open-Meteo 2015–2024 = 1277 mm (-29%).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 115,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viciadaemviajar.com/quanto-custa-viajar-para-maceio/",
+          "titulo": "Quanto custa viajar para Maceió em 2026? Meu gasto para 1 semana - Viciada em Viajar (atualizado 11/08/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/maceio",
+          "titulo": "Quanto custa viajar para Maceió - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio na lagoa Mundaú, R$ 115 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

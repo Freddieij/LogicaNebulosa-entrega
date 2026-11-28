@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "C",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 158593,
@@ -593,7 +593,7 @@
         }
       ],
       "evidencia": "Derivado (R3, issue #22): baixa 183 × fator 1.28 (razão alta/baixa observada no próprio destino).",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
@@ -677,7 +677,7 @@
         }
       ],
       "evidencia": "Derivado (R3, issue #22): baixa 489 × fator 1.28 (razão alta/baixa observada no próprio destino).",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
@@ -711,6 +711,32 @@
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4202909. Dados OSM de 2026-05-31. A cobertura do OSM varia entre cidades (indicador, não censo).",
       "coletado_em": "2026-11-27",
       "sessao": "lote-18"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/brusque",
+          "titulo": "Hotéis em Brusque – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/blumenau/alimentacao",
+          "titulo": "Alimentação em Blumenau – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Brusque",
+          "titulo": "Brusque – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Texto diz 'sem passeio pago'; nenhum passeio na conta e nenhum preço de passeio observado (2026).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q329488 (P625)."

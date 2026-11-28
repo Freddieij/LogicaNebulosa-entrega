@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 1396157,
@@ -637,7 +637,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 200,
+      "valor": 180,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -653,12 +653,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2024-26, Campina/Centro: hotel simples (Rede Andrade Docas, ibis budget) ~R$ 220 p/2 (R$ 110) + comida R$ 70 + travessia ao Combu e ingressos R$ 20.",
+      "evidencia": "Preços 2024-26, Campina/Centro: hotel simples (Rede Andrade Docas, ibis budget) ~R$ 220 p/2 (R$ 110) + comida R$ 70 + travessia ao Combu e ingressos R$ 20. Sem o passeio (issue #67): 200 − 20 = 180.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 260,
+      "valor": 240,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -674,12 +674,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2024-26, Campina/Centro: hotel simples ~R$ 330 p/2 no Círio/julho (até +50%, Diário do Pará) = R$ 165 + comida R$ 75 + travessia/ingressos R$ 20.",
+      "evidencia": "Preços 2024-26, Campina/Centro: hotel simples ~R$ 330 p/2 no Círio/julho (até +50%, Diário do Pará) = R$ 165 + comida R$ 75 + travessia/ingressos R$ 20. Sem o passeio (issue #67): 260 − 20 = 240.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 500,
+      "valor": 320,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -695,12 +695,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2026, Umarizal/Nazaré: Mercure Boulevard/ibis Styles ~R$ 380 p/2 (R$ 190) + comida R$ 130 + tour Belém colonial R$ 180 (Civitatis).",
+      "evidencia": "Preços 2026, Umarizal/Nazaré: Mercure Boulevard/ibis Styles ~R$ 380 p/2 (R$ 190) + comida R$ 130 + tour Belém colonial R$ 180 (Civitatis). Sem o passeio (issue #67): 500 − 180 = 320.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 605,
+      "valor": 425,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -721,12 +721,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2026, Umarizal/Nazaré: hotel 3-4 estrelas ~R$ 570 p/2 no Círio (+50%) = R$ 285 + comida R$ 140 + tour colonial R$ 180.",
+      "evidencia": "Preços 2026, Umarizal/Nazaré: hotel 3-4 estrelas ~R$ 570 p/2 no Círio (+50%) = R$ 285 + comida R$ 140 + tour colonial R$ 180. Sem o passeio (issue #67): 605 − 180 = 425.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 1125,
+      "valor": 650,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -742,12 +742,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços nov/2026, Reduto/Nazaré: 5 estrelas (Vila Galé R$ 595; média 5 estrelas R$ 815) ~R$ 800 p/2 (R$ 400) + comida R$ 250 + passeio Combu R$ 475 (Civitatis).",
+      "evidencia": "Preços nov/2026, Reduto/Nazaré: 5 estrelas (Vila Galé R$ 595; média 5 estrelas R$ 815) ~R$ 800 p/2 (R$ 400) + comida R$ 250 + passeio Combu R$ 475 (Civitatis). Sem o passeio (issue #67): 1125 − 475 = 650.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1355,
+      "valor": 880,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -768,7 +768,7 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2026, Reduto/Nazaré: 5 estrelas ~R$ 1.200 p/2 no Círio (+50%) = R$ 600 + comida R$ 280 + passeio Combu R$ 475.",
+      "evidencia": "Preços 2026, Reduto/Nazaré: 5 estrelas ~R$ 1.200 p/2 no Círio (+50%) = R$ 600 + comida R$ 280 + passeio Combu R$ 475. Sem o passeio (issue #67): 1355 − 475 = 880.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
@@ -803,6 +803,27 @@
         }
       ],
       "evidencia": "Normal INMET 1991–2020, estação 82191 BELÉM-PA (alt. 7.13 m), a 7.7 km das coordenadas do destino. Anual 3308 mm; Open-Meteo 2015–2024 = 2485 mm (-25%).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 180,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-belem-do-para/",
+          "titulo": "Onde ficar em Belém do Pará - Quero Viajar Mais (atualizado 06/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.civitatis.com/br/belem/",
+          "titulo": "Passeios em Belém - Civitatis",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Tour Belém colonial, R$ 180 por pessoa (Civitatis, 2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

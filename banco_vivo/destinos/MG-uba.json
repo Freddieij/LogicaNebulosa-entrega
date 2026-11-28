@@ -668,6 +668,32 @@
       "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (184).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/uba",
+          "titulo": "Hotéis em Ubá – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/pocos-de-caldas/alimentacao",
+          "titulo": "Alimentação em Poços de Caldas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ub%C3%A1",
+          "titulo": "Ubá – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Sem passeio pago local na conta (2026); não há preço de passeio observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q922944 (P625)."

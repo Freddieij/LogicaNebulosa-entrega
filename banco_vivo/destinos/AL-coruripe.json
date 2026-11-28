@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "C",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 51783,
@@ -581,7 +581,7 @@
       "sessao": "lote-18"
     },
     "custo.diaria.economico.alta": {
-      "valor": 191,
+      "valor": 201,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -597,8 +597,8 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 148 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 148 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
@@ -623,7 +623,7 @@
       "sessao": "lote-18"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 293,
+      "valor": 308,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -639,8 +639,8 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 227 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 227 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
@@ -665,7 +665,7 @@
       "sessao": "lote-18"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 603,
+      "valor": 636,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -681,8 +681,8 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 468 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 468 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
@@ -716,6 +716,32 @@
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2702306. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
       "coletado_em": "2026-11-27",
       "sessao": "lote-18"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/coruripe",
+          "titulo": "Hotéis em Coruripe (AL) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/maceio/alimentacao",
+          "titulo": "Alimentação em Maceió – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Coruripe",
+          "titulo": "Coruripe – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Sem passeio pago na conta; preço do passeio não foi achado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q1796426 (P625)."

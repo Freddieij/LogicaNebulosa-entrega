@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 37488,
@@ -556,7 +556,7 @@
       "sessao": "lote-13"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 178,
+      "valor": 138,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -572,12 +572,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Canto das Ondas Apart Studios R$ 159 (~R$ 160)/2 (R$ 80) + comida baixo custo R$ 58 + passeio R$ 40. Preços de hotéis listados em 27/11/2026; maio é o mês mais barato (momondo, R$ 232). Passeio: R$ 40 de proxy do passeio de barco da mesma baía em São Francisco do Sul (2017–2019; sem preço de Itapoá). Alimentação: proxy QCV Joinville (ano não informado).",
+      "evidencia": "Canto das Ondas Apart Studios R$ 159 (~R$ 160)/2 (R$ 80) + comida baixo custo R$ 58 + passeio R$ 40. Preços de hotéis listados em 27/11/2026; maio é o mês mais barato (momondo, R$ 232). Passeio: R$ 40 de proxy do passeio de barco da mesma baía em São Francisco do Sul (2017–2019; sem preço de Itapoá). Alimentação: proxy QCV Joinville (ano não informado). Sem o passeio (issue #67): 178 − 40 = 138.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 280,
+      "valor": 240,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -593,12 +593,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pousada Boulevard R$ 294 / Mar Azul R$ 311 (~R$ 300)/2 (R$ 150) + comida 'econômico' R$ 90 + passeio R$ 40. Preços de hotéis listados em 27/11/2026; maio é o mês mais barato (momondo, R$ 232). Passeio: R$ 40 de proxy do passeio de barco da mesma baía em São Francisco do Sul (2017–2019; sem preço de Itapoá). Alimentação: proxy QCV Joinville (ano não informado).",
+      "evidencia": "Pousada Boulevard R$ 294 / Mar Azul R$ 311 (~R$ 300)/2 (R$ 150) + comida 'econômico' R$ 90 + passeio R$ 40. Preços de hotéis listados em 27/11/2026; maio é o mês mais barato (momondo, R$ 232). Passeio: R$ 40 de proxy do passeio de barco da mesma baía em São Francisco do Sul (2017–2019; sem preço de Itapoá). Alimentação: proxy QCV Joinville (ano não informado). Sem o passeio (issue #67): 280 − 40 = 240.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 370,
+      "valor": 330,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -619,12 +619,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Melhor pousada local, não é luxo: Vila Águamar R$ 388/2 (R$ 194; piscina) + comida 'conforto' R$ 136 + passeio R$ 40. Preços de hotéis listados em 27/11/2026; maio é o mês mais barato (momondo, R$ 232). Passeio: R$ 40 de proxy do passeio de barco da mesma baía em São Francisco do Sul (2017–2019; sem preço de Itapoá). Alimentação: proxy QCV Joinville (ano não informado).",
+      "evidencia": "Melhor pousada local, não é luxo: Vila Águamar R$ 388/2 (R$ 194; piscina) + comida 'conforto' R$ 136 + passeio R$ 40. Preços de hotéis listados em 27/11/2026; maio é o mês mais barato (momondo, R$ 232). Passeio: R$ 40 de proxy do passeio de barco da mesma baía em São Francisco do Sul (2017–2019; sem preço de Itapoá). Alimentação: proxy QCV Joinville (ano não informado). Sem o passeio (issue #67): 370 − 40 = 330.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
     "custo.diaria.economico.alta": {
-      "valor": 275,
+      "valor": 226,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -640,12 +640,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 178 × fator 1.55 (razão alta/baixa observada no próprio destino).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 138 × fator 1.64 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 433,
+      "valor": 393,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -661,12 +661,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Média momondo de dezembro (mês de alta) R$ 605/2 (R$ 303; média de todos os hotéis, usada como nível moderado) + comida R$ 90 + passeio R$ 40 (proxy); 2026, tarifa agregada.",
+      "evidencia": "Média momondo de dezembro (mês de alta) R$ 605/2 (R$ 303; média de todos os hotéis, usada como nível moderado) + comida R$ 90 + passeio R$ 40 (proxy); 2026, tarifa agregada. Sem o passeio (issue #67): 433 − 40 = 393.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 572,
+      "valor": 540,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -687,8 +687,8 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 370 × fator 1.55 (razão alta/baixa observada no próprio destino).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 330 × fator 1.64 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
@@ -722,6 +722,32 @@
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4208450. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itapoa",
+          "titulo": "Hotéis em Itapoá – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville/alimentacao",
+          "titulo": "Alimentação em Joinville – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.uai.com.br/?p=154124",
+          "titulo": "Itapoá (SC) – guia – UAI Serviços",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio de R$ 40 é proxy de passeio de barco em São Francisco do Sul (2017–2019); sem preço de Itapoá.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q1758956 (P625)."

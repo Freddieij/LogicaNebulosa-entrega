@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 299112,
@@ -568,7 +568,7 @@
       "sessao": "coleta-01"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 290,
+      "valor": 188,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.5,
@@ -584,12 +584,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Hotel econômico R$ 150–250/noite p/2 (R$ 100) + alimentação R$ 80–100 (R$ 90) + ingresso Cataratas R$ 102 (dez/2024).",
+      "evidencia": "Hotel econômico R$ 150–250/noite p/2 (R$ 100) + alimentação R$ 80–100 (R$ 90) + ingresso Cataratas R$ 102 (dez/2024). Sem o passeio (issue #67): 290 − 102 = 188.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.economico.alta": {
-      "valor": 320,
+      "valor": 218,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -605,12 +605,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Hotel econômico topo da faixa R$ 250/noite p/2 (R$ 125) + alimentação R$ 90 + Cataratas R$ 102. Alta estimada pelo topo da faixa.",
+      "evidencia": "Hotel econômico topo da faixa R$ 250/noite p/2 (R$ 125) + alimentação R$ 90 + Cataratas R$ 102. Alta estimada pelo topo da faixa. Sem o passeio (issue #67): 320 − 102 = 218.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 480,
+      "valor": 320,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.5,
@@ -626,12 +626,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Hotel 3–4 estrelas R$ 300–450/noite p/2 (R$ 190) + alimentação R$ 130 + Cataratas R$ 102 e Itaipu panorâmica R$ 50–60 (R$ 160).",
+      "evidencia": "Hotel 3–4 estrelas R$ 300–450/noite p/2 (R$ 190) + alimentação R$ 130 + Cataratas R$ 102 e Itaipu panorâmica R$ 50–60 (R$ 160). Sem o passeio (issue #67): 480 − 160 = 320.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 515,
+      "valor": 355,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -647,12 +647,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Hotel 3–4 estrelas R$ 450/noite p/2 (R$ 225) + alimentação R$ 130 + Cataratas e Itaipu (R$ 160). Alta estimada pelo topo da faixa.",
+      "evidencia": "Hotel 3–4 estrelas R$ 450/noite p/2 (R$ 225) + alimentação R$ 130 + Cataratas e Itaipu (R$ 160). Alta estimada pelo topo da faixa. Sem o passeio (issue #67): 515 − 160 = 355.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 1085,
+      "valor": 600,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -673,12 +673,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Hotel 5 estrelas ~R$ 800/noite p/2 (R$ 400) + alimentação R$ 200 + Macuco Safari ~R$ 385 e ingresso do parque R$ 102 (R$ 485).",
+      "evidencia": "Hotel 5 estrelas ~R$ 800/noite p/2 (R$ 400) + alimentação R$ 200 + Macuco Safari ~R$ 385 e ingresso do parque R$ 102 (R$ 485). Sem o passeio (issue #67): 1085 − 485 = 600.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1285,
+      "valor": 800,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -699,7 +699,28 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Hotel 5 estrelas acima de R$ 1.000, adotado R$ 1.200/noite p/2 (R$ 600) + alimentação R$ 200 + Macuco e parque R$ 485. Sem preço do Belmond.",
+      "evidencia": "Hotel 5 estrelas acima de R$ 1.000, adotado R$ 1.200/noite p/2 (R$ 600) + alimentação R$ 200 + Macuco e parque R$ 485. Sem preço do Belmond. Sem o passeio (issue #67): 1285 − 485 = 800.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.passeio": {
+      "valor": 160,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.grupodicas.com/quanto-custa-viajar-para-foz-do-iguacu",
+          "titulo": "Quanto custa viajar para Foz do Iguaçu? – Grupo Dicas",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/ingressos-para-visitar-as-cataratas-do-iguacu-estao-mais-caros/",
+          "titulo": "Ingressos para visitar as Cataratas do Iguaçu estão mais caros – Catraca Livre",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ingresso das Cataratas R$ 102 mais Itaipu panorâmica R$ 50-60, R$ 160 por pessoa (2024). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     }

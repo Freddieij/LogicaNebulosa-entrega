@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 107370,
@@ -589,7 +589,7 @@
       "sessao": "coleta-01"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 300,
+      "valor": 210,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -610,12 +610,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2023–24: pousada simples R$ 250/noite p/2 (R$ 125) + alimentação R$ 80 + buggy dividido por 4 (R$ 90).",
+      "evidencia": "Preços 2023–24: pousada simples R$ 250/noite p/2 (R$ 125) + alimentação R$ 80 + buggy dividido por 4 (R$ 90). Sem o passeio (issue #67): 300 − 90 = 210.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.economico.alta": {
-      "valor": 330,
+      "valor": 240,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -631,12 +631,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços dez/2023: pousada simples R$ 291/noite p/2 (R$ 145) + alimentação R$ 95 + passeio R$ 90.",
+      "evidencia": "Preços dez/2023: pousada simples R$ 291/noite p/2 (R$ 145) + alimentação R$ 95 + passeio R$ 90. Sem o passeio (issue #67): 330 − 90 = 240.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 510,
+      "valor": 375,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -647,12 +647,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2023–24: pousada beira-mar R$ 500/noite p/2 (R$ 250) + alimentação R$ 125 + passeio a Carneiros R$ 135.",
+      "evidencia": "Preços 2023–24: pousada beira-mar R$ 500/noite p/2 (R$ 250) + alimentação R$ 125 + passeio a Carneiros R$ 135. Sem o passeio (issue #67): 510 − 135 = 375.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 590,
+      "valor": 455,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -663,12 +663,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2023–24: pousada beira-mar R$ 627/noite p/2 (R$ 315) + alimentação R$ 130 (média relatada R$ 129) + Carneiros R$ 135.",
+      "evidencia": "Preços 2023–24: pousada beira-mar R$ 627/noite p/2 (R$ 315) + alimentação R$ 130 (média relatada R$ 129) + Carneiros R$ 135. Sem o passeio (issue #67): 590 − 135 = 455.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 860,
+      "valor": 700,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -684,12 +684,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços set/2024: resort all inclusive R$ 1.300/noite p/2 (R$ 650, refeições incluídas) + extras R$ 50 + excursão R$ 160.",
+      "evidencia": "Preços set/2024: resort all inclusive R$ 1.300/noite p/2 (R$ 650, refeições incluídas) + extras R$ 50 + excursão R$ 160. Sem o passeio (issue #67): 860 − 160 = 700.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1450,
+      "valor": 1260,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -705,7 +705,23 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Estimativa: resort R$ 1.660 (set/2024) +~45% na alta = R$ 2.400/noite p/2 (R$ 1.200) + extras R$ 60 + passeio R$ 190.",
+      "evidencia": "Estimativa: resort R$ 1.660 (set/2024) +~45% na alta = R$ 2.400/noite p/2 (R$ 1.200) + extras R$ 60 + passeio R$ 190. Sem o passeio (issue #67): 1450 − 190 = 1260.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.passeio": {
+      "valor": 135,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viciadaemviajar.com/quanto-custa-viajar-para-porto-de-galinhas",
+          "titulo": "Quanto custa viajar para Porto de Galinhas? É caro? - Viciada em Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio a Carneiros, R$ 135 por pessoa (2023-24). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     }

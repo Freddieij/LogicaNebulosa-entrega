@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "C",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 45916,
@@ -643,7 +643,7 @@
       "sessao": "lote-18"
     },
     "custo.diaria.economico.alta": {
-      "valor": 209,
+      "valor": 220,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -659,8 +659,8 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 162 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 162 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
@@ -690,7 +690,7 @@
       "sessao": "lote-18"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 297,
+      "valor": 312,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -711,8 +711,8 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 230 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 230 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
@@ -738,11 +738,11 @@
         }
       ],
       "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (230).",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 297,
+      "valor": 312,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -763,9 +763,30 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (297).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (312).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barra-dos-coqueiros",
+          "titulo": "Hotéis em Barra dos Coqueiros – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/aracaju/alimentacao",
+          "titulo": "Alimentação em Aracaju – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praia gratuita, sem passeio pago (2026). (Separado de custo.diaria.economico.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q1784872 (P625)."

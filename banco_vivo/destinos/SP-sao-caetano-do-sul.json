@@ -757,6 +757,32 @@
       "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (341).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-caetano-do-sul",
+          "titulo": "Hotéis em São Caetano do Sul – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.fascs.com.br/",
+          "titulo": "Fundação das Artes de São Caetano do Sul",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Parques e cultura sem custo, R$ 0 (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q967648 (P625)."

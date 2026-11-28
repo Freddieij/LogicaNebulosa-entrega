@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 7333,
@@ -578,7 +578,7 @@
       "sessao": "lote-15"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 210,
+      "valor": 170,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -594,12 +594,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pousada simples R$ 180/2 (R$ 90; momondo R$ 165–200) + comida R$ 80 (cafés/bistrôs simples) + ingresso Jardim dos Pinhais R$ 40 (R$ 39–49); 2025–2026.",
+      "evidencia": "Pousada simples R$ 180/2 (R$ 90; momondo R$ 165–200) + comida R$ 80 (cafés/bistrôs simples) + ingresso Jardim dos Pinhais R$ 40 (R$ 39–49); 2025–2026. Sem o passeio (issue #67): 210 − 40 = 170.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.economico.alta": {
-      "valor": 290,
+      "valor": 250,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -615,12 +615,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pousada simples no inverno R$ 300/2 (R$ 150; alta +50%) + comida R$ 100 + ingresso Jardim dos Pinhais R$ 40; 2025–2026.",
+      "evidencia": "Pousada simples no inverno R$ 300/2 (R$ 150; alta +50%) + comida R$ 100 + ingresso Jardim dos Pinhais R$ 40; 2025–2026. Sem o passeio (issue #67): 290 − 40 = 250.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 365,
+      "valor": 320,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -636,12 +636,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pousada charmosa R$ 380/2 (R$ 190; faixa R$ 310–450) + comida R$ 130 (restaurantes de truta/bistrô) + ingresso Jardim dos Pinhais R$ 45; 2025–2026.",
+      "evidencia": "Pousada charmosa R$ 380/2 (R$ 190; faixa R$ 310–450) + comida R$ 130 (restaurantes de truta/bistrô) + ingresso Jardim dos Pinhais R$ 45; 2025–2026. Sem o passeio (issue #67): 365 − 45 = 320.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 525,
+      "valor": 480,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -657,12 +657,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pousada charmosa no inverno R$ 640/2 (R$ 320; alta +50%+) + comida R$ 160 + ingresso Jardim dos Pinhais R$ 45; 2025–2026.",
+      "evidencia": "Pousada charmosa no inverno R$ 640/2 (R$ 320; alta +50%+) + comida R$ 160 + ingresso Jardim dos Pinhais R$ 45; 2025–2026. Sem o passeio (issue #67): 525 − 45 = 480.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 690,
+      "valor": 550,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -678,12 +678,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local (chalé alto padrão c/ hidro e vista) R$ 700/2 (R$ 350; QCV R$ 600–1.000+) + comida R$ 200 (fondue/bistrô) + quadriciclo casal R$ 280/2 (R$ 140); 2025–2026.",
+      "evidencia": "Topo local (chalé alto padrão c/ hidro e vista) R$ 700/2 (R$ 350; QCV R$ 600–1.000+) + comida R$ 200 (fondue/bistrô) + quadriciclo casal R$ 280/2 (R$ 140); 2025–2026. Sem o passeio (issue #67): 690 − 140 = 550.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 990,
+      "valor": 850,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -704,7 +704,28 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local no inverno R$ 1.200/2 (R$ 600; R$ 1.000+ no pico) + comida R$ 250 + quadriciclo casal R$ 280/2 (R$ 140); 2025–2026.",
+      "evidencia": "Topo local no inverno R$ 1.200/2 (R$ 600; R$ 1.000+ no pico) + comida R$ 250 + quadriciclo casal R$ 280/2 (R$ 140); 2025–2026. Sem o passeio (issue #67): 990 − 140 = 850.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "custo.passeio": {
+      "valor": 45,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/hospedagem-em-santo-antonio-do-pinhal/",
+          "titulo": "Hospedagem em Santo Antônio do Pinhal – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.netcampos.com/santo-antonio-do-pinhal/passeios/jardim-dos-pinhais-ecco-parque.html",
+          "titulo": "Jardim dos Pinhais Ecco Parque – NetCampos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ingresso do Jardim dos Pinhais, R$ 45 por pessoa (2025–2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     }

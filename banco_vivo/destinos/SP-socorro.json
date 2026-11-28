@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 41633,
@@ -589,7 +589,7 @@
       "sessao": "lote-15"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 260,
+      "valor": 140,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -610,12 +610,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026: pousada simples R$ 140/2 (R$ 70; momondo R$ 104–156) + comida R$ 70 (proxy QCV Campinas) + rafting 4 km R$ 120 (Rios de Aventura).",
+      "evidencia": "Preços 2026: pousada simples R$ 140/2 (R$ 70; momondo R$ 104–156) + comida R$ 70 (proxy QCV Campinas) + rafting 4 km R$ 120 (Rios de Aventura). Sem o passeio (issue #67): 260 − 120 = 140.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.economico.alta": {
-      "valor": 345,
+      "valor": 225,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -636,12 +636,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026: pousada simples em alta R$ 290/2 (R$ 145) + comida R$ 80 (proxy QCV Campinas) + rafting 4 km R$ 120.",
+      "evidencia": "Preços 2026: pousada simples em alta R$ 290/2 (R$ 145) + comida R$ 80 (proxy QCV Campinas) + rafting 4 km R$ 120. Sem o passeio (issue #67): 345 − 120 = 225.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 430,
+      "valor": 304,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -662,12 +662,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026: pousada no corredor turístico R$ 310/2 (R$ 155; momondo Encantos R$ 300, Vale das Orquídeas R$ 335) + comida R$ 150 (proxy QCV) + combo rafting+tirolesa R$ 126.",
+      "evidencia": "Preços 2026: pousada no corredor turístico R$ 310/2 (R$ 155; momondo Encantos R$ 300, Vale das Orquídeas R$ 335) + comida R$ 150 (proxy QCV) + combo rafting+tirolesa R$ 126. Sem o passeio (issue #67): 430 − 126 = 304.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 595,
+      "valor": 469,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -688,12 +688,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026: pousada/hotel em alta R$ 600/2 (R$ 300; forte alta em julho no momondo) + comida R$ 170 (proxy QCV) + combo rafting+tirolesa R$ 126.",
+      "evidencia": "Preços 2026: pousada/hotel em alta R$ 600/2 (R$ 300; forte alta em julho no momondo) + comida R$ 170 (proxy QCV) + combo rafting+tirolesa R$ 126. Sem o passeio (issue #67): 595 − 126 = 469.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 650,
+      "valor": 524,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -714,12 +714,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026, topo local (hotel-fazenda, sem luxo 5*): Parque dos Sonhos R$ 650/2 (R$ 325; momondo R$ 646) + comida R$ 200 + combo aventura R$ 126.",
+      "evidencia": "Preços 2026, topo local (hotel-fazenda, sem luxo 5*): Parque dos Sonhos R$ 650/2 (R$ 325; momondo R$ 646) + comida R$ 200 + combo aventura R$ 126. Sem o passeio (issue #67): 650 − 126 = 524.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 975,
+      "valor": 849,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -740,7 +740,33 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026, topo local em alta: hotel-fazenda R$ 1.250/2 (R$ 625; momondo média julho R$ 1.253) + comida R$ 225 + combo aventura R$ 126.",
+      "evidencia": "Preços 2026, topo local em alta: hotel-fazenda R$ 1.250/2 (R$ 625; momondo média julho R$ 1.253) + comida R$ 225 + combo aventura R$ 126. Sem o passeio (issue #67): 975 − 126 = 849.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "custo.passeio": {
+      "valor": 126,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/socorro-sao-paulo",
+          "titulo": "Hotéis em Socorro (SP) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.riosdeaventura.com.br/",
+          "titulo": "Rios de Aventura – Socorro (SP)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar (proxy interior SP)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Combo rafting e tirolesa, R$ 126 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     }

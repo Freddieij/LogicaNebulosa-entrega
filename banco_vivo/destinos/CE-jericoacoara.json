@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 28707,
@@ -602,7 +602,7 @@
       "sessao": "coleta-01"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 270,
+      "valor": 190,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.5,
@@ -618,12 +618,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Pousada econômica R$ 214–250/noite p/2 c/ café (R$ 120) + 2 refeições simples R$ 70 + buggy compartilhado R$ 80. Hospedagem 2026; demais 2021–22.",
+      "evidencia": "Pousada econômica R$ 214–250/noite p/2 c/ café (R$ 120) + 2 refeições simples R$ 70 + buggy compartilhado R$ 80. Hospedagem 2026; demais 2021–22. Sem o passeio (issue #67): 270 − 80 = 190.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.economico.alta": {
-      "valor": 340,
+      "valor": 260,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -639,12 +639,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Pousada econômica topo da faixa R$ 350/noite p/2 (R$ 175) + refeições R$ 85 + buggy compartilhado R$ 80. Alta estimada pelo topo da faixa 2026.",
+      "evidencia": "Pousada econômica topo da faixa R$ 350/noite p/2 (R$ 175) + refeições R$ 85 + buggy compartilhado R$ 80. Alta estimada pelo topo da faixa 2026. Sem o passeio (issue #67): 340 − 80 = 260.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 450,
+      "valor": 345,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.5,
@@ -665,12 +665,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Pousada conforto R$ 450/noite p/2 (R$ 225) + 2 refeições R$ 60 cada (R$ 120) + buggy privativo R$ 420/4 (R$ 105). Preços 2026/2021–22.",
+      "evidencia": "Pousada conforto R$ 450/noite p/2 (R$ 225) + 2 refeições R$ 60 cada (R$ 120) + buggy privativo R$ 420/4 (R$ 105). Preços 2026/2021–22. Sem o passeio (issue #67): 450 − 105 = 345.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 550,
+      "valor": 445,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -686,12 +686,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Pousada conforto R$ 630/noite p/2 (R$ 315) + refeições R$ 130 + buggy privativo R$ 105. Alta estimada pelo topo da faixa 2026.",
+      "evidencia": "Pousada conforto R$ 630/noite p/2 (R$ 315) + refeições R$ 130 + buggy privativo R$ 105. Alta estimada pelo topo da faixa 2026. Sem o passeio (issue #67): 550 − 105 = 445.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 1080,
+      "valor": 855,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -707,12 +707,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Pousada de luxo desde R$ 1.210/noite p/2 (R$ 605) + refeições R$ 250 + buggy privativo p/2 R$ 450 (R$ 225). Hospedagem 2026.",
+      "evidencia": "Pousada de luxo desde R$ 1.210/noite p/2 (R$ 605) + refeições R$ 250 + buggy privativo p/2 R$ 450 (R$ 225). Hospedagem 2026. Sem o passeio (issue #67): 1080 − 225 = 855.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1430,
+      "valor": 1205,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -728,7 +728,7 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Luxo R$ 1.710–2.110/noite p/2 (~R$ 955) + refeições R$ 250 + buggy privativo p/2 (R$ 225). Alta estimada pelo topo da faixa 2026.",
+      "evidencia": "Luxo R$ 1.710–2.110/noite p/2 (~R$ 955) + refeições R$ 250 + buggy privativo p/2 (R$ 225). Alta estimada pelo topo da faixa 2026. Sem o passeio (issue #67): 1430 − 225 = 1205.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
@@ -750,6 +750,32 @@
         }
       ],
       "evidencia": "TTS 2026: R$ 41,50 por pessoa para até 10 dias, + R$ 4,15 por dia excedente; isentos <12, >60, PcD, moradores. Reajuste anual pela Ufirm.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.passeio": {
+      "valor": 105,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/melhores-pousadas-em-jericoacoara",
+          "titulo": "Pousadas em Jericoacoara 2026 – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/quanto-custa-viajar-para-jericoacoara/",
+          "titulo": "Quanto custa viajar para Jericoacoara – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/quanto-custa-viajar-para-jericoacoara/",
+          "titulo": "Quanto custa viajar para Jericoacoara? – 360meridianos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Buggy privativo, R$ 420 para 4 pessoas (R$ 105 por pessoa); preços de 2021-22. (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     }

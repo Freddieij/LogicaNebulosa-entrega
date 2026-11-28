@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 45529,
@@ -589,7 +589,7 @@
         }
       ],
       "evidencia": "Derivado (R3, issue #22): baixa 180 × fator 2.45 (razão alta/baixa observada no próprio destino).",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
@@ -683,7 +683,7 @@
         }
       ],
       "evidencia": "Derivado (R3, issue #22): baixa 445 × fator 2.45 (razão alta/baixa observada no próprio destino).",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
@@ -715,6 +715,27 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4109609. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/guaratuba",
+          "titulo": "Hotéis em Guaratuba – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+          "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praia gratuita; passeio não precificado e contado como R$ 0 (2026). (Separado de custo.diaria.economico.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-10"
     }

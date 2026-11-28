@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 92929,
@@ -542,7 +542,7 @@
       "sessao": "lote-09"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 190,
+      "valor": 170,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -563,12 +563,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel 3*/flat (Monte Castelo) ~R$ 200/noite (Kayak/momondo nov/2026) ÷2 (R$ 100) + comida R$ 70 (Numbeo Caruaru, proxy) + mirante/cachoeira R$ 20.",
+      "evidencia": "Hotel 3*/flat (Monte Castelo) ~R$ 200/noite (Kayak/momondo nov/2026) ÷2 (R$ 100) + comida R$ 70 (Numbeo Caruaru, proxy) + mirante/cachoeira R$ 20. Sem o passeio (issue #67): 190 − 20 = 170.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.economico.alta": {
-      "valor": 335,
+      "valor": 255,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -594,12 +594,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Jun–jul: hotel simples ~R$ 350 (estimado; mês mais caro +79–122%) ÷2 (R$ 175) + comida R$ 80 + ingresso de festival R$ 80 (2026).",
+      "evidencia": "Jun–jul: hotel simples ~R$ 350 (estimado; mês mais caro +79–122%) ÷2 (R$ 175) + comida R$ 80 + ingresso de festival R$ 80 (2026). Sem o passeio (issue #67): 335 − 80 = 255.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 385,
+      "valor": 305,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -620,12 +620,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel médio (Porto da Serra, Casa Schneider) R$ 317–402; média R$ 360 (momondo) → R$ 350 ÷2 + comida R$ 130 (proxy) + passeio R$ 80 (estimado).",
+      "evidencia": "Hotel médio (Porto da Serra, Casa Schneider) R$ 317–402; média R$ 360 (momondo) → R$ 350 ÷2 + comida R$ 130 (proxy) + passeio R$ 80 (estimado). Sem o passeio (issue #67): 385 − 80 = 305.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 630,
+      "valor": 550,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -646,12 +646,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Alta: média do mês mais caro R$ 797–816 (momondo/Kayak 2026) → R$ 800 ÷2 (R$ 400) + comida R$ 150 + passeio R$ 80.",
+      "evidencia": "Alta: média do mês mais caro R$ 797–816 (momondo/Kayak 2026) → R$ 800 ÷2 (R$ 400) + comida R$ 150 + passeio R$ 80. Sem o passeio (issue #67): 630 − 80 = 550.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 620,
+      "valor": 520,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -672,12 +672,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Oasis Boutique Hotel & Spa, Canarius, Casa Grande R$ 480–610 (Kayak/momondo nov/2026) → R$ 600 ÷2 + comida/fondue R$ 220 + passeio guiado R$ 100.",
+      "evidencia": "Oasis Boutique Hotel & Spa, Canarius, Casa Grande R$ 480–610 (Kayak/momondo nov/2026) → R$ 600 ÷2 + comida/fondue R$ 220 + passeio guiado R$ 100. Sem o passeio (issue #67): 620 − 100 = 520.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 900,
+      "valor": 800,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -693,7 +693,7 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Alta: hotel 4* ~R$ 1.100/noite (Kayak mostrou 4* a R$ 1.092; estimado) ÷2 (R$ 550) + comida R$ 250 + passeio R$ 100; 2026.",
+      "evidencia": "Alta: hotel 4* ~R$ 1.100/noite (Kayak mostrou 4* a R$ 1.092; estimado) ÷2 (R$ 550) + comida R$ 250 + passeio R$ 100; 2026. Sem o passeio (issue #67): 900 − 100 = 800.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
@@ -786,6 +786,32 @@
       "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -8.20083, -35.565 (célula com elevação 457.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/gravata",
+          "titulo": "Hotéis em Gravatá – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Gravata-Hoteis.64452.hotel.ksp",
+          "titulo": "Hotéis em Gravatá – Kayak",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Caruaru-Brazil",
+          "titulo": "Cost of Living in Caruaru – Numbeo (atual. 02/10/2026; proxy para Gravatá)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio de ~R$ 80 marcado como estimado, sem serviço nomeado; não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q535373 (P625)."

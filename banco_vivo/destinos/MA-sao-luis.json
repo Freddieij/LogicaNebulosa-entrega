@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 1090229,
@@ -632,7 +632,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 200,
+      "valor": 150,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -648,12 +648,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Centro Histórico: pousada/hostel ~R$ 150/noite p/2 (R$ 75; Hospedaria Colonial R$ 128) + comida R$ 70 + passeio R$ 50 (city tour R$ 50–100).",
+      "evidencia": "Preços 2025-26, Centro Histórico: pousada/hostel ~R$ 150/noite p/2 (R$ 75; Hospedaria Colonial R$ 128) + comida R$ 70 + passeio R$ 50 (city tour R$ 50–100). Sem o passeio (issue #67): 200 − 50 = 150.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 250,
+      "valor": 190,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -669,12 +669,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Centro Histórico: pousada ~R$ 220/noite p/2 (R$ 110) + comida R$ 80 + passeio R$ 60 (alta de jun–jul estimada).",
+      "evidencia": "Preços 2025-26, Centro Histórico: pousada ~R$ 220/noite p/2 (R$ 110) + comida R$ 80 + passeio R$ 60 (alta de jun–jul estimada). Sem o passeio (issue #67): 250 − 60 = 190.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 380,
+      "valor": 280,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -695,12 +695,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Ponta d'Areia/Calhau: hotel médio ~R$ 300/noite p/2 (R$ 150; QCV R$ 250–450) + comida R$ 130 + passeio R$ 100.",
+      "evidencia": "Preços 2025-26, Ponta d'Areia/Calhau: hotel médio ~R$ 300/noite p/2 (R$ 150; QCV R$ 250–450) + comida R$ 130 + passeio R$ 100. Sem o passeio (issue #67): 380 − 100 = 280.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 490,
+      "valor": 370,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -721,12 +721,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Ponta d'Areia/Calhau: hotel ~R$ 450/noite p/2 (R$ 225; Luzeiros a partir de R$ 450) + comida R$ 140 + passeio R$ 120.",
+      "evidencia": "Preços 2025-26, Ponta d'Areia/Calhau: hotel ~R$ 450/noite p/2 (R$ 225; Luzeiros a partir de R$ 450) + comida R$ 140 + passeio R$ 120. Sem o passeio (issue #67): 490 − 120 = 370.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 850,
+      "valor": 550,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -742,12 +742,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Calhau/Ponta d'Areia: 5 estrelas ~R$ 600/noite p/2 (R$ 300; momondo média R$ 710) + comida R$ 250 + passeio privado R$ 300.",
+      "evidencia": "Preços 2025-26, Calhau/Ponta d'Areia: 5 estrelas ~R$ 600/noite p/2 (R$ 300; momondo média R$ 710) + comida R$ 250 + passeio privado R$ 300. Sem o passeio (issue #67): 850 − 300 = 550.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1130,
+      "valor": 730,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -763,7 +763,7 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Calhau/Ponta d'Areia: 5 estrelas ~R$ 900/noite p/2 (R$ 450) + comida R$ 280 + passeio R$ 400 (bate-volta a Alcântara R$ 560).",
+      "evidencia": "Preços 2025-26, Calhau/Ponta d'Areia: 5 estrelas ~R$ 900/noite p/2 (R$ 450) + comida R$ 280 + passeio R$ 400 (bate-volta a Alcântara R$ 560). Sem o passeio (issue #67): 1130 − 400 = 730.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
@@ -806,6 +806,32 @@
       "evidencia": "Normal INMET 1991–2020, estação 82280 SÃO LUIS-MA (alt. 32.58 m), a 9.9 km das coordenadas do destino. Anual 2117 mm; Open-Meteo 2015–2024 = 2213 mm (+5%).",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-luis",
+          "titulo": "Quanto custa viajar para São Luís - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-luis",
+          "titulo": "Hotéis em São Luís - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-sao-luis-do-maranhao/",
+          "titulo": "Onde ficar em São Luís do Maranhão em 2026 - Quero Viajar Mais (atualizado 30/09/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio de R$ 100 sem dizer qual; só o econômico cita city tour R$ 50–100. Não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q28441 (P625)."

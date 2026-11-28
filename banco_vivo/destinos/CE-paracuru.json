@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-14",
-  "atualizado_em": "2026-11-14",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 42317,
@@ -607,7 +607,7 @@
       "sessao": "coleta-03"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 235,
+      "valor": 165,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -628,12 +628,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Centro, 2026: pousada R$ 170/2 (R$ 85; momondo R$ 150–183) + comida R$ 80 (QCV Fortaleza, proxy) + buggy R$ 280/4 (R$ 70; preço de Cumbuco 2024, proxy).",
+      "evidencia": "Centro, 2026: pousada R$ 170/2 (R$ 85; momondo R$ 150–183) + comida R$ 80 (QCV Fortaleza, proxy) + buggy R$ 280/4 (R$ 70; preço de Cumbuco 2024, proxy). Sem o passeio (issue #67): 235 − 70 = 165.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.economico.alta": {
-      "valor": 280,
+      "valor": 210,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -654,12 +654,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Centro, 2026: pousada ~R$ 250/2 (R$ 125; alta estimada) + comida R$ 85 (proxy Fortaleza) + buggy R$ 70 (proxy Cumbuco).",
+      "evidencia": "Centro, 2026: pousada ~R$ 250/2 (R$ 125; alta estimada) + comida R$ 85 (proxy Fortaleza) + buggy R$ 70 (proxy Cumbuco). Sem o passeio (issue #67): 280 − 70 = 210.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 360,
+      "valor": 290,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -680,12 +680,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Centro/Pedra Rachada, 2026: pousada R$ 340/2 (R$ 170; Pousada do Sol R$ 333, Kite Village R$ 371) + comida R$ 120 (proxy) + buggy R$ 70.",
+      "evidencia": "Centro/Pedra Rachada, 2026: pousada R$ 340/2 (R$ 170; Pousada do Sol R$ 333, Kite Village R$ 371) + comida R$ 120 (proxy) + buggy R$ 70. Sem o passeio (issue #67): 360 − 70 = 290.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 475,
+      "valor": 405,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -706,12 +706,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "2026: pousada ~R$ 550/2 (R$ 275; janeiro média R$ 636 no momondo) + comida R$ 130 (proxy) + buggy R$ 70 (proxy Cumbuco).",
+      "evidencia": "2026: pousada ~R$ 550/2 (R$ 275; janeiro média R$ 636 no momondo) + comida R$ 130 (proxy) + buggy R$ 70 (proxy Cumbuco). Sem o passeio (issue #67): 475 − 70 = 405.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 610,
+      "valor": 470,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -732,12 +732,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Topo local, não é luxo: pousada/casa vista-mar R$ 600/2 (R$ 300; momondo R$ 444–610) + comida R$ 170 + buggy privado R$ 280/2 (R$ 140); 2026.",
+      "evidencia": "Topo local, não é luxo: pousada/casa vista-mar R$ 600/2 (R$ 300; momondo R$ 444–610) + comida R$ 170 + buggy privado R$ 280/2 (R$ 140); 2026. Sem o passeio (issue #67): 610 − 140 = 470.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 770,
+      "valor": 630,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -758,7 +758,7 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Topo local, não é luxo: ~R$ 900/2 (R$ 450; alta estimada) + comida R$ 180 (proxy) + buggy privado R$ 140 (proxy Cumbuco); 2026.",
+      "evidencia": "Topo local, não é luxo: ~R$ 900/2 (R$ 450; alta estimada) + comida R$ 180 (proxy) + buggy privado R$ 140 (proxy Cumbuco); 2026. Sem o passeio (issue #67): 770 − 140 = 630.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
@@ -799,6 +799,32 @@
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2310209. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/paracuru",
+          "titulo": "Hotéis em Paracuru – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.quantocustaviajar.com/brasil/fortaleza",
+          "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/?p=20423",
+          "titulo": "Passeio de buggy em Fortaleza: Dunas do Cumbuco – Esse Mundo É Nosso (atual. 2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Buggy, R$ 280 para 4 pessoas (R$ 70 por pessoa), preço de Cumbuco usado como proxy (2026); preço de outro município, não observado no desti",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q542347 (P625)."

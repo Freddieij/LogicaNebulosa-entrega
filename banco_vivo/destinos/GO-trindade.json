@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-14",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 156197,
@@ -774,7 +774,7 @@
         }
       ],
       "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (205).",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.alta": {
@@ -805,8 +805,34 @@
         }
       ],
       "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (240).",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/trindade",
+          "titulo": "Hotéis em Trindade (GO) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-trindade-em-goias/",
+          "titulo": "Hotéis em Trindade (GO) – Quero Viajar Mais (preços de abr/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Santuários com visita gratuita; nenhum passeio pago na conta (2024–26). (Separado de custo.diaria.economico.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q985583 (P625)."

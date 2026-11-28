@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 29722,
@@ -623,7 +623,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 305,
+      "valor": 175,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -649,12 +649,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Bombas/Bombinhas: pousada simples R$ 170/noite p/ 2 (R$ 85; Bella Catarina R$ 159, Bomar R$ 173 em 2026) + comida R$ 90 (buffet ~R$ 49 + lanche ~R$ 35, preços 2022) + Ilha do Macuco R$ 130 (2022)",
+      "evidencia": "Bombas/Bombinhas: pousada simples R$ 170/noite p/ 2 (R$ 85; Bella Catarina R$ 159, Bomar R$ 173 em 2026) + comida R$ 90 (buffet ~R$ 49 + lanche ~R$ 35, preços 2022) + Ilha do Macuco R$ 130 (2022) Sem o passeio (issue #67): 305 − 130 = 175.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 380,
+      "valor": 250,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -680,12 +680,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Bombas/Bombinhas, verão: R$ 300/noite p/ 2 (R$ 150; média de fim de semana Mundi chega a R$ 560) + comida R$ 100 + passeio de barco R$ 130; ajuste de alta estimado; preços 2022–2026",
+      "evidencia": "Bombas/Bombinhas, verão: R$ 300/noite p/ 2 (R$ 150; média de fim de semana Mundi chega a R$ 560) + comida R$ 100 + passeio de barco R$ 130; ajuste de alta estimado; preços 2022–2026 Sem o passeio (issue #67): 380 − 130 = 250.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 450,
+      "valor": 320,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -711,12 +711,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Bombinhas/Mariscal: pousada média R$ 340/noite p/ 2 (R$ 170; Oásis de Mariscal R$ 330, Narinari R$ 310 em 2026) + comida R$ 150 (prato p/ 2 ~R$ 190 rateado + almoço) + barco R$ 130",
+      "evidencia": "Bombinhas/Mariscal: pousada média R$ 340/noite p/ 2 (R$ 170; Oásis de Mariscal R$ 330, Narinari R$ 310 em 2026) + comida R$ 150 (prato p/ 2 ~R$ 190 rateado + almoço) + barco R$ 130 Sem o passeio (issue #67): 450 − 130 = 320.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 580,
+      "valor": 450,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -742,12 +742,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Bombinhas/Mariscal, verão: R$ 560/noite p/ 2 (R$ 280; média de domingo Mundi 2026) + comida R$ 170 + barco R$ 130; preços 2022–2026",
+      "evidencia": "Bombinhas/Mariscal, verão: R$ 560/noite p/ 2 (R$ 280; média de domingo Mundi 2026) + comida R$ 170 + barco R$ 130; preços 2022–2026 Sem o passeio (issue #67): 580 − 130 = 450.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 1030,
+      "valor": 610,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -773,12 +773,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Praia de Bombinhas: pousada pé na areia R$ 720/noite p/ 2 (R$ 360; Vila do Coral 2026) + comida R$ 250 (estimada) + batismo de mergulho R$ 420 (faixa R$ 370–480, data incerta)",
+      "evidencia": "Praia de Bombinhas: pousada pé na areia R$ 720/noite p/ 2 (R$ 360; Vila do Coral 2026) + comida R$ 250 (estimada) + batismo de mergulho R$ 420 (faixa R$ 370–480, data incerta) Sem o passeio (issue #67): 1030 − 420 = 610.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1350,
+      "valor": 930,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -804,7 +804,38 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Mariscal/Bombinhas, verão: R$ 1.300/noite p/ 2 (R$ 650; Vila do Farol R$ 1.300, Refúgio das Galés R$ 1.000 'a partir de', 2026) + comida R$ 280 (estimada) + batismo R$ 420",
+      "evidencia": "Mariscal/Bombinhas, verão: R$ 1.300/noite p/ 2 (R$ 650; Vila do Farol R$ 1.300, Refúgio das Galés R$ 1.000 'a partir de', 2026) + comida R$ 280 (estimada) + batismo R$ 420 Sem o passeio (issue #67): 1350 − 420 = 930.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 130,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/pousadas-bombinhas.html",
+          "titulo": "Pousadas em Bombinhas – Melhores Destinos (nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-bombinhas/",
+          "titulo": "Pousadas em Bombinhas – Quero Viajar Mais (preços mai/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+          "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.mundi.com.br/hoteis/bombinhas-64475.ksp",
+          "titulo": "Hotéis em Bombinhas – Mundi",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio de barco em Bombinhas, R$ 130 por pessoa (preços 2022–2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

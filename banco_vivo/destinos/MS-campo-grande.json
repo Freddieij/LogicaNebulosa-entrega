@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 970843,
@@ -627,7 +627,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 130,
+      "valor": 120,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -648,12 +648,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Centro: quarto econômico R$ 100/2 (R$ 50; momondo R$ 103) + comida R$ 70 (QCV café R$ 11–23, almoço R$ 18–48) + Museu Dom Bosco R$ 10 (Bioparque grátis).",
+      "evidencia": "Preços 2025-26, Centro: quarto econômico R$ 100/2 (R$ 50; momondo R$ 103) + comida R$ 70 (QCV café R$ 11–23, almoço R$ 18–48) + Museu Dom Bosco R$ 10 (Bioparque grátis). Sem o passeio (issue #67): 130 − 10 = 120.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 145,
+      "valor": 135,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -669,12 +669,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Centro em maio/julho (+~16%): quarto econômico R$ 120/2 (R$ 60) + comida R$ 75 + passeio R$ 10.",
+      "evidencia": "Preços 2025-26, Centro em maio/julho (+~16%): quarto econômico R$ 120/2 (R$ 60) + comida R$ 75 + passeio R$ 10. Sem o passeio (issue #67): 145 − 10 = 135.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 300,
+      "valor": 260,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -695,12 +695,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025, Centro/Av. Afonso Pena: hotel 3* R$ 280/noite (Indaiá Park R$ 280, Mohave R$ 300) /2 (R$ 140) + comida R$ 120 + museu e app R$ 40.",
+      "evidencia": "Preços 2025, Centro/Av. Afonso Pena: hotel 3* R$ 280/noite (Indaiá Park R$ 280, Mohave R$ 300) /2 (R$ 140) + comida R$ 120 + museu e app R$ 40. Sem o passeio (issue #67): 300 − 40 = 260.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 335,
+      "valor": 295,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -716,12 +716,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Centro/Afonso Pena em maio/julho: hotel 3* R$ 330/noite /2 (R$ 165) + comida R$ 130 + passeio R$ 40.",
+      "evidencia": "Preços 2025-26, Centro/Afonso Pena em maio/julho: hotel 3* R$ 330/noite /2 (R$ 165) + comida R$ 130 + passeio R$ 40. Sem o passeio (issue #67): 335 − 40 = 295.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 620,
+      "valor": 520,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -737,12 +737,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2026, Afonso Pena/Parque dos Poderes: 5* R$ 600/noite (Deville Prime R$ 446; momondo 5* R$ 695) /2 (R$ 300) + comida R$ 220 + transporte privado/passeio R$ 100.",
+      "evidencia": "Preços 2026, Afonso Pena/Parque dos Poderes: 5* R$ 600/noite (Deville Prime R$ 446; momondo 5* R$ 695) /2 (R$ 300) + comida R$ 220 + transporte privado/passeio R$ 100. Sem o passeio (issue #67): 620 − 100 = 520.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 690,
+      "valor": 590,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -753,7 +753,7 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2026, Afonso Pena em maio/julho: 5* R$ 700/noite /2 (R$ 350) + comida R$ 240 + passeio R$ 100.",
+      "evidencia": "Preços 2026, Afonso Pena em maio/julho: 5* R$ 700/noite /2 (R$ 350) + comida R$ 240 + passeio R$ 100. Sem o passeio (issue #67): 690 − 100 = 590.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
@@ -762,6 +762,32 @@
       "motivo": "Nenhuma taxa obrigatória de visitação em Campo Grande encontrada (Bioparque é gratuito). A taxa de Bonito (R$ 15/dia) é de outro município.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/campo-grande",
+          "titulo": "Campo Grande - Quanto Custa Viajar (cotações 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/campo-grande",
+          "titulo": "Hotéis em Campo Grande (MS) - momondo (preços médios por categoria e mês)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Campo-Grande-Brazil",
+          "titulo": "Cost of Living in Campo Grande - Numbeo (atualizado 02/10/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Museu e transporte por app de ~R$ 40, sem atrativo nomeado; não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q168929 (P625)."

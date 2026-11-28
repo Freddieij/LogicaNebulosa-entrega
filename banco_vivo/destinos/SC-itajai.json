@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 302247,
@@ -551,7 +551,7 @@
       "sessao": "lote-13"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 165,
+      "valor": 115,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -572,12 +572,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel/kitnet R$ 150/2 = 75 (momondo R$ 124–171) + comida R$ 40 (baixo custo) + passeio R$ 50. Itajaí (sede e praias urbanas); passeio ~R$ 50 = metade entre atrações grátis (Atalaia, Mercado) e Oceanic Aquarium R$ 99,90 (Balneário Camboriú, fora); comida proxy QCV Navegantes; 2026.",
+      "evidencia": "Hotel/kitnet R$ 150/2 = 75 (momondo R$ 124–171) + comida R$ 40 (baixo custo) + passeio R$ 50. Itajaí (sede e praias urbanas); passeio ~R$ 50 = metade entre atrações grátis (Atalaia, Mercado) e Oceanic Aquarium R$ 99,90 (Balneário Camboriú, fora); comida proxy QCV Navegantes; 2026. Sem o passeio (issue #67): 165 − 50 = 115.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
     "custo.diaria.economico.alta": {
-      "valor": 308,
+      "valor": 235,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -598,12 +598,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 165 × fator 1.87 (razão alta/baixa observada no próprio destino).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 115 × fator 2.04 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 296,
+      "valor": 246,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -624,12 +624,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel R$ 380/2 = 190 (Novotel R$ 384; Sandri Palace R$ 378) + comida R$ 56 + passeio R$ 50. Itajaí (sede e praias urbanas); passeio ~R$ 50 = metade entre atrações grátis (Atalaia, Mercado) e Oceanic Aquarium R$ 99,90 (Balneário Camboriú, fora); comida proxy QCV Navegantes; 2026.",
+      "evidencia": "Hotel R$ 380/2 = 190 (Novotel R$ 384; Sandri Palace R$ 378) + comida R$ 56 + passeio R$ 50. Itajaí (sede e praias urbanas); passeio ~R$ 50 = metade entre atrações grátis (Atalaia, Mercado) e Oceanic Aquarium R$ 99,90 (Balneário Camboriú, fora); comida proxy QCV Navegantes; 2026. Sem o passeio (issue #67): 296 − 50 = 246.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 553,
+      "valor": 503,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -650,12 +650,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel: média de dezembro (mês de alta) R$ 894 em momondo e KAYAK, todas as categorias juntas, /2 = 447 + comida R$ 56 + passeio R$ 50; média geral, não só moderado. 2026.",
+      "evidencia": "Hotel: média de dezembro (mês de alta) R$ 894 em momondo e KAYAK, todas as categorias juntas, /2 = 447 + comida R$ 56 + passeio R$ 50; média geral, não só moderado. 2026. Sem o passeio (issue #67): 553 − 50 = 503.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 510,
+      "valor": 460,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -676,12 +676,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Melhor hotel local (4 estrelas, sem 5 estrelas): média de 4 estrelas R$ 760–802 (momondo; luxo ~R$ 761) /2 = 380 + comida R$ 80 (conforto) + passeio R$ 50; 2026.",
+      "evidencia": "Melhor hotel local (4 estrelas, sem 5 estrelas): média de 4 estrelas R$ 760–802 (momondo; luxo ~R$ 761) /2 = 380 + comida R$ 80 (conforto) + passeio R$ 50; 2026. Sem o passeio (issue #67): 510 − 50 = 460.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 953,
+      "valor": 941,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -702,8 +702,8 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 510 × fator 1.87 (razão alta/baixa observada no próprio destino).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 460 × fator 2.04 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
@@ -737,6 +737,32 @@
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4208203. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itajai",
+          "titulo": "Hotéis em Itajaí – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/navegantes/alimentacao",
+          "titulo": "Alimentação em Navegantes – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/navegantes/o-que-fazer",
+          "titulo": "O que fazer em Navegantes – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio ~R$ 50 é a metade entre atrações grátis e o Oceanic Aquarium (R$ 99,90, em outra cidade); não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q842713 (P625)."

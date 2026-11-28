@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-26",
-  "atualizado_em": "2026-11-26",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 170404,
@@ -584,7 +584,7 @@
       "sessao": "lote-07"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 170,
+      "valor": 140,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -600,12 +600,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Centro (2025-26): hotel econômico R$ 160/2 (R$ 80; ibis budget/simples R$ 130–200) + comida R$ 60 (PF R$ 18–25) + parques/transporte R$ 30.",
+      "evidencia": "Centro (2025-26): hotel econômico R$ 160/2 (R$ 80; ibis budget/simples R$ 130–200) + comida R$ 60 (PF R$ 18–25) + parques/transporte R$ 30. Sem o passeio (issue #67): 170 − 30 = 140.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-07"
     },
     "custo.diaria.economico.alta": {
-      "valor": 250,
+      "valor": 200,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -621,12 +621,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Fenamilho, mai–jun (2025-26): hotel econômico inflacionado R$ 260/2 (R$ 130) + comida R$ 70 + ingresso/transporte evento R$ 50.",
+      "evidencia": "Fenamilho, mai–jun (2025-26): hotel econômico inflacionado R$ 260/2 (R$ 130) + comida R$ 70 + ingresso/transporte evento R$ 50. Sem o passeio (issue #67): 250 − 50 = 200.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-07"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 310,
+      "valor": 260,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -642,12 +642,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Centro (2025-26): hotel 3* R$ 300/2 (R$ 150; faixa R$ 250–400) + comida R$ 110 + transporte/lazer local R$ 50.",
+      "evidencia": "Centro (2025-26): hotel 3* R$ 300/2 (R$ 150; faixa R$ 250–400) + comida R$ 110 + transporte/lazer local R$ 50. Sem o passeio (issue #67): 310 − 50 = 260.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-07"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 440,
+      "valor": 360,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -663,12 +663,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Fenamilho, mai–jun (2025-26): hotel 3* inflacionado R$ 460/2 (R$ 230) + comida R$ 130 + ingresso show/rodeio R$ 80.",
+      "evidencia": "Fenamilho, mai–jun (2025-26): hotel 3* inflacionado R$ 460/2 (R$ 230) + comida R$ 130 + ingresso show/rodeio R$ 80. Sem o passeio (issue #67): 440 − 80 = 360.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-07"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 420,
+      "valor": 350,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -684,12 +684,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Topo local, não é luxo 5* (2025-26): Fratele/Gálatas 4* R$ 400/2 (R$ 200; faixa R$ 320–450) + comida R$ 150 + lazer/transporte R$ 70.",
+      "evidencia": "Topo local, não é luxo 5* (2025-26): Fratele/Gálatas 4* R$ 400/2 (R$ 200; faixa R$ 320–450) + comida R$ 150 + lazer/transporte R$ 70. Sem o passeio (issue #67): 420 − 70 = 350.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-07"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 600,
+      "valor": 500,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -705,7 +705,7 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Topo local na Fenamilho, mai–jun (2025-26): hotel 4* inflacionado R$ 640/2 (R$ 320) + comida R$ 180 + ingresso camarote/evento R$ 100.",
+      "evidencia": "Topo local na Fenamilho, mai–jun (2025-26): hotel 4* inflacionado R$ 640/2 (R$ 320) + comida R$ 180 + ingresso camarote/evento R$ 100. Sem o passeio (issue #67): 600 − 100 = 500.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-07"
     },
@@ -740,6 +740,32 @@
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3148004. Dados OSM de 2026-11-26. A cobertura do OSM varia entre cidades (indicador, não censo).",
       "coletado_em": "2026-11-26",
       "sessao": "lote-07"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/patos-de-minas",
+          "titulo": "Hotéis em Patos de Minas - momondo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.custodevida.com.br/comparar/mg-patos-de-minas/mg-uberlandia/",
+          "titulo": "Custo de vida em Patos de Minas - Custo de Vida",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://fenamilho.com.br/",
+          "titulo": "Fenamilho - Festa Nacional do Milho (site oficial)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Transporte/lazer local R$ 50 genérico; não é preço observado (2025-26).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q984571 (P625)."

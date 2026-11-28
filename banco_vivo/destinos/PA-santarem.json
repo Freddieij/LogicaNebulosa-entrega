@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 364298,
@@ -592,7 +592,7 @@
       "sessao": "lote-09"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 160,
+      "valor": 148,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -618,12 +618,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Alter do Chão, preços 2022-26: pousada simples ~R$ 180 p/2 (R$ 90) + comida R$ 55 (QCV, sem data) + canoa no Bosque Encantado R$ 12 (R$ 60/5).",
+      "evidencia": "Alter do Chão, preços 2022-26: pousada simples ~R$ 180 p/2 (R$ 90) + comida R$ 55 (QCV, sem data) + canoa no Bosque Encantado R$ 12 (R$ 60/5). Sem o passeio (issue #67): 160 − 12 = 148.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.economico.alta": {
-      "valor": 220,
+      "valor": 208,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -649,12 +649,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Alter do Chão, preços 2022-26: pousada simples ~R$ 290 p/2 em dez (momondo: dez ~2x março) = R$ 145 + comida R$ 60 + canoa R$ 12.",
+      "evidencia": "Alter do Chão, preços 2022-26: pousada simples ~R$ 290 p/2 em dez (momondo: dez ~2x março) = R$ 145 + comida R$ 60 + canoa R$ 12. Sem o passeio (issue #67): 220 − 12 = 208.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 560,
+      "valor": 235,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -680,12 +680,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Alter do Chão, preços 2022-26: pousada média ~R$ 300 p/2 (R$ 150) + comida R$ 85 (QCV conforto) + tour de barco completo R$ 325 (Civitatis 2026).",
+      "evidencia": "Alter do Chão, preços 2022-26: pousada média ~R$ 300 p/2 (R$ 150) + comida R$ 85 (QCV conforto) + tour de barco completo R$ 325 (Civitatis 2026). Sem o passeio (issue #67): 560 − 325 = 235.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 655,
+      "valor": 330,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -711,12 +711,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Alter do Chão, preços 2022-26: pousada média ~R$ 480 p/2 na seca/dez (R$ 240) + comida R$ 90 + tour de barco completo R$ 325 (Civitatis 2026).",
+      "evidencia": "Alter do Chão, preços 2022-26: pousada média ~R$ 480 p/2 na seca/dez (R$ 240) + comida R$ 90 + tour de barco completo R$ 325 (Civitatis 2026). Sem o passeio (issue #67): 655 − 325 = 330.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 825,
+      "valor": 500,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -742,12 +742,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Alter do Chão, preços 2022-26: topo local, não é luxo (Pousada do Lago Boutique R$ 693; Casa da Árvore R$ 800) ~R$ 700 p/2 (R$ 350) + comida R$ 150 + tour R$ 325.",
+      "evidencia": "Alter do Chão, preços 2022-26: topo local, não é luxo (Pousada do Lago Boutique R$ 693; Casa da Árvore R$ 800) ~R$ 700 p/2 (R$ 350) + comida R$ 150 + tour R$ 325. Sem o passeio (issue #67): 825 − 325 = 500.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1035,
+      "valor": 710,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -773,7 +773,7 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Alter do Chão, preços 2022-26: topo local ~R$ 1.100 p/2 na alta (+60%, estimado pelo momondo) = R$ 550 + comida R$ 160 + tour R$ 325.",
+      "evidencia": "Alter do Chão, preços 2022-26: topo local ~R$ 1.100 p/2 na alta (+60%, estimado pelo momondo) = R$ 550 + comida R$ 160 + tour R$ 325. Sem o passeio (issue #67): 1035 − 325 = 710.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
@@ -806,6 +806,37 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=1506807. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.passeio": {
+      "valor": 325,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-alter-do-chao/",
+          "titulo": "Pousadas em Alter do Chão – Quero Viajar Mais (preços de ago/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/santarem",
+          "titulo": "Hotéis em Santarém (PA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/alter-do-chao/alimentacao",
+          "titulo": "Alimentação em Alter do Chão – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.civitatis.com/br/alter-do-chao/tour-completo-alter-chao/",
+          "titulo": "Tour completo por Alter do Chão – Civitatis",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Tour de barco completo em Alter do Chão, R$ 325 por pessoa (Civitatis, 2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     }

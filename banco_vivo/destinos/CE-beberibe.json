@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-14",
-  "atualizado_em": "2026-11-14",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 56272,
@@ -591,7 +591,7 @@
       "sessao": "coleta-03"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 245,
+      "valor": 182,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -612,12 +612,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Morro Branco/Praia das Fontes: pousada simples R$ 180/noite p/2 (R$ 90; momondo 2026: 2 estrelas R$ 139) + comida R$ 90 (QCV Fortaleza, proxy) + buggy R$ 250/4 (R$ 63; preço de Canoa, proxy).",
+      "evidencia": "Morro Branco/Praia das Fontes: pousada simples R$ 180/noite p/2 (R$ 90; momondo 2026: 2 estrelas R$ 139) + comida R$ 90 (QCV Fortaleza, proxy) + buggy R$ 250/4 (R$ 63; preço de Canoa, proxy). Sem o passeio (issue #67): 245 − 63 = 182.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.economico.alta": {
-      "valor": 300,
+      "valor": 237,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -638,12 +638,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Morro Branco/Praia das Fontes: pousada simples R$ 280/noite p/2 (R$ 140) + comida R$ 95 + buggy R$ 63. Alta estimada; 2026.",
+      "evidencia": "Morro Branco/Praia das Fontes: pousada simples R$ 280/noite p/2 (R$ 140) + comida R$ 95 + buggy R$ 63. Alta estimada; 2026. Sem o passeio (issue #67): 300 − 63 = 237.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 365,
+      "valor": 302,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -664,12 +664,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Morro Branco/Praia das Fontes: pousada R$ 350/noite p/2 (R$ 175; Recanto das Fontes R$ 349, Praia Marina R$ 388, momondo 2026) + comida R$ 128 + buggy R$ 63.",
+      "evidencia": "Morro Branco/Praia das Fontes: pousada R$ 350/noite p/2 (R$ 175; Recanto das Fontes R$ 349, Praia Marina R$ 388, momondo 2026) + comida R$ 128 + buggy R$ 63. Sem o passeio (issue #67): 365 − 63 = 302.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 480,
+      "valor": 417,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -690,12 +690,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Morro Branco/Praia das Fontes: pousada R$ 550/noite p/2 (R$ 275) + comida R$ 140 + buggy R$ 63. Alta estimada; 2026.",
+      "evidencia": "Morro Branco/Praia das Fontes: pousada R$ 550/noite p/2 (R$ 275) + comida R$ 140 + buggy R$ 63. Alta estimada; 2026. Sem o passeio (issue #67): 480 − 63 = 417.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 800,
+      "valor": 675,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -711,12 +711,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Praia das Fontes: resort all inclusive desde R$ 1.351/diária (Parque das Fontes, nov/2026, suposto p/2: R$ 675, refeições incluídas) + buggy privativo p/2 (R$ 125).",
+      "evidencia": "Praia das Fontes: resort all inclusive desde R$ 1.351/diária (Parque das Fontes, nov/2026, suposto p/2: R$ 675, refeições incluídas) + buggy privativo p/2 (R$ 125). Sem o passeio (issue #67): 800 − 125 = 675.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1050,
+      "valor": 925,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -732,7 +732,7 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Praia das Fontes: all inclusive ~R$ 1.850/diária (Coliseum 'a partir de', nov/2026, suposto p/2: R$ 925) + buggy privativo p/2 (R$ 125). Alta estimada.",
+      "evidencia": "Praia das Fontes: all inclusive ~R$ 1.850/diária (Coliseum 'a partir de', nov/2026, suposto p/2: R$ 925) + buggy privativo p/2 (R$ 125). Alta estimada. Sem o passeio (issue #67): 1050 − 125 = 925.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
@@ -767,6 +767,32 @@
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2302206. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/beberibe",
+          "titulo": "Hotéis em Beberibe – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza",
+          "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/passeio-de-buggy-ate-ponta-grossa-ceara-18-975-l.html",
+          "titulo": "Passeio de buggy até Ponta Grossa (Canoa Quebrada) – Melhores Destinos",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Buggy em Morro Branco/Praia das Fontes, R$ 250 para 4 pessoas (R$ 63 por pessoa); preço de Canoa usado como proxy, 2026; preço de outro mun",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q2028035 (P625)."

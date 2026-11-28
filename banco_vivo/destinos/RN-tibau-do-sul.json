@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 18302,
@@ -639,7 +639,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 245,
+      "valor": 195,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -665,12 +665,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Centro de Pipa: pousada simples R$ 250/noite p/ 2 (R$ 125; R$ 185–230 em 2021–22) + comida R$ 70 (almoço ~R$ 30 + jantar ~R$ 40; café incluso) + lancha golfinhos R$ 50; preços 2022–2026",
+      "evidencia": "Centro de Pipa: pousada simples R$ 250/noite p/ 2 (R$ 125; R$ 185–230 em 2021–22) + comida R$ 70 (almoço ~R$ 30 + jantar ~R$ 40; café incluso) + lancha golfinhos R$ 50; preços 2022–2026 Sem o passeio (issue #67): 245 − 50 = 195.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 305,
+      "valor": 255,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -696,12 +696,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Centro de Pipa, Réveillon–Carnaval: R$ 350/noite p/ 2 (R$ 175) + comida R$ 80 + lancha golfinhos R$ 50; sem tabela de alta, ajuste estimado; preços 2022–2026",
+      "evidencia": "Centro de Pipa, Réveillon–Carnaval: R$ 350/noite p/ 2 (R$ 175) + comida R$ 80 + lancha golfinhos R$ 50; sem tabela de alta, ajuste estimado; preços 2022–2026 Sem o passeio (issue #67): 305 − 50 = 255.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 460,
+      "valor": 350,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -727,12 +727,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Centro/Praia do Amor: pousada média R$ 440/noite p/ 2 (R$ 220; Alto da Pipa R$ 437 em 2021–22) + comida R$ 130 + jipe pelo litoral R$ 110; preços 2022–2026",
+      "evidencia": "Centro/Praia do Amor: pousada média R$ 440/noite p/ 2 (R$ 220; Alto da Pipa R$ 437 em 2021–22) + comida R$ 130 + jipe pelo litoral R$ 110; preços 2022–2026 Sem o passeio (issue #67): 460 − 110 = 350.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 575,
+      "valor": 465,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -758,12 +758,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Centro/Chapadão, alta: R$ 650/noite p/ 2 (R$ 325; Exótica/Marlin's R$ 656–690 na baixa 2021–22) + comida R$ 140 + jipe R$ 110; ajuste de alta estimado",
+      "evidencia": "Centro/Chapadão, alta: R$ 650/noite p/ 2 (R$ 325; Exótica/Marlin's R$ 656–690 na baixa 2021–22) + comida R$ 140 + jipe R$ 110; ajuste de alta estimado Sem o passeio (issue #67): 575 − 110 = 465.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 1050,
+      "valor": 750,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -789,12 +789,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Centro/Chapadão: pousada de luxo R$ 1.000/noite p/ 2 (R$ 500; Toca da Coruja R$ 830, Sombra e Água Fresca R$ 1.229 em 2021–22) + comida R$ 250 (estimada) + barco Guaraíras R$ 300; preços 2022–2026",
+      "evidencia": "Centro/Chapadão: pousada de luxo R$ 1.000/noite p/ 2 (R$ 500; Toca da Coruja R$ 830, Sombra e Água Fresca R$ 1.229 em 2021–22) + comida R$ 250 (estimada) + barco Guaraíras R$ 300; preços 2022–2026 Sem o passeio (issue #67): 1050 − 300 = 750.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1480,
+      "valor": 1180,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -820,7 +820,38 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Centro de Pipa, alta: R$ 1.800/noite p/ 2 (R$ 900; Île de Pipa MGallery R$ 1.500 já na baixa 2021–22) + comida R$ 280 (estimada) + barco Guaraíras R$ 300; ajuste de alta estimado",
+      "evidencia": "Centro de Pipa, alta: R$ 1.800/noite p/ 2 (R$ 900; Île de Pipa MGallery R$ 1.500 já na baixa 2021–22) + comida R$ 280 (estimada) + barco Guaraíras R$ 300; ajuste de alta estimado Sem o passeio (issue #67): 1480 − 300 = 1180.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 110,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.essemundoenosso.com.br/?p=56476",
+          "titulo": "Pousadas em Pipa: 45 dicas de onde ficar com preços – Esse Mundo É Nosso (preços 2021–2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/pipa",
+          "titulo": "Quanto custa viajar para Pipa – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/passeios-praia-da-pipa-19-169-p.html",
+          "titulo": "Passeios em Praia da Pipa – Guia Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+          "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Jipe pelo litoral de Pipa, R$ 110 por pessoa (2022–2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

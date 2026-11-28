@@ -584,7 +584,7 @@
       "sessao": "derivar_custos"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 160,
+      "valor": 140,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -600,12 +600,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel simples R$ 130/2 (R$ 65; momondo R$ 90–170) + alimentação R$ 75 (PF local/proxy QCV Campinas) + transporte/parques gratuitos R$ 20; 2026.",
+      "evidencia": "Hotel simples R$ 130/2 (R$ 65; momondo R$ 90–170) + alimentação R$ 75 (PF local/proxy QCV Campinas) + transporte/parques gratuitos R$ 20; 2026. Sem o passeio (issue #67): 160 − 20 = 140.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.economico.alta": {
-      "valor": 160,
+      "valor": 140,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -621,12 +621,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (160). Valor anterior 185 (pesquisa_web, sessão lote-15).",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (160). Valor anterior 185 (pesquisa_web, sessão lote-15). Sem o passeio (issue #67): alta = baixa (140).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 280,
+      "valor": 250,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -642,12 +642,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel 3* (Zahara/Nacional Inn/Carlton R$ 260/2 = R$ 130; KAYAK R$ 200–350) + alimentação R$ 120 (proxy QCV Campinas) + passeio rural/transporte R$ 30; 2026.",
+      "evidencia": "Hotel 3* (Zahara/Nacional Inn/Carlton R$ 260/2 = R$ 130; KAYAK R$ 200–350) + alimentação R$ 120 (proxy QCV Campinas) + passeio rural/transporte R$ 30; 2026. Sem o passeio (issue #67): 280 − 30 = 250.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 280,
+      "valor": 250,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -663,12 +663,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (280). Valor anterior 330 (pesquisa_web, sessão lote-15).",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (280). Valor anterior 330 (pesquisa_web, sessão lote-15). Sem o passeio (issue #67): alta = baixa (250).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 390,
+      "valor": 350,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -684,12 +684,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local, não é luxo 5*: executivo superior (Limeira Suítes R$ 360/2 = R$ 180; momondo R$ 310–450) + alimentação R$ 170 + passeio/transporte R$ 40; 2026.",
+      "evidencia": "Topo local, não é luxo 5*: executivo superior (Limeira Suítes R$ 360/2 = R$ 180; momondo R$ 310–450) + alimentação R$ 170 + passeio/transporte R$ 40; 2026. Sem o passeio (issue #67): 390 − 40 = 350.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 390,
+      "valor": 350,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -705,7 +705,33 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (390). Valor anterior 455 (pesquisa_web, sessão lote-15).",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (390). Valor anterior 455 (pesquisa_web, sessão lote-15). Sem o passeio (issue #67): alta = baixa (350).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Limeira-Hoteis.26249.hotel.ksp",
+          "titulo": "Hotéis em Limeira – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://plataforma.turismo.sp.gov.br/conheca-o-municipio-turistico-de-limeira",
+          "titulo": "Conheça o município turístico de Limeira – Turismo SP",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio rural/transporte ~R$ 30 sem serviço nomeado; não é preço observado.",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     }

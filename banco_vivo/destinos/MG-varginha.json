@@ -579,7 +579,7 @@
       "sessao": "derivar_custos"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 140,
+      "valor": 130,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -595,12 +595,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Preços 2025–2026: hotel econômico R$ 130/2 (R$ 65) + alimentação PF/quilo R$ 65 + Memorial do ET R$ 4 e deslocamento local R$ 6.",
+      "evidencia": "Preços 2025–2026: hotel econômico R$ 130/2 (R$ 65) + alimentação PF/quilo R$ 65 + Memorial do ET R$ 4 e deslocamento local R$ 6. Sem o passeio (issue #67): 140 − 10 = 130.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.economico.alta": {
-      "valor": 140,
+      "valor": 130,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -616,12 +616,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (140). Valor anterior 170 (pesquisa_web, sessão lote-08).",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (140). Valor anterior 170 (pesquisa_web, sessão lote-08). Sem o passeio (issue #67): alta = baixa (130).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 250,
+      "valor": 230,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -637,12 +637,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Preços 2025–2026: hotel 3* (TRYP/Class/Fênix) R$ 240/2 (R$ 120) + alimentação R$ 110 + Memorial do ET e cafeterias R$ 20.",
+      "evidencia": "Preços 2025–2026: hotel 3* (TRYP/Class/Fênix) R$ 240/2 (R$ 120) + alimentação R$ 110 + Memorial do ET e cafeterias R$ 20. Sem o passeio (issue #67): 250 − 20 = 230.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 250,
+      "valor": 230,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -658,12 +658,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (250). Valor anterior 315 (pesquisa_web, sessão lote-08).",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (250). Valor anterior 315 (pesquisa_web, sessão lote-08). Sem o passeio (issue #67): alta = baixa (230).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 395,
+      "valor": 345,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -679,12 +679,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Topo local, sem hotel 5* de luxo (2025–2026): hotel 4* (Via Garden/Grand Enio) R$ 370/2 (R$ 185) + comida R$ 160 + coffee tour/passeio R$ 50.",
+      "evidencia": "Topo local, sem hotel 5* de luxo (2025–2026): hotel 4* (Via Garden/Grand Enio) R$ 370/2 (R$ 185) + comida R$ 160 + coffee tour/passeio R$ 50. Sem o passeio (issue #67): 395 − 50 = 345.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 395,
+      "valor": 345,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -700,9 +700,30 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (395). Valor anterior 465 (pesquisa_web, sessão lote-08).",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (395). Valor anterior 465 (pesquisa_web, sessão lote-08). Sem o passeio (issue #67): alta = baixa (345).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 20,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Varginha-Hoteis.49793.hotel.ksp",
+          "titulo": "Hotéis em Varginha – KAYAK",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/varginha",
+          "titulo": "Hotéis em Varginha – momondo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Memorial do ET e cafeterias, R$ 20 por pessoa (2025–2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q983524 (P625)."

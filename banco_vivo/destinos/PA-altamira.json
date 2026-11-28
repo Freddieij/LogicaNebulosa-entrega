@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 140450,
@@ -770,6 +770,32 @@
         }
       ],
       "evidencia": "Melhor hotel local: Augustu's ~R$ 310 p/2 em jul–set (+20%, estimativa; R$ 155) + comida R$ 220 (Numbeo, média nacional) + Belo Monte gratuito.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/altamira",
+          "titulo": "Hotéis em Altamira (PA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/encartes/na-estrada-com-o-diario/altamira-a-capital-da-transamazonica-e-suas-experiencias-incriveis/",
+          "titulo": "Altamira, a capital da Transamazônica, e suas experiências incríveis – Diário do Pará (14/07/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Visita à UHE Belo Monte gratuita (nov/2026); não há preço de barco. (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     }

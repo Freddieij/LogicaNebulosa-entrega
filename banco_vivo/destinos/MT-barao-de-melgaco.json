@@ -631,7 +631,7 @@
       "sessao": "lote-19"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 1203,
+      "valor": 1267,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -642,7 +642,7 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 933 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
+      "evidencia": "Derivado (R3, issue #22): baixa 933 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
@@ -663,7 +663,7 @@
       "sessao": "lote-19"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 2234,
+      "valor": 2354,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -674,7 +674,33 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 1733 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
+      "evidencia": "Derivado (R3, issue #22): baixa 1733 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.pousadapantanalnorte.com.br/",
+          "titulo": "Pousada Pantanal Norte (Porto Canga, Barão de Melgaço) – pacotes",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bar%C3%A3o_de_Melga%C3%A7o,_Mato_Grosso",
+          "titulo": "Barão de Melgaço, Mato Grosso – Wikipedia (en)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://edicao.correiobraziliense.com.br/correiobraziliense/2026/03/01/134006/pdf/R13-REV-0103-DIG.pdf",
+          "titulo": "Correio Braziliense, caderno de viagem (01/03/2026), Pousada Rio Mutum no Pantanal",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Pacote com pensão completa, guia, barco e gasolina incluídos; passeio sem preço separado, não observado.",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     }

@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-26",
-  "atualizado_em": "2026-11-26",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 128727,
@@ -540,7 +540,7 @@
       "sessao": "lote-08"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 195,
+      "valor": 165,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -556,12 +556,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026: hotel econômico/loft R$ 180/2 (R$ 90; Booking/momondo R$ 165–220) + comida R$ 75 (proxy Numbeo Cuiabá) + parques urbanos/transporte R$ 30.",
+      "evidencia": "2026: hotel econômico/loft R$ 180/2 (R$ 90; Booking/momondo R$ 165–220) + comida R$ 75 (proxy Numbeo Cuiabá) + parques urbanos/transporte R$ 30. Sem o passeio (issue #67): 195 − 30 = 165.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.economico.alta": {
-      "valor": 225,
+      "valor": 190,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -577,12 +577,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026: hotel econômico R$ 220/2 (R$ 110) + comida R$ 80 (proxy Numbeo Cuiabá) + parques urbanos/transporte R$ 35.",
+      "evidencia": "2026: hotel econômico R$ 220/2 (R$ 110) + comida R$ 80 (proxy Numbeo Cuiabá) + parques urbanos/transporte R$ 35. Sem o passeio (issue #67): 225 − 35 = 190.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 380,
+      "valor": 290,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -598,12 +598,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026: Hotel 10/Recanto do Bosque R$ 320/2 (R$ 160; Kayak R$ 310–340) + comida R$ 130 (proxy Numbeo Cuiabá) + passeio/lazer regional R$ 90.",
+      "evidencia": "2026: Hotel 10/Recanto do Bosque R$ 320/2 (R$ 160; Kayak R$ 310–340) + comida R$ 130 (proxy Numbeo Cuiabá) + passeio/lazer regional R$ 90. Sem o passeio (issue #67): 380 − 90 = 290.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 420,
+      "valor": 320,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -619,12 +619,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026: hotel 3 estrelas R$ 360/2 (R$ 180) + comida R$ 140 (proxy Numbeo Cuiabá) + passeio/lazer regional R$ 100.",
+      "evidencia": "2026: hotel 3 estrelas R$ 360/2 (R$ 180) + comida R$ 140 (proxy Numbeo Cuiabá) + passeio/lazer regional R$ 100. Sem o passeio (issue #67): 420 − 100 = 320.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 655,
+      "valor": 435,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -640,12 +640,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026, topo local (não é luxo): Hotel Opuka com piscina R$ 480/2 (R$ 240) + comida R$ 195 + passeio/pesca rateado no Teles Pires R$ 220.",
+      "evidencia": "2026, topo local (não é luxo): Hotel Opuka com piscina R$ 480/2 (R$ 240) + comida R$ 195 + passeio/pesca rateado no Teles Pires R$ 220. Sem o passeio (issue #67): 655 − 220 = 435.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 730,
+      "valor": 485,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -661,9 +661,35 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026, topo local (não é luxo): Hotel Opuka R$ 550/2 (R$ 275) + comida R$ 210 + passeio/pesca rateado no Teles Pires R$ 245.",
+      "evidencia": "2026, topo local (não é luxo): Hotel Opuka R$ 550/2 (R$ 275) + comida R$ 210 + passeio/pesca rateado no Teles Pires R$ 245. Sem o passeio (issue #67): 730 − 245 = 485.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Sorriso-Hoteis.71427.hotel.ksp",
+          "titulo": "Hotéis em Sorriso – KAYAK",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Cuiaba-Brasil",
+          "titulo": "Custo de vida em Cuiabá – Numbeo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://turismo.sorriso.mt.gov.br/atrativos-turisticos/atrativos-tursticos/parque-ecologico-municipal-de-sorriso",
+          "titulo": "Parque Ecológico Municipal Claudino Frâncio – Turismo Sorriso",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio/lazer regional de ~R$ 90 sem serviço nomeado (2026); não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q2012374 (P625)."

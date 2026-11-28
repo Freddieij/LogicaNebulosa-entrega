@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 663408,
@@ -611,7 +611,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 120,
+      "valor": 110,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -632,12 +632,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços nov/2026, Centro: pousada/hotel simples R$ 110/noite p/2 (R$ 55) + comida R$ 55 (refeição barata R$ 25, Numbeo) + passeio R$ 10.",
+      "evidencia": "Preços nov/2026, Centro: pousada/hotel simples R$ 110/noite p/2 (R$ 55) + comida R$ 55 (refeição barata R$ 25, Numbeo) + passeio R$ 10. Sem o passeio (issue #67): 120 − 10 = 110.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 145,
+      "valor": 135,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -653,12 +653,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Mês da Micareta (momondo: maio, média +24%): hotel simples R$ 150/2 (R$ 75) + comida R$ 60 + passeio R$ 10 (festa de rua gratuita); preços 2026.",
+      "evidencia": "Mês da Micareta (momondo: maio, média +24%): hotel simples R$ 150/2 (R$ 75) + comida R$ 60 + passeio R$ 10 (festa de rua gratuita); preços 2026. Sem o passeio (issue #67): 145 − 10 = 135.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 245,
+      "valor": 225,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -679,12 +679,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços nov/2026, Centro/rodoviária: Acalanto/Único Apart R$ 250/noite p/2 (R$ 125) + comida R$ 100 (jantar médio R$ 47,50 p/pessoa, Numbeo) + passeio R$ 20.",
+      "evidencia": "Preços nov/2026, Centro/rodoviária: Acalanto/Único Apart R$ 250/noite p/2 (R$ 125) + comida R$ 100 (jantar médio R$ 47,50 p/pessoa, Numbeo) + passeio R$ 20. Sem o passeio (issue #67): 245 − 20 = 225.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 290,
+      "valor": 270,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -700,12 +700,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Mês da Micareta (média de maio R$ 433, momondo): hotel R$ 320/2 (R$ 160) + comida R$ 110 + passeio R$ 20; preços 2026.",
+      "evidencia": "Mês da Micareta (média de maio R$ 433, momondo): hotel R$ 320/2 (R$ 160) + comida R$ 110 + passeio R$ 20; preços 2026. Sem o passeio (issue #67): 290 − 20 = 270.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 415,
+      "valor": 375,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -726,12 +726,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Topo local, não é luxo: NH Feira de Santana (4*, Av. João Durval) R$ 391/noite p/2 (R$ 195) + comida R$ 180 + passeio/táxi R$ 40; nov/2026.",
+      "evidencia": "Topo local, não é luxo: NH Feira de Santana (4*, Av. João Durval) R$ 391/noite p/2 (R$ 195) + comida R$ 180 + passeio/táxi R$ 40; nov/2026. Sem o passeio (issue #67): 415 − 40 = 375.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 470,
+      "valor": 430,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -747,9 +747,35 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "NH no mês da Micareta: R$ 391 + 24% (média momondo maio) ≈ R$ 480/2 (R$ 240) + comida R$ 190 + táxi R$ 40; sem camarote; derivado, 2026.",
+      "evidencia": "NH no mês da Micareta: R$ 391 + 24% (média momondo maio) ≈ R$ 480/2 (R$ 240) + comida R$ 190 + táxi R$ 40; sem camarote; derivado, 2026. Sem o passeio (issue #67): 470 − 40 = 430.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/feira-de-santana",
+          "titulo": "Hotéis em Feira de Santana – momondo (consulta nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/pousada-em-feira-de-santana/",
+          "titulo": "Pousada em Feira de Santana – Quero Viajar Mais (preços ago/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Feira-De-Santana-Brazil",
+          "titulo": "Cost of Living in Feira de Santana – Numbeo (out/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio de ~R$ 20 sem dizer qual; não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q194343 (P625)."

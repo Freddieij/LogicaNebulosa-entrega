@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 343935,
@@ -613,7 +613,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 240,
+      "valor": 190,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -629,12 +629,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Camburi/Centro: hotel 2 estrelas ~R$ 200/noite p/2 (R$ 100; momondo R$ 222) + comida R$ 90 + passeio R$ 50 (city tour R$ 96).",
+      "evidencia": "Preços 2025-26, Camburi/Centro: hotel 2 estrelas ~R$ 200/noite p/2 (R$ 100; momondo R$ 222) + comida R$ 90 + passeio R$ 50 (city tour R$ 96). Sem o passeio (issue #67): 240 − 50 = 190.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 290,
+      "valor": 230,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -650,12 +650,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Camburi: hotel simples ~R$ 260/noite p/2 (R$ 130) + comida R$ 100 + passeio R$ 60 (alta estimada).",
+      "evidencia": "Preços 2025-26, Camburi: hotel simples ~R$ 260/noite p/2 (R$ 130) + comida R$ 100 + passeio R$ 60 (alta estimada). Sem o passeio (issue #67): 290 − 60 = 230.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 470,
+      "valor": 340,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -671,12 +671,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Camburi: hotel 3–4 estrelas R$ 365/noite p/2 (R$ 183; Transamerica Fit) + comida R$ 160 + Buda Gigante R$ 130.",
+      "evidencia": "Preços 2025-26, Camburi: hotel 3–4 estrelas R$ 365/noite p/2 (R$ 183; Transamerica Fit) + comida R$ 160 + Buda Gigante R$ 130. Sem o passeio (issue #67): 470 − 130 = 340.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 580,
+      "valor": 450,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -692,12 +692,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Camburi/Praia do Canto: hotel ~R$ 550/noite p/2 (R$ 275; dezembro 45% acima da média) + comida R$ 170 + passeio R$ 130.",
+      "evidencia": "Preços 2025-26, Camburi/Praia do Canto: hotel ~R$ 550/noite p/2 (R$ 275; dezembro 45% acima da média) + comida R$ 170 + passeio R$ 130. Sem o passeio (issue #67): 580 − 130 = 450.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 980,
+      "valor": 680,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -718,12 +718,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Praia do Canto/Enseada do Suá: Sheraton/Golden Tulip ~R$ 750/noite p/2 (R$ 375) + comida R$ 300 + observação de baleias R$ 300.",
+      "evidencia": "Preços 2025-26, Praia do Canto/Enseada do Suá: Sheraton/Golden Tulip ~R$ 750/noite p/2 (R$ 375) + comida R$ 300 + observação de baleias R$ 300. Sem o passeio (issue #67): 980 − 300 = 680.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1200,
+      "valor": 900,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -739,7 +739,7 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Praia do Canto: hotel de topo ~R$ 1.100/noite em dezembro p/2 (R$ 550) + comida R$ 350 + passeio R$ 300.",
+      "evidencia": "Preços 2025-26, Praia do Canto: hotel de topo ~R$ 1.100/noite em dezembro p/2 (R$ 550) + comida R$ 350 + passeio R$ 300. Sem o passeio (issue #67): 1200 − 300 = 900.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
@@ -780,6 +780,27 @@
         }
       ],
       "evidencia": "Normal INMET 1991–2020, estação 83648 VITÓRIA-ES (alt. 36.2 m), a 2.1 km das coordenadas do destino. Anual 1384 mm; Open-Meteo 2015–2024 = 1168 mm (-16%).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 130,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/vitoria",
+          "titulo": "Hotéis em Vitória (ES) - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/o-que-fazer-em-vitoria-es/",
+          "titulo": "O que fazer em Vitória? Melhores praias e passeios - Viciada em Viajar (atualizado 01/10/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio ao Buda Gigante, R$ 130 por pessoa (2025-26). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

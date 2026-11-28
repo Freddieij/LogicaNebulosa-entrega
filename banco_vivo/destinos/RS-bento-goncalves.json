@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 127980,
@@ -554,7 +554,7 @@
       "sessao": "lote-11"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 193,
+      "valor": 121,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -580,12 +580,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pousada/hostel R$ 140/2 (R$ 70; momondo R$ 124, Wikivoyage R$ 135) + comida R$ 51 (QCV Canela, proxy da Serra) + Maria Fumaça R$ 72; 2026.",
+      "evidencia": "Pousada/hostel R$ 140/2 (R$ 70; momondo R$ 124, Wikivoyage R$ 135) + comida R$ 51 (QCV Canela, proxy da Serra) + Maria Fumaça R$ 72; 2026. Sem o passeio (issue #67): 193 − 72 = 121.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
     "custo.diaria.economico.alta": {
-      "valor": 245,
+      "valor": 173,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -611,12 +611,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pousada R$ 140 +74% (dezembro, momondo) = R$ 244/2 (R$ 122) + comida R$ 51 + Maria Fumaça R$ 72; 2026.",
+      "evidencia": "Pousada R$ 140 +74% (dezembro, momondo) = R$ 244/2 (R$ 122) + comida R$ 51 + Maria Fumaça R$ 72; 2026. Sem o passeio (issue #67): 245 − 72 = 173.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 298,
+      "valor": 226,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -642,12 +642,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel R$ 300/2 (R$ 150; faixa R$ 300–630 em guia, Dall'Onder R$ 250) + comida R$ 76 (QCV Canela, extremo alto) + Maria Fumaça R$ 72; 2026.",
+      "evidencia": "Hotel R$ 300/2 (R$ 150; faixa R$ 300–630 em guia, Dall'Onder R$ 250) + comida R$ 76 (QCV Canela, extremo alto) + Maria Fumaça R$ 72; 2026. Sem o passeio (issue #67): 298 − 72 = 226.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 409,
+      "valor": 337,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -673,12 +673,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel R$ 300 +74% = R$ 522/2 (R$ 261) + comida R$ 76 + Maria Fumaça R$ 72; 2026.",
+      "evidencia": "Hotel R$ 300 +74% = R$ 522/2 (R$ 261) + comida R$ 76 + Maria Fumaça R$ 72; 2026. Sem o passeio (issue #67): 409 − 72 = 337.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 637,
+      "valor": 565,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -704,12 +704,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pousada-vinícola Pipas Terroir R$ 750/2 (R$ 375; momondo nov/2026) + comida R$ 190 (2 refeições a R$ 85, Numbeo intermediário, + café R$ 20) + Maria Fumaça R$ 72.",
+      "evidencia": "Pousada-vinícola Pipas Terroir R$ 750/2 (R$ 375; momondo nov/2026) + comida R$ 190 (2 refeições a R$ 85, Numbeo intermediário, + café R$ 20) + Maria Fumaça R$ 72. Sem o passeio (issue #67): 637 − 72 = 565.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 915,
+      "valor": 843,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -735,7 +735,7 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pipas Terroir R$ 750 +74% = R$ 1.305/2 (R$ 653; acréscimo de dezembro aplicado ao topo) + comida R$ 190 + Maria Fumaça R$ 72; 2026.",
+      "evidencia": "Pipas Terroir R$ 750 +74% = R$ 1.305/2 (R$ 653; acréscimo de dezembro aplicado ao topo) + comida R$ 190 + Maria Fumaça R$ 72; 2026. Sem o passeio (issue #67): 915 − 72 = 843.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
@@ -768,6 +768,37 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4302105. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.passeio": {
+      "valor": 72,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bento-goncalves",
+          "titulo": "Hotéis em Bento Gonçalves – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bento_Gon%C3%A7alves",
+          "titulo": "Bento Gonçalves – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/canela/",
+          "titulo": "Canela – Quanto Custa Viajar (proxy de alimentação)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeio de Maria Fumaça em Bento Gonçalves, R$ 72 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     }

@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 472255,
@@ -577,7 +577,7 @@
       "sessao": "lote-15"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 215,
+      "valor": 170,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -598,12 +598,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2025–26: hospedagem simples (momondo R$ 127–156) R$ 150/2 (R$ 75) + comida R$ 95 (proxy QCV SP baixo custo) + trilha Parque das Neblinas R$ 45.",
+      "evidencia": "Preços 2025–26: hospedagem simples (momondo R$ 127–156) R$ 150/2 (R$ 75) + comida R$ 95 (proxy QCV SP baixo custo) + trilha Parque das Neblinas R$ 45. Sem o passeio (issue #67): 215 − 45 = 170.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.economico.alta": {
-      "valor": 250,
+      "valor": 205,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -619,12 +619,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2025–26 (maio/Festa do Divino, +29% momondo): hospedagem simples R$ 200/2 (R$ 100) + comida R$ 105 (proxy QCV SP) + trilha Parque das Neblinas R$ 45.",
+      "evidencia": "Preços 2025–26 (maio/Festa do Divino, +29% momondo): hospedagem simples R$ 200/2 (R$ 100) + comida R$ 105 (proxy QCV SP) + trilha Parque das Neblinas R$ 45. Sem o passeio (issue #67): 250 − 45 = 205.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 365,
+      "valor": 285,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -645,12 +645,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2025–26: hotel 3* (Binder R$ 242, ibis R$ 289, Marbor R$ 352) R$ 290/2 (R$ 145) + comida R$ 140 (proxy QCV SP) + passeio Parque das Neblinas R$ 80.",
+      "evidencia": "Preços 2025–26: hotel 3* (Binder R$ 242, ibis R$ 289, Marbor R$ 352) R$ 290/2 (R$ 145) + comida R$ 140 (proxy QCV SP) + passeio Parque das Neblinas R$ 80. Sem o passeio (issue #67): 365 − 80 = 285.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 420,
+      "valor": 340,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -666,7 +666,7 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2025–26 (maio/Festa do Divino, +29% momondo): hotel 3* R$ 375/2 (R$ 188) + comida R$ 152 (proxy QCV SP) + passeio Parque das Neblinas R$ 80.",
+      "evidencia": "Preços 2025–26 (maio/Festa do Divino, +29% momondo): hotel 3* R$ 375/2 (R$ 188) + comida R$ 152 (proxy QCV SP) + passeio Parque das Neblinas R$ 80. Sem o passeio (issue #67): 420 − 80 = 340.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
@@ -699,6 +699,32 @@
         }
       ],
       "evidencia": "Preços 2025–26: Club Med Lake Paradise all-inclusive em alta temporada/feriados (~R$ 1.400/pessoa/noite; inclui hospedagem, refeições, bebidas e lazer).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "custo.passeio": {
+      "valor": 80,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/mogi-das-cruzes",
+          "titulo": "Hotéis em Mogi das Cruzes – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.parquedasneblinas.org.br/",
+          "titulo": "Parque das Neblinas – Instituto Ecofuturo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar (maio/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeio no Parque das Neblinas, R$ 80 por pessoa (2025-2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     }

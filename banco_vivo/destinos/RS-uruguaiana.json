@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 120818,
@@ -616,7 +616,7 @@
       "sessao": "lote-12"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 190,
+      "valor": 155,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -632,12 +632,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Centro, 2026: hotel/studio simples R$ 160/2 (R$ 80; faixa R$ 150–200) + comida R$ 75 (proxy regional RS) + deslocamento a Paso de los Libres R$ 35.",
+      "evidencia": "Centro, 2026: hotel/studio simples R$ 160/2 (R$ 80; faixa R$ 150–200) + comida R$ 75 (proxy regional RS) + deslocamento a Paso de los Libres R$ 35. Sem o passeio (issue #67): 190 − 35 = 155.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     },
     "custo.diaria.economico.alta": {
-      "valor": 275,
+      "valor": 205,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -653,12 +653,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Centro no Carnaval, 2026–27: hotel simples R$ 240/2 (R$ 120) + comida R$ 85 (proxy RS) + arquibancada Carnaval ~R$ 70/noite (passaporte R$ 200).",
+      "evidencia": "Centro no Carnaval, 2026–27: hotel simples R$ 240/2 (R$ 120) + comida R$ 85 (proxy RS) + arquibancada Carnaval ~R$ 70/noite (passaporte R$ 200). Sem o passeio (issue #67): 275 − 70 = 205.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 355,
+      "valor": 255,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -674,12 +674,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Centro, 2026: hotel tradicional (River/Monte Carlo) R$ 280/2 (R$ 140; faixa R$ 150–400) + comida R$ 115 (proxy RS) + passeio lancha/rural R$ 100.",
+      "evidencia": "Centro, 2026: hotel tradicional (River/Monte Carlo) R$ 280/2 (R$ 140; faixa R$ 150–400) + comida R$ 115 (proxy RS) + passeio lancha/rural R$ 100. Sem o passeio (issue #67): 355 − 100 = 255.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 430,
+      "valor": 330,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -695,12 +695,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Centro no Carnaval, 2026–27: hotel tradicional R$ 400/2 (R$ 200) + comida R$ 130 (proxy RS) + arquibancada premium ~R$ 100/noite (passaporte R$ 300).",
+      "evidencia": "Centro no Carnaval, 2026–27: hotel tradicional R$ 400/2 (R$ 200) + comida R$ 130 (proxy RS) + arquibancada premium ~R$ 100/noite (passaporte R$ 300). Sem o passeio (issue #67): 430 − 100 = 330.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 490,
+      "valor": 360,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -716,12 +716,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local (não há luxo 5*), 2026: melhor hotel/suíte local R$ 400/2 (R$ 200) + comida R$ 160 (proxy RS) + lancha/enogastronomia R$ 130.",
+      "evidencia": "Topo local (não há luxo 5*), 2026: melhor hotel/suíte local R$ 400/2 (R$ 200) + comida R$ 160 (proxy RS) + lancha/enogastronomia R$ 130. Sem o passeio (issue #67): 490 − 130 = 360.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 605,
+      "valor": 455,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -737,7 +737,28 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local no Carnaval (não há 5*), 2026–27: hotel R$ 550/2 (R$ 275) + comida R$ 180 (proxy RS) + frisa rateada ~R$ 150/noite (frisa R$ 3.500–5.500/10 pessoas/3 noites).",
+      "evidencia": "Topo local no Carnaval (não há 5*), 2026–27: hotel R$ 550/2 (R$ 275) + comida R$ 180 (proxy RS) + frisa rateada ~R$ 150/noite (frisa R$ 3.500–5.500/10 pessoas/3 noites). Sem o passeio (issue #67): 605 − 150 = 455.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "custo.passeio": {
+      "valor": 100,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/uruguaiana",
+          "titulo": "Hotéis em Uruguaiana – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://uruguaianars.com.br/cdl/Mobile/passeios.php",
+          "titulo": "Passeios em Uruguaiana – CDL Uruguaiana",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeio de lancha/rural em Uruguaiana, R$ 100 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     }

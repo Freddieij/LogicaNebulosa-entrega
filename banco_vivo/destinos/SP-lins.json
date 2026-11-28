@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 76946,
@@ -578,7 +578,7 @@
       "sessao": "lote-15"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 195,
+      "valor": 165,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -599,12 +599,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Centro: Hotel Central R$ 190/2 (R$ 95; momondo a partir de R$ 219) + comida R$ 70 (proxy Numbeo Marília ago/2026) + passeio local R$ 30; 2026.",
+      "evidencia": "Centro: Hotel Central R$ 190/2 (R$ 95; momondo a partir de R$ 219) + comida R$ 70 (proxy Numbeo Marília ago/2026) + passeio local R$ 30; 2026. Sem o passeio (issue #67): 195 − 30 = 165.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.economico.alta": {
-      "valor": 245,
+      "valor": 210,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -620,12 +620,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Centro alta (jan/jul): hotel simples R$ 260/2 (R$ 130) + comida R$ 80 (proxy Numbeo Marília ago/2026) + passeio local R$ 35; 2026.",
+      "evidencia": "Centro alta (jan/jul): hotel simples R$ 260/2 (R$ 130) + comida R$ 80 (proxy Numbeo Marília ago/2026) + passeio local R$ 35; 2026. Sem o passeio (issue #67): 245 − 35 = 210.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 340,
+      "valor": 270,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -641,12 +641,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Centro: Cristal Palace R$ 320/2 (R$ 160; faixa R$ 310–350) + comida R$ 110 (proxy Numbeo Marília ago/2026) + lazer/passeio R$ 70; 2026.",
+      "evidencia": "Centro: Cristal Palace R$ 320/2 (R$ 160; faixa R$ 310–350) + comida R$ 110 (proxy Numbeo Marília ago/2026) + lazer/passeio R$ 70; 2026. Sem o passeio (issue #67): 340 − 70 = 270.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 430,
+      "valor": 350,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -667,12 +667,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel intermediário alta (jan/jul): R$ 440/2 (R$ 220) + comida R$ 130 (proxy Numbeo Marília ago/2026) + lazer/passeio R$ 80; 2026.",
+      "evidencia": "Hotel intermediário alta (jan/jul): R$ 440/2 (R$ 220) + comida R$ 130 (proxy Numbeo Marília ago/2026) + lazer/passeio R$ 80; 2026. Sem o passeio (issue #67): 430 − 80 = 350.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 680,
+      "valor": 600,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -693,12 +693,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Blue Tree Thermas (pensão completa + parque termal inclusos): R$ 1.200/2 (R$ 600; média momondo R$ 1.316) + extras/bebidas/tirolesa R$ 80; 2026.",
+      "evidencia": "Blue Tree Thermas (pensão completa + parque termal inclusos): R$ 1.200/2 (R$ 600; média momondo R$ 1.316) + extras/bebidas/tirolesa R$ 80; 2026. Sem o passeio (issue #67): 680 − 80 = 600.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1150,
+      "valor": 1050,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -714,9 +714,35 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Blue Tree Thermas alta (jan/jul, pensão completa + parque inclusos): R$ 2.100/2 (R$ 1.050; faixa R$ 1.300–2.700+, momondo jul R$ 3.201) + extras R$ 100; 2026.",
+      "evidencia": "Blue Tree Thermas alta (jan/jul, pensão completa + parque inclusos): R$ 2.100/2 (R$ 1.050; faixa R$ 1.300–2.700+, momondo jul R$ 3.201) + extras R$ 100; 2026. Sem o passeio (issue #67): 1150 − 100 = 1050.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.cristalpalace.com.br/",
+          "titulo": "Cristal Palace Hotel em Lins",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Marilia-Brazil",
+          "titulo": "Cost of Living in Marilia – Numbeo (proxy regional, ago/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.lins.sp.gov.br/",
+          "titulo": "Prefeitura de Lins",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Lazer/passeio ~R$ 70 sem serviço nomeado; não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q1750605 (P625)."

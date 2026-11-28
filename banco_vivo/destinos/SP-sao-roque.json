@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 81387,
@@ -591,7 +591,7 @@
       "sessao": "lote-16"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 227,
+      "valor": 132,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -612,12 +612,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Rancho Acácia R$ 146/2 (R$ 73; a partir de, QCV 01/2025) + comida baixo custo R$ 58,80 (QCV Santos, proxy) + Tour dos Vinhedos Góes R$ 95 (Catraca, 2024/25) = R$ 227.",
+      "evidencia": "Rancho Acácia R$ 146/2 (R$ 73; a partir de, QCV 01/2025) + comida baixo custo R$ 58,80 (QCV Santos, proxy) + Tour dos Vinhedos Góes R$ 95 (Catraca, 2024/25) = R$ 227. Sem o passeio (issue #67): 227 − 95 = 132.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-16"
     },
     "custo.diaria.economico.alta": {
-      "valor": 293,
+      "valor": 179,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -638,12 +638,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 227 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 132 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 466,
+      "valor": 371,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -669,12 +669,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pousada Gardenian R$ 557/2 (R$ 278,50; QCV 01/2025; MD R$ 583) + comida econômica R$ 92,40 (QCV Santos, proxy) + tour Góes R$ 95 = R$ 466.",
+      "evidencia": "Pousada Gardenian R$ 557/2 (R$ 278,50; QCV 01/2025; MD R$ 583) + comida econômica R$ 92,40 (QCV Santos, proxy) + tour Góes R$ 95 = R$ 466. Sem o passeio (issue #67): 466 − 95 = 371.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-16"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 601,
+      "valor": 504,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -700,12 +700,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 466 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 371 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 1010,
+      "valor": 915,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -726,12 +726,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "NÖR Hotel & Spa R$ 1.542/2 (R$ 771; a partir de, MD, sem ano) + comida conforto R$ 144 (QCV Santos, proxy) + tour Góes R$ 95 = R$ 1.010; preço sem data, tratado como baixa.",
+      "evidencia": "NÖR Hotel & Spa R$ 1.542/2 (R$ 771; a partir de, MD, sem ano) + comida conforto R$ 144 (QCV Santos, proxy) + tour Góes R$ 95 = R$ 1.010; preço sem data, tratado como baixa. Sem o passeio (issue #67): 1010 − 95 = 915.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-16"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1302,
+      "valor": 1243,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -752,8 +752,8 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 1010 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 915 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
@@ -785,6 +785,37 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3550605. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "custo.passeio": {
+      "valor": 95,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/pousadas-em-sao-roque-sp",
+          "titulo": "Pousadas em São Roque – Quanto Custa Viajar (09/01/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-em-sao-roque.html",
+          "titulo": "Hotéis em São Roque – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/santos/alimentacao",
+          "titulo": "Alimentação em Santos – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/sao-roque-tour-enogastronomico/",
+          "titulo": "São Roque (SP) tem tour enogastronômico – Catraca Livre (16/11/2024, atual. 12/05/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Tour dos Vinhedos Góes, R$ 95 por pessoa (Catraca, 2024/25). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-16"
     }

@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 294780,
@@ -633,7 +633,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 215,
+      "valor": 175,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -649,12 +649,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Enseada/Tombo: pousada simples (R$ 116–198 no momondo) R$ 200/2 (R$ 100) + comida R$ 75 + Acqua Mundo R$ 40; preços 2025–2026.",
+      "evidencia": "Enseada/Tombo: pousada simples (R$ 116–198 no momondo) R$ 200/2 (R$ 100) + comida R$ 75 + Acqua Mundo R$ 40; preços 2025–2026. Sem o passeio (issue #67): 215 − 40 = 175.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 275,
+      "valor": 235,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -675,12 +675,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Enseada/Tombo: pousada R$ 300/2 (R$ 150) + comida R$ 85 + Acqua Mundo R$ 40; verão; preços 2025–2026.",
+      "evidencia": "Enseada/Tombo: pousada R$ 300/2 (R$ 150) + comida R$ 85 + Acqua Mundo R$ 40; verão; preços 2025–2026. Sem o passeio (issue #67): 275 − 40 = 235.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 365,
+      "valor": 305,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -701,12 +701,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Enseada/Pitangueiras: hotel 3★ R$ 350/2 (R$ 175, média QCV) + comida R$ 130 + escuna R$ 60; preços 2025–2026.",
+      "evidencia": "Enseada/Pitangueiras: hotel 3★ R$ 350/2 (R$ 175, média QCV) + comida R$ 130 + escuna R$ 60; preços 2025–2026. Sem o passeio (issue #67): 365 − 60 = 305.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 485,
+      "valor": 425,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -722,12 +722,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Enseada: hotel bem avaliado (Santamaria a partir de R$ 450) R$ 550/2 (R$ 275) no verão + comida R$ 150 + escuna R$ 60; preços 2026.",
+      "evidencia": "Enseada: hotel bem avaliado (Santamaria a partir de R$ 450) R$ 550/2 (R$ 275) no verão + comida R$ 150 + escuna R$ 60; preços 2026. Sem o passeio (issue #67): 485 − 60 = 425.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 1045,
+      "valor": 750,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -743,12 +743,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Enseada: Casa Grande (acima de R$ 1.000) R$ 1.000/2 (R$ 500) + comida R$ 250 + tour privado R$ 590/2 (R$ 295); preços 2025–2026.",
+      "evidencia": "Enseada: Casa Grande (acima de R$ 1.000) R$ 1.000/2 (R$ 500) + comida R$ 250 + tour privado R$ 590/2 (R$ 295); preços 2025–2026. Sem o passeio (issue #67): 1045 − 295 = 750.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1325,
+      "valor": 1030,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -769,7 +769,33 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Enseada/Pernambuco: resort 5★ no verão R$ 1.500/2 (R$ 750; média 5★ momondo R$ 2.571) + comida R$ 280 + tour privado R$ 295; preços 2025–2026.",
+      "evidencia": "Enseada/Pernambuco: resort 5★ no verão R$ 1.500/2 (R$ 750; média 5★ momondo R$ 2.571) + comida R$ 280 + tour privado R$ 295; preços 2025–2026. Sem o passeio (issue #67): 1325 − 295 = 1030.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/guaruja",
+          "titulo": "Guarujá – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/guaruja/onde-ficar",
+          "titulo": "Onde ficar no Guarujá – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/guaruja.html",
+          "titulo": "Guarujá – Melhores Destinos (2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio de escuna, R$ 60 por pessoa (2025-2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

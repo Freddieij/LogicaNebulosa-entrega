@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 359845,
@@ -562,7 +562,7 @@
         }
       ],
       "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: cidade de negócios e passagem (aeroporto Salgado Filho); nenhuma temporada de lazer citada (momondo: agosto mais caro, só apoio)",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.economico.alta": {
@@ -583,7 +583,7 @@
         }
       ],
       "evidencia": "Derivado (R3, issue #22): baixa 180 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.alta": {
@@ -604,7 +604,7 @@
         }
       ],
       "evidencia": "Derivado (R3, issue #22): baixa 275 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.alta": {
@@ -625,7 +625,7 @@
         }
       ],
       "evidencia": "Derivado (R3, issue #22): baixa 390 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.economico.baixa": {
@@ -720,6 +720,27 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4304606. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.35,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/canoas",
+          "titulo": "Hotéis em Canoas (RS) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/porto-alegre/alimentacao",
+          "titulo": "Alimentação em Porto Alegre – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque e mini zoo gratuitos; nenhum passeio pago na conta (2026). (Separado de custo.diaria.economico.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     }

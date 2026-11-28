@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 4072,
@@ -589,7 +589,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 260,
+      "valor": 180,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -610,12 +610,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2024-26, Esplanada: hotel simples/flat ~R$ 210/2 (R$ 105) + comida R$ 80 + day-use Hot Park R$ 159 rateado em 2 dias (R$ 80).",
+      "evidencia": "Preços 2024-26, Esplanada: hotel simples/flat ~R$ 210/2 (R$ 105) + comida R$ 80 + day-use Hot Park R$ 159 rateado em 2 dias (R$ 80). Sem o passeio (issue #67): 260 − 80 = 180.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 350,
+      "valor": 250,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -636,7 +636,7 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2024-26, Esplanada: flat ~R$ 320/2 (R$ 160) + comida R$ 90 + day-use Hot Park R$ 199 rateado em 2 dias (R$ 100).",
+      "evidencia": "Preços 2024-26, Esplanada: flat ~R$ 320/2 (R$ 160) + comida R$ 90 + day-use Hot Park R$ 199 rateado em 2 dias (R$ 100). Sem o passeio (issue #67): 350 − 100 = 250.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
@@ -709,7 +709,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1300,
+      "valor": 1250,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -725,13 +725,39 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Refúgio Grand Premium: R$ 2.204/2 (R$ 1.102, meia pensão + parques) + jantar R$ 150 + Mega Tirolesa ~R$ 50.",
+      "evidencia": "Preços 2025-26, Refúgio Grand Premium: R$ 2.204/2 (R$ 1.102, meia pensão + parques) + jantar R$ 150 + Mega Tirolesa ~R$ 50. Sem o passeio (issue #67): 1300 − 50 = 1250.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "extra.taxas_obrigatorias": {
       "valor": null,
       "motivo": "Nenhuma taxa municipal de visitação encontrada para Rio Quente; a TPA de 2024 era de Caldas Novas (revogada em 01/2025). Não há fonte afirmando explicitamente a ausência.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 80,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.essemundoenosso.com.br/onde-ficar-em-rio-quente",
+          "titulo": "Onde ficar em Rio Quente: hotéis e pousadas com preços – Esse Mundo é Nosso (atual. 02/10/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/rio-quente-resorts.html",
+          "titulo": "Rio Quente Resorts: guia completo – Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/caldas-novas",
+          "titulo": "Caldas Novas – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Day-use do Hot Park, R$ 159 rateado em 2 dias (R$ 80 por pessoa), 2024-26. (Separado de custo.diaria.economico.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

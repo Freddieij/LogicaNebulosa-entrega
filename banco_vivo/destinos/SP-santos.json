@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 429528,
@@ -613,7 +613,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 190,
+      "valor": 160,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -629,12 +629,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Gonzaga/centro: hotel simples R$ 180/2 (R$ 90) + comida R$ 70 (refeições médias QCV) + passeio R$ 30 (bonde R$ 7 + aquário/museu); preços 2025–2026.",
+      "evidencia": "Gonzaga/centro: hotel simples R$ 180/2 (R$ 90) + comida R$ 70 (refeições médias QCV) + passeio R$ 30 (bonde R$ 7 + aquário/museu); preços 2025–2026. Sem o passeio (issue #67): 190 − 30 = 160.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 230,
+      "valor": 200,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -650,12 +650,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Gonzaga: hotel simples R$ 250/2 (R$ 125) + comida R$ 75 + passeio R$ 30 (bonde/aquário); verão, dezembro mais caro; preços 2025–2026.",
+      "evidencia": "Gonzaga: hotel simples R$ 250/2 (R$ 125) + comida R$ 75 + passeio R$ 30 (bonde/aquário); verão, dezembro mais caro; preços 2025–2026. Sem o passeio (issue #67): 230 − 30 = 200.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 325,
+      "valor": 265,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -676,12 +676,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Orla Gonzaga: hotel de rede (ibis Valongo ~R$ 279, Roomo ~R$ 295) R$ 290/2 (R$ 145) + comida R$ 120 + escuna R$ 60 (2025); preços 2025–2026.",
+      "evidencia": "Orla Gonzaga: hotel de rede (ibis Valongo ~R$ 279, Roomo ~R$ 295) R$ 290/2 (R$ 145) + comida R$ 120 + escuna R$ 60 (2025); preços 2025–2026. Sem o passeio (issue #67): 325 − 60 = 265.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 415,
+      "valor": 355,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -702,12 +702,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Orla Gonzaga: hotel 3–4★ no verão R$ 450/2 (R$ 225) + comida R$ 130 + escuna R$ 60; dezembro ~45% acima da média (momondo); preços 2025–2026.",
+      "evidencia": "Orla Gonzaga: hotel 3–4★ no verão R$ 450/2 (R$ 225) + comida R$ 130 + escuna R$ 60; dezembro ~45% acima da média (momondo); preços 2025–2026. Sem o passeio (issue #67): 415 − 60 = 355.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 700,
+      "valor": 400,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -723,12 +723,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Orla: melhor hotel (Bourbon ~R$ 396, Parque Balneário ~R$ 373) R$ 400/2 (R$ 200) + comida R$ 200 + tour privado R$ 600/2 (R$ 300); preços 2025–2026.",
+      "evidencia": "Orla: melhor hotel (Bourbon ~R$ 396, Parque Balneário ~R$ 373) R$ 400/2 (R$ 200) + comida R$ 200 + tour privado R$ 600/2 (R$ 300); preços 2025–2026. Sem o passeio (issue #67): 700 − 300 = 400.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 810,
+      "valor": 510,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -744,7 +744,33 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Orla: hotel topo no verão R$ 580/2 (R$ 290) + comida R$ 220 + tour privado R$ 600/2 (R$ 300); alta dezembro ~45% acima (momondo); preços 2025–2026.",
+      "evidencia": "Orla: hotel topo no verão R$ 580/2 (R$ 290) + comida R$ 220 + tour privado R$ 600/2 (R$ 300); alta dezembro ~45% acima (momondo); preços 2025–2026. Sem o passeio (issue #67): 810 − 300 = 510.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/santos",
+          "titulo": "Hotéis em Santos – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/santos",
+          "titulo": "Santos – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/o-que-fazer-em-santos.html",
+          "titulo": "O que fazer em Santos – Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio de escuna, R$ 60 por pessoa (2025). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

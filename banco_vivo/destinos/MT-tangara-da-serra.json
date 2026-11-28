@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-26",
-  "atualizado_em": "2026-11-26",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 116637,
@@ -580,7 +580,7 @@
       "sessao": "lote-08"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 205,
+      "valor": 165,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -601,12 +601,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026: hotel econômico R$ 180/2 (R$ 90; momondo R$ 130–230) + comida R$ 75 (proxy Numbeo Cuiabá) + day-use Salto das Nuvens/transporte estimado R$ 40.",
+      "evidencia": "2026: hotel econômico R$ 180/2 (R$ 90; momondo R$ 130–230) + comida R$ 75 (proxy Numbeo Cuiabá) + day-use Salto das Nuvens/transporte estimado R$ 40. Sem o passeio (issue #67): 205 − 40 = 165.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.economico.alta": {
-      "valor": 230,
+      "valor": 185,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -622,12 +622,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026: hotel econômico R$ 210/2 (R$ 105) + comida R$ 80 (proxy Numbeo Cuiabá) + day-use Salto das Nuvens/transporte estimado R$ 45.",
+      "evidencia": "2026: hotel econômico R$ 210/2 (R$ 105) + comida R$ 80 (proxy Numbeo Cuiabá) + day-use Salto das Nuvens/transporte estimado R$ 45. Sem o passeio (issue #67): 230 − 45 = 185.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 370,
+      "valor": 280,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -643,12 +643,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026: Ibis/Itatiaia/Rotta R$ 310/2 (R$ 155; Kayak R$ 280–380) + comida R$ 125 (proxy Numbeo Cuiabá) + passeio cachoeiras/rapel estimado R$ 90.",
+      "evidencia": "2026: Ibis/Itatiaia/Rotta R$ 310/2 (R$ 155; Kayak R$ 280–380) + comida R$ 125 (proxy Numbeo Cuiabá) + passeio cachoeiras/rapel estimado R$ 90. Sem o passeio (issue #67): 370 − 90 = 280.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 410,
+      "valor": 310,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -664,12 +664,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026: hotel 3 estrelas R$ 350/2 (R$ 175) + comida R$ 135 (proxy Numbeo Cuiabá) + passeio cachoeiras/rapel estimado R$ 100.",
+      "evidencia": "2026: hotel 3 estrelas R$ 350/2 (R$ 175) + comida R$ 135 (proxy Numbeo Cuiabá) + passeio cachoeiras/rapel estimado R$ 100. Sem o passeio (issue #67): 410 − 100 = 310.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 570,
+      "valor": 390,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -685,12 +685,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026, topo local (não é luxo): Maison Hotel R$ 420/2 (R$ 210; Kayak a partir de R$ 400) + comida R$ 180 + roteiro guiado estimado R$ 180.",
+      "evidencia": "2026, topo local (não é luxo): Maison Hotel R$ 420/2 (R$ 210; Kayak a partir de R$ 400) + comida R$ 180 + roteiro guiado estimado R$ 180. Sem o passeio (issue #67): 570 − 180 = 390.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 635,
+      "valor": 435,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -706,9 +706,35 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026, topo local (não é luxo): Maison Hotel R$ 480/2 (R$ 240) + comida R$ 195 + roteiro guiado cachoeiras/aldeia Paresi estimado R$ 200.",
+      "evidencia": "2026, topo local (não é luxo): Maison Hotel R$ 480/2 (R$ 240) + comida R$ 195 + roteiro guiado cachoeiras/aldeia Paresi estimado R$ 200. Sem o passeio (issue #67): 635 − 200 = 435.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Tangara-da-Serra-Hoteis.17583.hotel.ksp",
+          "titulo": "Hotéis em Tangará da Serra – KAYAK",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Cuiaba-Brasil",
+          "titulo": "Custo de vida em Cuiabá – Numbeo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.midianews.com.br/cotidiano/belezas-naturais-e-historia-estao-entre-os-atrativos-de-tangara/289069",
+          "titulo": "Belezas naturais e história entre os atrativos de Tangará – MidiaNews",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio de cachoeiras/rapel estimado em ~R$ 90 (2026); não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q1806373 (P625)."

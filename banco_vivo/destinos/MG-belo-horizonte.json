@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 2415451,
@@ -672,7 +672,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 170,
+      "valor": 145,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -693,12 +693,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Centro/Savassi: quarto duplo em hostel R$ 130/2 (R$ 65) + comida R$ 80 (QCV R$ 56–94) + passeio R$ 25 (museus gratuitos, ônibus R$ 4,50).",
+      "evidencia": "Preços 2025-26, Centro/Savassi: quarto duplo em hostel R$ 130/2 (R$ 65) + comida R$ 80 (QCV R$ 56–94) + passeio R$ 25 (museus gratuitos, ônibus R$ 4,50). Sem o passeio (issue #67): 170 − 25 = 145.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 220,
+      "valor": 190,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -719,12 +719,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Centro/Savassi no Carnaval/julho: quarto duplo simples R$ 200/2 (R$ 100) + comida R$ 90 + passeio R$ 30; ocupação perto de 100% no Carnaval.",
+      "evidencia": "Preços 2025-26, Centro/Savassi no Carnaval/julho: quarto duplo simples R$ 200/2 (R$ 100) + comida R$ 90 + passeio R$ 30; ocupação perto de 100% no Carnaval. Sem o passeio (issue #67): 220 − 30 = 190.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 430,
+      "valor": 330,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.5,
@@ -745,12 +745,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025, Savassi/Lourdes: hotel 3–4* R$ 380/noite (diária média Belotur R$ 407; Mercure Lourdes R$ 358) /2 (R$ 190) + comida R$ 140 + bike tour Pampulha R$ 100.",
+      "evidencia": "Preços 2025, Savassi/Lourdes: hotel 3–4* R$ 380/noite (diária média Belotur R$ 407; Mercure Lourdes R$ 358) /2 (R$ 190) + comida R$ 140 + bike tour Pampulha R$ 100. Sem o passeio (issue #67): 430 − 100 = 330.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 530,
+      "valor": 420,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -771,12 +771,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Savassi/Lourdes no Carnaval/eventos: hotel R$ 520/noite (momondo: mês mais caro +34%) /2 (R$ 260) + comida R$ 160 + passeio R$ 110.",
+      "evidencia": "Preços 2025-26, Savassi/Lourdes no Carnaval/eventos: hotel R$ 520/noite (momondo: mês mais caro +34%) /2 (R$ 260) + comida R$ 160 + passeio R$ 110. Sem o passeio (issue #67): 530 − 110 = 420.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 1050,
+      "valor": 800,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -797,12 +797,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Lourdes/Savassi: 5 estrelas R$ 1.000/noite (momondo 5* ~R$ 785; Fasano a partir de R$ 2.100) /2 (R$ 500) + comida R$ 300 + city tour privado R$ 250.",
+      "evidencia": "Preços 2025-26, Lourdes/Savassi: 5 estrelas R$ 1.000/noite (momondo 5* ~R$ 785; Fasano a partir de R$ 2.100) /2 (R$ 500) + comida R$ 300 + city tour privado R$ 250. Sem o passeio (issue #67): 1050 − 250 = 800.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1400,
+      "valor": 1150,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -823,7 +823,7 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Lourdes no Carnaval/alta: 5 estrelas R$ 1.600/noite /2 (R$ 800) + comida R$ 350 + passeio privado R$ 250.",
+      "evidencia": "Preços 2025-26, Lourdes no Carnaval/alta: 5 estrelas R$ 1.600/noite /2 (R$ 800) + comida R$ 350 + passeio privado R$ 250. Sem o passeio (issue #67): 1400 − 250 = 1150.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
@@ -864,6 +864,32 @@
         }
       ],
       "evidencia": "Normal INMET 1991–2020, estação 83587 BELO HORIZONTE-MG (alt. 915.47 m), a 1.3 km das coordenadas do destino. Anual 1578 mm; Open-Meteo 2015–2024 = 1135 mm (-28%).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 100,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://diariodocomercio.com.br/negocios/bh-turismo-negocios-2026/",
+          "titulo": "BH turismo de negócios 2026 - Diário do Comércio (29/12/2025; Belotur: ocupação 63,2%, diária média R$ 407,21)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/belo-horizonte",
+          "titulo": "Hotéis em Belo Horizonte - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/",
+          "titulo": "Quanto custa viajar para Belo Horizonte - Quanto Custa Viajar (~ago/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bike tour na Pampulha, R$ 100 por pessoa (2025). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

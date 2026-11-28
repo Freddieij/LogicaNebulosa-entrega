@@ -23,7 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from comum import HOJE, PASTA_BRUTOS, gravar_destino, gravar_fila, ler_destino, ler_fila  # noqa: E402
-from validar import CATALOGO, validar_registro  # noqa: E402
+from validar import CATALOGO, sem_passeio, validar_registro  # noqa: E402
 from derivar_custos import F_BANCO_FIXO, N_BANCO_FIXO, derivar  # noqa: E402
 
 PASTA_DESTINOS = Path(__file__).resolve().parent.parent / "destinos"
@@ -46,6 +46,9 @@ def verificar(bruto, id_esperado=None):
         validar_registro(nome, r, erros, avisos)
         if isinstance(r, dict) and r.get("valor") is not None and r.get("metodo") not in PESQUISA:
             erros.append(f"'{nome}': metodo {r.get('metodo')!r} (esperado estimado_llm ou pesquisa_web)")
+    erro = sem_passeio(bruto.get("atributos", {}))
+    if erro:
+        erros.append(erro)
     faltam = [n for n in ESPERADOS if n not in bruto.get("atributos", {})]
     if faltam:
         avisos.append(f"atributos não tratados (nem valor nem null): {', '.join(faltam)}")

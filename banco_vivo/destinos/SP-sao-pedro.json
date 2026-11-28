@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 40054,
@@ -534,7 +534,7 @@
       "sessao": "lote-16"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 242,
+      "valor": 172,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -555,12 +555,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Menor diária vista, R$134 (momondo, resumo de busca) /2 = R$67 + alimentação R$105 + passeio R$70. Composição: diária/2 pessoas + alimentação (3 refeições a R$35, média nacional Numbeo = R$105) + 1 passeio médio (caminhão safari a R$70, Catraca Livre). Preços de 2026.",
+      "evidencia": "Menor diária vista, R$134 (momondo, resumo de busca) /2 = R$67 + alimentação R$105 + passeio R$70. Composição: diária/2 pessoas + alimentação (3 refeições a R$35, média nacional Numbeo = R$105) + 1 passeio médio (caminhão safari a R$70, Catraca Livre). Preços de 2026. Sem o passeio (issue #67): 242 − 70 = 172.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-16"
     },
     "custo.diaria.economico.alta": {
-      "valor": 312,
+      "valor": 234,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -581,12 +581,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 242 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 172 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 408,
+      "valor": 338,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -607,12 +607,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Média de 3 estrelas R$465 (momondo, 2026) /2 = R$232,5 + alimentação R$105 + passeio R$70. Composição: diária/2 pessoas + alimentação (3 refeições a R$35, média nacional Numbeo = R$105) + 1 passeio médio (caminhão safari a R$70, Catraca Livre). Preços de 2026.",
+      "evidencia": "Média de 3 estrelas R$465 (momondo, 2026) /2 = R$232,5 + alimentação R$105 + passeio R$70. Composição: diária/2 pessoas + alimentação (3 refeições a R$35, média nacional Numbeo = R$105) + 1 passeio médio (caminhão safari a R$70, Catraca Livre). Preços de 2026. Sem o passeio (issue #67): 408 − 70 = 338.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-16"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 526,
+      "valor": 459,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -633,12 +633,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 408 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 338 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 682,
+      "valor": 612,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -654,12 +654,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "São Pedro Thermas Resort, R$1.224 (momondo, maior diária listada, data não fixada) /2 = R$612 + passeio R$70; alimentação já na pensão completa (Catraca Livre). Melhor hotel local.",
+      "evidencia": "São Pedro Thermas Resort, R$1.224 (momondo, maior diária listada, data não fixada) /2 = R$612 + passeio R$70; alimentação já na pensão completa (Catraca Livre). Melhor hotel local. Sem o passeio (issue #67): 682 − 70 = 612.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-16"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 879,
+      "valor": 831,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -675,8 +675,8 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 682 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 612 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
@@ -708,6 +708,32 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3550407. Dados OSM de 2026-05-31. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "custo.passeio": {
+      "valor": 70,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-pedro",
+          "titulo": "Hotéis em São Pedro (SP) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of living in Brazil – Numbeo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/o-que-fazer-em-sao-pedro/",
+          "titulo": "São Pedro (SP) esbanja natureza, diversão e boa comida – Catraca Livre",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Caminhão safari, R$ 70 por pessoa (Catraca Livre, 2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-16"
     }

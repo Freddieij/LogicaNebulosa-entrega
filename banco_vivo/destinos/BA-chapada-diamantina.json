@@ -18,7 +18,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 84189,
@@ -623,7 +623,7 @@
       "sessao": "coleta-01"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 300,
+      "valor": 150,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -639,12 +639,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2022–25: pousada simples R$ 160/noite p/2 (R$ 80) + alimentação R$ 70 + passeio em grupo de agência R$ 150.",
+      "evidencia": "Preços 2022–25: pousada simples R$ 160/noite p/2 (R$ 80) + alimentação R$ 70 + passeio em grupo de agência R$ 150. Sem o passeio (issue #67): 300 − 150 = 150.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.economico.alta": {
-      "valor": 380,
+      "valor": 205,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -660,12 +660,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2022–25: pousada simples R$ 250/noite p/2 (R$ 125) + alimentação R$ 80 + passeio em grupo R$ 175.",
+      "evidencia": "Preços 2022–25: pousada simples R$ 250/noite p/2 (R$ 125) + alimentação R$ 80 + passeio em grupo R$ 175. Sem o passeio (issue #67): 380 − 175 = 205.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 520,
+      "valor": 270,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -676,12 +676,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025: pousada média R$ 300/noite p/2 (R$ 150) + alimentação R$ 120 + passeio guiado R$ 250.",
+      "evidencia": "Preços 2025: pousada média R$ 300/noite p/2 (R$ 150) + alimentação R$ 120 + passeio guiado R$ 250. Sem o passeio (issue #67): 520 − 250 = 270.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 620,
+      "valor": 340,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -697,12 +697,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025: pousada média R$ 420/noite p/2 (R$ 210) + alimentação R$ 130 + passeio guiado R$ 280.",
+      "evidencia": "Preços 2025: pousada média R$ 420/noite p/2 (R$ 210) + alimentação R$ 130 + passeio guiado R$ 280. Sem o passeio (issue #67): 620 − 280 = 340.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 860,
+      "valor": 560,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -718,12 +718,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços ~2025: hotel boutique (Canto das Águas ~US$ 131 ≈ R$ 720/noite) p/2 (R$ 360) + alimentação R$ 200 + guia privado R$ 300.",
+      "evidencia": "Preços ~2025: hotel boutique (Canto das Águas ~US$ 131 ≈ R$ 720/noite) p/2 (R$ 360) + alimentação R$ 200 + guia privado R$ 300. Sem o passeio (issue #67): 860 − 300 = 560.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1070,
+      "valor": 720,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -739,7 +739,7 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços ~2025: hotel boutique R$ 1.000/noite p/2 (R$ 500) + alimentação R$ 220 + guia privado/excursão R$ 350.",
+      "evidencia": "Preços ~2025: hotel boutique R$ 1.000/noite p/2 (R$ 500) + alimentação R$ 220 + guia privado/excursão R$ 350. Sem o passeio (issue #67): 1070 − 350 = 720.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
@@ -776,6 +776,32 @@
       "evidencia": "Normal INMET 1991–2020, estação 83242 LENÇOIS-BA (alt. 438.09 m), a 0.6 km das coordenadas do destino. Anual 1058 mm; Open-Meteo 2015–2024 = 1112 mm (+5%).",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/lencois",
+          "titulo": "Quanto custa viajar para Lençóis - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Len%C3%A7%C3%B3is",
+          "titulo": "Lençóis - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/planejar-viagem-chapada-diamantina/",
+          "titulo": "Chapada Diamantina: roteiro de 7 dias, como ir, melhor época e mais - 360meridianos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio guiado de R$ 250 sem dizer qual atrativo ou operador; não é preço observado de serviço nomeado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Região do Parque Nacional da Chapada Diamantina. Base: Lençóis-BA. Municípios: Andaraí, Ibicoara, Itaetê, Lençóis, Mucugê, Palmeiras, conforme o Cadastro Nacional de Unidades de Conservação (MMA/CNUC, https://cnuc-backend.mma.gov.br/api/v1/report/uc/137, acesso 2026-11-13); a Wikipédia pt cita só 5 (sem Itaetê). Raio de 25 km em torno de Lençóis cobre Lençóis e o Vale do Capão. Coordenadas: Wikidata Q1762223 (P625)."

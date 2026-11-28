@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 50717,
@@ -573,7 +573,7 @@
       "sessao": "lote-11"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 151,
+      "valor": 136,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -594,12 +594,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel/pousada simples R$ 170/2 (R$ 85; aluguéis a partir de R$ 100–118, pousadas simples ~R$ 200) + comida R$ 51 (QCV, extremos baixos) + Parque do Caracol R$ 15; 2026.",
+      "evidencia": "Hotel/pousada simples R$ 170/2 (R$ 85; aluguéis a partir de R$ 100–118, pousadas simples ~R$ 200) + comida R$ 51 (QCV, extremos baixos) + Parque do Caracol R$ 15; 2026. Sem o passeio (issue #67): 151 − 15 = 136.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
     "custo.diaria.economico.alta": {
-      "valor": 231,
+      "valor": 216,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -620,12 +620,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel simples R$ 170 +80% (alta de julho cita até +80%) = R$ 306/2 (R$ 153) + comida R$ 63 (QCV, média) + Caracol R$ 15; 2026.",
+      "evidencia": "Hotel simples R$ 170 +80% (alta de julho cita até +80%) = R$ 306/2 (R$ 153) + comida R$ 63 (QCV, média) + Caracol R$ 15; 2026. Sem o passeio (issue #67): 231 − 15 = 216.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 276,
+      "valor": 216,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -646,12 +646,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel R$ 305/2 (R$ 153; média momondo nov/2026 de aluguéis, faixa R$ 166–615) + comida R$ 63 + Mundo a Vapor R$ 60 (QCV R$ 40–80); 2026.",
+      "evidencia": "Hotel R$ 305/2 (R$ 153; média momondo nov/2026 de aluguéis, faixa R$ 166–615) + comida R$ 63 + Mundo a Vapor R$ 60 (QCV R$ 40–80); 2026. Sem o passeio (issue #67): 276 − 60 = 216.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 411,
+      "valor": 351,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -672,12 +672,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel R$ 305 +80% = R$ 549/2 (R$ 275) + comida R$ 76 (QCV, extremos altos) + Mundo a Vapor R$ 60; 2026.",
+      "evidencia": "Hotel R$ 305 +80% = R$ 549/2 (R$ 275) + comida R$ 76 (QCV, extremos altos) + Mundo a Vapor R$ 60; 2026. Sem o passeio (issue #67): 411 − 60 = 351.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 533,
+      "valor": 394,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -698,12 +698,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local, não confirmado como luxo: R$ 635/2 (R$ 318; maior aluguel listado no momondo) + comida R$ 76 + Alpen Park R$ 139; 2026.",
+      "evidencia": "Topo local, não confirmado como luxo: R$ 635/2 (R$ 318; maior aluguel listado no momondo) + comida R$ 76 + Alpen Park R$ 139; 2026. Sem o passeio (issue #67): 533 − 139 = 394.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 787,
+      "valor": 648,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -724,7 +724,7 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local R$ 635 +80% = R$ 1.143/2 (R$ 572; acréscimo extrapolado da alta de julho) + comida R$ 76 + Alpen Park R$ 139; 2026.",
+      "evidencia": "Topo local R$ 635 +80% = R$ 1.143/2 (R$ 572; acréscimo extrapolado da alta de julho) + comida R$ 76 + Alpen Park R$ 139; 2026. Sem o passeio (issue #67): 787 − 139 = 648.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
@@ -757,6 +757,32 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4304408. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/canela/",
+          "titulo": "Canela – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/canela-vacation-rentals-41971.ksp",
+          "titulo": "Hotéis em Canela – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://grupodicas.com/melhores-meses-para-ir-a-canela/",
+          "titulo": "Melhores meses para ir a Canela – Grupo Dicas",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ingresso do Mundo a Vapor, R$ 60 por pessoa (QCV R$ 40–80, 2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     }

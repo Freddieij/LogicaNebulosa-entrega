@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 37775,
@@ -583,7 +583,7 @@
       "sessao": "lote-13"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 188,
+      "valor": 108,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -609,12 +609,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pousada R$ 130/2 = 65 (R$ 94–159 em Kayak/mundi) + comida R$ 43 (baixo custo) + passeio R$ 80. Penha (Armação/Praia Alegre, perto do Beto Carrero World); passeio R$ 80 = média entre dia de praia grátis e ingresso do BCW R$ 165 (QCV); comida QCV Penha (sem ano); 2026.",
+      "evidencia": "Pousada R$ 130/2 = 65 (R$ 94–159 em Kayak/mundi) + comida R$ 43 (baixo custo) + passeio R$ 80. Penha (Armação/Praia Alegre, perto do Beto Carrero World); passeio R$ 80 = média entre dia de praia grátis e ingresso do BCW R$ 165 (QCV); comida QCV Penha (sem ano); 2026. Sem o passeio (issue #67): 188 − 80 = 108.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
     "custo.diaria.economico.alta": {
-      "valor": 334,
+      "valor": 224,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -640,12 +640,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 188 × fator 1.78 (razão alta/baixa observada no próprio destino).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 108 × fator 2.07 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 291,
+      "valor": 211,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -671,12 +671,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pousada R$ 250/2 = 125 (Casa do Luiggi R$ 223; Caminho dos Sonhos R$ 264) + comida R$ 86 (econômico) + passeio R$ 80. Penha (Armação/Praia Alegre, perto do Beto Carrero World); passeio R$ 80 = média entre dia de praia grátis e ingresso do BCW R$ 165 (QCV); comida QCV Penha (sem ano); 2026.",
+      "evidencia": "Pousada R$ 250/2 = 125 (Casa do Luiggi R$ 223; Caminho dos Sonhos R$ 264) + comida R$ 86 (econômico) + passeio R$ 80. Penha (Armação/Praia Alegre, perto do Beto Carrero World); passeio R$ 80 = média entre dia de praia grátis e ingresso do BCW R$ 165 (QCV); comida QCV Penha (sem ano); 2026. Sem o passeio (issue #67): 291 − 80 = 211.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 517,
+      "valor": 437,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -702,12 +702,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel: média de dezembro (mês de alta) R$ 702 em KAYAK e mundi, todas as categorias, /2 = 351 + comida R$ 86 + passeio R$ 80; média geral, não só moderado. 2026.",
+      "evidencia": "Hotel: média de dezembro (mês de alta) R$ 702 em KAYAK e mundi, todas as categorias, /2 = 351 + comida R$ 86 + passeio R$ 80; média geral, não só moderado. 2026. Sem o passeio (issue #67): 517 − 80 = 437.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 549,
+      "valor": 469,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -728,12 +728,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Melhor/mais cara pousada listada (sem luxo): Pousada Pedra da Ilha R$ 711/2 = 356 + comida R$ 113 (conforto) + passeio R$ 80; uma só tarifa, data não informada; 2026.",
+      "evidencia": "Melhor/mais cara pousada listada (sem luxo): Pousada Pedra da Ilha R$ 711/2 = 356 + comida R$ 113 (conforto) + passeio R$ 80; uma só tarifa, data não informada; 2026. Sem o passeio (issue #67): 549 − 80 = 469.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 975,
+      "valor": 971,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -754,8 +754,8 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 549 × fator 1.78 (razão alta/baixa observada no próprio destino).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 469 × fator 2.07 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
@@ -789,6 +789,32 @@
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4212502. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.mundi.com.br/hoteis/penha-304836.ksp",
+          "titulo": "Hotéis em Penha – Mundi (dados momondo/Kayak)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Penha-Hoteis.304836.hotel.ksp",
+          "titulo": "Hotéis em Penha – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/penha/alimentacao",
+          "titulo": "Alimentação em Penha – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio de R$ 80 é média entre praia grátis e ingresso do Beto Carrero (R$ 165, QCV); não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q1784611 (P625)."

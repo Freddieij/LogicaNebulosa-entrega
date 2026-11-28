@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-26",
-  "atualizado_em": "2026-11-26",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 99053,
@@ -580,7 +580,7 @@
       "sessao": "lote-08"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 240,
+      "valor": 160,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -601,12 +601,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026: hostel/pousada R$ 170/2 (R$ 85; Kayak R$ 150–200) + comida R$ 75 (proxy Numbeo Cuiabá) + passeio Lagoa Azul estimado R$ 80 (sob consulta).",
+      "evidencia": "2026: hostel/pousada R$ 170/2 (R$ 85; Kayak R$ 150–200) + comida R$ 75 (proxy Numbeo Cuiabá) + passeio Lagoa Azul estimado R$ 80 (sob consulta). Sem o passeio (issue #67): 240 − 80 = 160.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.economico.alta": {
-      "valor": 275,
+      "valor": 185,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -627,12 +627,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026: hotel econômico R$ 210/2 (R$ 105) + comida R$ 80 (proxy Numbeo Cuiabá) + passeio Lagoa Azul estimado R$ 90 (sob consulta).",
+      "evidencia": "2026: hotel econômico R$ 210/2 (R$ 105) + comida R$ 80 (proxy Numbeo Cuiabá) + passeio Lagoa Azul estimado R$ 90 (sob consulta). Sem o passeio (issue #67): 275 − 90 = 185.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 375,
+      "valor": 255,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -653,12 +653,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026: Hotel Barril/Greenville R$ 260/2 (R$ 130; Booking R$ 240–310) + comida R$ 125 (proxy Numbeo Cuiabá) + flutuação Lagoa Azul estimada R$ 120.",
+      "evidencia": "2026: Hotel Barril/Greenville R$ 260/2 (R$ 130; Booking R$ 240–310) + comida R$ 125 (proxy Numbeo Cuiabá) + flutuação Lagoa Azul estimada R$ 120. Sem o passeio (issue #67): 375 − 120 = 255.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 420,
+      "valor": 290,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -679,12 +679,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026: hotel 3 estrelas R$ 310/2 (R$ 155) + comida R$ 135 (proxy Numbeo Cuiabá) + flutuação Lagoa Azul estimada R$ 130.",
+      "evidencia": "2026: hotel 3 estrelas R$ 310/2 (R$ 155) + comida R$ 135 (proxy Numbeo Cuiabá) + flutuação Lagoa Azul estimada R$ 130. Sem o passeio (issue #67): 420 − 130 = 290.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 515,
+      "valor": 355,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -705,12 +705,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026, topo local (não é luxo): Tezla Hotel 4 estrelas R$ 350/2 (R$ 175) + comida R$ 180 (proxy Numbeo Cuiabá) + passeio/mergulho estimado R$ 160.",
+      "evidencia": "2026, topo local (não é luxo): Tezla Hotel 4 estrelas R$ 350/2 (R$ 175) + comida R$ 180 (proxy Numbeo Cuiabá) + passeio/mergulho estimado R$ 160. Sem o passeio (issue #67): 515 − 160 = 355.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 580,
+      "valor": 405,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -731,9 +731,35 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026, topo local (não é luxo): Tezla Hotel R$ 420/2 (R$ 210) + comida R$ 195 (proxy Numbeo Cuiabá) + passeio/mergulho estimado R$ 175.",
+      "evidencia": "2026, topo local (não é luxo): Tezla Hotel R$ 420/2 (R$ 210) + comida R$ 195 (proxy Numbeo Cuiabá) + passeio/mergulho estimado R$ 175. Sem o passeio (issue #67): 580 − 175 = 405.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/primavera.pt-br.html",
+          "titulo": "Hotéis em Primavera do Leste – Booking.com",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Cuiaba-Brasil",
+          "titulo": "Custo de vida em Cuiabá – Numbeo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.adrenalinamt.com.br/lagoa-azul-primavera-do-leste/",
+          "titulo": "Lagoa Azul em Primavera do Leste – Adrenalina MT",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Flutuação na Lagoa Azul estimada em ~R$ 120 (sob consulta); não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q2012361 (P625)."

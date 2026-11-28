@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 784290,
@@ -606,7 +606,7 @@
       "sessao": "lote-15"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 250,
+      "valor": 190,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -627,12 +627,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2025–26: hotel simples/Pousada Avalon Paranapiacaba (R$ 121–196) R$ 180/2 (R$ 90) + comida R$ 100 (proxy QCV SP) + trilha guiada R$ 60.",
+      "evidencia": "Preços 2025–26: hotel simples/Pousada Avalon Paranapiacaba (R$ 121–196) R$ 180/2 (R$ 90) + comida R$ 100 (proxy QCV SP) + trilha guiada R$ 60. Sem o passeio (issue #67): 250 − 60 = 190.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.economico.alta": {
-      "valor": 305,
+      "valor": 240,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -648,12 +648,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2025–26 (Festival de Inverno/alta): pousada simples R$ 260/2 (R$ 130) + comida R$ 110 (proxy QCV SP) + trilha guiada R$ 65.",
+      "evidencia": "Preços 2025–26 (Festival de Inverno/alta): pousada simples R$ 260/2 (R$ 130) + comida R$ 110 (proxy QCV SP) + trilha guiada R$ 65. Sem o passeio (issue #67): 305 − 65 = 240.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 365,
+      "valor": 295,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -674,12 +674,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2025–26: hotel 3* sede/pousada Paranapiacaba (ibis R$ 248, Shamballah R$ 335) R$ 300/2 (R$ 150) + comida R$ 145 (proxy QCV SP) + trilha R$ 70.",
+      "evidencia": "Preços 2025–26: hotel 3* sede/pousada Paranapiacaba (ibis R$ 248, Shamballah R$ 335) R$ 300/2 (R$ 150) + comida R$ 145 (proxy QCV SP) + trilha R$ 70. Sem o passeio (issue #67): 365 − 70 = 295.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 460,
+      "valor": 380,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -700,12 +700,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2025–26 (alta/Festival de Inverno): pousada/hotel 3* R$ 440/2 (R$ 220) + comida R$ 160 (proxy QCV SP) + trilha monitorada R$ 80.",
+      "evidencia": "Preços 2025–26 (alta/Festival de Inverno): pousada/hotel 3* R$ 440/2 (R$ 220) + comida R$ 160 (proxy QCV SP) + trilha monitorada R$ 80. Sem o passeio (issue #67): 460 − 80 = 380.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 515,
+      "valor": 435,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -721,12 +721,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local 4* na sede, sem 5* (Hilton Garden Inn R$ 294, Bristol R$ 381, média 4* momondo R$ 493): R$ 490/2 (R$ 245) + comida R$ 190 (proxy QCV SP) + passeio R$ 80; 2025–26.",
+      "evidencia": "Topo local 4* na sede, sem 5* (Hilton Garden Inn R$ 294, Bristol R$ 381, média 4* momondo R$ 493): R$ 490/2 (R$ 245) + comida R$ 190 (proxy QCV SP) + passeio R$ 80; 2025–26. Sem o passeio (issue #67): 515 − 80 = 435.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 610,
+      "valor": 520,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -742,7 +742,33 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local 4* na sede, sem 5* (alta +26% momondo): hotel 4* R$ 620/2 (R$ 310) + comida R$ 210 (proxy QCV SP) + passeio R$ 90; 2025–26.",
+      "evidencia": "Topo local 4* na sede, sem 5* (alta +26% momondo): hotel 4* R$ 620/2 (R$ 310) + comida R$ 210 (proxy QCV SP) + passeio R$ 90; 2025–26. Sem o passeio (issue #67): 610 − 90 = 520.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "custo.passeio": {
+      "valor": 70,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/santo-andre",
+          "titulo": "Hotéis em Santo André – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/paranapiacaba",
+          "titulo": "Hotéis em Paranapiacaba – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar (maio/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilha em Paranapiacaba/Santo André, R$ 70 por pessoa (2025–26). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     }

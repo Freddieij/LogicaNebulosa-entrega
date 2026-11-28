@@ -27,6 +27,10 @@ Regras, nesta ordem (só preenchem valores nulos ou já derivados; um valor obse
   R4. Sem temporada de lazer, uma alta observada (o "preço alto da faixa" ou o pico de feira dos lotes
       06/10) é trocada por alta = baixa (f = 1): o modelo trataria esses preços como sazonais nos meses de
       temporada imputados. O valor anterior fica na evidência.
+  R6. Passeio sem preço observado (issue #67): custo.passeio null → P_BANCO, a mediana dos passeios observados
+      no banco (os gratuitos contam como 0), FIXADA em P_BANCO_FIXO pelo mesmo motivo do F_BANCO. Só vale
+      para destinos no formato novo (com o atributo custo.passeio); num arquivo sem ele, a diária ainda inclui
+      o passeio.
 
 Os valores derivados têm metodo "derivado", confianca 0.3, as fontes dos registros de origem e a conta
 na evidência. Rodar de novo recalcula só os derivados.
@@ -34,7 +38,7 @@ na evidência. Rodar de novo recalcula só os derivados.
 Uso (da pasta banco_vivo/):
   python scripts/derivar_custos.py --ids <ids>     # só estes (num lote: só os ids do lote)
   python scripts/derivar_custos.py --todos         # todos (coordenador, em PR de infra)
-  python scripts/derivar_custos.py --todos --recalcular-fator --resumo   # mostra a mediana atual do banco
+  python scripts/derivar_custos.py --todos --recalcular-fator --resumo   # mostra as medianas atuais do banco
 """
 import argparse
 import json
@@ -82,7 +86,9 @@ def fator_proprio(a):
 # F_BANCO fixado: recalculá-lo a cada execução faria um lote novo reescrever destinos de outros lotes
 # (a mediana muda com cada destino). Só o coordenador o atualiza, num PR de infra, com
 # `python scripts/derivar_custos.py --recalcular-fator --todos` (ver ESQUEMA, "Custos derivados").
-F_BANCO_FIXO, N_BANCO_FIXO, DATA_FATOR = 1.2891812865497077, 168, "2026-11-27"
+F_BANCO_FIXO, N_BANCO_FIXO, DATA_FATOR = 1.3581294396211523, 238, "2026-11-28"
+# P_BANCO (R6): mediana dos custo.passeio observados (R$/pessoa/dia), fixada da mesma forma.
+P_BANCO_FIXO, N_PASSEIO_FIXO, DATA_PASSEIO = 60, 248, "2026-11-28"
 
 
 def fator_banco(pasta):
@@ -95,6 +101,16 @@ def fator_banco(pasta):
             if f is not None:
                 fs.append(min(F_MAX, max(F_MIN, f)))
     return (statistics.median(fs), len(fs)) if fs else (1.0, 0)
+
+
+def passeio_banco(pasta):
+    """Mediana dos passeios observados (gratuitos = 0), para o coordenador recalcular P_BANCO_FIXO."""
+    ps = []
+    for p in sorted(pasta.glob("*.json")):
+        r = json.loads(p.read_text(encoding="utf-8"))["atributos"].get("custo.passeio")
+        if observado(r):
+            ps.append(r["valor"])
+    return (statistics.median(ps), len(ps)) if ps else (0, 0)
 
 
 def _fontes(*regs):
@@ -112,8 +128,10 @@ def _derivado(valor, unidade, fontes, evidencia):
             "fontes": fontes, "evidencia": evidencia, "coletado_em": HOJE, "sessao": SESSAO}
 
 
-def derivar(d, F_BANCO, n_banco):
-    """Aplica R1–R4 ao destino d (in place). Devolve a lista de atributos alterados."""
+def derivar(d, F_BANCO, n_banco, P_BANCO=None, n_passeio=None):
+    """Aplica R1–R6 ao destino d (in place). Devolve a lista de atributos alterados."""
+    if P_BANCO is None:
+        P_BANCO, n_passeio = P_BANCO_FIXO, N_PASSEIO_FIXO
     a = d["atributos"]
     mudou = []
 
@@ -148,6 +166,20 @@ def derivar(d, F_BANCO, n_banco):
             if tp != novo:
                 a["temporada.meses_alta"] = novo
                 mudou.append("temporada.meses_alta")
+
+    # R6 — passeio sem preço observado: passeio = P_BANCO (só no formato novo, com o atributo presente)
+    ps = a.get("custo.passeio")
+    if ps is not None and (ps.get("valor") is None or ps.get("metodo") == "derivado"):
+        motivo = ps.get("motivo") or ps.get("evidencia", "").split("Motivo original: ", 1)[-1]
+        fontes = _fontes(*(a.get(n) for n in ("custo.diaria.moderado.baixa", "tipo.cidade", "beleza")))[:3]
+        if fontes:
+            novo = _derivado(P_BANCO, "R$_pessoa_dia", fontes,
+                             f"Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana "
+                             f"dos passeios observados no banco (R$ {P_BANCO}, {n_passeio} destinos, fixada em "
+                             f"{DATA_PASSEIO}). Motivo original: " + motivo[:200])
+            if ps != novo:
+                a["custo.passeio"] = novo
+                mudou.append("custo.passeio")
 
     # R2 — fator de alta
     if not tem_temporada(a):
@@ -201,17 +233,21 @@ def main():
     pasta = RAIZ / "destinos"
     if a.recalcular_fator:
         F_BANCO, n = fator_banco(pasta)
+        P_BANCO, n_p = passeio_banco(pasta)
         print(f"F_BANCO recalculado = {F_BANCO:.3f} (mediana de {n} destinos); atualize F_BANCO_FIXO e N_BANCO_FIXO")
+        print(f"P_BANCO recalculado = {P_BANCO} (mediana de {n_p} destinos); atualize P_BANCO_FIXO e N_PASSEIO_FIXO")
     else:
         F_BANCO, n = F_BANCO_FIXO, N_BANCO_FIXO
-        print(f"F_BANCO = {F_BANCO:.3f} (fixado em {DATA_FATOR}, mediana de {n} destinos)")
+        P_BANCO, n_p = P_BANCO_FIXO, N_PASSEIO_FIXO
+        print(f"F_BANCO = {F_BANCO:.3f} (fixado em {DATA_FATOR}, mediana de {n} destinos); "
+              f"P_BANCO = R$ {P_BANCO} (fixado em {DATA_PASSEIO}, mediana de {n_p} destinos)")
     ids = a.ids or [p.stem for p in sorted(pasta.glob("*.json"))]
     total, destinos = 0, 0
     for i in ids:
         d = ler_destino(i)
         if d is None:
             continue
-        mudou = derivar(d, F_BANCO, n)
+        mudou = derivar(d, F_BANCO, n, P_BANCO, n_p)
         if mudou:
             total += len(mudou)
             destinos += 1

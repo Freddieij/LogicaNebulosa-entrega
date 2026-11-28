@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-26",
-  "atualizado_em": "2026-11-26",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 47071,
@@ -629,7 +629,7 @@
       "sessao": "lote-08"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 190,
+      "valor": 166,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -645,12 +645,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Preços 2025–2026: hotel/pousada econômica R$ 180/2 (R$ 90) + alimentação PF/quilo R$ 76 + ingresso Parque das Águas R$ 24.",
+      "evidencia": "Preços 2025–2026: hotel/pousada econômica R$ 180/2 (R$ 90) + alimentação PF/quilo R$ 76 + ingresso Parque das Águas R$ 24. Sem o passeio (issue #67): 190 − 24 = 166.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.economico.alta": {
-      "valor": 245,
+      "valor": 221,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -666,12 +666,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Preços 2025–2026 (alta/inverno): hotel/pousada econômica R$ 260/2 (R$ 130) + alimentação R$ 91 + ingresso Parque das Águas R$ 24.",
+      "evidencia": "Preços 2025–2026 (alta/inverno): hotel/pousada econômica R$ 260/2 (R$ 130) + alimentação R$ 91 + ingresso Parque das Águas R$ 24. Sem o passeio (issue #67): 245 − 24 = 221.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 390,
+      "valor": 275,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -692,12 +692,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Preços 2025–2026: hotel intermediário R$ 320/2 (R$ 160) + alimentação R$ 115 + Trem das Águas promocional R$ 95 e Parque das Águas R$ 20.",
+      "evidencia": "Preços 2025–2026: hotel intermediário R$ 320/2 (R$ 160) + alimentação R$ 115 + Trem das Águas promocional R$ 95 e Parque das Águas R$ 20. Sem o passeio (issue #67): 390 − 115 = 275.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 540,
+      "valor": 355,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -713,12 +713,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Preços 2025–2026 (alta/inverno): hotel intermediário R$ 450/2 (R$ 225) + alimentação R$ 130 + Trem das Águas 2ª classe inteira R$ 185.",
+      "evidencia": "Preços 2025–2026 (alta/inverno): hotel intermediário R$ 450/2 (R$ 225) + alimentação R$ 130 + Trem das Águas 2ª classe inteira R$ 185. Sem o passeio (issue #67): 540 − 185 = 355.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 740,
+      "valor": 525,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -734,12 +734,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Preços 2025–2026: hotel-fazenda/resort R$ 850/2 (R$ 425, pensão parcial/completa) + extras alimentação R$ 100 + Trem das Águas 1ª classe R$ 215.",
+      "evidencia": "Preços 2025–2026: hotel-fazenda/resort R$ 850/2 (R$ 425, pensão parcial/completa) + extras alimentação R$ 100 + Trem das Águas 1ª classe R$ 215. Sem o passeio (issue #67): 740 − 215 = 525.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 990,
+      "valor": 750,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -755,7 +755,33 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Preços 2025–2026 (alta/inverno): hotel-fazenda/resort R$ 1.250/2 (R$ 625, pensão completa) + extras R$ 125 + Trem das Águas 1ª classe R$ 240.",
+      "evidencia": "Preços 2025–2026 (alta/inverno): hotel-fazenda/resort R$ 1.250/2 (R$ 625, pensão completa) + extras R$ 125 + Trem das Águas 1ª classe R$ 240. Sem o passeio (issue #67): 990 − 240 = 750.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "custo.passeio": {
+      "valor": 115,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Sao-Lourenco-Hoteis.48349.hotel.ksp",
+          "titulo": "Hotéis em São Lourenço – KAYAK",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://appticket.com.br/21112026-passeio-no-trem-das-aguas-sao-lourenco",
+          "titulo": "Passeio no Trem das Águas – AppTicket",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://descubraminasgerais.com.br/pagina/parque-das-%C3%A1guas-de-s%C3%A3o-louren%C3%A7o-mg-",
+          "titulo": "Parque das Águas de São Lourenço – Descubra Minas Gerais",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Trem das Águas promocional R$ 95 mais Parque das Águas R$ 20 (2025–2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     }

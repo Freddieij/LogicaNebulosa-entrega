@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 172521,
@@ -843,6 +843,32 @@
       "evidencia": "Pico: melhor hotel/flat R$ 500/2 (R$ 250) + comida R$ 200 (Numbeo BR); sem passeio pago (boia-cross sem preço publicado); 2025–26.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://br.trip.com/hotels/barreiras-hotels-list-4841/",
+          "titulo": "Melhores hotéis em Barreiras – Trip.com",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Barreiras",
+          "titulo": "Barreiras – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Sem passeio pago na conta; preço não achado (2025-26); nenhum preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q1384520 (P625)."

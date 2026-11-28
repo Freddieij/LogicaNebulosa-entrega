@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 150436,
@@ -600,7 +600,7 @@
       "sessao": "lote-10"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 170,
+      "valor": 140,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -621,12 +621,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026 (travessia de 2023); sede de Paranaguá com Ilha do Mel dentro do município. Quarto simples ~R$ 130 p/2 (R$ 65; momondo mín. R$ 127) + comida R$ 75 (Numbeo nacional) + passeio de barco pela baía R$ 30 (preço de 2020).",
+      "evidencia": "Preços 2026 (travessia de 2023); sede de Paranaguá com Ilha do Mel dentro do município. Quarto simples ~R$ 130 p/2 (R$ 65; momondo mín. R$ 127) + comida R$ 75 (Numbeo nacional) + passeio de barco pela baía R$ 30 (preço de 2020). Sem o passeio (issue #67): 170 − 30 = 140.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-10"
     },
     "custo.diaria.economico.alta": {
-      "valor": 225,
+      "valor": 195,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -647,12 +647,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026 (travessia de 2023); sede de Paranaguá com Ilha do Mel dentro do município. Quarto simples ~R$ 230 p/2 (R$ 115; 2 estrelas média R$ 201, jan ~1,8x set) + comida R$ 80 + passeio R$ 30.",
+      "evidencia": "Preços 2026 (travessia de 2023); sede de Paranaguá com Ilha do Mel dentro do município. Quarto simples ~R$ 230 p/2 (R$ 115; 2 estrelas média R$ 201, jan ~1,8x set) + comida R$ 80 + passeio R$ 30. Sem o passeio (issue #67): 225 − 30 = 195.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-10"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 340,
+      "valor": 263,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -673,12 +673,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026 (travessia de 2023); sede de Paranaguá com Ilha do Mel dentro do município. Hotel 3 estrelas ~R$ 280 p/2 (R$ 140; média R$ 356, ajustada para baixa) + comida R$ 120 + travessia à Ilha do Mel R$ 77 (R$ 76,50 ida e volta, 2023).",
+      "evidencia": "Preços 2026 (travessia de 2023); sede de Paranaguá com Ilha do Mel dentro do município. Hotel 3 estrelas ~R$ 280 p/2 (R$ 140; média R$ 356, ajustada para baixa) + comida R$ 120 + travessia à Ilha do Mel R$ 77 (R$ 76,50 ida e volta, 2023). Sem o passeio (issue #67): 340 − 77 = 263.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-10"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 445,
+      "valor": 368,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -699,12 +699,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026 (travessia de 2023); sede de Paranaguá com Ilha do Mel dentro do município. Hotel 3 estrelas ~R$ 480 p/2 (R$ 240; jan ~R$ 494 de média) + comida R$ 130 + travessia R$ 77.",
+      "evidencia": "Preços 2026 (travessia de 2023); sede de Paranaguá com Ilha do Mel dentro do município. Hotel 3 estrelas ~R$ 480 p/2 (R$ 240; jan ~R$ 494 de média) + comida R$ 130 + travessia R$ 77. Sem o passeio (issue #67): 445 − 77 = 368.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-10"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 575,
+      "valor": 498,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -725,12 +725,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026 (travessia de 2023); sede de Paranaguá com Ilha do Mel dentro do município. Sem luxo: topo local (pousadas Kainoa R$ 745, Plancton R$ 710) ~R$ 600 p/2 = R$ 300 + comida R$ 200 + travessia R$ 77.",
+      "evidencia": "Preços 2026 (travessia de 2023); sede de Paranaguá com Ilha do Mel dentro do município. Sem luxo: topo local (pousadas Kainoa R$ 745, Plancton R$ 710) ~R$ 600 p/2 = R$ 300 + comida R$ 200 + travessia R$ 77. Sem o passeio (issue #67): 575 − 77 = 498.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-10"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 700,
+      "valor": 623,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -751,7 +751,7 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026 (travessia de 2023); sede de Paranaguá com Ilha do Mel dentro do município. Topo local ~R$ 800 p/2 = R$ 400 + comida R$ 220 + travessia R$ 77.",
+      "evidencia": "Preços 2026 (travessia de 2023); sede de Paranaguá com Ilha do Mel dentro do município. Topo local ~R$ 800 p/2 = R$ 400 + comida R$ 220 + travessia R$ 77. Sem o passeio (issue #67): 700 − 77 = 623.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-10"
     },
@@ -784,6 +784,32 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4118204. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.passeio": {
+      "valor": 77,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/paranagua",
+          "titulo": "Hotéis em Paranaguá – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+          "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/ilha-do-mel-como-chegar/",
+          "titulo": "Ilha do Mel: como chegar e o que fazer – Viagens e Caminhos (preços de 2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Travessia à Ilha do Mel, R$ 76,50 ida e volta (2023). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-10"
     }

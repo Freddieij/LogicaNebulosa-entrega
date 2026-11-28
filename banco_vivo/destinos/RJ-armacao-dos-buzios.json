@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 44365,
@@ -669,7 +669,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 320,
+      "valor": 225,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -685,12 +685,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "pousada simples no Centro/Ossos (~R$ 200–250) R$ 250/noite p/ 2 (R$ 125) + alimentação R$ 100 (café ~R$ 18, almoço ~R$ 36, jantar ~R$ 48) + escuna R$ 95; preços 2022–2025",
+      "evidencia": "pousada simples no Centro/Ossos (~R$ 200–250) R$ 250/noite p/ 2 (R$ 125) + alimentação R$ 100 (café ~R$ 18, almoço ~R$ 36, jantar ~R$ 48) + escuna R$ 95; preços 2022–2025 Sem o passeio (issue #67): 320 − 95 = 225.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 380,
+      "valor": 285,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -706,12 +706,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "pousada simples (piso da faixa de hotéis R$ 350–900) R$ 350/noite p/ 2 (R$ 175) + alimentação R$ 110 + escuna R$ 95; preços ~2025; alta aproximada pela faixa",
+      "evidencia": "pousada simples (piso da faixa de hotéis R$ 350–900) R$ 350/noite p/ 2 (R$ 175) + alimentação R$ 110 + escuna R$ 95; preços ~2025; alta aproximada pela faixa Sem o passeio (issue #67): 380 − 95 = 285.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 470,
+      "valor": 375,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -727,12 +727,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "pousada média em João Fernandes/Praia Brava (Experience R$ 490, Greco R$ 410) R$ 450/noite p/ 2 (R$ 225) + alimentação R$ 150 (refeições à la carte) + escuna R$ 95; preços 2025–2026",
+      "evidencia": "pousada média em João Fernandes/Praia Brava (Experience R$ 490, Greco R$ 410) R$ 450/noite p/ 2 (R$ 225) + alimentação R$ 150 (refeições à la carte) + escuna R$ 95; preços 2025–2026 Sem o passeio (issue #67): 470 − 95 = 375.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 685,
+      "valor": 545,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -753,12 +753,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "pousada em Geribá (Maravista a partir de R$ 750) R$ 750/noite p/ 2 (R$ 375) + alimentação R$ 170 + catamarã R$ 140; preços 2023–2026",
+      "evidencia": "pousada em Geribá (Maravista a partir de R$ 750) R$ 750/noite p/ 2 (R$ 375) + alimentação R$ 170 + catamarã R$ 140; preços 2023–2026 Sem o passeio (issue #67): 685 − 140 = 545.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 1090,
+      "valor": 950,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -779,12 +779,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "hotel boutique (Vila da Santa R$ 1.400; Insólito R$ 1.600, Azeda/Ferradura) R$ 1400/noite p/ 2 (R$ 700) + alimentação R$ 250 (restaurantes sofisticados, estimativa) + catamarã R$ 140; preços 2022–2025",
+      "evidencia": "hotel boutique (Vila da Santa R$ 1.400; Insólito R$ 1.600, Azeda/Ferradura) R$ 1400/noite p/ 2 (R$ 700) + alimentação R$ 250 (restaurantes sofisticados, estimativa) + catamarã R$ 140; preços 2022–2025 Sem o passeio (issue #67): 1090 − 140 = 950.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1290,
+      "valor": 1150,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -805,7 +805,28 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Casas Brancas Boutique Hotel (Orla Bardot, a partir de R$ 1.800) R$ 1800/noite p/ 2 (R$ 900) + alimentação R$ 250 (restaurantes sofisticados) + catamarã R$ 140; preços 2026",
+      "evidencia": "Casas Brancas Boutique Hotel (Orla Bardot, a partir de R$ 1.800) R$ 1800/noite p/ 2 (R$ 900) + alimentação R$ 250 (restaurantes sofisticados) + catamarã R$ 140; preços 2026 Sem o passeio (issue #67): 1290 − 140 = 1150.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 95,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-buzios/",
+          "titulo": "Onde ficar em Búzios em 2026 – Quero Viajar Mais (abr/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/buzios",
+          "titulo": "Búzios – Quanto Custa Viajar (aparentemente 2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio de escuna, R$ 95 por pessoa (2025-26). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

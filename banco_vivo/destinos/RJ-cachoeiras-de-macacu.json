@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "C",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 59873,
@@ -591,7 +591,7 @@
         }
       ],
       "evidencia": "Derivado (R3, issue #22): baixa 226 × fator 1.13 (razão alta/baixa observada no próprio destino).",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
@@ -675,7 +675,7 @@
         }
       ],
       "evidencia": "Derivado (R3, issue #22): baixa 490 × fator 1.13 (razão alta/baixa observada no próprio destino).",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
@@ -709,6 +709,32 @@
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3300803. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
       "coletado_em": "2026-11-27",
       "sessao": "lote-18"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/cachoeiras-de-macacu",
+          "titulo": "Hotéis em Cachoeiras de Macacu – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-de-janeiro/alimentacao",
+          "titulo": "Alimentação no Rio de Janeiro – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.fuiserviajante.com/?p=31746",
+          "titulo": "O que fazer em Cachoeiras de Macacu RJ – Fui Ser Viajante",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Texto diz sem passeio pago; nenhum passeio na conta, sem preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q1983181 (P625)."

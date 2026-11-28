@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 47932,
@@ -603,7 +603,7 @@
       "sessao": "coleta-01"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 230,
+      "valor": 170,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -619,12 +619,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025–2026. Pousada simples ~R$ 170/noite p/ 2 (1 estrela R$ 344 com queda de ~51% no mês mais barato) (R$ 85) + alimentação R$ 85 + passeio R$ 60 (Amantikir).",
+      "evidencia": "Preços 2025–2026. Pousada simples ~R$ 170/noite p/ 2 (1 estrela R$ 344 com queda de ~51% no mês mais barato) (R$ 85) + alimentação R$ 85 + passeio R$ 60 (Amantikir). Sem o passeio (issue #67): 230 − 60 = 170.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.economico.alta": {
-      "valor": 340,
+      "valor": 280,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.5,
@@ -640,12 +640,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025. Pousada mais barata da lista de inverno R$ 360/noite p/ 2 (R$ 180) + alimentação R$ 100 + passeio R$ 60 (Amantikir).",
+      "evidencia": "Preços 2025. Pousada mais barata da lista de inverno R$ 360/noite p/ 2 (R$ 180) + alimentação R$ 100 + passeio R$ 60 (Amantikir). Sem o passeio (issue #67): 340 − 60 = 280.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 465,
+      "valor": 355,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -661,12 +661,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025–2026. Hotel típico ~R$ 960 médio, ~R$ 470 no mês barato (R$ 235) + alimentação R$ 120 + passeio R$ 110 (entre Amantikir e tour de queijos e vinhos).",
+      "evidencia": "Preços 2025–2026. Hotel típico ~R$ 960 médio, ~R$ 470 no mês barato (R$ 235) + alimentação R$ 120 + passeio R$ 110 (entre Amantikir e tour de queijos e vinhos). Sem o passeio (issue #67): 465 − 110 = 355.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 605,
+      "valor": 495,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.5,
@@ -682,12 +682,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025. Pousadas de inverno R$ 640–816/noite p/ 2, usado R$ 700 (R$ 350) + alimentação R$ 145 + passeio R$ 110.",
+      "evidencia": "Preços 2025. Pousadas de inverno R$ 640–816/noite p/ 2, usado R$ 700 (R$ 350) + alimentação R$ 145 + passeio R$ 110. Sem o passeio (issue #67): 605 − 110 = 495.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 870,
+      "valor": 700,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -703,12 +703,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025–2026. Hotel de luxo ~R$ 2.000 médio, ~R$ 1.000 no mês barato p/ 2 (R$ 500) + alimentação R$ 200 + passeio R$ 170 (tour queijos e vinhos R$ 166).",
+      "evidencia": "Preços 2025–2026. Hotel de luxo ~R$ 2.000 médio, ~R$ 1.000 no mês barato p/ 2 (R$ 500) + alimentação R$ 200 + passeio R$ 170 (tour queijos e vinhos R$ 166). Sem o passeio (issue #67): 870 − 170 = 700.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1485,
+      "valor": 1315,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -724,7 +724,28 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025–2026. Hotel 5 estrelas média R$ 2.130/noite p/ 2 (R$ 1.065) + alimentação R$ 250 + passeio R$ 170 (tour queijos e vinhos).",
+      "evidencia": "Preços 2025–2026. Hotel 5 estrelas média R$ 2.130/noite p/ 2 (R$ 1.065) + alimentação R$ 250 + passeio R$ 170 (tour queijos e vinhos). Sem o passeio (issue #67): 1485 − 170 = 1315.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.passeio": {
+      "valor": 110,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/campos-do-jordao",
+          "titulo": "momondo – Hotéis em Campos do Jordão (médias dinâmicas)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campos-do-jordao",
+          "titulo": "Quanto Custa Viajar – Campos do Jordão (preços de refeições e atrações)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio entre Amantikir e tour de queijos e vinhos, R$ 110 por pessoa (2025-2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     }

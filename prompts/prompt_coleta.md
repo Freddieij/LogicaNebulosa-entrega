@@ -70,9 +70,10 @@ Para cada destino da fila, em ordem de prioridade:
 
 1. Leia fontes abertas sobre o destino: Wikivoyage (pt e en), Wikipédia, portais oficiais de turismo (municipal e estadual), ICMBio para parques, reportagens de veículos reconhecidos e guias.
 2. Preencha os atributos `estimado_llm` (tipos, beleza, percepção de segurança, qualidade da hospedagem, acesso, atividades, perfis de passeio) **seguindo as rubricas R1–R6 do ESQUEMA**. Cada nota precisa de evidência e fonte. Antes de dar uma nota, decida qual âncora da rubrica o fato justifica.
-3. Pesquise **alta temporada** (`temporada.meses_alta`) e **custos** (`custo.diaria.*`):
+3. Pesquise **alta temporada** (`temporada.meses_alta`) e **custos** (`custo.diaria.*` e `custo.passeio`):
    - preços de hospedagem por padrão (econômico, moderado, luxo) em baixa e alta temporada, a partir de páginas públicas de preços, reportagens e guias;
-   - alimentação e um passeio médio.
+   - alimentação, que entra na diária com a hospedagem ÷ 2;
+   - o preço de um passeio médio pago, em `custo.passeio` e **fora da diária**: 0 se os atrativos principais são gratuitos, null com motivo se não achar preço (nunca estimado). O script completa um passeio null com a mediana do banco.
 
    Descreva a composição do valor em `evidencia`. Custos costumam ter confiança de 0,4 a 0,6; não finja precisão.
    Registre só preços **observados**: sem tarifa do mês de alta, a alta fica null (nunca um acréscimo percentual

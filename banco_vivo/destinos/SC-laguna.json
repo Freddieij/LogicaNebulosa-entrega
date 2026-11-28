@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 44126,
@@ -556,7 +556,7 @@
       "sessao": "lote-13"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 240,
+      "valor": 180,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -572,12 +572,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pousada Brisa do Mar a partir de R$180 por noite (R$90 por pessoa; texto de 2024, imagens de 2020). Composição: hospedagem + alimentação R$90 (2 refeições baratas de R$45, Numbeo Florianópolis 2026, aproximação da capital) + 1 passeio médio ~R$60 (estimativa). Valor = 90+90+60.",
+      "evidencia": "Pousada Brisa do Mar a partir de R$180 por noite (R$90 por pessoa; texto de 2024, imagens de 2020). Composição: hospedagem + alimentação R$90 (2 refeições baratas de R$45, Numbeo Florianópolis 2026, aproximação da capital) + 1 passeio médio ~R$60 (estimativa). Valor = 90+90+60. Sem o passeio (issue #67): 240 − 60 = 180.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
     "custo.diaria.economico.alta": {
-      "valor": 309,
+      "valor": 244,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -593,12 +593,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 240 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 180 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 360,
+      "valor": 300,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -614,12 +614,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Art Hotel a partir de R$270 por noite (R$135 por pessoa; texto de 2024). Composição: hospedagem dividida por 2 + alimentação R$165 (almoço barato R$45 + jantar R$120, metade da refeição de 2 de R$240, Numbeo Florianópolis 2026, aproximação da capital) + 1 passeio médio ~R$60 (estimativa). Valor = 135+165+60.",
+      "evidencia": "Art Hotel a partir de R$270 por noite (R$135 por pessoa; texto de 2024). Composição: hospedagem dividida por 2 + alimentação R$165 (almoço barato R$45 + jantar R$120, metade da refeição de 2 de R$240, Numbeo Florianópolis 2026, aproximação da capital) + 1 passeio médio ~R$60 (estimativa). Valor = 135+165+60. Sem o passeio (issue #67): 360 − 60 = 300.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 464,
+      "valor": 407,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -635,12 +635,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 360 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 300 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 360,
+      "valor": 300,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -656,12 +656,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (360).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (300).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 464,
+      "valor": 407,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -677,8 +677,8 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (464).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (407).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
@@ -712,6 +712,32 @@
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4209409. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/encantadora-laguna-em-sc",
+          "titulo": "Laguna em SC – Quanto Custa Viajar (30/12/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Florianopolis",
+          "titulo": "Custo de vida em Florianópolis – Numbeo (atual. 25/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Laguna_(Santa_Catarina)",
+          "titulo": "Laguna (Santa Catarina) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio médio estimado em ~R$ 60 sem serviço nomeado; não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q1615291 (P625)."

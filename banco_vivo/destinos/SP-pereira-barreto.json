@@ -582,6 +582,27 @@
       "motivo": "não há hotel de luxo distinto do moderado",
       "coletado_em": "2026-11-28",
       "sessao": "lote-39"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Pereira_Barreto",
+          "titulo": "Pereira Barreto – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pereirabarreto.sp.gov.br/noticias/prefeitura-de-pereira-barreto-abre-reservas-online-para-a-alta-temporada-da-praia-por-do-sol",
+          "titulo": "Prefeitura abre reservas online para a Alta Temporada da Praia Pôr do Sol – Prefeitura de Pereira Barreto (18/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): sem custo observado no destino.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q928154 (P625)."

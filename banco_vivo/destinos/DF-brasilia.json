@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 3009996,
@@ -565,7 +565,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 250,
+      "valor": 205,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -586,12 +586,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025, pousada/hotel simples nas superquadras da Asa Norte/Sul: R$ 250/2 (R$ 125) + comida R$ 80 + passeio (atrações grátis, Memorial JK R$ 10, transporte) R$ 45.",
+      "evidencia": "Preços 2025, pousada/hotel simples nas superquadras da Asa Norte/Sul: R$ 250/2 (R$ 125) + comida R$ 80 + passeio (atrações grátis, Memorial JK R$ 10, transporte) R$ 45. Sem o passeio (issue #67): 250 − 45 = 205.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 340,
+      "valor": 300,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -607,12 +607,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços ago/2025, Setor Hoteleiro Sul: St Paul Plaza R$ 420/2 (R$ 210) + comida R$ 90 + passeio R$ 40.",
+      "evidencia": "Preços ago/2025, Setor Hoteleiro Sul: St Paul Plaza R$ 420/2 (R$ 210) + comida R$ 90 + passeio R$ 40. Sem o passeio (issue #67): 340 − 40 = 300.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 440,
+      "valor": 369,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -628,12 +628,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025, Setor Hoteleiro Norte: hotel médio R$ 450/2 (R$ 225; média citada) + comida R$ 140 + barco no Lago Paranoá R$ 71.",
+      "evidencia": "Preços 2025, Setor Hoteleiro Norte: hotel médio R$ 450/2 (R$ 225; média citada) + comida R$ 140 + barco no Lago Paranoá R$ 71. Sem o passeio (issue #67): 440 − 71 = 369.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 600,
+      "valor": 520,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -649,12 +649,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços ago/2025, Setor Hoteleiro Norte: Cullinan Hplus/Windsor R$ 720/2 (R$ 360) + comida R$ 160 + city tour R$ 80.",
+      "evidencia": "Preços ago/2025, Setor Hoteleiro Norte: Cullinan Hplus/Windsor R$ 720/2 (R$ 360) + comida R$ 160 + city tour R$ 80. Sem o passeio (issue #67): 600 − 80 = 520.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 1000,
+      "valor": 700,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -675,12 +675,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025, Setor Hoteleiro Sul: Meliá Brasil 21 ~R$ 1.000 no fim de semana (desconto estimado)/2 (R$ 500) + comida R$ 250 + city tour privativo R$ 600/2 (R$ 300).",
+      "evidencia": "Preços 2025, Setor Hoteleiro Sul: Meliá Brasil 21 ~R$ 1.000 no fim de semana (desconto estimado)/2 (R$ 500) + comida R$ 250 + city tour privativo R$ 600/2 (R$ 300). Sem o passeio (issue #67): 1000 − 300 = 700.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1400,
+      "valor": 1100,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -696,7 +696,7 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços ago/2025, SHTN (beira do Lago Paranoá): Royal Tulip Alvorada R$ 1.600/2 (R$ 800) + comida R$ 300 + city tour privativo R$ 300.",
+      "evidencia": "Preços ago/2025, SHTN (beira do Lago Paranoá): Royal Tulip Alvorada R$ 1.600/2 (R$ 800) + comida R$ 300 + city tour privativo R$ 300. Sem o passeio (issue #67): 1400 − 300 = 1100.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
@@ -737,6 +737,27 @@
         }
       ],
       "evidencia": "Normal INMET 1991–2020, estação 83377 BRASILIA-DF (alt. 1161.42 m), a 4.6 km das coordenadas do destino. Anual 1479 mm; Open-Meteo 2015–2024 = 1082 mm (-27%).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 71,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/hoteis-em-brasilia.html",
+          "titulo": "Hotéis em Brasília – Melhores Destinos (preços Booking, check-in 01/08/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.quantocustaviajar.com/brasil/brasilia",
+          "titulo": "Brasília – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio de barco no Lago Paranoá, R$ 71 por pessoa (2025). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "C",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 3964,
@@ -545,7 +545,7 @@
       "sessao": "lote-17"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 216,
+      "valor": 196,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -566,12 +566,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pousada Recanto dos Viajantes R$ 235/2 (R$ 118; momondo, nov/2026) + comida econômica de Londrina R$ 78 (proxy, sem preço local) + Cânion da Ronda R$ 20.",
+      "evidencia": "Pousada Recanto dos Viajantes R$ 235/2 (R$ 118; momondo, nov/2026) + comida econômica de Londrina R$ 78 (proxy, sem preço local) + Cânion da Ronda R$ 20. Sem o passeio (issue #67): 216 − 20 = 196.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-17"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 296,
+      "valor": 266,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -592,12 +592,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pousada Frio da Serra R$ 376/2 (R$ 188; momondo, nov/2026) + comida R$ 78 (proxy Londrina) + Salto do Rio Pelotas R$ 30 (2026).",
+      "evidencia": "Pousada Frio da Serra R$ 376/2 (R$ 188; momondo, nov/2026) + comida R$ 78 (proxy Londrina) + Salto do Rio Pelotas R$ 30 (2026). Sem o passeio (issue #67): 296 − 30 = 266.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-17"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 619,
+      "valor": 589,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -623,12 +623,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel Boutique Vistas de Mantiqueira R$ 870/2 (R$ 435; momondo, nov/2026; o Eco Resort aparece a R$ 2.497) + comida conforto de Campinas R$ 154 (proxy) + passeio R$ 30.",
+      "evidencia": "Hotel Boutique Vistas de Mantiqueira R$ 870/2 (R$ 435; momondo, nov/2026; o Eco Resort aparece a R$ 2.497) + comida conforto de Campinas R$ 154 (proxy) + passeio R$ 30. Sem o passeio (issue #67): 619 − 30 = 589.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-17"
     },
     "custo.diaria.economico.alta": {
-      "valor": 278,
+      "valor": 266,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -649,12 +649,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 216 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 196 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 382,
+      "valor": 361,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -675,12 +675,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 296 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 266 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 798,
+      "valor": 800,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -706,8 +706,8 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 619 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 589 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
@@ -739,6 +739,32 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4202503. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.passeio": {
+      "valor": 30,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bom-jardim-da-serra",
+          "titulo": "Hotéis em Bom Jardim da Serra – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/londrina/alimentacao",
+          "titulo": "Alimentação em Londrina – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/bom-jardim-da-serra/",
+          "titulo": "O que fazer em Bom Jardim da Serra SC – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Entrada no Salto do Rio Pelotas, R$ 30 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-17"
     }

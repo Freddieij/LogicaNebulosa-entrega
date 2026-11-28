@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 47694,
@@ -614,7 +614,7 @@
       "sessao": "coleta-01"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 305,
+      "valor": 205,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -635,12 +635,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "pousada simples perto do centro R$ 250/noite p/ 2 (R$ 125) + alimentação R$ 80 (pratos do dia ~R$ 33–40, café na pousada) + passeio R$ 100 (escuna compartilhada a partir de ~R$ 100); preços de 2024–2025",
+      "evidencia": "pousada simples perto do centro R$ 250/noite p/ 2 (R$ 125) + alimentação R$ 80 (pratos do dia ~R$ 33–40, café na pousada) + passeio R$ 100 (escuna compartilhada a partir de ~R$ 100); preços de 2024–2025 Sem o passeio (issue #67): 305 − 100 = 205.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.economico.alta": {
-      "valor": 365,
+      "valor": 265,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -661,12 +661,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "pousada econômica no teto da faixa '$' (até R$ 350) R$ 350/noite p/ 2 (R$ 175) + alimentação R$ 90 (pratos do dia) + passeio R$ 100 (escuna compartilhada ~R$ 100); preços de 2022–2025",
+      "evidencia": "pousada econômica no teto da faixa '$' (até R$ 350) R$ 350/noite p/ 2 (R$ 175) + alimentação R$ 90 (pratos do dia) + passeio R$ 100 (escuna compartilhada ~R$ 100); preços de 2022–2025 Sem o passeio (issue #67): 365 − 100 = 265.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 475,
+      "valor": 375,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -687,12 +687,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "pousada confortável R$ 450/noite p/ 2 (R$ 225) + alimentação R$ 150 (almoço ~R$ 50 + jantar ~R$ 80–100) + passeio R$ 100 (escuna ~R$ 100); preços de 2025",
+      "evidencia": "pousada confortável R$ 450/noite p/ 2 (R$ 225) + alimentação R$ 150 (almoço ~R$ 50 + jantar ~R$ 80–100) + passeio R$ 100 (escuna ~R$ 100); preços de 2025 Sem o passeio (issue #67): 475 − 100 = 375.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 610,
+      "valor": 510,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -713,12 +713,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "pousada 3 estrelas (média ~R$ 706; faixa '$$' até R$ 700) R$ 700/noite p/ 2 (R$ 350) + alimentação R$ 160 (almoço + jantar em restaurante) + passeio R$ 100 (escuna ~R$ 100); preços de 2022–2025",
+      "evidencia": "pousada 3 estrelas (média ~R$ 706; faixa '$$' até R$ 700) R$ 700/noite p/ 2 (R$ 350) + alimentação R$ 160 (almoço + jantar em restaurante) + passeio R$ 100 (escuna ~R$ 100); preços de 2022–2025 Sem o passeio (issue #67): 610 − 100 = 510.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 1250,
+      "valor": 900,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -744,12 +744,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "pousada boutique (ex.: Carpe Diem a partir de R$ 1.200) R$ 1200/noite p/ 2 (R$ 600) + alimentação R$ 300 (jantar especial R$ 120–200 + almoço) + passeio R$ 350 (lancha privada R$ 600–700 dividida por 2); preços de 2022–2025",
+      "evidencia": "pousada boutique (ex.: Carpe Diem a partir de R$ 1.200) R$ 1200/noite p/ 2 (R$ 600) + alimentação R$ 300 (jantar especial R$ 120–200 + almoço) + passeio R$ 350 (lancha privada R$ 600–700 dividida por 2); preços de 2022–2025 Sem o passeio (issue #67): 1250 − 350 = 900.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1450,
+      "valor": 1100,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -775,7 +775,33 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "pousada de luxo (Casa Turquesa / Apple House a partir de R$ 1.600) R$ 1600/noite p/ 2 (R$ 800) + alimentação R$ 300 (jantar especial + almoço) + passeio R$ 350 (lancha privada ~R$ 700 dividida por 2); preços de 2022–2025",
+      "evidencia": "pousada de luxo (Casa Turquesa / Apple House a partir de R$ 1.600) R$ 1600/noite p/ 2 (R$ 800) + alimentação R$ 300 (jantar especial + almoço) + passeio R$ 350 (lancha privada ~R$ 700 dividida por 2); preços de 2022–2025 Sem o passeio (issue #67): 1450 − 350 = 1100.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.passeio": {
+      "valor": 100,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.buenasdicas.com/viagem-paraty-13556/",
+          "titulo": "7 dicas de ouro para sua viagem a Paraty (2025) – Buenas Dicas",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-paraty/",
+          "titulo": "Hotéis em Paraty – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/?p=43417",
+          "titulo": "Restaurantes em Paraty: dicas de onde comer – Esse Mundo É Nosso",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio de escuna em Paraty, ~R$ 100 por pessoa (2025). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     }

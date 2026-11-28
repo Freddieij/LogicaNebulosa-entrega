@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-26",
-  "atualizado_em": "2026-11-26",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 231452,
@@ -580,7 +580,7 @@
       "sessao": "lote-08"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 200,
+      "valor": 160,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -596,12 +596,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026: hostel/pousada simples R$ 170/2 (R$ 85; momondo R$ 110–220) + comida R$ 75 (proxy Numbeo Cuiabá) + deslocamento Parque/Praia R$ 40.",
+      "evidencia": "2026: hostel/pousada simples R$ 170/2 (R$ 85; momondo R$ 110–220) + comida R$ 75 (proxy Numbeo Cuiabá) + deslocamento Parque/Praia R$ 40. Sem o passeio (issue #67): 200 − 40 = 160.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.economico.alta": {
-      "valor": 235,
+      "valor": 185,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -617,12 +617,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026: pousada simples R$ 210/2 (R$ 105) + comida R$ 80 (proxy Numbeo Cuiabá) + deslocamento/lazer na Praia do Cortado R$ 50.",
+      "evidencia": "2026: pousada simples R$ 210/2 (R$ 105) + comida R$ 80 (proxy Numbeo Cuiabá) + deslocamento/lazer na Praia do Cortado R$ 50. Sem o passeio (issue #67): 235 − 50 = 185.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 405,
+      "valor": 305,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -638,12 +638,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026: Ibis/Transamerica Fit R$ 340/2 (R$ 170; Kayak R$ 250–380) + comida R$ 135 (proxy Numbeo Cuiabá) + passeio fluvial/parque aquático R$ 100.",
+      "evidencia": "2026: Ibis/Transamerica Fit R$ 340/2 (R$ 170; Kayak R$ 250–380) + comida R$ 135 (proxy Numbeo Cuiabá) + passeio fluvial/parque aquático R$ 100. Sem o passeio (issue #67): 405 − 100 = 305.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 450,
+      "valor": 335,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -659,12 +659,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026: hotel 3 estrelas R$ 380/2 (R$ 190) + comida R$ 145 (proxy Numbeo Cuiabá) + passeio fluvial/parque aquático R$ 115.",
+      "evidencia": "2026: hotel 3 estrelas R$ 380/2 (R$ 190) + comida R$ 145 (proxy Numbeo Cuiabá) + passeio fluvial/parque aquático R$ 115. Sem o passeio (issue #67): 450 − 115 = 335.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 710,
+      "valor": 460,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -685,12 +685,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026, topo executivo (não é resort de luxo): Vie/Ucayali R$ 500/2 (R$ 250) + comida R$ 210 + passeio de barco/pesca rateado R$ 250.",
+      "evidencia": "2026, topo executivo (não é resort de luxo): Vie/Ucayali R$ 500/2 (R$ 250) + comida R$ 210 + passeio de barco/pesca rateado R$ 250. Sem o passeio (issue #67): 710 − 250 = 460.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 795,
+      "valor": 515,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -711,9 +711,35 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "2026, topo executivo (não é resort de luxo): Vie/Ucayali R$ 580/2 (R$ 290) + comida R$ 225 + passeio de barco/pesca rateado R$ 280.",
+      "evidencia": "2026, topo executivo (não é resort de luxo): Vie/Ucayali R$ 580/2 (R$ 290) + comida R$ 225 + passeio de barco/pesca rateado R$ 280. Sem o passeio (issue #67): 795 − 280 = 515.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Sinop-Hoteis.54535.hotel.ksp",
+          "titulo": "Hotéis em Sinop – KAYAK",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Cuiaba-Brasil",
+          "titulo": "Custo de vida em Cuiabá – Numbeo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.sinop.mt.gov.br/portal/servicos/1010/turismo/",
+          "titulo": "Turismo – Prefeitura de Sinop",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio fluvial/parque aquático de ~R$ 100 sem serviço nomeado (2026); não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q180192 (P625)."

@@ -15,7 +15,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 96651,
@@ -575,7 +575,7 @@
       "sessao": "coleta-01"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 215,
+      "valor": 135,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.5,
@@ -591,12 +591,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Pousada simples em Barreirinhas R$ 150–180/noite (R$ 85 p/pessoa) + 2 refeições self-service R$ 25 (R$ 50) + circuito compartilhado R$ 80. Hospedagem 2024–26; demais 2021.",
+      "evidencia": "Pousada simples em Barreirinhas R$ 150–180/noite (R$ 85 p/pessoa) + 2 refeições self-service R$ 25 (R$ 50) + circuito compartilhado R$ 80. Hospedagem 2024–26; demais 2021. Sem o passeio (issue #67): 215 − 80 = 135.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.economico.alta": {
-      "valor": 255,
+      "valor": 175,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -617,12 +617,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Pousada simples ~R$ 250/noite p/2 na alta (R$ 125) + refeições R$ 50 + circuito R$ 80. Aumento de alta estimado; fontes só dizem que preços sobem.",
+      "evidencia": "Pousada simples ~R$ 250/noite p/2 na alta (R$ 125) + refeições R$ 50 + circuito R$ 80. Aumento de alta estimado; fontes só dizem que preços sobem. Sem o passeio (issue #67): 255 − 80 = 175.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 345,
+      "valor": 225,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.5,
@@ -638,12 +638,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Pousada intermediária R$ 210–290/noite p/2 (R$ 125) + refeições R$ 100 (almoço p/2 R$ 95 em 2021) + passeio a Atins R$ 120.",
+      "evidencia": "Pousada intermediária R$ 210–290/noite p/2 (R$ 125) + refeições R$ 100 (almoço p/2 R$ 95 em 2021) + passeio a Atins R$ 120. Sem o passeio (issue #67): 345 − 120 = 225.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 420,
+      "valor": 300,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -664,12 +664,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Pousada intermediária/superior ~R$ 400/noite p/2 na alta (R$ 200) + refeições R$ 100 + passeio a Atins R$ 120. Alta estimada.",
+      "evidencia": "Pousada intermediária/superior ~R$ 400/noite p/2 na alta (R$ 200) + refeições R$ 100 + passeio a Atins R$ 120. Alta estimada. Sem o passeio (issue #67): 420 − 120 = 300.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 1050,
+      "valor": 615,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -685,12 +685,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Resort/lodge R$ 840–890/noite p/2 (Porto Preguiças, Vila Aty; R$ 435) + refeições R$ 180 + sobrevoo das dunas R$ 420–450 (R$ 435).",
+      "evidencia": "Resort/lodge R$ 840–890/noite p/2 (Porto Preguiças, Vila Aty; R$ 435) + refeições R$ 180 + sobrevoo das dunas R$ 420–450 (R$ 435). Sem o passeio (issue #67): 1050 − 435 = 615.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1440,
+      "valor": 1005,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -706,7 +706,28 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Alto padrão R$ 1.400–1.900/noite p/2 (Casa Família RZ, Vila Vento; R$ 825) + refeições R$ 180 + sobrevoo R$ 435. Alta estimada pelo topo da faixa.",
+      "evidencia": "Alto padrão R$ 1.400–1.900/noite p/2 (Casa Família RZ, Vila Vento; R$ 825) + refeições R$ 180 + sobrevoo R$ 435. Alta estimada pelo topo da faixa. Sem o passeio (issue #67): 1440 − 435 = 1005.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.passeio": {
+      "valor": 120,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-pousadas-lencois-maranhenses/",
+          "titulo": "Onde ficar nos Lençóis Maranhenses – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/parque-nacional-dos-lencois-maranhenses/",
+          "titulo": "Parque Nacional dos Lençóis Maranhenses: preços e dicas – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio a Atins, R$ 120 por pessoa; o econômico indica preços de passeio de 2021. (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     }

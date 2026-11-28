@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 465277,
@@ -569,7 +569,7 @@
         }
       ],
       "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: sem temporada de lazer definida: a Festa da Uva (jan–fev) é evento pontual e o momondo aponta maio como mês mais caro e dezembro como mais barato, só como apoio",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.economico.baixa": {
@@ -621,7 +621,7 @@
         }
       ],
       "evidencia": "Derivado (R3, issue #22): baixa 143 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
@@ -673,7 +673,7 @@
         }
       ],
       "evidencia": "Derivado (R3, issue #22): baixa 380 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
@@ -699,7 +699,7 @@
         }
       ],
       "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (380).",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.alta": {
@@ -725,8 +725,34 @@
         }
       ],
       "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (380).",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jundiai",
+          "titulo": "Hotéis em Jundiaí – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sao-Paulo?displayCurrency=BRL",
+          "titulo": "Custo de vida em São Paulo – Numbeo (atual. 25/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://tribunadejundiai.com.br/mais/turismo/flores-natureza-e-comida-boa-10-passeios-para-fazer-na-primavera-perto-de-jundiai/",
+          "titulo": "Passeios perto de Jundiaí – Tribuna de Jundiaí",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parques gratuitos, passeio sem ingresso (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q275109 (P625)."

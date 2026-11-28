@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 33067,
@@ -606,7 +606,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 185,
+      "valor": 137,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -627,12 +627,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Perto do Santuário: pousada simples R$ 150/2 (R$ 75; set média R$ 172) + comida R$ 60 (refeitórios do romeiro) + bondinho R$ 48 (ago/2026); preços 2024–2026.",
+      "evidencia": "Perto do Santuário: pousada simples R$ 150/2 (R$ 75; set média R$ 172) + comida R$ 60 (refeitórios do romeiro) + bondinho R$ 48 (ago/2026); preços 2024–2026. Sem o passeio (issue #67): 185 − 48 = 137.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 240,
+      "valor": 192,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -648,12 +648,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Perto do Santuário: pousada faixa '$' no pico R$ 250/2 (R$ 125) + comida R$ 65 + bondinho R$ 48 (2026); em outubro os hotéis lotam e encarecem; preços 2024–2026.",
+      "evidencia": "Perto do Santuário: pousada faixa '$' no pico R$ 250/2 (R$ 125) + comida R$ 65 + bondinho R$ 48 (2026); em outubro os hotéis lotam e encarecem; preços 2024–2026. Sem o passeio (issue #67): 240 − 48 = 192.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 300,
+      "valor": 244,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -669,12 +669,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Centro: hotel faixa '$$' (Porto Real ~R$ 281, EcoMAPP ~R$ 290) R$ 290/2 (R$ 145) + comida R$ 100 + bondinho completo R$ 56; preços 2024 (hotel) e 2026.",
+      "evidencia": "Centro: hotel faixa '$$' (Porto Real ~R$ 281, EcoMAPP ~R$ 290) R$ 290/2 (R$ 145) + comida R$ 100 + bondinho completo R$ 56; preços 2024 (hotel) e 2026. Sem o passeio (issue #67): 300 − 56 = 244.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 365,
+      "valor": 309,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -690,12 +690,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Centro: Santo Graal (~R$ 360) no pico R$ 400/2 (R$ 200) + comida R$ 110 + bondinho completo R$ 56; preços 2024 (hotel) e 2026.",
+      "evidencia": "Centro: Santo Graal (~R$ 360) no pico R$ 400/2 (R$ 200) + comida R$ 110 + bondinho completo R$ 56; preços 2024 (hotel) e 2026. Sem o passeio (issue #67): 365 − 56 = 309.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 490,
+      "valor": 392,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -711,12 +711,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Hotel Rainha do Brasil 4★ (topo local, ~R$ 480) R$ 480/2 (R$ 240) + comida R$ 150 + bondinho R$ 56 e trem i/v R$ 42; preços 2024–2026.",
+      "evidencia": "Hotel Rainha do Brasil 4★ (topo local, ~R$ 480) R$ 480/2 (R$ 240) + comida R$ 150 + bondinho R$ 56 e trem i/v R$ 42; preços 2024–2026. Sem o passeio (issue #67): 490 − 98 = 392.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 585,
+      "valor": 487,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -737,7 +737,28 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Rainha do Brasil no pico R$ 650/2 (R$ 325; média 4★ momondo R$ 668) + comida R$ 160 + bondinho R$ 56 e trem R$ 42; preços 2024–2026.",
+      "evidencia": "Rainha do Brasil no pico R$ 650/2 (R$ 325; média 4★ momondo R$ 668) + comida R$ 160 + bondinho R$ 56 e trem R$ 42; preços 2024–2026. Sem o passeio (issue #67): 585 − 98 = 487.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 56,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-aparecida-em-sao-paulo/",
+          "titulo": "Hotéis em Aparecida – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/o-que-fazer-em-aparecida-norte.html",
+          "titulo": "O que fazer em Aparecida do Norte – Melhores Destinos (2025, preços ago/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bondinho completo de Aparecida, R$ 56 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-14",
-  "atualizado_em": "2026-11-14",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 87757,
@@ -533,7 +533,7 @@
       "sessao": "coleta-03"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 185,
+      "valor": 155,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -554,12 +554,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Sede de Tianguá: hotel simples R$ 130/noite p/2 (R$ 65; Hotel Cascata R$ 105, momondo 2026) + comida R$ 90 (QCV Fortaleza, proxy) + condutor de trilha R$ 30 (ICMBio R$ 10–50, 2024).",
+      "evidencia": "Sede de Tianguá: hotel simples R$ 130/noite p/2 (R$ 65; Hotel Cascata R$ 105, momondo 2026) + comida R$ 90 (QCV Fortaleza, proxy) + condutor de trilha R$ 30 (ICMBio R$ 10–50, 2024). Sem o passeio (issue #67): 185 − 30 = 155.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.economico.alta": {
-      "valor": 235,
+      "valor": 205,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -580,12 +580,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Sede de Tianguá: hotel simples R$ 220/noite p/2 (R$ 110; dezembro é o mês mais caro) + comida R$ 95 + condutor R$ 30. Alta estimada; 2026.",
+      "evidencia": "Sede de Tianguá: hotel simples R$ 220/noite p/2 (R$ 110; dezembro é o mês mais caro) + comida R$ 95 + condutor R$ 30. Alta estimada; 2026. Sem o passeio (issue #67): 235 − 30 = 205.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 275,
+      "valor": 245,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -606,12 +606,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Sede de Tianguá: pousada/flat R$ 230/noite p/2 (R$ 115; Pousada Vasconcelos R$ 220, 3 estrelas R$ 210) + comida R$ 128 + condutor R$ 30. 2026.",
+      "evidencia": "Sede de Tianguá: pousada/flat R$ 230/noite p/2 (R$ 115; Pousada Vasconcelos R$ 220, 3 estrelas R$ 210) + comida R$ 128 + condutor R$ 30. 2026. Sem o passeio (issue #67): 275 − 30 = 245.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 370,
+      "valor": 340,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -632,12 +632,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Sede de Tianguá: pousada R$ 400/noite p/2 (R$ 200) + comida R$ 140 + condutor R$ 30. Alta estimada; 2026.",
+      "evidencia": "Sede de Tianguá: pousada R$ 400/noite p/2 (R$ 200) + comida R$ 140 + condutor R$ 30. Alta estimada; 2026. Sem o passeio (issue #67): 370 − 30 = 340.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 410,
+      "valor": 360,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -658,12 +658,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Sede de Tianguá: melhor hotel local, não luxo: Villa Suíça/Muda R$ 400/noite p/2 (R$ 200) + comida R$ 160 + condutor exclusivo R$ 50. 2026.",
+      "evidencia": "Sede de Tianguá: melhor hotel local, não luxo: Villa Suíça/Muda R$ 400/noite p/2 (R$ 200) + comida R$ 160 + condutor exclusivo R$ 50. 2026. Sem o passeio (issue #67): 410 − 50 = 360.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 555,
+      "valor": 505,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -684,7 +684,7 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Sede de Tianguá: melhor hotel local: R$ 650/noite p/2 em alta (R$ 325; 4 estrelas média R$ 412) + comida R$ 180 + condutor R$ 50. Alta estimada.",
+      "evidencia": "Sede de Tianguá: melhor hotel local: R$ 650/noite p/2 em alta (R$ 325; 4 estrelas média R$ 412) + comida R$ 180 + condutor R$ 50. Alta estimada. Sem o passeio (issue #67): 555 − 50 = 505.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
@@ -775,6 +775,32 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2313401. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.passeio": {
+      "valor": 30,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tiangua",
+          "titulo": "Hotéis em Tianguá – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza",
+          "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/parque-nacional-de-ubajara-tudo-o-que-voce-precisa-saber-antes-de-ir-1.3552329",
+          "titulo": "Parque Nacional de Ubajara: tudo o que você precisa saber – Diário do Nordeste (31/08/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Condutor de trilha, R$ 30 por pessoa (faixa ICMBio R$ 10-50, 2024). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     }

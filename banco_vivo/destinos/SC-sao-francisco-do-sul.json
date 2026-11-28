@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 57649,
@@ -526,7 +526,7 @@
       "sessao": "lote-13"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 158,
+      "valor": 118,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -547,12 +547,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Recanto Monte Trigo R$ 118 (~R$ 120)/2 (R$ 60) + comida baixo custo R$ 58 + passeio R$ 40. Preços de hotéis listados em 27/11/2026. Passeio: Capitão Jack R$ 40 (Viagens e Caminhos, 2017–2019; defasado). Alimentação: proxy QCV Joinville (ano não informado).",
+      "evidencia": "Recanto Monte Trigo R$ 118 (~R$ 120)/2 (R$ 60) + comida baixo custo R$ 58 + passeio R$ 40. Preços de hotéis listados em 27/11/2026. Passeio: Capitão Jack R$ 40 (Viagens e Caminhos, 2017–2019; defasado). Alimentação: proxy QCV Joinville (ano não informado). Sem o passeio (issue #67): 158 − 40 = 118.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 225,
+      "valor": 185,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -573,12 +573,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pousada Max Boesing R$ 188 (~R$ 190)/2 (R$ 95) + comida 'econômico' R$ 90 + passeio R$ 40. Preços de hotéis listados em 27/11/2026. Passeio: Capitão Jack R$ 40 (Viagens e Caminhos, 2017–2019; defasado). Alimentação: proxy QCV Joinville (ano não informado).",
+      "evidencia": "Pousada Max Boesing R$ 188 (~R$ 190)/2 (R$ 95) + comida 'econômico' R$ 90 + passeio R$ 40. Preços de hotéis listados em 27/11/2026. Passeio: Capitão Jack R$ 40 (Viagens e Caminhos, 2017–2019; defasado). Alimentação: proxy QCV Joinville (ano não informado). Sem o passeio (issue #67): 225 − 40 = 185.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 461,
+      "valor": 421,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -599,12 +599,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Melhor hotel listado, não é luxo: Solar da Beira R$ 570/2 (R$ 285) + comida 'conforto' R$ 136 + passeio R$ 40. Preços de hotéis listados em 27/11/2026. Passeio: Capitão Jack R$ 40 (Viagens e Caminhos, 2017–2019; defasado). Alimentação: proxy QCV Joinville (ano não informado).",
+      "evidencia": "Melhor hotel listado, não é luxo: Solar da Beira R$ 570/2 (R$ 285) + comida 'conforto' R$ 136 + passeio R$ 40. Preços de hotéis listados em 27/11/2026. Passeio: Capitão Jack R$ 40 (Viagens e Caminhos, 2017–2019; defasado). Alimentação: proxy QCV Joinville (ano não informado). Sem o passeio (issue #67): 461 − 40 = 421.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
     "custo.diaria.economico.alta": {
-      "valor": 392,
+      "valor": 330,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -625,12 +625,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 158 × fator 2.48 (razão alta/baixa observada no próprio destino).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 118 × fator 2.80 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 558,
+      "valor": 518,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -651,12 +651,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Média momondo de dezembro (mês de alta) R$ 855/2 (R$ 428; média de todos os hotéis, usada como nível moderado) + comida R$ 90 + passeio R$ 40; 2026, tarifa agregada, não por pousada.",
+      "evidencia": "Média momondo de dezembro (mês de alta) R$ 855/2 (R$ 428; média de todos os hotéis, usada como nível moderado) + comida R$ 90 + passeio R$ 40; 2026, tarifa agregada, não por pousada. Sem o passeio (issue #67): 558 − 40 = 518.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1143,
+      "valor": 1179,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -677,8 +677,8 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 461 × fator 2.48 (razão alta/baixa observada no próprio destino).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 421 × fator 2.80 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
@@ -710,6 +710,32 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4216206. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "custo.passeio": {
+      "valor": 40,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-francisco-do-sul",
+          "titulo": "Hotéis em São Francisco do Sul – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville/alimentacao",
+          "titulo": "Alimentação em Joinville – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/passeio-de-barco-em-sao-francisco-do-sul/",
+          "titulo": "Passeio de barco em São Francisco do Sul – Viagens e Caminhos (só resumo de busca)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeio Capitão Jack, R$ 40 por pessoa (Viagens e Caminhos, 2017–2019; defasado). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     }

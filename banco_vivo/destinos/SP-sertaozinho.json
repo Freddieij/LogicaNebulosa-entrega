@@ -581,7 +581,7 @@
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 311,
+      "valor": 296,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -597,12 +597,12 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Comfort Hotel Sertãozinho 3*: R$ 302/2 (R$ 151; momondo, nov/2026; Pousada Chalé das Flores R$ 319) + alimentação R$ 145 (almoço R$ 45 + jantar médio R$ 102,50/pessoa, Numbeo Ribeirão Preto, proxy RM, 2026) + passeio R$ 15 (estimativa; atrativos locais gratuitos).",
+      "evidencia": "Comfort Hotel Sertãozinho 3*: R$ 302/2 (R$ 151; momondo, nov/2026; Pousada Chalé das Flores R$ 319) + alimentação R$ 145 (almoço R$ 45 + jantar médio R$ 102,50/pessoa, Numbeo Ribeirão Preto, proxy RM, 2026) + passeio R$ 15 (estimativa; atrativos locais gratuitos). Sem o passeio (issue #67): 311 − 15 = 296.",
       "coletado_em": "2026-11-28",
       "sessao": "lote-39"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 311,
+      "valor": 296,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -618,12 +618,12 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 311 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "evidencia": "Derivado (R3, issue #22): baixa 296 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 311,
+      "valor": 296,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -639,12 +639,12 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (311).",
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (296).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 311,
+      "valor": 296,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -660,7 +660,33 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (311).",
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (296).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sertaozinho",
+          "titulo": "Hotéis em Sertãozinho – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+          "titulo": "Cost of Living in Ribeirão Preto – Numbeo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Sert%C3%A3ozinho_(S%C3%A3o_Paulo)",
+          "titulo": "Sertãozinho (São Paulo) – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio estimado em R$ 15 sem serviço nomeado; atrativos locais gratuitos; não é preço observado (2026).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     }

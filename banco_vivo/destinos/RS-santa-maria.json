@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 282397,
@@ -589,7 +589,7 @@
       "sessao": "lote-12"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 175,
+      "valor": 165,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -605,12 +605,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2025-26: hotel econômico/standard R$ 190/2 (R$ 95) + comida R$ 70 (Numbeo almoço R$ 30-35) + museus/Vila Belga/transporte R$ 10.",
+      "evidencia": "Preços 2025-26: hotel econômico/standard R$ 190/2 (R$ 95) + comida R$ 70 (Numbeo almoço R$ 30-35) + museus/Vila Belga/transporte R$ 10. Sem o passeio (issue #67): 175 − 10 = 165.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     },
     "custo.diaria.economico.alta": {
-      "valor": 215,
+      "valor": 205,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -626,12 +626,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2025-26 (Romaria/formaturas): hotel econômico R$ 260/2 (R$ 130) + comida R$ 75 + transporte/atração local R$ 10.",
+      "evidencia": "Preços 2025-26 (Romaria/formaturas): hotel econômico R$ 260/2 (R$ 130) + comida R$ 75 + transporte/atração local R$ 10. Sem o passeio (issue #67): 215 − 10 = 205.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 280,
+      "valor": 255,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -652,12 +652,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2025-26: hotel 3-4* (Itaimbé/Morotin) R$ 280/2 (R$ 140) + comida R$ 115 (Numbeo médio R$ 170-180/casal) + deslocamento/passeio R$ 25.",
+      "evidencia": "Preços 2025-26: hotel 3-4* (Itaimbé/Morotin) R$ 280/2 (R$ 140) + comida R$ 115 (Numbeo médio R$ 170-180/casal) + deslocamento/passeio R$ 25. Sem o passeio (issue #67): 280 − 25 = 255.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 335,
+      "valor": 310,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -673,12 +673,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2025-26 (Romaria/alta demanda): hotel 3-4* R$ 370/2 (R$ 185) + comida R$ 125 + deslocamento/passeio R$ 25.",
+      "evidencia": "Preços 2025-26 (Romaria/alta demanda): hotel 3-4* R$ 370/2 (R$ 185) + comida R$ 125 + deslocamento/passeio R$ 25. Sem o passeio (issue #67): 335 − 25 = 310.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 410,
+      "valor": 365,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -694,12 +694,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local, sem 5* (2025-26): suíte superior Altadomo/Continental R$ 380/2 (R$ 190) + comida R$ 175 (churrascaria/galeteria) + passeio/bate-volta R$ 45.",
+      "evidencia": "Topo local, sem 5* (2025-26): suíte superior Altadomo/Continental R$ 380/2 (R$ 190) + comida R$ 175 (churrascaria/galeteria) + passeio/bate-volta R$ 45. Sem o passeio (issue #67): 410 − 45 = 365.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 485,
+      "valor": 440,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -715,9 +715,35 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local, sem 5* (2025-26, Romaria/formaturas): suíte superior R$ 500/2 (R$ 250) + comida R$ 190 + passeio/bate-volta R$ 45.",
+      "evidencia": "Topo local, sem 5* (2025-26, Romaria/formaturas): suíte superior R$ 500/2 (R$ 250) + comida R$ 190 + passeio/bate-volta R$ 45. Sem o passeio (issue #67): 485 − 45 = 440.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://morotin.com.br/",
+          "titulo": "Park Hotel Morotin – site oficial",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.es.kayak.com/Santa-Maria-Hoteles-Itaimbe-Palace-Hotel.464522.ksp",
+          "titulo": "Itaimbé Palace Hotel – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Santa-Maria-Brasil",
+          "titulo": "Custo de vida em Santa Maria – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Deslocamento/passeio de R$ 25 sem serviço nomeado; não é preço observado (2025-26).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q740833 (P625)."

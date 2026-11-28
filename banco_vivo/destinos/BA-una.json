@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 18117,
@@ -662,7 +662,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 940,
+      "valor": 840,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -683,12 +683,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Ilha de Comandatuba, Transamérica all inclusive: R$ 1.681/2 (R$ 840, refeições incluídas; mai/2024) + lancha a Canavieiras ~R$ 100; 2024.",
+      "evidencia": "Ilha de Comandatuba, Transamérica all inclusive: R$ 1.681/2 (R$ 840, refeições incluídas; mai/2024) + lancha a Canavieiras ~R$ 100; 2024. Sem o passeio (issue #67): 940 − 100 = 840.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1212,
+      "valor": 1141,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -709,9 +709,35 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 940 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 840 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 100,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/promocao/transamerica-comandatuba-pacote-e-diaria",
+          "titulo": "Transamerica Comandatuba: pacote e diária – Melhores Destinos (mai/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/transamerica-resort-comandatuba",
+          "titulo": "Transamerica Resort Comandatuba – Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/una-tourism-guide",
+          "titulo": "Una tourism guide – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Lancha de Comandatuba a Canavieiras, ~R$ 100 por pessoa (2024). (Separado de custo.diaria.luxo.baixa, issue #67.)",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q22060576 (P625)."

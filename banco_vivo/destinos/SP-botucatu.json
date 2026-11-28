@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 151600,
@@ -533,7 +533,7 @@
       "sessao": "lote-14"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 118,
+      "valor": 108,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -554,12 +554,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hospedagem R$ 85 casal (Pousada 4 Estações R$ 71, Nostra Cuesta R$ 88; momondo 2026) = R$ 42 pp + refeições baratas R$ 65 + passeio: Pedra do Índio day use a partir de R$ 10 (jan/2025). Alimentação (almoço+jantar; café da manhã costuma vir na diária) por Sorocaba (Numbeo, atualizado em nov/2026, cidade de porte maior da região, sem preço local): refeição barata R$ 32,50 (2 = R$ 65); refeição média R$ 142 por casal (R$ 71 por pessoa, 2 = R$ 142).",
+      "evidencia": "Hospedagem R$ 85 casal (Pousada 4 Estações R$ 71, Nostra Cuesta R$ 88; momondo 2026) = R$ 42 pp + refeições baratas R$ 65 + passeio: Pedra do Índio day use a partir de R$ 10 (jan/2025). Alimentação (almoço+jantar; café da manhã costuma vir na diária) por Sorocaba (Numbeo, atualizado em nov/2026, cidade de porte maior da região, sem preço local): refeição barata R$ 32,50 (2 = R$ 65); refeição média R$ 142 por casal (R$ 71 por pessoa, 2 = R$ 142). Sem o passeio (issue #67): 118 − 10 = 108.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-14"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 325,
+      "valor": 315,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -580,12 +580,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hospedagem R$ 346 casal (média de ibis R$ 311 e Pousada Verde Perto R$ 382; momondo 2026) = R$ 173 pp + refeições médias R$ 142 + passeio R$ 10. Alimentação (almoço+jantar; café da manhã costuma vir na diária) por Sorocaba (Numbeo, atualizado em nov/2026, cidade de porte maior da região, sem preço local): refeição barata R$ 32,50 (2 = R$ 65); refeição média R$ 142 por casal (R$ 71 por pessoa, 2 = R$ 142).",
+      "evidencia": "Hospedagem R$ 346 casal (média de ibis R$ 311 e Pousada Verde Perto R$ 382; momondo 2026) = R$ 173 pp + refeições médias R$ 142 + passeio R$ 10. Alimentação (almoço+jantar; café da manhã costuma vir na diária) por Sorocaba (Numbeo, atualizado em nov/2026, cidade de porte maior da região, sem preço local): refeição barata R$ 32,50 (2 = R$ 65); refeição média R$ 142 por casal (R$ 71 por pessoa, 2 = R$ 142). Sem o passeio (issue #67): 325 − 10 = 315.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-14"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 325,
+      "valor": 315,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -606,12 +606,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (325).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (315).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.economico.alta": {
-      "valor": 118,
+      "valor": 108,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -632,12 +632,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 118 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 108 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 325,
+      "valor": 315,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -658,12 +658,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 325 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 315 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 325,
+      "valor": 315,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -684,8 +684,8 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (325).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (315).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "temporada.meses_alta": {
@@ -706,8 +706,34 @@
         }
       ],
       "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: sem temporada de lazer definida: guias discordam (maio a setembro, época seca, contra verão chuvoso) e os preços do momondo não marcam pico de lazer",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 10,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/botucatu",
+          "titulo": "Hoteis em Botucatu - momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+          "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sorocaba",
+          "titulo": "Cost of Living in Sorocaba - Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Day use da Pedra do Índio a partir de R$ 10 por pessoa (jan/2025). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q1625598 (P625)."

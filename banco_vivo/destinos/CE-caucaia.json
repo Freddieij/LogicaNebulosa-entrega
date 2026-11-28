@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-14",
-  "atualizado_em": "2026-11-14",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 380944,
@@ -659,7 +659,7 @@
       "sessao": "coleta-03"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 240,
+      "valor": 170,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -680,12 +680,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Cumbuco, 2026: pousada R$ 160/2 (R$ 80; momondo R$ 146–168) + comida R$ 90 (QCV Fortaleza, proxy) + buggy particular R$ 280/4 (R$ 70; blog, atual. 2024).",
+      "evidencia": "Cumbuco, 2026: pousada R$ 160/2 (R$ 80; momondo R$ 146–168) + comida R$ 90 (QCV Fortaleza, proxy) + buggy particular R$ 280/4 (R$ 70; blog, atual. 2024). Sem o passeio (issue #67): 240 − 70 = 170.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.economico.alta": {
-      "valor": 295,
+      "valor": 220,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -706,12 +706,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Cumbuco, 2026: pousada ~R$ 250/2 (R$ 125; alta estimada) + comida R$ 95 (proxy Fortaleza) + buggy R$ 75 por pessoa.",
+      "evidencia": "Cumbuco, 2026: pousada ~R$ 250/2 (R$ 125; alta estimada) + comida R$ 95 (proxy Fortaleza) + buggy R$ 75 por pessoa. Sem o passeio (issue #67): 295 − 75 = 220.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 365,
+      "valor": 290,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -732,12 +732,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Cumbuco, 2026: pousada de charme R$ 300/2 (R$ 150; Xainã R$ 275, Paraíso do Vento R$ 308, momondo) + comida R$ 140 (proxy) + buggy R$ 75.",
+      "evidencia": "Cumbuco, 2026: pousada de charme R$ 300/2 (R$ 150; Xainã R$ 275, Paraíso do Vento R$ 308, momondo) + comida R$ 140 (proxy) + buggy R$ 75. Sem o passeio (issue #67): 365 − 75 = 290.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 475,
+      "valor": 400,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -758,12 +758,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Cumbuco, 2026: pousada ~R$ 500/2 (R$ 250; dezembro é o mês mais caro no momondo) + comida R$ 150 + buggy R$ 75.",
+      "evidencia": "Cumbuco, 2026: pousada ~R$ 500/2 (R$ 250; dezembro é o mês mais caro no momondo) + comida R$ 150 + buggy R$ 75. Sem o passeio (issue #67): 475 − 75 = 400.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 1040,
+      "valor": 890,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -789,12 +789,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Cumbuco, 2026: Carmel Cumbuco Resort R$ 1.280/2 (R$ 640; momondo R$ 1.278, MD R$ 1.200) + comida R$ 250 + buggy privado R$ 300/2 (R$ 150).",
+      "evidencia": "Cumbuco, 2026: Carmel Cumbuco Resort R$ 1.280/2 (R$ 640; momondo R$ 1.278, MD R$ 1.200) + comida R$ 250 + buggy privado R$ 300/2 (R$ 150). Sem o passeio (issue #67): 1040 − 150 = 890.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1430,
+      "valor": 1280,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -820,7 +820,7 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Cumbuco, 2026: Carmel/Vila Galé ~R$ 2.000/2 (R$ 1.000; MD Vila Galé R$ 2.100, momondo 5* R$ 2.591) + comida R$ 280 + buggy privado R$ 150.",
+      "evidencia": "Cumbuco, 2026: Carmel/Vila Galé ~R$ 2.000/2 (R$ 1.000; MD Vila Galé R$ 2.100, momondo 5* R$ 2.591) + comida R$ 280 + buggy privado R$ 150. Sem o passeio (issue #67): 1430 − 150 = 1280.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
@@ -859,6 +859,32 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2303709. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.passeio": {
+      "valor": 75,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/cumbuco",
+          "titulo": "Hotéis em Cumbuco – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.quantocustaviajar.com/brasil/fortaleza",
+          "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/?p=20423",
+          "titulo": "Passeio de buggy em Fortaleza: Dunas do Cumbuco – Esse Mundo É Nosso",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Buggy em Cumbuco, R$ 75 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     }

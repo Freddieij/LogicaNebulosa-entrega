@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 25965,
@@ -669,7 +669,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 290,
+      "valor": 240,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -690,12 +690,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Vila de Barra Grande: pousada barata R$ 280/2 (R$ 140; Brisa da Barra desde R$ 285) + comida R$ 100 + escuna Baía de Camamu R$ 50; 2024–2026.",
+      "evidencia": "Vila de Barra Grande: pousada barata R$ 280/2 (R$ 140; Brisa da Barra desde R$ 285) + comida R$ 100 + escuna Baía de Camamu R$ 50; 2024–2026. Sem o passeio (issue #67): 290 − 50 = 240.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 360,
+      "valor": 310,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -716,12 +716,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Vila de Barra Grande: pousada simples R$ 400/2 (R$ 200) + comida R$ 110 + escuna R$ 50; preços 2024–2026, refeição com fonte fraca.",
+      "evidencia": "Vila de Barra Grande: pousada simples R$ 400/2 (R$ 200) + comida R$ 110 + escuna R$ 50; preços 2024–2026, refeição com fonte fraca. Sem o passeio (issue #67): 360 − 50 = 310.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 500,
+      "valor": 400,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -742,12 +742,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Barra Grande/Ponta do Mutá: pousada conforto R$ 480/2 (R$ 240; média Mala) + comida R$ 160 (moqueca ~R$ 130/2) + lancha pela baía R$ 100; 2024–2026.",
+      "evidencia": "Barra Grande/Ponta do Mutá: pousada conforto R$ 480/2 (R$ 240; média Mala) + comida R$ 160 (moqueca ~R$ 130/2) + lancha pela baía R$ 100; 2024–2026. Sem o passeio (issue #67): 500 − 100 = 400.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 655,
+      "valor": 555,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -768,12 +768,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Barra Grande/Ponta do Mutá: pousada R$ 750/2 (R$ 375; uma pousada da vila: jun R$ 531, jan R$ 1.818) + comida R$ 180 + lancha R$ 100; 2024–2026.",
+      "evidencia": "Barra Grande/Ponta do Mutá: pousada R$ 750/2 (R$ 375; uma pousada da vila: jun R$ 531, jan R$ 1.818) + comida R$ 180 + lancha R$ 100; 2024–2026. Sem o passeio (issue #67): 655 − 100 = 555.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 950,
+      "valor": 800,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -789,12 +789,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Taipu de Fora/Algodões: bangalô de luxo R$ 1.100/2 (R$ 550; Dreamland/Ka Bru desde R$ 1.110) + comida R$ 250 + lancha R$ 150; preços 2026.",
+      "evidencia": "Taipu de Fora/Algodões: bangalô de luxo R$ 1.100/2 (R$ 550; Dreamland/Ka Bru desde R$ 1.110) + comida R$ 250 + lancha R$ 150; preços 2026. Sem o passeio (issue #67): 950 − 150 = 800.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1430,
+      "valor": 1280,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -810,7 +810,7 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Taipu de Fora: luxo R$ 2.000/2 (R$ 1.000; topo da faixa Mala; Villa Kandui desde R$ 1.710) + comida R$ 280 + lancha R$ 150; preços 2026.",
+      "evidencia": "Taipu de Fora: luxo R$ 2.000/2 (R$ 1.000; topo da faixa Mala; Villa Kandui desde R$ 1.710) + comida R$ 280 + lancha R$ 150; preços 2026. Sem o passeio (issue #67): 1430 − 150 = 1280.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
@@ -832,6 +832,32 @@
         }
       ],
       "evidencia": "TAMMAR: R$ 20 por pessoa por entrada (estadia) na península, por lancha ou carro, desde 2024; meia para estudantes; vigência em 2026 não confirmada.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 100,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-barra-grande",
+          "titulo": "Pousadas em Barra Grande – Mala de Aventuras (atualizado 28/10/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/restaurantes-em-barra-grande-onde-comer/",
+          "titulo": "Restaurantes em Barra Grande – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/passeios-em-barra-grande-e-peninsula-de-marau-222-2910-p.html",
+          "titulo": "Passeios em Barra Grande e Península de Maraú – Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Lancha pela baía de Camamu, R$ 100 por pessoa (2024-2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

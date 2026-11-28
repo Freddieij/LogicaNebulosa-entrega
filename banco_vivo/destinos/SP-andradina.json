@@ -581,7 +581,7 @@
       "sessao": "lote-19"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 257,
+      "valor": 167,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -602,12 +602,12 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Delta Hotel/Hotel Vitoria R$ 153/2 (R$ 77; momondo 2026) + comida R$ 90 (Numbeo nacional) + ingresso Thermas Acqualinda baixa temporada R$ 90 (guia Melhores Destinos).",
+      "evidencia": "Delta Hotel/Hotel Vitoria R$ 153/2 (R$ 77; momondo 2026) + comida R$ 90 (Numbeo nacional) + ingresso Thermas Acqualinda baixa temporada R$ 90 (guia Melhores Destinos). Sem o passeio (issue #67): 257 − 90 = 167.",
       "coletado_em": "2026-11-28",
       "sessao": "lote-19"
     },
     "custo.diaria.economico.alta": {
-      "valor": 311,
+      "valor": 196,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -628,12 +628,12 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 257 × fator 1.21 (razão alta/baixa observada no próprio destino).",
+      "evidencia": "Derivado (R3, issue #22): baixa 167 × fator 1.17 (razão alta/baixa observada no próprio destino).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 370,
+      "valor": 280,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -654,12 +654,12 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Hotel Oeste Plaza R$ 300/2 (R$ 150; nota 8,8; momondo 2026) + comida R$ 130 (Numbeo nacional) + ingresso Acqualinda R$ 90.",
+      "evidencia": "Hotel Oeste Plaza R$ 300/2 (R$ 150; nota 8,8; momondo 2026) + comida R$ 130 (Numbeo nacional) + ingresso Acqualinda R$ 90. Sem o passeio (issue #67): 370 − 90 = 280.",
       "coletado_em": "2026-11-28",
       "sessao": "lote-19"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 448,
+      "valor": 328,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -680,12 +680,12 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Média de dezembro no momondo R$ 395/2 = R$ 198, dentro da faixa de preços individuais lidos (R$ 141 a R$ 464) + comida R$ 130 + ingresso Acqualinda alta temporada em dia útil R$ 120. Média mistura padrões.",
+      "evidencia": "Média de dezembro no momondo R$ 395/2 = R$ 198, dentro da faixa de preços individuais lidos (R$ 141 a R$ 464) + comida R$ 130 + ingresso Acqualinda alta temporada em dia útil R$ 120. Média mistura padrões. Sem o passeio (issue #67): 448 − 120 = 328.",
       "coletado_em": "2026-11-28",
       "sessao": "lote-19"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 527,
+      "valor": 437,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -706,12 +706,12 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Melhor hotel local, sem luxo pleno: Wakanda Hotel R$ 464/2 (R$ 232; momondo 2026) + comida R$ 205 (3 refeições, Numbeo médio) + ingresso Acqualinda R$ 90.",
+      "evidencia": "Melhor hotel local, sem luxo pleno: Wakanda Hotel R$ 464/2 (R$ 232; momondo 2026) + comida R$ 205 (3 refeições, Numbeo médio) + ingresso Acqualinda R$ 90. Sem o passeio (issue #67): 527 − 90 = 437.",
       "coletado_em": "2026-11-28",
       "sessao": "lote-19"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 638,
+      "valor": 512,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -732,9 +732,35 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 527 × fator 1.21 (razão alta/baixa observada no próprio destino).",
+      "evidencia": "Derivado (R3, issue #22): baixa 437 × fator 1.17 (razão alta/baixa observada no próprio destino).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 90,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/andradina",
+          "titulo": "Hotéis em Andradina – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/acqualinda.html",
+          "titulo": "Thermas Acqualinda – Melhores Destinos (guia)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ingresso do Thermas Acqualinda, R$ 90 por pessoa em baixa temporada (guia Melhores Destinos, 2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q1646937 (P625)."

@@ -588,7 +588,7 @@
       "sessao": "derivar_custos"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 210,
+      "valor": 180,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -604,12 +604,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2025–26: hotel econômico (Hotel off R$ 150, David Plaza R$ 167) R$ 160/2 (R$ 80) + comida R$ 100 (proxy QCV SP baixo custo) + lazer/transporte R$ 30.",
+      "evidencia": "Preços 2025–26: hotel econômico (Hotel off R$ 150, David Plaza R$ 167) R$ 160/2 (R$ 80) + comida R$ 100 (proxy QCV SP baixo custo) + lazer/transporte R$ 30. Sem o passeio (issue #67): 210 − 30 = 180.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.economico.alta": {
-      "valor": 210,
+      "valor": 180,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -625,12 +625,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (210). Valor anterior 270 (pesquisa_web, sessão lote-15).",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (210). Valor anterior 270 (pesquisa_web, sessão lote-15). Sem o passeio (issue #67): alta = baixa (180).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 335,
+      "valor": 285,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -646,12 +646,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2025–26: hotel 3* (Ramada Encore R$ 254, ibis Osasco R$ 317) R$ 280/2 (R$ 140) + comida R$ 145 (proxy QCV SP econômico) + lazer/transporte R$ 50.",
+      "evidencia": "Preços 2025–26: hotel 3* (Ramada Encore R$ 254, ibis Osasco R$ 317) R$ 280/2 (R$ 140) + comida R$ 145 (proxy QCV SP econômico) + lazer/transporte R$ 50. Sem o passeio (issue #67): 335 − 50 = 285.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 335,
+      "valor": 285,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -667,12 +667,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (335). Valor anterior 440 (pesquisa_web, sessão lote-15).",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (335). Valor anterior 440 (pesquisa_web, sessão lote-15). Sem o passeio (issue #67): alta = baixa (285).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 485,
+      "valor": 405,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -688,12 +688,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local 4*, sem 5*: hotel 4* (média momondo R$ 429, ex. The Premium) R$ 430/2 (R$ 215) + comida R$ 190 (proxy QCV SP conforto) + lazer R$ 80; 2025–26.",
+      "evidencia": "Topo local 4*, sem 5*: hotel 4* (média momondo R$ 429, ex. The Premium) R$ 430/2 (R$ 215) + comida R$ 190 (proxy QCV SP conforto) + lazer R$ 80; 2025–26. Sem o passeio (issue #67): 485 − 80 = 405.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 485,
+      "valor": 405,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -709,7 +709,33 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (485). Valor anterior 650 (pesquisa_web, sessão lote-15).",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (485). Valor anterior 650 (pesquisa_web, sessão lote-15). Sem o passeio (issue #67): alta = baixa (405).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/osasco",
+          "titulo": "Hotéis em Osasco – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar (maio/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Osasco",
+          "titulo": "Osasco – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Lazer/transporte ~R$ 50 sem serviço nomeado; não é preço observado.",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     }

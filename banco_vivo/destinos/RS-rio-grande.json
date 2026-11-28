@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 198935,
@@ -627,7 +627,7 @@
       "sessao": "lote-12"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 200,
+      "valor": 170,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -643,12 +643,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Praia do Cassino, 2025–26: pousada simples R$ 190/2 (R$ 95; faixa R$ 170–250) + comida R$ 75 + vagoneta Molhes rateada R$ 30 (R$ 100/carrinho).",
+      "evidencia": "Praia do Cassino, 2025–26: pousada simples R$ 190/2 (R$ 95; faixa R$ 170–250) + comida R$ 75 + vagoneta Molhes rateada R$ 30 (R$ 100/carrinho). Sem o passeio (issue #67): 200 − 30 = 170.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     },
     "custo.diaria.economico.alta": {
-      "valor": 250,
+      "valor": 215,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -664,12 +664,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Praia do Cassino (verão), 2025–26: pousada R$ 260/2 (R$ 130) + alimentação R$ 85 + vagoneta Molhes rateada R$ 35.",
+      "evidencia": "Praia do Cassino (verão), 2025–26: pousada R$ 260/2 (R$ 130) + alimentação R$ 85 + vagoneta Molhes rateada R$ 35. Sem o passeio (issue #67): 250 − 35 = 215.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 320,
+      "valor": 270,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -685,12 +685,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Praia do Cassino, 2025–26: hotel intermediário (Nelson/Atlântico) R$ 320/2 (R$ 160; faixa R$ 280–380) + comida R$ 110 + vagoneta/museu R$ 50.",
+      "evidencia": "Praia do Cassino, 2025–26: hotel intermediário (Nelson/Atlântico) R$ 320/2 (R$ 160; faixa R$ 280–380) + comida R$ 110 + vagoneta/museu R$ 50. Sem o passeio (issue #67): 320 − 50 = 270.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 410,
+      "valor": 360,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -706,12 +706,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Praia do Cassino (verão), 2025–26: hotel intermediário R$ 460/2 (R$ 230; faixa R$ 350–600) + alimentação R$ 130 + vagoneta/museu R$ 50.",
+      "evidencia": "Praia do Cassino (verão), 2025–26: hotel intermediário R$ 460/2 (R$ 230; faixa R$ 350–600) + alimentação R$ 130 + vagoneta/museu R$ 50. Sem o passeio (issue #67): 410 − 50 = 360.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 470,
+      "valor": 370,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -727,12 +727,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local no Cassino (não há luxo 5*), 2025–26: melhor hotel/apartamento R$ 420/2 (R$ 210) + comida R$ 160 + vagoneta privativa R$ 100.",
+      "evidencia": "Topo local no Cassino (não há luxo 5*), 2025–26: melhor hotel/apartamento R$ 420/2 (R$ 210) + comida R$ 160 + vagoneta privativa R$ 100. Sem o passeio (issue #67): 470 − 100 = 370.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 580,
+      "valor": 480,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -748,7 +748,28 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local no Cassino (verão; não há 5*), 2025–26: hotel/apartamento R$ 600/2 (R$ 300) + comida R$ 180 + vagoneta privativa R$ 100.",
+      "evidencia": "Topo local no Cassino (verão; não há 5*), 2025–26: hotel/apartamento R$ 600/2 (R$ 300) + comida R$ 180 + vagoneta privativa R$ 100. Sem o passeio (issue #67): 580 − 100 = 480.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "custo.passeio": {
+      "valor": 50,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/cassino.pt-br.html",
+          "titulo": "Hotéis na Praia do Cassino – Booking.com",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://vagoneteiros.online/",
+          "titulo": "Vagoneteiros dos Molhes da Barra",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Vagoneta dos Molhes e museu, R$ 50 por pessoa (2025–26). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     }

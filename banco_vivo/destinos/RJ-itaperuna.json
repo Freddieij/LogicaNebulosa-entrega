@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 107322,
@@ -557,11 +557,11 @@
         }
       ],
       "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Guia aponta verão/primavera como melhores épocas para as águas de Raposo, mas isso não é temporada alta de preços ou ocupação; momondo dá maio como mais caro e janeiro como mais barato, contradizendo ",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 205,
+      "valor": 195,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -582,12 +582,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel simples (ibis budget R$ 196, mai/2024; momondo mínimo R$ 130)/2=R$ 98 + comida R$ 95 (proxy QCV Maringá R$ 93–163) + passeio R$ 10 (entrada de parque de águas, não verificada); 2024–2026.",
+      "evidencia": "Hotel simples (ibis budget R$ 196, mai/2024; momondo mínimo R$ 130)/2=R$ 98 + comida R$ 95 (proxy QCV Maringá R$ 93–163) + passeio R$ 10 (entrada de parque de águas, não verificada); 2024–2026. Sem o passeio (issue #67): 205 − 10 = 195.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-10"
     },
     "custo.diaria.economico.alta": {
-      "valor": 205,
+      "valor": 195,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -608,12 +608,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 205 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 195 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 310,
+      "valor": 290,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -634,12 +634,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel 3 estrelas na sede (Star R$ 300, Caiçara R$ 340, mai/2024)/2=R$ 160 + comida R$ 130 (proxy QCV Maringá) + passeio R$ 20 (entrada em parque de águas, não verificada); 2024–2026.",
+      "evidencia": "Hotel 3 estrelas na sede (Star R$ 300, Caiçara R$ 340, mai/2024)/2=R$ 160 + comida R$ 130 (proxy QCV Maringá) + passeio R$ 20 (entrada em parque de águas, não verificada); 2024–2026. Sem o passeio (issue #67): 310 − 20 = 290.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-10"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 310,
+      "valor": 290,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -660,12 +660,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 310 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 290 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 310,
+      "valor": 290,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -686,12 +686,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (310).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (290).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 310,
+      "valor": 290,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -712,8 +712,8 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (310).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (290).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
@@ -747,6 +747,32 @@
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3302205. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
       "coletado_em": "2026-11-27",
       "sessao": "lote-10"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/itaperuna",
+          "titulo": "Hotéis em Itaperuna (RJ) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/maringa",
+          "titulo": "Quanto Custa Viajar a Maringá (alimentação e transporte)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Entrada de parque de águas em R$ 20 não verificada; não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q1675245 (P625)."

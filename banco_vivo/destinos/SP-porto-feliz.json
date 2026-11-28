@@ -703,6 +703,32 @@
       "evidencia": "Derivado (R3, issue #22): baixa 2097 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/porto-feliz",
+          "titulo": "Hotéis em Porto Feliz – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Porto_Feliz",
+          "titulo": "Porto Feliz – Wikivoyage",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Parque das Monções gratuito (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q1645090 (P625)."

@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 906093,
@@ -638,7 +638,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 210,
+      "valor": 160,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -659,12 +659,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Tambaú/Manaíra: pousada média R$ 188/noite (PBTur jul/2026) ÷2 (R$ 94) + comida R$ 70 (QCV) + Picãozinho R$ 50.",
+      "evidencia": "Preços 2025-26, Tambaú/Manaíra: pousada média R$ 188/noite (PBTur jul/2026) ÷2 (R$ 94) + comida R$ 70 (QCV) + Picãozinho R$ 50. Sem o passeio (issue #67): 210 − 50 = 160.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 300,
+      "valor": 230,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -685,12 +685,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2024-26, Tambaú/Manaíra: pousada ~R$ 300/noite na alta (diárias dobram em feriados) ÷2 (R$ 150) + comida R$ 80 + passeio R$ 70.",
+      "evidencia": "Preços 2024-26, Tambaú/Manaíra: pousada ~R$ 300/noite na alta (diárias dobram em feriados) ÷2 (R$ 150) + comida R$ 80 + passeio R$ 70. Sem o passeio (issue #67): 300 − 70 = 230.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 470,
+      "valor": 325,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.5,
@@ -706,12 +706,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços nov/2024, Tambaú: Smart Hotel R$ 350/noite com café ÷2 (R$ 175) + comida R$ 150 (relato: R$ 197) + Costa do Conde R$ 145.",
+      "evidencia": "Preços nov/2024, Tambaú: Smart Hotel R$ 350/noite com café ÷2 (R$ 175) + comida R$ 150 (relato: R$ 197) + Costa do Conde R$ 145. Sem o passeio (issue #67): 470 − 145 = 325.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 700,
+      "valor": 550,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -722,12 +722,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços nov/2024–fev/2025, Tambaú: mesmo hotel R$ 700/noite em feriado ÷2 (R$ 350) + comida R$ 200 + passeio R$ 150.",
+      "evidencia": "Preços nov/2024–fev/2025, Tambaú: mesmo hotel R$ 700/noite em feriado ÷2 (R$ 350) + comida R$ 200 + passeio R$ 150. Sem o passeio (issue #67): 700 − 150 = 550.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 1100,
+      "valor": 850,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -748,12 +748,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, Cabo Branco/Manaíra: hotel de luxo ~R$ 1.100/noite (Oceana Atlântico 'a partir de') ÷2 (R$ 550) + comida R$ 300 + passeio privado R$ 250.",
+      "evidencia": "Preços 2025-26, Cabo Branco/Manaíra: hotel de luxo ~R$ 1.100/noite (Oceana Atlântico 'a partir de') ÷2 (R$ 550) + comida R$ 300 + passeio privado R$ 250. Sem o passeio (issue #67): 1100 − 250 = 850.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1500,
+      "valor": 1200,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -769,7 +769,7 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025-26, orla de Cabo Branco/Tambaú: 5 estrelas ~R$ 1.700/noite (momondo) ÷2 (R$ 850) + comida R$ 350 + passeio privado R$ 300.",
+      "evidencia": "Preços 2025-26, orla de Cabo Branco/Tambaú: 5 estrelas ~R$ 1.700/noite (momondo) ÷2 (R$ 850) + comida R$ 350 + passeio privado R$ 300. Sem o passeio (issue #67): 1500 − 300 = 1200.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
@@ -804,6 +804,27 @@
         }
       ],
       "evidencia": "Normal INMET 1991–2020, estação 82798 JOÃO PESSOA-PB (alt. 9.67 m), a 4.4 km das coordenadas do destino. Anual 1837 mm; Open-Meteo 2015–2024 = 1238 mm (-33%).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 145,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viciadaemviajar.com/quanto-custa-viajar-para-joao-pessoa/",
+          "titulo": "Quanto custa viajar para João Pessoa - Viciada em Viajar (viagem nov/2024, passeios fev/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://paraibabusiness.com.br/boletim-da-pbtur-expoe-conta-real-de-quem-tem-flat-em-jp/",
+          "titulo": "Boletim da PBTur expõe conta real de quem tem flat em JP - Paraíba Business (06/09/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio à Costa do Conde, R$ 145 por pessoa (nov/2024). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

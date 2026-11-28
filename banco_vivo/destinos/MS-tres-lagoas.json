@@ -549,7 +549,7 @@
       "sessao": "derivar_custos"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 160,
+      "valor": 150,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -565,12 +565,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Tarifa regular 2025-26: hotel 2* R$ 170/2 (R$ 85; kayak R$ 134–210) + comida R$ 65 (proxy Campo Grande) + Balneário Municipal R$ 10.",
+      "evidencia": "Tarifa regular 2025-26: hotel 2* R$ 170/2 (R$ 85; kayak R$ 134–210) + comida R$ 65 (proxy Campo Grande) + Balneário Municipal R$ 10. Sem o passeio (issue #67): 160 − 10 = 150.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.economico.alta": {
-      "valor": 160,
+      "valor": 150,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -586,12 +586,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 160 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "evidencia": "Derivado (R3, issue #22): baixa 150 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 315,
+      "valor": 220,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -607,12 +607,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Tarifa regular 2025-26: hotel 3* R$ 240/2 (R$ 120; kayak R$ 195–290) + comida R$ 100 + passeio náutico/lazer R$ 95.",
+      "evidencia": "Tarifa regular 2025-26: hotel 3* R$ 240/2 (R$ 120; kayak R$ 195–290) + comida R$ 100 + passeio náutico/lazer R$ 95. Sem o passeio (issue #67): 315 − 95 = 220.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 315,
+      "valor": 220,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -628,12 +628,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 315 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "evidencia": "Derivado (R3, issue #22): baixa 220 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 810,
+      "valor": 395,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -649,12 +649,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Topo local, não é luxo 5*, 2025-26: hotel 4* (Taj Hotel) R$ 470/2 (R$ 235) + comida R$ 160 + pesca guiada R$ 415 (R$ 800–850/barco p/2).",
+      "evidencia": "Topo local, não é luxo 5*, 2025-26: hotel 4* (Taj Hotel) R$ 470/2 (R$ 235) + comida R$ 160 + pesca guiada R$ 415 (R$ 800–850/barco p/2). Sem o passeio (issue #67): 810 − 415 = 395.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 810,
+      "valor": 395,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -670,7 +670,33 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 810 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "evidencia": "Derivado (R3, issue #22): baixa 395 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Tres-Lagoas-Hoteis.28540.hotel.ksp",
+          "titulo": "Hotéis em Três Lagoas – KAYAK",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-lagoas",
+          "titulo": "Hotéis em Três Lagoas – momondo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.treslagoas.ms.gov.br/turismo-e-lazer-veja-opcoes-em-tres-lagoas-para-aproveitar-o-seu-final-de-ano/",
+          "titulo": "Turismo e lazer em Três Lagoas – Prefeitura de Três Lagoas",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio náutico/lazer de ~R$ 95 sem operador nem serviço identificado (2025-26); não é preço observado.",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     }

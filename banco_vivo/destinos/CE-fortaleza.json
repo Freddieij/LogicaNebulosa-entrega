@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-14",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 2582360,
@@ -593,7 +593,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 230,
+      "valor": 175,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -609,12 +609,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025, Iracema/Meireles: pousada 2 estrelas ~R$ 180/noite p/2 (R$ 90; momondo R$ 163) + comida R$ 85 + excursão a Cumbuco R$ 55.",
+      "evidencia": "Preços 2025, Iracema/Meireles: pousada 2 estrelas ~R$ 180/noite p/2 (R$ 90; momondo R$ 163) + comida R$ 85 + excursão a Cumbuco R$ 55. Sem o passeio (issue #67): 230 − 55 = 175.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 280,
+      "valor": 220,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -630,12 +630,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025, Iracema/Meireles: pousada simples ~R$ 260/noite p/2 (R$ 130) + comida R$ 90 + passeio R$ 60 (alta estimada).",
+      "evidencia": "Preços 2025, Iracema/Meireles: pousada simples ~R$ 260/noite p/2 (R$ 130) + comida R$ 90 + passeio R$ 60 (alta estimada). Sem o passeio (issue #67): 280 − 60 = 220.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 460,
+      "valor": 340,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -651,12 +651,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025, Meireles: hotel 3–4 estrelas ~R$ 380/noite p/2 (R$ 190; Mercure Meireles R$ 432) + comida R$ 150 + excursão a Canoa Quebrada R$ 120.",
+      "evidencia": "Preços 2025, Meireles: hotel 3–4 estrelas ~R$ 380/noite p/2 (R$ 190; Mercure Meireles R$ 432) + comida R$ 150 + excursão a Canoa Quebrada R$ 120. Sem o passeio (issue #67): 460 − 120 = 340.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 590,
+      "valor": 470,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -672,12 +672,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025, Meireles/Beira-Mar: hotel ~R$ 600/noite p/2 (R$ 300; dezembro ~75% acima de março, momondo) + comida R$ 170 + passeio R$ 120.",
+      "evidencia": "Preços 2025, Meireles/Beira-Mar: hotel ~R$ 600/noite p/2 (R$ 300; dezembro ~75% acima de março, momondo) + comida R$ 170 + passeio R$ 120. Sem o passeio (issue #67): 590 − 120 = 470.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 1150,
+      "valor": 850,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -693,12 +693,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025, Beira-Mar/Meireles: 5 estrelas ~R$ 1.100/noite p/2 (R$ 550; média anual momondo R$ 1.343) + comida R$ 300 + Beach Park c/ transfer R$ 300.",
+      "evidencia": "Preços 2025, Beira-Mar/Meireles: 5 estrelas ~R$ 1.100/noite p/2 (R$ 550; média anual momondo R$ 1.343) + comida R$ 300 + Beach Park c/ transfer R$ 300. Sem o passeio (issue #67): 1150 − 300 = 850.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1650,
+      "valor": 1300,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -714,7 +714,7 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2025, Beira-Mar/Meireles: 5 estrelas ~R$ 1.900/noite em dezembro p/2 (R$ 950) + comida R$ 350 + passeio privado R$ 350.",
+      "evidencia": "Preços 2025, Beira-Mar/Meireles: 5 estrelas ~R$ 1.900/noite em dezembro p/2 (R$ 950) + comida R$ 350 + passeio privado R$ 350. Sem o passeio (issue #67): 1650 − 350 = 1300.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
@@ -755,6 +755,27 @@
         }
       ],
       "evidencia": "Normal INMET 1991–2020, estação 82397 FORTALEZA-CE (alt. 29.89 m), a 9.8 km das coordenadas do destino. Anual 1584 mm; Open-Meteo 2015–2024 = 1281 mm (-19%).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 120,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza",
+          "titulo": "Quanto custa viajar para Fortaleza - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/fortaleza",
+          "titulo": "Hotéis em Fortaleza - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Excursão a Canoa Quebrada, R$ 120 por pessoa (2025). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

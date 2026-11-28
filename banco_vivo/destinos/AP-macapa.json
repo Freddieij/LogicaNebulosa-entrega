@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 491987,
@@ -618,7 +618,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 175,
+      "valor": 155,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -639,12 +639,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2022-26, Centro: Frota Palace/Hotel Mais ~R$ 180 p/2 (R$ 90) + comida R$ 65 + Bioparque R$ 10 e ônibus/app (R$ 20).",
+      "evidencia": "Preços 2022-26, Centro: Frota Palace/Hotel Mais ~R$ 180 p/2 (R$ 90) + comida R$ 65 + Bioparque R$ 10 e ônibus/app (R$ 20). Sem o passeio (issue #67): 175 − 20 = 155.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 210,
+      "valor": 180,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -665,12 +665,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2022-26, Centro: hotel simples R$ 220 p/2 (R$ 110) + comida R$ 70 + atrações e transporte R$ 30; alta sazonal estimada.",
+      "evidencia": "Preços 2022-26, Centro: hotel simples R$ 220 p/2 (R$ 110) + comida R$ 70 + atrações e transporte R$ 30; alta sazonal estimada. Sem o passeio (issue #67): 210 − 30 = 180.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 360,
+      "valor": 310,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -691,12 +691,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços nov/2026, Centro/orla: Hotel Rio Mar/Magnus ~R$ 380 p/2 (R$ 190) + comida R$ 120 + táxi e ingressos R$ 50 (sem preço publicado de passeio de agência).",
+      "evidencia": "Preços nov/2026, Centro/orla: Hotel Rio Mar/Magnus ~R$ 380 p/2 (R$ 190) + comida R$ 120 + táxi e ingressos R$ 50 (sem preço publicado de passeio de agência). Sem o passeio (issue #67): 360 − 50 = 310.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 415,
+      "valor": 365,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -717,12 +717,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços nov/2026, orla (Santa Inês): Hotel do Forte R$ 468 p/2 (R$ 235) + comida R$ 130 + táxi e ingressos R$ 50.",
+      "evidencia": "Preços nov/2026, orla (Santa Inês): Hotel do Forte R$ 468 p/2 (R$ 235) + comida R$ 130 + táxi e ingressos R$ 50. Sem o passeio (issue #67): 415 − 50 = 365.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 575,
+      "valor": 475,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -738,12 +738,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços nov/2026: melhor padrão (Miraflores R$ 539; 4 estrelas média R$ 610) p/2 (R$ 275) + comida R$ 200 + guia/transporte privativo R$ 100 (estimado, sem preço publicado).",
+      "evidencia": "Preços nov/2026: melhor padrão (Miraflores R$ 539; 4 estrelas média R$ 610) p/2 (R$ 275) + comida R$ 200 + guia/transporte privativo R$ 100 (estimado, sem preço publicado). Sem o passeio (issue #67): 575 − 100 = 475.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 645,
+      "valor": 545,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -759,7 +759,7 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços nov/2026: 4 estrelas ~R$ 650 p/2 (R$ 325) + comida R$ 220 + guia/transporte privativo R$ 100 (estimado).",
+      "evidencia": "Preços nov/2026: 4 estrelas ~R$ 650 p/2 (R$ 325) + comida R$ 220 + guia/transporte privativo R$ 100 (estimado). Sem o passeio (issue #67): 645 − 100 = 545.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
@@ -796,6 +796,32 @@
       "evidencia": "Normal INMET 1991–2020, estação 82098 MACAPÁ-AP (alt. 12.8 m), a 10.0 km das coordenadas do destino. Anual 2526 mm; Open-Meteo 2015–2024 = 2280 mm (-10%).",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/macapa",
+          "titulo": "Hotéis em Macapá - momondo (dados nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-macapa/",
+          "titulo": "Hotéis em Macapá - Quero Viajar Mais (preços de ago/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/macapa",
+          "titulo": "Quanto custa viajar para Macapá - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Táxi e ingressos de ~R$ 50 sem dizer qual passeio; sem preço publicado de agência; não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q180215 (P625)."

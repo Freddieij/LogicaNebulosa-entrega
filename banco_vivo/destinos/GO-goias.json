@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-14",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 24113,
@@ -692,7 +692,7 @@
       "sessao": "coleta-04"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 200,
+      "valor": 170,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -728,12 +728,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Chalé/pousada simples R$ 200/2 (R$ 100; Santo Verde, Cores do Cerrado) + comida R$ 70 (proxy QCV Goiânia) + Andorinhas R$ 20 e Cora Coralina R$ 10; preços 2023–2026.",
+      "evidencia": "Chalé/pousada simples R$ 200/2 (R$ 100; Santo Verde, Cores do Cerrado) + comida R$ 70 (proxy QCV Goiânia) + Andorinhas R$ 20 e Cora Coralina R$ 10; preços 2023–2026. Sem o passeio (issue #67): 200 − 30 = 170.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-04"
     },
     "custo.diaria.economico.alta": {
-      "valor": 240,
+      "valor": 210,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -769,12 +769,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Pousada simples em dez/Semana Santa R$ 270/2 (R$ 135; +35% no momondo) + comida R$ 75 (proxy Goiânia) + Andorinhas e museu R$ 30; preços 2023–2026.",
+      "evidencia": "Pousada simples em dez/Semana Santa R$ 270/2 (R$ 135; +35% no momondo) + comida R$ 75 (proxy Goiânia) + Andorinhas e museu R$ 30; preços 2023–2026. Sem o passeio (issue #67): 240 − 30 = 210.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-04"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 310,
+      "valor": 275,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -810,12 +810,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Pousada $$ (Ipê ~R$ 310, Portalcion ~R$ 320–329, Casa da Ponte ~R$ 370) R$ 330/2 (R$ 165) + comida R$ 110 + passeio R$ 35; preços 2024–2025.",
+      "evidencia": "Pousada $$ (Ipê ~R$ 310, Portalcion ~R$ 320–329, Casa da Ponte ~R$ 370) R$ 330/2 (R$ 165) + comida R$ 110 + passeio R$ 35; preços 2024–2025. Sem o passeio (issue #67): 310 − 35 = 275.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-04"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 380,
+      "valor": 345,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -851,12 +851,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Pousada $$ na alta R$ 450/2 (R$ 225; +35% momondo) + comida R$ 120 + passeio R$ 35; preços 2024–2026.",
+      "evidencia": "Pousada $$ na alta R$ 450/2 (R$ 225; +35% momondo) + comida R$ 120 + passeio R$ 35; preços 2024–2026. Sem o passeio (issue #67): 380 − 35 = 345.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-04"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 515,
+      "valor": 475,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -892,12 +892,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Sem luxo: topo local Sítio Vovó Chiquinha (~R$ 700, abr/2024) / Pousada Vila Boa (~R$ 600) R$ 650/2 (R$ 325) + comida R$ 150 (QCV conforto) + passeio R$ 40.",
+      "evidencia": "Sem luxo: topo local Sítio Vovó Chiquinha (~R$ 700, abr/2024) / Pousada Vila Boa (~R$ 600) R$ 650/2 (R$ 325) + comida R$ 150 (QCV conforto) + passeio R$ 40. Sem o passeio (issue #67): 515 − 40 = 475.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-04"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 640,
+      "valor": 600,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -933,7 +933,7 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Topo local na alta R$ 880/2 (R$ 440; +35% momondo) + comida R$ 160 + passeio R$ 40; preços 2024–2026.",
+      "evidencia": "Topo local na alta R$ 880/2 (R$ 440; +35% momondo) + comida R$ 160 + passeio R$ 40; preços 2024–2026. Sem o passeio (issue #67): 640 − 40 = 600.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-04"
     },
@@ -962,6 +962,32 @@
       "evidencia": "Centro histórico inscrito como Patrimônio Mundial (cultural) pela UNESCO em dezembro de 2001; tombado pelo Iphan em 1978.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-04"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/goias",
+          "titulo": "Hotéis em Goiás Velho – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-goias-velho/",
+          "titulo": "Hotéis em Goiás Velho – Quero Viajar Mais (preços de abr/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=72351",
+          "titulo": "Descubra as melhores pousadas na Cidade de Goiás – Quanto Custa Viajar (07/02/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio de ~R$ 35 sem atrativo nomeado; não é preço observado (2024-2025).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q427697 (P625)."

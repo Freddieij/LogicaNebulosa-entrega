@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "C",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 70248,
@@ -561,7 +561,7 @@
       "sessao": "lote-17"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 190,
+      "valor": 175,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -582,12 +582,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026 (momondo): Pousada Potiguara Irapuan R$ 137-149 p/2 (R$ 70) + comida R$ 105 + entrada de balneário R$ 15 por carro (2017, usada como piso do passeio). Alimentação aproximada pela média nacional do Numbeo (nov/2026): refeição barata R$ 35 (3x = R$ 105/dia); refeição média R$ 170 p/2 (R$ 85 p/pessoa); moderado = café R$ 30 + almoço R$ 35 + jantar R$ 85 = R$ 150.",
+      "evidencia": "Preços 2026 (momondo): Pousada Potiguara Irapuan R$ 137-149 p/2 (R$ 70) + comida R$ 105 + entrada de balneário R$ 15 por carro (2017, usada como piso do passeio). Alimentação aproximada pela média nacional do Numbeo (nov/2026): refeição barata R$ 35 (3x = R$ 105/dia); refeição média R$ 170 p/2 (R$ 85 p/pessoa); moderado = café R$ 30 + almoço R$ 35 + jantar R$ 85 = R$ 150. Sem o passeio (issue #67): 190 − 15 = 175.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-17"
     },
     "custo.diaria.economico.alta": {
-      "valor": 245,
+      "valor": 238,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -608,8 +608,8 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 190 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 175 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
@@ -667,6 +667,27 @@
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=1301852. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
       "coletado_em": "2026-11-27",
       "sessao": "lote-17"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/conheca-a-historia-e-as-belezas-de-iranduba/",
+          "titulo": "Conheça a história e as belezas de Iranduba - Portal Amazônia (10/04/2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Iranduba",
+          "titulo": "Iranduba - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Entrada de balneário de R$ 15 por carro (2017) usada como piso; balneário não nomeado, não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q1761947 (P625)."

@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 32835,
@@ -623,7 +623,7 @@
       "sessao": "coleta-01"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 328,
+      "valor": 218,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -649,12 +649,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "pousada econômica (a partir de R$ 277 por casal) R$ 277/noite p/ 2 (R$ 138) + alimentação R$ 80 (prato feito R$ 20–30 + self-service/lanche) + passeio R$ 110 (barco coletivo a partir de R$ 100 + taxa R$ 10); preços de 2020–2026",
+      "evidencia": "pousada econômica (a partir de R$ 277 por casal) R$ 277/noite p/ 2 (R$ 138) + alimentação R$ 80 (prato feito R$ 20–30 + self-service/lanche) + passeio R$ 110 (barco coletivo a partir de R$ 100 + taxa R$ 10); preços de 2020–2026 Sem o passeio (issue #67): 328 − 110 = 218.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.economico.alta": {
-      "valor": 375,
+      "valor": 265,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -680,12 +680,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "pousada simples/conforto básico (R$ 350) R$ 350/noite p/ 2 (R$ 175) + alimentação R$ 90 (prato feito + lanche) + passeio R$ 110 (barco coletivo R$ 100 + taxa); preços de 2020–2026",
+      "evidencia": "pousada simples/conforto básico (R$ 350) R$ 350/noite p/ 2 (R$ 175) + alimentação R$ 90 (prato feito + lanche) + passeio R$ 110 (barco coletivo R$ 100 + taxa); preços de 2020–2026 Sem o passeio (issue #67): 375 − 110 = 265.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 475,
+      "valor": 365,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -711,12 +711,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "pousada conforto (Orlanova a partir de R$ 470) R$ 470/noite p/ 2 (R$ 235) + alimentação R$ 130 (refeições à la carte R$ 30–80) + passeio R$ 110 (barco coletivo R$ 100 + taxa); preços de 2020–2026",
+      "evidencia": "pousada conforto (Orlanova a partir de R$ 470) R$ 470/noite p/ 2 (R$ 235) + alimentação R$ 130 (refeições à la carte R$ 30–80) + passeio R$ 110 (barco coletivo R$ 100 + taxa); preços de 2020–2026 Sem o passeio (issue #67): 475 − 110 = 365.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 650,
+      "valor": 540,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -742,12 +742,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "pousada conforto no topo da faixa R$ 350–800 R$ 800/noite p/ 2 (R$ 400) + alimentação R$ 140 (refeições à la carte) + passeio R$ 110 (barco coletivo + taxa); preços de 2020–2026",
+      "evidencia": "pousada conforto no topo da faixa R$ 350–800 R$ 800/noite p/ 2 (R$ 400) + alimentação R$ 140 (refeições à la carte) + passeio R$ 110 (barco coletivo + taxa); preços de 2020–2026 Sem o passeio (issue #67): 650 − 110 = 540.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 1076,
+      "valor": 630,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -773,12 +773,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "pousada de luxo (a partir de R$ 900) R$ 900/noite p/ 2 (R$ 450) + alimentação R$ 180 (restaurantes à la carte no topo da faixa) + passeio R$ 446 (passeio de barco guiado a partir de R$ 446); preços de 2020–2026",
+      "evidencia": "pousada de luxo (a partir de R$ 900) R$ 900/noite p/ 2 (R$ 450) + alimentação R$ 180 (restaurantes à la carte no topo da faixa) + passeio R$ 446 (passeio de barco guiado a partir de R$ 446); preços de 2020–2026 Sem o passeio (issue #67): 1076 − 446 = 630.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1121,
+      "valor": 675,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -804,7 +804,38 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "pousada de luxo no topo citado (R$ 990 ou mais) R$ 990/noite p/ 2 (R$ 495) + alimentação R$ 180 (restaurantes à la carte) + passeio R$ 446 (passeio guiado a partir de R$ 446); preços de 2020–2026",
+      "evidencia": "pousada de luxo no topo citado (R$ 990 ou mais) R$ 990/noite p/ 2 (R$ 495) + alimentação R$ 180 (restaurantes à la carte) + passeio R$ 446 (passeio guiado a partir de R$ 446); preços de 2020–2026 Sem o passeio (issue #67): 1121 − 446 = 675.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.passeio": {
+      "valor": 110,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://maladeaventuras.com/onde-se-hospedar-em-arraial-do-cabo",
+          "titulo": "Onde ficar em Arraial do Cabo – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/dicas-para-fazer-um-passeio-de-barco-sem-perrengues-em-arraial-do-cabo/",
+          "titulo": "Passeio de barco em Arraial do Cabo – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/quanto-custa-ir-para-arraial-do-cabo/",
+          "titulo": "Quanto custa ir para Arraial do Cabo – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/quanto-custa-viajar-para-arraial-do-cabo.html",
+          "titulo": "Quanto custa viajar para Arraial do Cabo – Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Barco coletivo a partir de R$ 100 mais taxa de R$ 10 (2020-26). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     }

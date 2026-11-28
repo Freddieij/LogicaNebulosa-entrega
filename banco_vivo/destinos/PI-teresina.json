@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 908012,
@@ -617,7 +617,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 155,
+      "valor": 135,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -638,12 +638,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2024-26, Centro: hotel 2-3 estrelas (Real Palace R$ 150) p/2 (R$ 75) + comida R$ 60 + barco no Encontro dos Rios e ingressos R$ 20.",
+      "evidencia": "Preços 2024-26, Centro: hotel 2-3 estrelas (Real Palace R$ 150) p/2 (R$ 75) + comida R$ 60 + barco no Encontro dos Rios e ingressos R$ 20. Sem o passeio (issue #67): 155 − 20 = 135.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 175,
+      "valor": 155,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -659,12 +659,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2024-26, Centro: hotel simples ~R$ 180 p/2 (R$ 90; momondo: jan ~85% acima de dez) + comida R$ 65 + ingressos R$ 20.",
+      "evidencia": "Preços 2024-26, Centro: hotel simples ~R$ 180 p/2 (R$ 90; momondo: jan ~85% acima de dez) + comida R$ 65 + ingressos R$ 20. Sem o passeio (issue #67): 175 − 20 = 155.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 510,
+      "valor": 250,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -680,11 +680,37 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2024-26, Jóquei/Noivos: Palácio do Rio/Uchôa ~R$ 280 p/2 (R$ 140) + comida R$ 110 + caiaque no rio Poti R$ 260 (Civitatis).",
+      "evidencia": "Preços 2024-26, Jóquei/Noivos: Palácio do Rio/Uchôa ~R$ 280 p/2 (R$ 140) + comida R$ 110 + caiaque no rio Poti R$ 260 (Civitatis). Sem o passeio (issue #67): 510 − 260 = 250.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
+      "valor": 290,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-teresina/",
+          "titulo": "Hotéis em Teresina - Quero Viajar Mais (atualizado 10/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/teresina",
+          "titulo": "Hotéis em Teresina - momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.civitatis.com/br/teresina/",
+          "titulo": "Passeios em Teresina - Civitatis",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2024-26, Jóquei/Fátima: 4 estrelas ~R$ 340 p/2 (R$ 170) + comida R$ 120 + caiaque R$ 260. Sem o passeio (issue #67): 550 − 260 = 290.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.baixa": {
       "valor": 550,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
@@ -706,38 +732,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2024-26, Jóquei/Fátima: 4 estrelas ~R$ 340 p/2 (R$ 170) + comida R$ 120 + caiaque R$ 260.",
-      "coletado_em": "2026-11-13",
-      "sessao": "coleta-02"
-    },
-    "custo.diaria.luxo.baixa": {
-      "valor": 870,
-      "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
-      "confianca": 0.3,
-      "fontes": [
-        {
-          "url": "https://www.queroviajarmais.com/hoteis-em-teresina/",
-          "titulo": "Hotéis em Teresina - Quero Viajar Mais (atualizado 10/2024)",
-          "acesso": "2026-11-13"
-        },
-        {
-          "url": "https://www.momondo.com.br/hoteis/teresina",
-          "titulo": "Hotéis em Teresina - momondo",
-          "acesso": "2026-11-13"
-        },
-        {
-          "url": "https://www.civitatis.com/br/teresina/",
-          "titulo": "Passeios em Teresina - Civitatis",
-          "acesso": "2026-11-13"
-        }
-      ],
-      "evidencia": "Preços 2024-26, Centro/Zona Leste: Metropolitan (5 estrelas, a partir de R$ 454) ~R$ 700 p/2 (R$ 350) + comida R$ 200 + tour cidade e Ponte Estaiada R$ 320.",
+      "evidencia": "Preços 2024-26, Centro/Zona Leste: Metropolitan (5 estrelas, a partir de R$ 454) ~R$ 700 p/2 (R$ 350) + comida R$ 200 + tour cidade e Ponte Estaiada R$ 320. Sem o passeio (issue #67): 870 − 320 = 550.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1015,
+      "valor": 695,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -753,7 +753,7 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços nov/2026, Centro/Zona Leste: 5 estrelas média R$ 956 p/2 (R$ 475) + comida R$ 220 + tour cidade e Ponte Estaiada R$ 320.",
+      "evidencia": "Preços nov/2026, Centro/Zona Leste: 5 estrelas média R$ 956 p/2 (R$ 475) + comida R$ 220 + tour cidade e Ponte Estaiada R$ 320. Sem o passeio (issue #67): 1015 − 320 = 695.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
@@ -788,6 +788,27 @@
         }
       ],
       "evidencia": "Normal INMET 1991–2020, estação 82578 TERESINA-PI (alt. 75.73 m), a 6.4 km das coordenadas do destino. Anual 1329 mm; Open-Meteo 2015–2024 = 1460 mm (+10%).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 260,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-teresina/",
+          "titulo": "Hotéis em Teresina - Quero Viajar Mais (atualizado 10/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.civitatis.com/br/teresina/",
+          "titulo": "Passeios em Teresina - Civitatis",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Caiaque no rio Poti, Civitatis, R$ 260 por pessoa (2024-26). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 90075,
@@ -613,7 +613,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 220,
+      "valor": 166,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -634,12 +634,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Sede de Valença: hotel simples R$ 180/2 (R$ 90; momondo R$ 176–220) + comida R$ 75 (QCV Salvador, proxy) + lancha i/v a Morro R$ 54; 2026.",
+      "evidencia": "Sede de Valença: hotel simples R$ 180/2 (R$ 90; momondo R$ 176–220) + comida R$ 75 (QCV Salvador, proxy) + lancha i/v a Morro R$ 54; 2026. Sem o passeio (issue #67): 220 − 54 = 166.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 285,
+      "valor": 231,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -660,12 +660,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Sede de Valença: hotel simples R$ 300/2 (R$ 150; fevereiro média R$ 401) + comida R$ 80 + lancha i/v a Morro R$ 54; 2026.",
+      "evidencia": "Sede de Valença: hotel simples R$ 300/2 (R$ 150; fevereiro média R$ 401) + comida R$ 80 + lancha i/v a Morro R$ 54; 2026. Sem o passeio (issue #67): 285 − 54 = 231.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 365,
+      "valor": 285,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -691,12 +691,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Guaibim: pousada R$ 340/2 (R$ 170; Pousada das Gaivotas ~R$ 344) + comida R$ 115 + lancha i/v a Morro R$ 80 (com táxi ao terminal); 2026.",
+      "evidencia": "Guaibim: pousada R$ 340/2 (R$ 170; Pousada das Gaivotas ~R$ 344) + comida R$ 115 + lancha i/v a Morro R$ 80 (com táxi ao terminal); 2026. Sem o passeio (issue #67): 365 − 80 = 285.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 510,
+      "valor": 430,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -717,12 +717,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Guaibim: pousada/casa R$ 600/2 (R$ 300; dezembro média R$ 799) + comida R$ 130 + lancha i/v a Morro R$ 80; 2026.",
+      "evidencia": "Guaibim: pousada/casa R$ 600/2 (R$ 300; dezembro média R$ 799) + comida R$ 130 + lancha i/v a Morro R$ 80; 2026. Sem o passeio (issue #67): 510 − 80 = 430.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 560,
+      "valor": 480,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -748,12 +748,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Topo local, não é luxo: Girassol Praia Hotel/Brasilissimo R$ 650/2 (R$ 325; momondo R$ 496–859) + comida R$ 155 + lancha a Morro R$ 80; 2026.",
+      "evidencia": "Topo local, não é luxo: Girassol Praia Hotel/Brasilissimo R$ 650/2 (R$ 325; momondo R$ 496–859) + comida R$ 155 + lancha a Morro R$ 80; 2026. Sem o passeio (issue #67): 560 − 80 = 480.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 695,
+      "valor": 615,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -779,7 +779,38 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Topo local, não é luxo: hotel/casa R$ 900/2 (R$ 450; alta +50–126%) + comida R$ 165 + lancha a Morro R$ 80; 2026.",
+      "evidencia": "Topo local, não é luxo: hotel/casa R$ 900/2 (R$ 450; alta +50–126%) + comida R$ 165 + lancha a Morro R$ 80; 2026. Sem o passeio (issue #67): 695 − 80 = 615.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 80,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/valenca-estado-da-bahia/Pousada-das-Gaivotas.mhd668205.ksp",
+          "titulo": "Pousada das Gaivotas (Guaibim) – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/guaibim",
+          "titulo": "Hotéis em Guaibim – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/como-chegar-morro-de-sao-paulo-15-103-p.html",
+          "titulo": "Como chegar a Morro de São Paulo – Guia Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Lancha ida e volta a Morro de São Paulo, R$ 80 com táxi ao terminal (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

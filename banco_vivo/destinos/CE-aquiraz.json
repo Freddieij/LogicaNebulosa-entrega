@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-14",
-  "atualizado_em": "2026-11-14",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 85865,
@@ -625,7 +625,7 @@
       "sessao": "coleta-03"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 410,
+      "valor": 180,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -651,12 +651,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Porto das Dunas, 2026: flat/pousada R$ 180/2 (R$ 90; momondo R$ 176–182) + comida R$ 90 (QCV Fortaleza, proxy) + ingresso Beach Park online R$ 230.",
+      "evidencia": "Porto das Dunas, 2026: flat/pousada R$ 180/2 (R$ 90; momondo R$ 176–182) + comida R$ 90 (QCV Fortaleza, proxy) + ingresso Beach Park online R$ 230. Sem o passeio (issue #67): 410 − 230 = 180.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.economico.alta": {
-      "valor": 575,
+      "valor": 250,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -682,12 +682,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Porto das Dunas, 2026: pousada ~R$ 300/2 (R$ 150; alta estimada) + comida R$ 100 (proxy Fortaleza) + Beach Park na bilheteria R$ 325 (jul/2026).",
+      "evidencia": "Porto das Dunas, 2026: pousada ~R$ 300/2 (R$ 150; alta estimada) + comida R$ 100 (proxy Fortaleza) + Beach Park na bilheteria R$ 325 (jul/2026). Sem o passeio (issue #67): 575 − 325 = 250.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 695,
+      "valor": 465,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -718,12 +718,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Porto das Dunas, 2026: Beach Park Resort Oceani R$ 650/2 (R$ 325; momondo R$ 634, QVM R$ 690) + comida R$ 140 (proxy) + Beach Park R$ 230.",
+      "evidencia": "Porto das Dunas, 2026: Beach Park Resort Oceani R$ 650/2 (R$ 325; momondo R$ 634, QVM R$ 690) + comida R$ 140 (proxy) + Beach Park R$ 230. Sem o passeio (issue #67): 695 − 230 = 465.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 1025,
+      "valor": 700,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -754,12 +754,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Porto das Dunas, 2026: Oceani ~R$ 1.100/2 (R$ 550; a partir de R$ 895 no MD, alta estimada) + comida R$ 150 + Beach Park R$ 325.",
+      "evidencia": "Porto das Dunas, 2026: Oceani ~R$ 1.100/2 (R$ 550; a partir de R$ 895 no MD, alta estimada) + comida R$ 150 + Beach Park R$ 325. Sem o passeio (issue #67): 1025 − 325 = 700.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 1130,
+      "valor": 900,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -785,12 +785,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Porto das Dunas/Presídio, 2026: Wellness Beach Park ou Carmel Charme ~R$ 1.300/2 (R$ 650; MD a partir de R$ 1.200–1.300) + comida R$ 250 + Beach Park R$ 230.",
+      "evidencia": "Porto das Dunas/Presídio, 2026: Wellness Beach Park ou Carmel Charme ~R$ 1.300/2 (R$ 650; MD a partir de R$ 1.200–1.300) + comida R$ 250 + Beach Park R$ 230. Sem o passeio (issue #67): 1130 − 230 = 900.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1705,
+      "valor": 1380,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -816,7 +816,7 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Carmel Charme ~R$ 2.200/2 (R$ 1.100; QCV nov/2025, MD R$ 2.100; momondo 5* média R$ 2.557) + comida R$ 280 + Beach Park R$ 325; preços 2025–2026.",
+      "evidencia": "Carmel Charme ~R$ 2.200/2 (R$ 1.100; QCV nov/2025, MD R$ 2.100; momondo 5* média R$ 2.557) + comida R$ 280 + Beach Park R$ 325; preços 2025–2026. Sem o passeio (issue #67): 1705 − 325 = 1380.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     },
@@ -855,6 +855,42 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2301000. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.passeio": {
+      "valor": 230,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/aquiraz",
+          "titulo": "Hotéis em Aquiraz – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.quantocustaviajar.com/brasil/fortaleza",
+          "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/beach-park.html",
+          "titulo": "Beach Park: guia e ingressos – Melhores Destinos (mar/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/cupom-beach-park.html",
+          "titulo": "Cupom Beach Park – Melhores Destinos (jul/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-aquiraz/",
+          "titulo": "Onde ficar em Aquiraz 2026: melhores praias e hotéis – Quero Viajar Mais",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Ingresso do Beach Park, R$ 230 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     }

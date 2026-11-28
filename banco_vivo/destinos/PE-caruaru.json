@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 408281,
@@ -599,7 +599,7 @@
       "sessao": "lote-09"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 175,
+      "valor": 145,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -620,12 +620,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel simples (Residence, Piracema, Rota 232) ~R$ 145/noite (Kayak nov/2026) ÷2 (R$ 73) + comida R$ 70 (Numbeo 2026) + app até o Alto do Moura R$ 30.",
+      "evidencia": "Hotel simples (Residence, Piracema, Rota 232) ~R$ 145/noite (Kayak nov/2026) ÷2 (R$ 73) + comida R$ 70 (Numbeo 2026) + app até o Alto do Moura R$ 30. Sem o passeio (issue #67): 175 − 30 = 145.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.economico.alta": {
-      "valor": 240,
+      "valor": 210,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -646,12 +646,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Junho: hotel simples ~R$ 260 (estimado com alta de ~80% em junho, Kayak) ÷2 (R$ 130) + comida R$ 80 + app R$ 30; 2025–26.",
+      "evidencia": "Junho: hotel simples ~R$ 260 (estimado com alta de ~80% em junho, Kayak) ÷2 (R$ 130) + comida R$ 80 + app R$ 30; 2025–26. Sem o passeio (issue #67): 240 − 30 = 210.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 315,
+      "valor": 265,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -672,12 +672,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel 3–4* (ibis, Maysa, Caruaru Pallace) R$ 245–375 (Kayak nov/2026) → R$ 300 ÷2 + comida R$ 115 (Numbeo) + passeios R$ 50.",
+      "evidencia": "Hotel 3–4* (ibis, Maysa, Caruaru Pallace) R$ 245–375 (Kayak nov/2026) → R$ 300 ÷2 + comida R$ 115 (Numbeo) + passeios R$ 50. Sem o passeio (issue #67): 315 − 50 = 265.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 510,
+      "valor": 460,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -698,12 +698,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Junho: ~R$ 660/noite (média de junho citada pelo Kayak; não confirmada na página atual) ÷2 (R$ 330) + comida R$ 130 + passeios R$ 50.",
+      "evidencia": "Junho: ~R$ 660/noite (média de junho citada pelo Kayak; não confirmada na página atual) ÷2 (R$ 330) + comida R$ 130 + passeios R$ 50. Sem o passeio (issue #67): 510 − 50 = 460.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 525,
+      "valor": 425,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -719,12 +719,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local, sem luxo: Wa Hotel/Village Premium R$ 375–452 (Kayak nov/2026) → R$ 450 ÷2 (R$ 225) + comida R$ 200 + carro com motorista R$ 100.",
+      "evidencia": "Topo local, sem luxo: Wa Hotel/Village Premium R$ 375–452 (Kayak nov/2026) → R$ 450 ÷2 (R$ 225) + comida R$ 200 + carro com motorista R$ 100. Sem o passeio (issue #67): 525 − 100 = 425.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 730,
+      "valor": 630,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -745,7 +745,7 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Junho: topo local ~R$ 800/noite (estimado com alta de ~80%) ÷2 (R$ 400) + comida R$ 230 + carro com motorista R$ 100; 2025–26.",
+      "evidencia": "Junho: topo local ~R$ 800/noite (estimado com alta de ~80%) ÷2 (R$ 400) + comida R$ 230 + carro com motorista R$ 100; 2025–26. Sem o passeio (issue #67): 730 − 100 = 630.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
@@ -780,6 +780,32 @@
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2604106. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Caruaru-Hoteis.52207.hotel.ksp",
+          "titulo": "Hotéis em Caruaru – Kayak",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/caruaru",
+          "titulo": "Hotéis em Caruaru – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Caruaru-Brazil",
+          "titulo": "Cost of Living in Caruaru – Numbeo (atual. 02/10/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeios de ~R$ 50 sem serviço nomeado (2025-26); não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q622830 (P625)."

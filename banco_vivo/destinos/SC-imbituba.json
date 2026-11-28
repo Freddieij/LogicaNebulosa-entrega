@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 58381,
@@ -567,7 +567,7 @@
       "sessao": "lote-13"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 195,
+      "valor": 135,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -583,12 +583,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hostel a partir de ~R$45 por pessoa (guia sem data confiável). Composição: hospedagem + alimentação R$90 (2 refeições baratas de R$45, Numbeo Florianópolis 2026, aproximação da capital) + 1 passeio médio ~R$60 (estimativa). Valor = 45+90+60.",
+      "evidencia": "Hostel a partir de ~R$45 por pessoa (guia sem data confiável). Composição: hospedagem + alimentação R$90 (2 refeições baratas de R$45, Numbeo Florianópolis 2026, aproximação da capital) + 1 passeio médio ~R$60 (estimativa). Valor = 45+90+60. Sem o passeio (issue #67): 195 − 60 = 135.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
     "custo.diaria.economico.alta": {
-      "valor": 288,
+      "valor": 214,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -604,12 +604,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 195 × fator 1.48 (razão alta/baixa observada no próprio destino).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 135 × fator 1.58 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 325,
+      "valor": 265,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -625,12 +625,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Tarifa média de hotéis no Kayak em agosto (mês mais barato): R$201 por noite (R$100 por pessoa), preço de 2026. Composição: hospedagem dividida por 2 + alimentação R$165 (almoço barato R$45 + jantar R$120, metade da refeição de 2 de R$240, Numbeo Florianópolis 2026, aproximação da capital) + 1 passeio médio ~R$60 (estimativa). Valor = 100+165+60.",
+      "evidencia": "Tarifa média de hotéis no Kayak em agosto (mês mais barato): R$201 por noite (R$100 por pessoa), preço de 2026. Composição: hospedagem dividida por 2 + alimentação R$165 (almoço barato R$45 + jantar R$120, metade da refeição de 2 de R$240, Numbeo Florianópolis 2026, aproximação da capital) + 1 passeio médio ~R$60 (estimativa). Valor = 100+165+60. Sem o passeio (issue #67): 325 − 60 = 265.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 480,
+      "valor": 420,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -646,7 +646,7 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Média mensal de hotéis no Kayak em dezembro (mês de alta e mais caro): R$509 por noite (R$255 por pessoa). Composição: hospedagem dividida por 2 + alimentação R$165 (almoço barato R$45 + jantar R$120, metade da refeição de 2 de R$240, Numbeo Florianópolis 2026, aproximação da capital) + 1 passeio médio ~R$60 (estimativa). Valor = 255+165+60.",
+      "evidencia": "Média mensal de hotéis no Kayak em dezembro (mês de alta e mais caro): R$509 por noite (R$255 por pessoa). Composição: hospedagem dividida por 2 + alimentação R$165 (almoço barato R$45 + jantar R$120, metade da refeição de 2 de R$240, Numbeo Florianópolis 2026, aproximação da capital) + 1 passeio médio ~R$60 (estimativa). Valor = 255+165+60. Sem o passeio (issue #67): 480 − 60 = 420.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
@@ -693,6 +693,32 @@
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4207304. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Praia-do-Rosa-Hoteis.307599.hotel.ksp",
+          "titulo": "Hotéis em Praia do Rosa – Kayak",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Florianopolis",
+          "titulo": "Custo de vida em Florianópolis – Numbeo (atual. 25/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Imbituba",
+          "titulo": "Imbituba – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio médio estimado em ~R$ 60 sem serviço nomeado; não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q986545 (P625)."

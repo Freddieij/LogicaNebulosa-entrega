@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 18277,
@@ -580,7 +580,7 @@
       "sessao": "lote-16"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 184,
+      "valor": 144,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -601,12 +601,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pousada B&B R$ 171/2 (R$ 85,50; momondo nov/2026, mês mais barato) + comida baixo custo R$ 58,80 (QCV Santos, proxy) + Bonde das Águas R$ 40 (MD) = R$ 184.",
+      "evidencia": "Pousada B&B R$ 171/2 (R$ 85,50; momondo nov/2026, mês mais barato) + comida baixo custo R$ 58,80 (QCV Santos, proxy) + Bonde das Águas R$ 40 (MD) = R$ 184. Sem o passeio (issue #67): 184 − 40 = 144.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-16"
     },
     "custo.diaria.economico.alta": {
-      "valor": 237,
+      "valor": 196,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -627,12 +627,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 184 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 144 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 304,
+      "valor": 264,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -653,12 +653,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pousada Morro Verde (nota 9,7) R$ 343/2 (R$ 171,50; momondo nov/2026) + comida econômica R$ 92,40 (QCV Santos, proxy) + Bonde das Águas R$ 40 = R$ 304.",
+      "evidencia": "Pousada Morro Verde (nota 9,7) R$ 343/2 (R$ 171,50; momondo nov/2026) + comida econômica R$ 92,40 (QCV Santos, proxy) + Bonde das Águas R$ 40 = R$ 304. Sem o passeio (issue #67): 304 − 40 = 264.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-16"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 392,
+      "valor": 359,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -679,12 +679,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 304 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 264 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 811,
+      "valor": 771,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -710,12 +710,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Villa di Mantova Resort R$ 1.253/2 (R$ 626,50; momondo nov/2026; MD R$ 1.400 em pensão completa) + comida conforto R$ 144 (QCV Santos, proxy) + Bonde das Águas R$ 40 = R$ 811.",
+      "evidencia": "Villa di Mantova Resort R$ 1.253/2 (R$ 626,50; momondo nov/2026; MD R$ 1.400 em pensão completa) + comida conforto R$ 144 (QCV Santos, proxy) + Bonde das Águas R$ 40 = R$ 811. Sem o passeio (issue #67): 811 − 40 = 771.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-16"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1046,
+      "valor": 1047,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -741,8 +741,8 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 811 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 771 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
@@ -774,6 +774,32 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3500501. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "custo.passeio": {
+      "valor": 40,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/aguas-de-lindoia",
+          "titulo": "Hotéis em Águas de Lindóia – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/santos/alimentacao",
+          "titulo": "Alimentação em Santos – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/aguas-de-lindoia.html",
+          "titulo": "Águas de Lindóia – Melhores Destinos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Bonde das Águas em Águas de Lindóia, R$ 40 por pessoa (fonte MD, 2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-16"
     }

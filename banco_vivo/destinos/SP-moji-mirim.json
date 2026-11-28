@@ -554,7 +554,7 @@
       "sessao": "derivar_custos"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 160,
+      "valor": 145,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -570,12 +570,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel simples R$ 150/2 (R$ 75; trivago R$ 130–200) + alimentação R$ 70 (PF local/proxy QCV Campinas) + transporte/parques gratuitos R$ 15; 2026.",
+      "evidencia": "Hotel simples R$ 150/2 (R$ 75; trivago R$ 130–200) + alimentação R$ 70 (PF local/proxy QCV Campinas) + transporte/parques gratuitos R$ 15; 2026. Sem o passeio (issue #67): 160 − 15 = 145.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.economico.alta": {
-      "valor": 160,
+      "valor": 145,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -591,12 +591,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (160). Valor anterior 185 (pesquisa_web, sessão lote-15).",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (160). Valor anterior 185 (pesquisa_web, sessão lote-15). Sem o passeio (issue #67): alta = baixa (145).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 255,
+      "valor": 230,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -617,12 +617,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel 3* (Portal/Hotel Smart R$ 240/2 = R$ 120; KAYAK/trivago R$ 180–340) + alimentação R$ 110 (proxy QCV Campinas) + transporte/passeio R$ 25; 2026.",
+      "evidencia": "Hotel 3* (Portal/Hotel Smart R$ 240/2 = R$ 120; KAYAK/trivago R$ 180–340) + alimentação R$ 110 (proxy QCV Campinas) + transporte/passeio R$ 25; 2026. Sem o passeio (issue #67): 255 − 25 = 230.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 255,
+      "valor": 230,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -643,12 +643,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (255). Valor anterior 305 (pesquisa_web, sessão lote-15).",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (255). Valor anterior 305 (pesquisa_web, sessão lote-15). Sem o passeio (issue #67): alta = baixa (230).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 340,
+      "valor": 310,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -664,12 +664,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local, não é luxo 5*: Bristol Zaniboni R$ 310/2 (R$ 155; trivago R$ 260–380) + alimentação R$ 155 + transporte/passeio R$ 30; 2026.",
+      "evidencia": "Topo local, não é luxo 5*: Bristol Zaniboni R$ 310/2 (R$ 155; trivago R$ 260–380) + alimentação R$ 155 + transporte/passeio R$ 30; 2026. Sem o passeio (issue #67): 340 − 30 = 310.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 340,
+      "valor": 310,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -685,7 +685,33 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (340). Valor anterior 390 (pesquisa_web, sessão lote-15).",
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (340). Valor anterior 390 (pesquisa_web, sessão lote-15). Sem o passeio (issue #67): alta = baixa (310).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Hotel-Smart-Mogi-Mirim.3785931.ksp",
+          "titulo": "Hotel Smart Mogi Mirim – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.trivago.com.br/pt-BR/odr/hot%C3%A9is-mogi-mirim-brasil?search=200-60479",
+          "titulo": "Hotéis em Mogi Mirim – trivago",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Transporte/passeio ~R$ 25 sem serviço nomeado; não é preço observado.",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     }

@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 171342,
@@ -635,7 +635,7 @@
       "sessao": "lote-10"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 460,
+      "valor": 220,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -656,12 +656,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026; sede de Parnaíba/Porto das Barcas. Hotel 3 estrelas ~R$ 200 p/2 (R$ 100; momondo 3 estrelas média R$ 184) + comida R$ 120 + revoada dos guarás R$ 240 (Civitatis, 'a partir de'; sem confirmar se é por pessoa).",
+      "evidencia": "Preços 2026; sede de Parnaíba/Porto das Barcas. Hotel 3 estrelas ~R$ 200 p/2 (R$ 100; momondo 3 estrelas média R$ 184) + comida R$ 120 + revoada dos guarás R$ 240 (Civitatis, 'a partir de'; sem confirmar se é por pessoa). Sem o passeio (issue #67): 460 − 240 = 220.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-10"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 595,
+      "valor": 355,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -682,12 +682,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026; sede de Parnaíba/Porto das Barcas. Hotel 3 estrelas ~R$ 450 p/2 em dez/jan (R$ 225) + comida R$ 130 + passeio R$ 240.",
+      "evidencia": "Preços 2026; sede de Parnaíba/Porto das Barcas. Hotel 3 estrelas ~R$ 450 p/2 em dez/jan (R$ 225) + comida R$ 130 + passeio R$ 240. Sem o passeio (issue #67): 595 − 240 = 355.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-10"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 610,
+      "valor": 370,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -708,12 +708,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026; sede de Parnaíba/Porto das Barcas. Sem luxo: melhor hotel local (Nautillus/Pousada Porto Rio R$ 337) ~R$ 340 p/2 = R$ 170 + comida R$ 200 + passeio R$ 240.",
+      "evidencia": "Preços 2026; sede de Parnaíba/Porto das Barcas. Sem luxo: melhor hotel local (Nautillus/Pousada Porto Rio R$ 337) ~R$ 340 p/2 = R$ 170 + comida R$ 200 + passeio R$ 240. Sem o passeio (issue #67): 610 − 240 = 370.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-10"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 810,
+      "valor": 570,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -734,7 +734,33 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026; sede de Parnaíba/Porto das Barcas. Melhor hotel local ~R$ 700 p/2 em dez/jan (fator ~2x estimado) = R$ 350 + comida R$ 220 + passeio R$ 240.",
+      "evidencia": "Preços 2026; sede de Parnaíba/Porto das Barcas. Melhor hotel local ~R$ 700 p/2 em dez/jan (fator ~2x estimado) = R$ 350 + comida R$ 220 + passeio R$ 240. Sem o passeio (issue #67): 810 − 240 = 570.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.passeio": {
+      "valor": 240,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/parnaiba",
+          "titulo": "Hotéis em Parnaíba – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+          "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.civitatis.com/br/parnaiba/delta-parnaiba-ilha-canarias-morro-meio/",
+          "titulo": "Passeio pelo Delta do Parnaíba – Civitatis",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeio da revoada dos guarás, Civitatis, a partir de R$ 240 (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-10"
     }

@@ -518,7 +518,7 @@
       "sessao": "derivar_custos"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 274,
+      "valor": 224,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -539,12 +539,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Nohotel Nova Odessa R$ 342/2 pessoas (R$ 171, menor tarifa listada em Nova Odessa no Booking, nov/2026) + alimentação R$ 53 (QCV Campinas, proxy RMC) + ingresso Plantarum R$ 50 (2026).",
+      "evidencia": "Nohotel Nova Odessa R$ 342/2 pessoas (R$ 171, menor tarifa listada em Nova Odessa no Booking, nov/2026) + alimentação R$ 53 (QCV Campinas, proxy RMC) + ingresso Plantarum R$ 50 (2026). Sem o passeio (issue #67): 274 − 50 = 224.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-38"
     },
     "custo.diaria.economico.alta": {
-      "valor": 274,
+      "valor": 224,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -565,12 +565,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 274 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "evidencia": "Derivado (R3, issue #22): baixa 224 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 325,
+      "valor": 275,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -591,12 +591,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel Nova Odessa - OFICIAL R$ 369/2 pessoas (R$ 185; Booking, nov/2026) + alimentação R$ 90 (QCV Campinas, proxy RMC) + ingresso Plantarum R$ 50 (2026).",
+      "evidencia": "Hotel Nova Odessa - OFICIAL R$ 369/2 pessoas (R$ 185; Booking, nov/2026) + alimentação R$ 90 (QCV Campinas, proxy RMC) + ingresso Plantarum R$ 50 (2026). Sem o passeio (issue #67): 325 − 50 = 275.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-38"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 325,
+      "valor": 275,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -617,12 +617,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 325 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "evidencia": "Derivado (R3, issue #22): baixa 275 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 325,
+      "valor": 275,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -643,12 +643,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (325).",
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (275).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 325,
+      "valor": 275,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -669,9 +669,35 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (325).",
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (275).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 50,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/nova-odessa.pt-br.html",
+          "titulo": "Hotéis em Nova Odessa – Booking.com",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://plantarum.org.br/visite/",
+          "titulo": "Visite o Plantarum – Jardim Botânico Plantarum",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ingresso do Plantarum, R$ 50 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q1648345 (P625)."

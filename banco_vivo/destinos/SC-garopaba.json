@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 35153,
@@ -618,7 +618,7 @@
       "sessao": "lote-13"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 216,
+      "valor": 156,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -634,12 +634,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Média mensal de hotéis no momondo em setembro (mês mais barato): R$132 por noite, só como referência (R$66 por pessoa). Composição: hospedagem + alimentação R$90 (2 refeições baratas de R$45, Numbeo Florianópolis 2026, aproximação da capital) + 1 passeio médio ~R$60 (estimativa). Valor = 66+90+60.",
+      "evidencia": "Média mensal de hotéis no momondo em setembro (mês mais barato): R$132 por noite, só como referência (R$66 por pessoa). Composição: hospedagem + alimentação R$90 (2 refeições baratas de R$45, Numbeo Florianópolis 2026, aproximação da capital) + 1 passeio médio ~R$60 (estimativa). Valor = 66+90+60. Sem o passeio (issue #67): 216 − 60 = 156.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
     "custo.diaria.economico.alta": {
-      "valor": 278,
+      "valor": 212,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -655,12 +655,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 216 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 156 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 347,
+      "valor": 287,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -676,12 +676,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Garopaba Mar Hotel a partir de R$245 por noite (Wikivoyage, sem ano; R$122 por pessoa). Composição: hospedagem dividida por 2 + alimentação R$165 (almoço barato R$45 + jantar R$120, metade da refeição de 2 de R$240, Numbeo Florianópolis 2026, aproximação da capital) + 1 passeio médio ~R$60 (estimativa). Valor = 122+165+60.",
+      "evidencia": "Garopaba Mar Hotel a partir de R$245 por noite (Wikivoyage, sem ano; R$122 por pessoa). Composição: hospedagem dividida por 2 + alimentação R$165 (almoço barato R$45 + jantar R$120, metade da refeição de 2 de R$240, Numbeo Florianópolis 2026, aproximação da capital) + 1 passeio médio ~R$60 (estimativa). Valor = 122+165+60. Sem o passeio (issue #67): 347 − 60 = 287.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 447,
+      "valor": 390,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -697,8 +697,8 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 347 × fator 1.29 (mediana do fator observado em 168 destinos com temporada).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 287 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
@@ -712,6 +712,32 @@
       "motivo": "sem tarifa de alta observada (issue #22)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-13"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Garopaba",
+          "titulo": "Garopaba – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Florianopolis",
+          "titulo": "Custo de vida em Florianópolis – Numbeo (atual. 25/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Garopaba",
+          "titulo": "Garopaba – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio médio estimado em ~R$ 60 sem serviço nomeado; não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q612191 (P625)."

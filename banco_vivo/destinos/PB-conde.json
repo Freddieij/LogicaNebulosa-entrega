@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 30446,
@@ -660,7 +660,7 @@
       "sessao": "lote-09"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 155,
+      "valor": 125,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -681,12 +681,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pousada simples em Jacumã R$ 90–150 (momondo/Kayak nov/2026) → R$ 130 ÷2 (R$ 65) + comida R$ 60 (QCV JP, proxy) + app/ônibus R$ 30.",
+      "evidencia": "Pousada simples em Jacumã R$ 90–150 (momondo/Kayak nov/2026) → R$ 130 ÷2 (R$ 65) + comida R$ 60 (QCV JP, proxy) + app/ônibus R$ 30. Sem o passeio (issue #67): 155 − 30 = 125.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.economico.alta": {
-      "valor": 225,
+      "valor": 195,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -707,12 +707,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Alta (dez–fev): pousada simples ~R$ 250 (estimado; média de jan em Jacumã R$ 507) ÷2 (R$ 125) + comida R$ 70 + transporte R$ 30; 2026.",
+      "evidencia": "Alta (dez–fev): pousada simples ~R$ 250 (estimado; média de jan em Jacumã R$ 507) ÷2 (R$ 125) + comida R$ 70 + transporte R$ 30; 2026. Sem o passeio (issue #67): 225 − 30 = 195.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 380,
+      "valor": 270,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -738,12 +738,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel 3* ~R$ 300 (Kayak R$ 184–572; momondo R$ 311; 2026) ÷2 (R$ 150) + comida R$ 120 (proxy JP) + quadriciclo R$ 150–300/2 pessoas (R$ 110).",
+      "evidencia": "Hotel 3* ~R$ 300 (Kayak R$ 184–572; momondo R$ 311; 2026) ÷2 (R$ 150) + comida R$ 120 (proxy JP) + quadriciclo R$ 150–300/2 pessoas (R$ 110). Sem o passeio (issue #67): 380 − 110 = 270.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 525,
+      "valor": 415,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -769,12 +769,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Alta: pousada boa ~R$ 550 (média de janeiro em Jacumã R$ 507, Kayak) ÷2 (R$ 275) + comida R$ 140 + quadriciclo R$ 110; 2026.",
+      "evidencia": "Alta: pousada boa ~R$ 550 (média de janeiro em Jacumã R$ 507, Kayak) ÷2 (R$ 275) + comida R$ 140 + quadriciclo R$ 110; 2026. Sem o passeio (issue #67): 525 − 110 = 415.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 670,
+      "valor": 445,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -800,12 +800,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local com preço (Aruanã, Luxor Tabatinga, flat frente-mar) ~R$ 450 ÷2 (R$ 225) + comida R$ 220 + buggy R$ 400–500 por 2 (R$ 225); 2026.",
+      "evidencia": "Topo local com preço (Aruanã, Luxor Tabatinga, flat frente-mar) ~R$ 450 ÷2 (R$ 225) + comida R$ 220 + buggy R$ 400–500 por 2 (R$ 225); 2026. Sem o passeio (issue #67): 670 − 225 = 445.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 925,
+      "valor": 700,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -831,7 +831,7 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local em alta ~R$ 900/noite (estimado ~2× a baixa; fevereiro com média R$ 2.105) ÷2 (R$ 450) + comida R$ 250 + buggy R$ 225; 2026.",
+      "evidencia": "Topo local em alta ~R$ 900/noite (estimado ~2× a baixa; fevereiro com média R$ 2.105) ÷2 (R$ 450) + comida R$ 250 + buggy R$ 225; 2026. Sem o passeio (issue #67): 925 − 225 = 700.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
@@ -864,6 +864,37 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2504603. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.passeio": {
+      "valor": 110,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Conde-Paraiba--Hoteis.80194.hotel.ksp",
+          "titulo": "Hotéis em Conde (PB) – Kayak",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/conde",
+          "titulo": "Hotéis em Conde (PB) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joao-pessoa/alimentacao",
+          "titulo": "Alimentação em João Pessoa – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/coqueirinho-joao-pessoa.html",
+          "titulo": "Praia de Coqueirinho – Guia Melhores Destinos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeio de quadriciclo, R$ 150–300 para 2 pessoas, R$ 110 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     }

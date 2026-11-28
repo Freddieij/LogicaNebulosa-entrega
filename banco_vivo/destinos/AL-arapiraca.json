@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 243998,
@@ -581,7 +581,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 145,
+      "valor": 135,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -602,12 +602,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços nov/2026, Centro: hotel simples R$ 150/noite p/2 (R$ 75) + comida R$ 60 (refeição barata R$ 29, Numbeo) + passeio R$ 10 (lago/Planetário).",
+      "evidencia": "Preços nov/2026, Centro: hotel simples R$ 150/noite p/2 (R$ 75) + comida R$ 60 (refeição barata R$ 29, Numbeo) + passeio R$ 10 (lago/Planetário). Sem o passeio (issue #67): 145 − 10 = 135.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 175,
+      "valor": 165,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -628,12 +628,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Centro, mês caro (Kayak: média +14% em outubro): hotel simples R$ 200/2 (R$ 100) + comida R$ 65 + passeio R$ 10; preços 2026.",
+      "evidencia": "Centro, mês caro (Kayak: média +14% em outubro): hotel simples R$ 200/2 (R$ 100) + comida R$ 65 + passeio R$ 10; preços 2026. Sem o passeio (issue #67): 175 − 10 = 165.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 250,
+      "valor": 235,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -654,12 +654,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços nov/2026, Centro: Falcão/Confiança R$ 230/noite p/2 (R$ 115) + comida R$ 120 (Numbeo: jantar médio R$ 90 p/pessoa + almoço R$ 29) + passeio R$ 15.",
+      "evidencia": "Preços nov/2026, Centro: Falcão/Confiança R$ 230/noite p/2 (R$ 115) + comida R$ 120 (Numbeo: jantar médio R$ 90 p/pessoa + almoço R$ 29) + passeio R$ 15. Sem o passeio (issue #67): 250 − 15 = 235.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 295,
+      "valor": 280,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -680,12 +680,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Centro, mês caro (média Kayak R$ 397 em outubro): hotel 3* R$ 300/2 (R$ 150) + comida R$ 130 + passeio R$ 15; preços 2026.",
+      "evidencia": "Centro, mês caro (média Kayak R$ 397 em outubro): hotel 3* R$ 300/2 (R$ 150) + comida R$ 130 + passeio R$ 15; preços 2026. Sem o passeio (issue #67): 295 − 15 = 280.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 400,
+      "valor": 370,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -706,12 +706,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Topo local, não é luxo: ibis Arapiraca R$ 408–441/noite p/2 (R$ 210) + comida R$ 160 + passeio/transporte R$ 30; nov/2026.",
+      "evidencia": "Topo local, não é luxo: ibis Arapiraca R$ 408–441/noite p/2 (R$ 210) + comida R$ 160 + passeio/transporte R$ 30; nov/2026. Sem o passeio (issue #67): 400 − 30 = 370.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 445,
+      "valor": 415,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -732,9 +732,35 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Topo local no mês caro: ibis ~R$ 425 + 14% (média Kayak de outubro) ≈ R$ 485/2 (R$ 243) + comida R$ 170 + transporte R$ 30; derivado, 2026.",
+      "evidencia": "Topo local no mês caro: ibis ~R$ 425 + 14% (média Kayak de outubro) ≈ R$ 485/2 (R$ 243) + comida R$ 170 + transporte R$ 30; derivado, 2026. Sem o passeio (issue #67): 445 − 30 = 415.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Arapiraca-Hoteis.51789.hotel.ksp",
+          "titulo": "Hotéis em Arapiraca – Kayak (consulta nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/arapiraca",
+          "titulo": "Hotéis em Arapiraca – momondo (consulta nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Arapiraca-Brazil",
+          "titulo": "Cost of Living in Arapiraca – Numbeo (atualizado mai/2025, 1 colaborador)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio de ~R$ 15 sem dizer qual; não é preço observado de um serviço nomeado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q626175 (P625)."

@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-26",
-  "atualizado_em": "2026-11-26",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 19541,
@@ -590,7 +590,7 @@
       "sessao": "lote-08"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 250,
+      "valor": 150,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.5,
@@ -606,12 +606,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Centro, 2025/2026: pousada simples R$ 180/2 (R$ 90) + alimentação R$ 60 + passeio guiado compartilhado R$ 100.",
+      "evidencia": "Centro, 2025/2026: pousada simples R$ 180/2 (R$ 90) + alimentação R$ 60 + passeio guiado compartilhado R$ 100. Sem o passeio (issue #67): 250 − 100 = 150.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.economico.alta": {
-      "valor": 320,
+      "valor": 200,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -627,12 +627,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Centro, 2025/2026: pousada simples R$ 260/2 (R$ 130; alta +40%) + alimentação R$ 70 + passeio compartilhado R$ 120.",
+      "evidencia": "Centro, 2025/2026: pousada simples R$ 260/2 (R$ 130; alta +40%) + alimentação R$ 70 + passeio compartilhado R$ 120. Sem o passeio (issue #67): 320 − 120 = 200.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 460,
+      "valor": 280,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.5,
@@ -648,12 +648,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Pousada intermediária, 2025/2026: diária R$ 360/2 (R$ 180) + alimentação R$ 100 + passeio de agência R$ 180.",
+      "evidencia": "Pousada intermediária, 2025/2026: diária R$ 360/2 (R$ 180) + alimentação R$ 100 + passeio de agência R$ 180. Sem o passeio (issue #67): 460 − 180 = 280.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 630,
+      "valor": 410,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -669,12 +669,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Pousada intermediária, 2025/2026: diária R$ 580/2 (R$ 290; KAYAK R$ 450–800) + alimentação R$ 120 + passeio de agência R$ 220.",
+      "evidencia": "Pousada intermediária, 2025/2026: diária R$ 580/2 (R$ 290; KAYAK R$ 450–800) + alimentação R$ 120 + passeio de agência R$ 220. Sem o passeio (issue #67): 630 − 220 = 410.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 875,
+      "valor": 525,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -690,12 +690,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Pousada boutique/natureza (Pousada do Parque/Penhasco), 2025/2026: R$ 750/2 (R$ 375) + alimentação R$ 150 + passeio 4x4/privativo R$ 350.",
+      "evidencia": "Pousada boutique/natureza (Pousada do Parque/Penhasco), 2025/2026: R$ 750/2 (R$ 375) + alimentação R$ 150 + passeio 4x4/privativo R$ 350. Sem o passeio (issue #67): 875 − 350 = 525.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1120,
+      "valor": 720,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -711,7 +711,7 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Pousada boutique/natureza, 2025/2026: R$ 1.100/2 (R$ 550; KAYAK R$ 900–1.200+) + alimentação R$ 170 + passeio 4x4/privativo R$ 400.",
+      "evidencia": "Pousada boutique/natureza, 2025/2026: R$ 1.100/2 (R$ 550; KAYAK R$ 900–1.200+) + alimentação R$ 170 + passeio 4x4/privativo R$ 400. Sem o passeio (issue #67): 1120 − 400 = 720.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     },
@@ -730,6 +730,32 @@
       "evidencia": "Concessão do Parque Nacional (Parques FIP/ICMBio, 2024) prevê ingresso inicial de R$ 30/pessoa (implementação gradual por portarias; descontos para moradores).",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.pousadavaledojamaca.com.br/roteiros/quanto-custa-viajar-chapada-dos-guimaraes/",
+          "titulo": "Quanto custa viajar para Chapada dos Guimarães – Pousada Vale do Jamacá",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.kayak.com.br/Chapada-dos-Guimaraes-Hoteis.67219.hotel.ksp",
+          "titulo": "Hotéis em Chapada dos Guimarães – KAYAK",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chapada_dos_Guimar%C3%A3es",
+          "titulo": "Chapada dos Guimarães – Wikipédia",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio de agência de ~R$ 180 sem passeio nem operador nomeado (2025/2026); não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q986247 (P625)."

@@ -6,7 +6,8 @@ Representação interna de um destino:
      "imputados": [atributos que estavam ausentes]}
 
 Atributos internos (ATRIBUTOS): notas 0-10 (tipos, beleza, segurança, acomodação,
-transporte, atividades, passeio), diárias em R$/pessoa/dia, meses de alta temporada
+transporte, atividades, passeio), custos do dia em R$/pessoa (diária + passeio, no banco vivo),
+meses de alta temporada
 e chuva mensal (só no banco vivo).
 """
 import json
@@ -89,9 +90,18 @@ def converter_vivo(bruto):
     hom = None if hom is None else (float(np.clip(10 - hom[0] / 10, 0, 10)), hom[1])
     val["seguranca"] = _limitar(_combinar([_registro(a, "seguranca.percepcao_turista"), hom]))
 
+    # Custo do dia = diária (hospedagem ÷ 2 + alimentação) + passeio (issue #67). A confiança é a média das
+    # duas, ponderada pela parte de cada uma no total. Sem `custo.passeio` no arquivo (formato anterior à
+    # issue #67, como nos snapshots antigos), a diária já inclui o passeio e é usada como está.
+    passeio = _registro(a, "custo.passeio")
     for e in ESTILOS:
         for t in ("baixa", "alta"):
-            val[f"custo.{e}.{t}"] = _registro(a, f"custo.diaria.{e}.{t}")
+            diaria = _registro(a, f"custo.diaria.{e}.{t}")
+            if diaria is not None and passeio is not None:
+                total = diaria[0] + passeio[0]
+                conf = (diaria[0] * diaria[1] + passeio[0] * passeio[1]) / total if total > 0 else diaria[1]
+                diaria = (total, conf)
+            val[f"custo.{e}.{t}"] = diaria
     val["temporada.meses_alta"] = _registro(a, "temporada.meses_alta")
     chuva = _registro(a, "clima.chuva_mm_mensal")
     val["clima.chuva_mm_mensal"] = chuva if chuva is not None and len(chuva[0]) == 12 else None

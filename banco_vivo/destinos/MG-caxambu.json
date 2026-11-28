@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-26",
-  "atualizado_em": "2026-11-26",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 21390,
@@ -530,7 +530,7 @@
       "sessao": "lote-07"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 170,
+      "valor": 150,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -546,12 +546,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Centro (2025-26): hotel simples R$ 160/2 (R$ 80; momondo R$ 130–200) + comida R$ 70 (PF/self-service) + Parque das Águas R$ 10 e lazer R$ 10.",
+      "evidencia": "Centro (2025-26): hotel simples R$ 160/2 (R$ 80; momondo R$ 130–200) + comida R$ 70 (PF/self-service) + Parque das Águas R$ 10 e lazer R$ 10. Sem o passeio (issue #67): 170 − 20 = 150.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-07"
     },
     "custo.diaria.economico.alta": {
-      "valor": 280,
+      "valor": 255,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -567,12 +567,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Centro jan/jul (2025-26): hotel econômico R$ 350/2 (R$ 175; faixa R$ 250–550) + comida R$ 80 + Parque das Águas R$ 10/teleférico R$ 15.",
+      "evidencia": "Centro jan/jul (2025-26): hotel econômico R$ 350/2 (R$ 175; faixa R$ 250–550) + comida R$ 80 + Parque das Águas R$ 10/teleférico R$ 15. Sem o passeio (issue #67): 280 − 25 = 255.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-07"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 280,
+      "valor": 232,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -588,12 +588,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Centro (2025-26): hotel 3* R$ 240/2 (R$ 120; faixa R$ 170–300) + comida R$ 110 + Parque R$ 10 + banho termal Balneário R$ 38.",
+      "evidencia": "Centro (2025-26): hotel 3* R$ 240/2 (R$ 120; faixa R$ 170–300) + comida R$ 110 + Parque R$ 10 + banho termal Balneário R$ 38. Sem o passeio (issue #67): 280 − 48 = 232.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-07"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 495,
+      "valor": 445,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -609,12 +609,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Centro jan/jul (2025-26): hotel tradicional R$ 650/2 (R$ 325; Palace/Lopes R$ 400–900) + comida R$ 120 + Parque/Balneário R$ 50.",
+      "evidencia": "Centro jan/jul (2025-26): hotel tradicional R$ 650/2 (R$ 325; Palace/Lopes R$ 400–900) + comida R$ 120 + Parque/Balneário R$ 50. Sem o passeio (issue #67): 495 − 50 = 445.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-07"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 540,
+      "valor": 460,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -635,12 +635,12 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Topo local (2025-26): Glória Resort/Palace R$ 580/2 (R$ 290; faixa R$ 400–750) + comida R$ 170 + Balneário R$ 55 + teleférico R$ 25.",
+      "evidencia": "Topo local (2025-26): Glória Resort/Palace R$ 580/2 (R$ 290; faixa R$ 400–750) + comida R$ 170 + Balneário R$ 55 + teleférico R$ 25. Sem o passeio (issue #67): 540 − 80 = 460.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-07"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 865,
+      "valor": 775,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -661,7 +661,7 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Topo local jan/jul (2025-26): Glória Resort/charme R$ 1.150/2 (R$ 575; faixa R$ 800–1.500+) + comida R$ 200 + Balneário/teleférico R$ 90.",
+      "evidencia": "Topo local jan/jul (2025-26): Glória Resort/charme R$ 1.150/2 (R$ 575; faixa R$ 800–1.500+) + comida R$ 200 + Balneário/teleférico R$ 90. Sem o passeio (issue #67): 865 − 90 = 775.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-07"
     },
@@ -694,6 +694,27 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3115508. Dados OSM de 2026-11-26. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.passeio": {
+      "valor": 48,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caxambu",
+          "titulo": "Hotéis em Caxambu – momondo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://codemge.com.br/wp-content/uploads/2025/01/Tabela-Balneario-Caxambu-1ago25.pdf",
+          "titulo": "Tabela de preços Balneário de Caxambu (ago/2025) – Codemge",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Parque das Águas R$ 10 mais banho termal no Balneário R$ 38 (2025-26). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-26",
       "sessao": "lote-07"
     }

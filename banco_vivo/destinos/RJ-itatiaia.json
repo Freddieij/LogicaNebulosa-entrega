@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 32721,
@@ -602,7 +602,7 @@
       "sessao": "lote-11"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 225,
+      "valor": 181,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.35,
@@ -628,12 +628,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pousada R$ 165–190 (÷2 = R$ 85) + comida R$ 97 (perfil mochileiro) + ingresso R$ 44; 2026.",
+      "evidencia": "Pousada R$ 165–190 (÷2 = R$ 85) + comida R$ 97 (perfil mochileiro) + ingresso R$ 44; 2026. Sem o passeio (issue #67): 225 − 44 = 181.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
     "custo.diaria.economico.alta": {
-      "valor": 290,
+      "valor": 246,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -654,12 +654,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel 3 estrelas de fim de semana ~R$ 296 (÷2 = R$ 148) + comida R$ 97 + ingresso R$ 44; 2026.",
+      "evidencia": "Hotel 3 estrelas de fim de semana ~R$ 296 (÷2 = R$ 148) + comida R$ 97 + ingresso R$ 44; 2026. Sem o passeio (issue #67): 290 − 44 = 246.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 355,
+      "valor": 311,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.35,
@@ -685,12 +685,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel R$ 288–318 (Britannia, Bertell; ~R$ 350 ÷2 = R$ 175) + comida R$ 137 (perfil econômico Rio, proxy) + ingresso R$ 44; 2026.",
+      "evidencia": "Hotel R$ 288–318 (Britannia, Bertell; ~R$ 350 ÷2 = R$ 175) + comida R$ 137 (perfil econômico Rio, proxy) + ingresso R$ 44; 2026. Sem o passeio (issue #67): 355 − 44 = 311.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 430,
+      "valor": 386,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -711,12 +711,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel 4 estrelas de fim de semana ~R$ 543 (÷2 ≈ R$ 250) + comida R$ 137 + ingresso R$ 44; 2026.",
+      "evidencia": "Hotel 4 estrelas de fim de semana ~R$ 543 (÷2 ≈ R$ 250) + comida R$ 137 + ingresso R$ 44; 2026. Sem o passeio (issue #67): 430 − 44 = 386.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 530,
+      "valor": 486,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -742,12 +742,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel Vivenda/Terras da Finlândia R$ 605–617 (~R$ 620 ÷2 = R$ 310) + comida R$ 174 (perfil conforto) + ingresso R$ 44; 2026.",
+      "evidencia": "Hotel Vivenda/Terras da Finlândia R$ 605–617 (~R$ 620 ÷2 = R$ 310) + comida R$ 174 (perfil conforto) + ingresso R$ 44; 2026. Sem o passeio (issue #67): 530 − 44 = 486.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 755,
+      "valor": 711,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -768,7 +768,7 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Vert Hotel Spa R$ 1.075 (÷2 ≈ R$ 538) + comida R$ 174 + ingresso R$ 44; preço 'a partir de' de 28–29/11/2026, não é pico confirmado.",
+      "evidencia": "Vert Hotel Spa R$ 1.075 (÷2 ≈ R$ 538) + comida R$ 174 + ingresso R$ 44; preço 'a partir de' de 28–29/11/2026, não é pico confirmado. Sem o passeio (issue #67): 755 − 44 = 711.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
@@ -801,6 +801,37 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3302254. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.passeio": {
+      "valor": 44,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.35,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-penedo.html",
+          "titulo": "Hotéis em Penedo – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Penedo-Hoteis.67231.hotel.ksp",
+          "titulo": "Hotéis em Penedo (RJ) – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-de-janeiro/alimentacao",
+          "titulo": "Alimentação no Rio de Janeiro – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/guia-parque-nacional-de-itatiaia/",
+          "titulo": "Guia completo para visitar o Parque Nacional de Itatiaia – Catraca Livre",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ingresso de R$ 44 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     }

@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 31155,
@@ -562,7 +562,7 @@
       "sessao": "lote-15"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 195,
+      "valor": 145,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -583,12 +583,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026: pousada/kitnet simples R$ 150/2 (R$ 75; momondo a partir de R$ 112) + comida R$ 70 (proxy QCV Campinas) + teleférico ida/volta R$ 50.",
+      "evidencia": "Preços 2026: pousada/kitnet simples R$ 150/2 (R$ 75; momondo a partir de R$ 112) + comida R$ 70 (proxy QCV Campinas) + teleférico ida/volta R$ 50. Sem o passeio (issue #67): 195 − 50 = 145.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.economico.alta": {
-      "valor": 245,
+      "valor": 195,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -609,12 +609,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026: pousada simples em alta R$ 230/2 (R$ 115; momondo +34% a +50% na alta) + comida R$ 80 (proxy QCV Campinas) + teleférico R$ 50.",
+      "evidencia": "Preços 2026: pousada simples em alta R$ 230/2 (R$ 115; momondo +34% a +50% na alta) + comida R$ 80 (proxy QCV Campinas) + teleférico R$ 50. Sem o passeio (issue #67): 245 − 50 = 195.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 380,
+      "valor": 330,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -635,12 +635,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026: hotel 3* no centro R$ 360/2 (R$ 180; momondo Biazi/Vitoria Marchi ~R$ 378) + comida R$ 150 (proxy QCV Campinas conforto) + teleférico R$ 50.",
+      "evidencia": "Preços 2026: hotel 3* no centro R$ 360/2 (R$ 180; momondo Biazi/Vitoria Marchi ~R$ 378) + comida R$ 150 (proxy QCV Campinas conforto) + teleférico R$ 50. Sem o passeio (issue #67): 380 − 50 = 330.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 490,
+      "valor": 440,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -661,12 +661,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026: hotel 3* em alta R$ 540/2 (R$ 270; momondo Cordilheira R$ 573, média mês caro R$ 592) + comida R$ 170 (proxy QCV Campinas) + teleférico R$ 50.",
+      "evidencia": "Preços 2026: hotel 3* em alta R$ 540/2 (R$ 270; momondo Cordilheira R$ 573, média mês caro R$ 592) + comida R$ 170 (proxy QCV Campinas) + teleférico R$ 50. Sem o passeio (issue #67): 490 − 50 = 440.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 790,
+      "valor": 720,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -687,12 +687,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026, topo local (resort/hotel-fazenda): Radio Hotel Resort R$ 1.000/2 (R$ 500; momondo R$ 1.211) + comida R$ 220 (estim. acima QCV Campinas) + passeio R$ 70.",
+      "evidencia": "Preços 2026, topo local (resort/hotel-fazenda): Radio Hotel Resort R$ 1.000/2 (R$ 500; momondo R$ 1.211) + comida R$ 220 (estim. acima QCV Campinas) + passeio R$ 70. Sem o passeio (issue #67): 790 − 70 = 720.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1020,
+      "valor": 950,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -713,7 +713,33 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2026, topo local em alta: resort/hotel-fazenda R$ 1.400/2 (R$ 700; momondo topo R$ 1.472) + comida R$ 250 + passeio R$ 70.",
+      "evidencia": "Preços 2026, topo local em alta: resort/hotel-fazenda R$ 1.400/2 (R$ 700; momondo topo R$ 1.472) + comida R$ 250 + passeio R$ 70. Sem o passeio (issue #67): 1020 − 70 = 950.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "custo.passeio": {
+      "valor": 50,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/serra-negra",
+          "titulo": "Hotéis em Serra Negra – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.telefericoserranegra.com.br/ingressos/",
+          "titulo": "Ingressos – Teleférico Serra Negra",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar (proxy interior SP)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Teleférico ida e volta, R$ 50 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-15"
     }

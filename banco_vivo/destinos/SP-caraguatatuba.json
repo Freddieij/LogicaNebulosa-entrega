@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 143291,
@@ -618,7 +618,7 @@
       "sessao": "lote-14"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 257,
+      "valor": 157,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -634,12 +634,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel simples: média de junho R$ 174/2 = R$ 87 (momondo) + comida: PF R$ 40 + lanche R$ 30 (faixas do Litoral Norte, Jovem Pan 2026, proxy) + passeio R$ 100 (piso da escuna em Ubatuba, proxy; sem preço local); 2026.",
+      "evidencia": "Hotel simples: média de junho R$ 174/2 = R$ 87 (momondo) + comida: PF R$ 40 + lanche R$ 30 (faixas do Litoral Norte, Jovem Pan 2026, proxy) + passeio R$ 100 (piso da escuna em Ubatuba, proxy; sem preço local); 2026. Sem o passeio (issue #67): 257 − 100 = 157.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-14"
     },
     "custo.diaria.economico.alta": {
-      "valor": 473,
+      "valor": 339,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -655,12 +655,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 257 × fator 1.84 (razão alta/baixa observada no próprio destino).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 157 × fator 2.16 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 360,
+      "valor": 260,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -676,12 +676,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pousada/hotel: Hotel Mar R$ 323, Paradise R$ 294, Pousada da Costa R$ 264 (momondo) ~R$ 300/2 = R$ 150 + comida R$ 110 (quilo R$ 30 + à la carte R$ 80, Jovem Pan 2026, proxy do Litoral Norte) + passeio R$ 100 (piso da escuna em Ubatuba, proxy; sem preço local); 2026.",
+      "evidencia": "Pousada/hotel: Hotel Mar R$ 323, Paradise R$ 294, Pousada da Costa R$ 264 (momondo) ~R$ 300/2 = R$ 150 + comida R$ 110 (quilo R$ 30 + à la carte R$ 80, Jovem Pan 2026, proxy do Litoral Norte) + passeio R$ 100 (piso da escuna em Ubatuba, proxy; sem preço local); 2026. Sem o passeio (issue #67): 360 − 100 = 260.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-14"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 662,
+      "valor": 562,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -697,7 +697,7 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Média de dezembro no momondo R$ 903 (todas as categorias)/2 = R$ 452 + comida R$ 110 (quilo R$ 30 + à la carte R$ 80, Jovem Pan 2026, proxy do Litoral Norte) + passeio R$ 100 (piso da escuna em Ubatuba, proxy; sem preço local); 2026.",
+      "evidencia": "Média de dezembro no momondo R$ 903 (todas as categorias)/2 = R$ 452 + comida R$ 110 (quilo R$ 30 + à la carte R$ 80, Jovem Pan 2026, proxy do Litoral Norte) + passeio R$ 100 (piso da escuna em Ubatuba, proxy; sem preço local); 2026. Sem o passeio (issue #67): 662 − 100 = 562.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-14"
     },
@@ -712,6 +712,32 @@
       "motivo": "há luxo, sem preço publicado de alta",
       "coletado_em": "2026-11-27",
       "sessao": "lote-14"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caraguatatuba",
+          "titulo": "Hotéis em Caraguatatuba – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+          "titulo": "Quanto custa um fim de semana em Ubatuba – Jovem Pan (06/03/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/caraguatatuba-sp/",
+          "titulo": "Caraguatatuba: guia de praias e atrações – Viagens e Caminhos (atual. 22/04/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Escuna, piso do preço em Ubatuba, R$ 100 por pessoa (2026); proxy, sem preço local; preço de outro município, não observado no destino.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q983498 (P625)."

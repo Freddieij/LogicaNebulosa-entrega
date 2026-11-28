@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 9462,
@@ -623,7 +623,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 250,
+      "valor": 170,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -639,12 +639,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2024 (vila/centro): Pousada Badejo R$ 226/noite p/2 na baixa (R$ 113) + comida R$ 60 + piscinas naturais R$ 80.",
+      "evidencia": "Preços 2024 (vila/centro): Pousada Badejo R$ 226/noite p/2 na baixa (R$ 113) + comida R$ 60 + piscinas naturais R$ 80. Sem o passeio (issue #67): 250 − 80 = 170.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 330,
+      "valor": 220,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -665,12 +665,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2022–2026 (centro): pousada simples R$ 300/noite p/2 (R$ 150) + comida R$ 70 + Croa de São Bento R$ 110 (2026).",
+      "evidencia": "Preços 2022–2026 (centro): pousada simples R$ 300/noite p/2 (R$ 150) + comida R$ 70 + Croa de São Bento R$ 110 (2026). Sem o passeio (issue #67): 330 − 110 = 220.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 400,
+      "valor": 320,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -686,12 +686,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2024 (Bitingui): Bitingui Praia Hotel R$ 403/noite p/2 (R$ 200) + comida R$ 120 + piscinas naturais R$ 80.",
+      "evidencia": "Preços 2024 (Bitingui): Bitingui Praia Hotel R$ 403/noite p/2 (R$ 200) + comida R$ 120 + piscinas naturais R$ 80. Sem o passeio (issue #67): 400 − 80 = 320.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 550,
+      "valor": 440,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -707,12 +707,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2024 (Bitingui): Pousada Yapara-Tiba ~R$ 600/noite p/2 (R$ 300) + comida R$ 140 + Croa de São Bento R$ 110 (2026).",
+      "evidencia": "Preços 2024 (Bitingui): Pousada Yapara-Tiba ~R$ 600/noite p/2 (R$ 300) + comida R$ 140 + Croa de São Bento R$ 110 (2026). Sem o passeio (issue #67): 550 − 110 = 440.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 1350,
+      "valor": 1240,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -723,12 +723,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços 2026 (Praia do Salgado): Japaratinga Lounge Resort all inclusive R$ 2.399/noite p/2 na baixa (R$ 1.200) + extras R$ 40 + Croa R$ 110.",
+      "evidencia": "Preços 2026 (Praia do Salgado): Japaratinga Lounge Resort all inclusive R$ 2.399/noite p/2 na baixa (R$ 1.200) + extras R$ 40 + Croa R$ 110. Sem o passeio (issue #67): 1350 − 110 = 1240.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1750,
+      "valor": 1640,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -739,7 +739,28 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Preços jan/2026 (Praia do Salgado): resort all inclusive R$ 3.199/noite p/2 (R$ 1.600) + extras R$ 40 + Croa R$ 110.",
+      "evidencia": "Preços jan/2026 (Praia do Salgado): resort all inclusive R$ 3.199/noite p/2 (R$ 1.600) + extras R$ 40 + Croa R$ 110. Sem o passeio (issue #67): 1750 − 110 = 1640.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 80,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagenscinematograficas.com.br/2024/01/japaratinga-dicas-praias.html",
+          "titulo": "Japaratinga: dicas e praias – Viagens Cinematográficas (atualizado jan/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/?p=67345",
+          "titulo": "O que fazer em Japaratinga: guia com praias, passeios e onde comer – Esse Mundo É Nosso (preços mar/2024)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio às piscinas naturais, R$ 80 por pessoa (2024). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

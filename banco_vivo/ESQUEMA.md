@@ -69,7 +69,7 @@ O nome do arquivo é `destinos/<id>.json`.
   - `pesquisa_web`: número encontrado em páginas da web (ex.: preço de diária);
   - `estimado_llm`: julgamento da LLM a partir de textos, seguindo a rubrica abaixo;
   - `derivado`: calculado por `scripts/derivar_custos.py` a partir de outros valores do próprio
-    destino, com uma regra única para o banco (só custos; ver "Custos derivados" abaixo).
+    destino ou do banco, com uma regra única (só custos e temporada; ver "Custos derivados" abaixo).
 - `confianca` vai de 0 a 1:
 
   | Faixa | Quando usar |
@@ -101,7 +101,8 @@ O nome do arquivo é `destinos/<id>.json`.
 | `clima.chuva_mm_mensal` | lista de 12 números, mm/mês (jan→dez) | medido_api | Open-Meteo, média de 10 anos ou mais; período em `evidencia` |
 | `clima.temp_media_mensal` | lista de 12 números, °C | medido_api | idem |
 | `temporada.meses_alta` | lista de meses (1–12) | pesquisa_web | |
-| `custo.diaria.economico.baixa`, `custo.diaria.economico.alta`, `custo.diaria.moderado.baixa`, `custo.diaria.moderado.alta`, `custo.diaria.luxo.baixa`, `custo.diaria.luxo.alta` | R$/pessoa/dia | pesquisa_web | Hospedagem (dividida por 2 pessoas) + alimentação + 1 passeio médio; detalhar a composição em `evidencia` |
+| `custo.diaria.economico.baixa`, `custo.diaria.economico.alta`, `custo.diaria.moderado.baixa`, `custo.diaria.moderado.alta`, `custo.diaria.luxo.baixa`, `custo.diaria.luxo.alta` | R$/pessoa/dia | pesquisa_web | Hospedagem (dividida por 2 pessoas) + alimentação, **sem o passeio** (desde a issue #67); detalhar a composição em `evidencia` |
+| `custo.passeio` | R$/pessoa/dia | pesquisa_web | Preço de 1 passeio médio pago (passeio, ingresso, day use), igual para todas as faixas e temporadas; 0 se os atrativos principais são gratuitos (dito na `evidencia`); null com motivo se não há preço lido. Nunca estimado. O modelo soma o passeio à diária |
 
 Contagens do OSM: dentro do limite municipal (área com a tag `IBGE:GEOCODIGO`, quando existir) ou,
 para regiões, num raio informado em `evidencia` (ex.: "raio 15 km de Lençóis").
@@ -148,7 +149,7 @@ A regra é a mesma para todos os destinos, para que a comparação entre eles se
    (dito no `motivo`), luxo.baixa = moderado.baixa. Se há luxo, mas faltou o preço, continua null.
 2. **Fator de alta** `f` do destino: 1 se não há temporada de lazer (`temporada.meses_alta` null ou
    vazia); senão, a mediana de alta/baixa nos pares observados do próprio destino; sem par observado,
-   a mediana desses fatores no banco (`F_BANCO`, **fixada** em 1,289 em 2026-11-27, de 168 destinos; só o
+   a mediana desses fatores no banco (`F_BANCO`, **fixada** em 1,358 em 2026-11-28, de 238 destinos; só o
    coordenador a recalcula, num PR de infra, para que um lote não reescreva destinos de outros lotes).
    `f` fica entre 1 e 3. Num lote, rode o script só com `--ids` do lote (o `mesclar_web.py` já faz isso).
 3. **Alta ausente** = baixa × `f`.
@@ -158,6 +159,12 @@ A regra é a mesma para todos os destinos, para que a comparação entre eles se
 5. **Sem temporada de lazer**, `temporada.meses_alta` = `[]` (nenhum mês de alta), com o motivo original
    na `evidencia`. É a mesma premissa da regra 4, escrita no atributo, para que o modelo não conte a
    temporada como dado imputado.
+
+6. **Passeio sem preço observado** (desde 2026-11-28, issue #67): `custo.passeio` null vira `P_BANCO`, a
+   mediana dos passeios observados no banco (os gratuitos contam como 0; **fixada** em R$ 60 em 2026-11-28, de
+   248 destinos), com o motivo
+   original na `evidencia`. Um destino sem o atributo `custo.passeio` está no formato antigo (diária com o passeio
+   dentro); o `validar.py` recusa esse formato no banco atual, mas o modelo ainda o lê nos snapshots antigos.
 
 Valores derivados: `metodo` "derivado", `confianca` 0,3, as fontes dos registros de origem e a conta em
 `evidencia`. Um destino com custos derivados pode ficar `completo` na fila.
@@ -177,3 +184,8 @@ A `evidencia` traz o valor original e a conta; a confiança é 0,3. Só o coorde
 - 2026-11-27 — regra 5 (temporada vazia sem temporada de lazer): cidades de negócios com mais 2 faltas saíam
   dos rankings por uma temporada imputada que não afetava o custo (alta = baixa).
 - 2026-11-27 — cotação de referência do dólar (PTAX de venda BCB, 2026-11-27) para preços em US$. Aprovado pelo coordenador.
+- 2026-11-28 — passeio fora da diária: `custo.diaria.*` passa a ser hospedagem ÷ 2 + alimentação, e o passeio vai
+  em `custo.passeio`, com a regra 6 dos custos derivados (issue #67, opção A, aprovada pelo coordenador). Motivo: sem
+  preço lido, o passeio entrava como R$ 0 (cerca de 23% da diária moderada mediana) ou era estimado, contra a regra de só
+  preço observado. Os 434 destinos foram migrados (`scripts/migrar_passeio.py`, com a separação de cada registro em
+  `brutos/migracao_passeio.json`).

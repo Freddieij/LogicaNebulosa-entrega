@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 293344,
@@ -650,7 +650,7 @@
       "sessao": "lote-09"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 170,
+      "valor": 156,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -671,12 +671,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços nov/2026: Hotel São Cristóvão ~R$ 148 p/2 (R$ 74) + comida R$ 80 (Numbeo, média nacional) + travessia ida e volta à praia R$ 14.",
+      "evidencia": "Preços nov/2026: Hotel São Cristóvão ~R$ 148 p/2 (R$ 74) + comida R$ 80 (Numbeo, média nacional) + travessia ida e volta à praia R$ 14. Sem o passeio (issue #67): 170 − 14 = 156.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.economico.alta": {
-      "valor": 175,
+      "valor": 161,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -697,12 +697,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel econômico ~R$ 165 p/2 em julho (+10%, estimativa; R$ 82) + comida R$ 80 (Numbeo) + travessia R$ 14 (preços 2026).",
+      "evidencia": "Hotel econômico ~R$ 165 p/2 em julho (+10%, estimativa; R$ 82) + comida R$ 80 (Numbeo) + travessia R$ 14 (preços 2026). Sem o passeio (issue #67): 175 − 14 = 161.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 310,
+      "valor": 296,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -723,12 +723,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços nov/2026: Amazônia Palace/Augusto Palace R$ 284–343 p/2 (R$ 155) + comida R$ 140 (almoço de barraca ~R$ 67/pessoa; Numbeo) + travessia R$ 14.",
+      "evidencia": "Preços nov/2026: Amazônia Palace/Augusto Palace R$ 284–343 p/2 (R$ 155) + comida R$ 140 (almoço de barraca ~R$ 67/pessoa; Numbeo) + travessia R$ 14. Sem o passeio (issue #67): 310 − 14 = 296.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 325,
+      "valor": 311,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -749,12 +749,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Hotel médio ~R$ 340 p/2 em julho (+10%, estimativa; R$ 170) + comida R$ 140 (barraca na praia e Numbeo) + travessia R$ 14 (preços 2026).",
+      "evidencia": "Hotel médio ~R$ 340 p/2 em julho (+10%, estimativa; R$ 170) + comida R$ 140 (barraca na praia e Numbeo) + travessia R$ 14 (preços 2026). Sem o passeio (issue #67): 325 − 14 = 311.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 450,
+      "valor": 436,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -775,12 +775,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Melhor hotel local (não há luxo): Golden Ville ~R$ 431 p/2 (nov/2026; R$ 215) + comida R$ 220 (Numbeo, restaurante médio) + travessia R$ 14.",
+      "evidencia": "Melhor hotel local (não há luxo): Golden Ville ~R$ 431 p/2 (nov/2026; R$ 215) + comida R$ 220 (Numbeo, restaurante médio) + travessia R$ 14. Sem o passeio (issue #67): 450 − 14 = 436.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 470,
+      "valor": 456,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -801,7 +801,33 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Melhor hotel local: Golden Ville ~R$ 470 p/2 em julho (+10%, estimativa; R$ 235) + comida R$ 220 (Numbeo) + travessia R$ 14 (preços 2026).",
+      "evidencia": "Melhor hotel local: Golden Ville ~R$ 470 p/2 em julho (+10%, estimativa; R$ 235) + comida R$ 220 (Numbeo) + travessia R$ 14 (preços 2026). Sem o passeio (issue #67): 470 − 14 = 456.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.passeio": {
+      "valor": 14,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/maraba",
+          "titulo": "Hotéis em Marabá (PA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.oliberal.com/para/periodo-de-ferias-e-calor-intenso-levam-turistas-a-praia-do-tucunare-em-maraba-1.1145144",
+          "titulo": "Período de férias e calor intenso levam turistas à Praia do Tucunaré – O Liberal (18/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Travessia de barco ida e volta à praia, R$ 14 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     }

@@ -660,7 +660,7 @@
       "sessao": "lote-19"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 197,
+      "valor": 167,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -676,12 +676,12 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Hotel Pousada Kolosso R$ 153/2 (R$ 77; momondo, 2026) + comida R$ 90 (2 refeições a R$ 35 e lanche; Numbeo nacional, sem preço local) + day-use das Thermas R$ 30 (2019, sem almoço).",
+      "evidencia": "Hotel Pousada Kolosso R$ 153/2 (R$ 77; momondo, 2026) + comida R$ 90 (2 refeições a R$ 35 e lanche; Numbeo nacional, sem preço local) + day-use das Thermas R$ 30 (2019, sem almoço). Sem o passeio (issue #67): 197 − 30 = 167.",
       "coletado_em": "2026-11-28",
       "sessao": "lote-19"
     },
     "custo.diaria.economico.alta": {
-      "valor": 265,
+      "valor": 233,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -697,12 +697,12 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 197 × fator 1.35 (razão alta/baixa observada no próprio destino).",
+      "evidencia": "Derivado (R3, issue #22): baixa 167 × fator 1.39 (razão alta/baixa observada no próprio destino).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 251,
+      "valor": 221,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -718,12 +718,12 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Pousada Familiar Recanto das Orquídeas R$ 182/2 (R$ 91; nota 9,7; momondo, 2026) + comida R$ 130 (almoço R$ 35 e jantar R$ 85 de restaurante médio, Numbeo nacional) + passeio R$ 30 (2019).",
+      "evidencia": "Pousada Familiar Recanto das Orquídeas R$ 182/2 (R$ 91; nota 9,7; momondo, 2026) + comida R$ 130 (almoço R$ 35 e jantar R$ 85 de restaurante médio, Numbeo nacional) + passeio R$ 30 (2019). Sem o passeio (issue #67): 251 − 30 = 221.",
       "coletado_em": "2026-11-28",
       "sessao": "lote-19"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 338,
+      "valor": 308,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -744,12 +744,12 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Média de julho no momondo R$ 356/2 = R$ 178, dentro da faixa de preços individuais lidos (R$ 153 a R$ 590; Thermas 2019) + comida R$ 130 + passeio R$ 30. Média mistura padrões.",
+      "evidencia": "Média de julho no momondo R$ 356/2 = R$ 178, dentro da faixa de preços individuais lidos (R$ 153 a R$ 590; Thermas 2019) + comida R$ 130 + passeio R$ 30. Média mistura padrões. Sem o passeio (issue #67): 338 − 30 = 308.",
       "coletado_em": "2026-11-28",
       "sessao": "lote-19"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 458,
+      "valor": 428,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -765,12 +765,12 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Melhor hotel local, não é luxo pleno: Thermas Água Santa, jacuzzi premium com café R$ 446 (2019, preço desatualizado)/2 = R$ 223 + comida R$ 205 (3 refeições, Numbeo médio) + passeio R$ 30.",
+      "evidencia": "Melhor hotel local, não é luxo pleno: Thermas Água Santa, jacuzzi premium com café R$ 446 (2019, preço desatualizado)/2 = R$ 223 + comida R$ 205 (3 refeições, Numbeo médio) + passeio R$ 30. Sem o passeio (issue #67): 458 − 30 = 428.",
       "coletado_em": "2026-11-28",
       "sessao": "lote-19"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 617,
+      "valor": 596,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -786,9 +786,30 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 458 × fator 1.35 (razão alta/baixa observada no próprio destino).",
+      "evidencia": "Derivado (R3, issue #22): baixa 428 × fator 1.39 (razão alta/baixa observada no próprio destino).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 30,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/aragarcas",
+          "titulo": "Hotéis em Aragarças – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Day-use das Thermas, R$ 30 por pessoa, sem almoço (2019). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q22067256 (P625)."

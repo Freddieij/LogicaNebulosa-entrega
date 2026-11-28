@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "A",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 97541,
@@ -628,7 +628,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 280,
+      "valor": 180,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -644,12 +644,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Itaguá/Toninhas/Lázaro: pousada simples R$ 200/noite p/ 2 (R$ 100) + comida R$ 80 (PF R$ 30–50 + lanche) + escuna R$ 100 (R$ 100–180); preços 2026 (diárias QV de 2022)",
+      "evidencia": "Itaguá/Toninhas/Lázaro: pousada simples R$ 200/noite p/ 2 (R$ 100) + comida R$ 80 (PF R$ 30–50 + lanche) + escuna R$ 100 (R$ 100–180); preços 2026 (diárias QV de 2022) Sem o passeio (issue #67): 280 − 100 = 180.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 360,
+      "valor": 240,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.35,
@@ -665,12 +665,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Itaguá/Praia Grande: pousada simples no teto da faixa R$ 300/noite p/ 2 (R$ 150) + comida R$ 90 + escuna R$ 120; preços 2026; alta sem tabela separada",
+      "evidencia": "Itaguá/Praia Grande: pousada simples no teto da faixa R$ 300/noite p/ 2 (R$ 150) + comida R$ 90 + escuna R$ 120; preços 2026; alta sem tabela separada Sem o passeio (issue #67): 360 − 120 = 240.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 465,
+      "valor": 325,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -686,12 +686,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Itaguá/Tenório: pousada com café R$ 350/noite p/ 2 (R$ 175) + comida R$ 150 (PF + à la carte de frutos do mar a partir de R$ 80) + escuna R$ 140; preços 2026",
+      "evidencia": "Itaguá/Tenório: pousada com café R$ 350/noite p/ 2 (R$ 175) + comida R$ 150 (PF + à la carte de frutos do mar a partir de R$ 80) + escuna R$ 140; preços 2026 Sem o passeio (issue #67): 465 − 140 = 325.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 595,
+      "valor": 445,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.35,
@@ -707,12 +707,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Itaguá/Praia Grande: pousada média no teto da faixa R$ 550/noite p/ 2 (R$ 275) + comida R$ 170 + escuna R$ 150; preços 2026",
+      "evidencia": "Itaguá/Praia Grande: pousada média no teto da faixa R$ 550/noite p/ 2 (R$ 275) + comida R$ 170 + escuna R$ 150; preços 2026 Sem o passeio (issue #67): 595 − 150 = 445.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 930,
+      "valor": 750,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.35,
@@ -728,12 +728,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Itamambuca: resort/ecolodge (Itamambuca Eco Resort ~R$ 880–970, Banana Bamboo ~R$ 990 em 2022) R$ 1.000/noite p/ 2 (R$ 500) + comida R$ 250 + escuna R$ 180; preços 2022–2026",
+      "evidencia": "Itamambuca: resort/ecolodge (Itamambuca Eco Resort ~R$ 880–970, Banana Bamboo ~R$ 990 em 2022) R$ 1.000/noite p/ 2 (R$ 500) + comida R$ 250 + escuna R$ 180; preços 2022–2026 Sem o passeio (issue #67): 930 − 180 = 750.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1260,
+      "valor": 1080,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -749,7 +749,28 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Pousada de alto padrão (Enseada dos Búzios a partir de R$ 1.400 em 2022) ~R$ 1.600/noite p/ 2 (R$ 800) + comida R$ 280 + escuna R$ 180; preços 2022–2026",
+      "evidencia": "Pousada de alto padrão (Enseada dos Búzios a partir de R$ 1.400 em 2022) ~R$ 1.600/noite p/ 2 (R$ 800) + comida R$ 280 + escuna R$ 180; preços 2022–2026 Sem o passeio (issue #67): 1260 − 180 = 1080.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 140,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+          "titulo": "Quanto custa um fim de semana em Ubatuba: guia de preços completo – Jovem Pan (mar/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-ubatuba/",
+          "titulo": "Preço de pousada em Ubatuba – Quero Viajar Mais (atual. set/2026; preços de mai/2022)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio de escuna, R$ 140 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

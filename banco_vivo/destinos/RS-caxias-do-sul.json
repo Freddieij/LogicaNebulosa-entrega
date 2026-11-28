@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 479604,
@@ -595,7 +595,7 @@
       "sessao": "lote-12"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 210,
+      "valor": 170,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -606,12 +606,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2025–26: hotel econômico Centro R$ 160/2 (R$ 80) + alimentação R$ 90 + degustação simples em vinícola/museu R$ 40.",
+      "evidencia": "Preços 2025–26: hotel econômico Centro R$ 160/2 (R$ 80) + alimentação R$ 90 + degustação simples em vinícola/museu R$ 40. Sem o passeio (issue #67): 210 − 40 = 170.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     },
     "custo.diaria.economico.alta": {
-      "valor": 260,
+      "valor": 210,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -622,12 +622,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2025–26, alta (inverno/Festa da Uva): hotel econômico R$ 220/2 (R$ 110) + alimentação R$ 100 + ingresso/degustação R$ 50.",
+      "evidencia": "Preços 2025–26, alta (inverno/Festa da Uva): hotel econômico R$ 220/2 (R$ 110) + alimentação R$ 100 + ingresso/degustação R$ 50. Sem o passeio (issue #67): 260 − 50 = 210.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 360,
+      "valor": 280,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -638,12 +638,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2025–26: hotel 3* executivo (Ibis/Letto/Tri) R$ 280/2 (R$ 140) + alimentação/galeto R$ 140 + visita guiada em vinícola R$ 80.",
+      "evidencia": "Preços 2025–26: hotel 3* executivo (Ibis/Letto/Tri) R$ 280/2 (R$ 140) + alimentação/galeto R$ 140 + visita guiada em vinícola R$ 80. Sem o passeio (issue #67): 360 − 80 = 280.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 450,
+      "valor": 350,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -654,12 +654,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2025–26, alta (inverno/Festa da Uva): hotel 3–4* R$ 380/2 (R$ 190) + alimentação/galeto R$ 160 + vinícola/Festa da Uva R$ 100.",
+      "evidencia": "Preços 2025–26, alta (inverno/Festa da Uva): hotel 3–4* R$ 380/2 (R$ 190) + alimentação/galeto R$ 160 + vinícola/Festa da Uva R$ 100. Sem o passeio (issue #67): 450 − 100 = 350.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 600,
+      "valor": 450,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -670,12 +670,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2025–26, topo local (4*/lazer, poucas opções de luxo): hotel R$ 480/2 (R$ 240) + jantar harmonizado R$ 210 + experiência vinícola R$ 150.",
+      "evidencia": "Preços 2025–26, topo local (4*/lazer, poucas opções de luxo): hotel R$ 480/2 (R$ 240) + jantar harmonizado R$ 210 + experiência vinícola R$ 150. Sem o passeio (issue #67): 600 − 150 = 450.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 740,
+      "valor": 560,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -686,7 +686,23 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Preços 2025–26, alta, topo local: hotel superior/lazer (Samuara/Intercity) R$ 640/2 (R$ 320) + jantar harmonizado R$ 240 + experiência vinícola R$ 180.",
+      "evidencia": "Preços 2025–26, alta, topo local: hotel superior/lazer (Samuara/Intercity) R$ 640/2 (R$ 320) + jantar harmonizado R$ 240 + experiência vinícola R$ 180. Sem o passeio (issue #67): 740 − 180 = 560.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "custo.passeio": {
+      "valor": 80,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Caxias-do-Sul-Hoteis.35816.hotel.ksp",
+          "titulo": "Hotéis em Caxias do Sul – KAYAK",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Visita guiada em vinícola, R$ 80 por pessoa (2025–26). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-12"
     }

@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 137739,
@@ -585,7 +585,7 @@
       "sessao": "lote-11"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 290,
+      "valor": 246,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -606,12 +606,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Mauá: Pousada Vista Bonita ~R$ 301 (÷2 = R$ 150) + comida R$ 97 (proxy QCV Rio) + ingresso PN R$ 44; 2026. A pousada é 1 estrela, a mais barata achada.",
+      "evidencia": "Mauá: Pousada Vista Bonita ~R$ 301 (÷2 = R$ 150) + comida R$ 97 (proxy QCV Rio) + ingresso PN R$ 44; 2026. A pousada é 1 estrela, a mais barata achada. Sem o passeio (issue #67): 290 − 44 = 246.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
     "custo.diaria.economico.alta": {
-      "valor": 395,
+      "valor": 351,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -632,12 +632,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Mauá: Vista Bonita fim de semana ~R$ 506 (÷2 = R$ 253) + comida R$ 97 + ingresso R$ 44; 2026.",
+      "evidencia": "Mauá: Vista Bonita fim de semana ~R$ 506 (÷2 = R$ 253) + comida R$ 97 + ingresso R$ 44; 2026. Sem o passeio (issue #67): 395 − 44 = 351.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 415,
+      "valor": 371,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -658,12 +658,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Mauá: Chalés Jardim das Bromélias R$ 468 (÷2 = R$ 234) + comida R$ 137 (proxy econômico Rio) + ingresso R$ 44; 2026.",
+      "evidencia": "Mauá: Chalés Jardim das Bromélias R$ 468 (÷2 = R$ 234) + comida R$ 137 (proxy econômico Rio) + ingresso R$ 44; 2026. Sem o passeio (issue #67): 415 − 44 = 371.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 505,
+      "valor": 461,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -684,12 +684,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Mauá: Monte Mauá Chalés R$ 647 (÷2 ≈ R$ 325) + comida R$ 137 + ingresso R$ 44; preço 'a partir de' de 4–5/12/2026.",
+      "evidencia": "Mauá: Monte Mauá Chalés R$ 647 (÷2 ≈ R$ 325) + comida R$ 137 + ingresso R$ 44; preço 'a partir de' de 4–5/12/2026. Sem o passeio (issue #67): 505 − 44 = 461.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 575,
+      "valor": 531,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -710,12 +710,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Mauá: Chalés Renovo R$ 710 (÷2 = R$ 355) + comida R$ 174 (proxy conforto Rio) + ingresso R$ 44; 'a partir de' 4–5/12/2026.",
+      "evidencia": "Mauá: Chalés Renovo R$ 710 (÷2 = R$ 355) + comida R$ 174 (proxy conforto Rio) + ingresso R$ 44; 'a partir de' 4–5/12/2026. Sem o passeio (issue #67): 575 − 44 = 531.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 720,
+      "valor": 676,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -736,7 +736,7 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Mauá: Pousada Vale das Hortensias ~R$ 1.000 em fim de semana de agosto/2026 (÷2 = R$ 500) + comida R$ 174 + ingresso R$ 44.",
+      "evidencia": "Mauá: Pousada Vale das Hortensias ~R$ 1.000 em fim de semana de agosto/2026 (÷2 = R$ 500) + comida R$ 174 + ingresso R$ 44. Sem o passeio (issue #67): 720 − 44 = 676.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     },
@@ -769,6 +769,32 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3304201. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.passeio": {
+      "valor": 44,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Pousada-Vista-Bonita-Visconde-de-Maua.515856.ksp",
+          "titulo": "Pousada Vista Bonita e hotéis em Visconde de Mauá – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-de-janeiro/alimentacao",
+          "titulo": "Alimentação no Rio de Janeiro – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/guia-parque-nacional-de-itatiaia/",
+          "titulo": "Guia completo para visitar o Parque Nacional de Itatiaia – Catraca Livre",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ingresso do Parque Nacional em Mauá, R$ 44 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-11"
     }

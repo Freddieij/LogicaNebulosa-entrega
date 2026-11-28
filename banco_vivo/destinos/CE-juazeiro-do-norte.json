@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-14",
-  "atualizado_em": "2026-11-14",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 307928,
@@ -847,6 +847,32 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2307304. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/juazeiro-do-norte",
+          "titulo": "Hotéis em Juazeiro do Norte – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza/alimentacao",
+          "titulo": "Alimentação em Fortaleza – Quanto Custa Viajar (abr/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Juazeiro_do_Norte",
+          "titulo": "Juazeiro do Norte – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Horto e Memorial sem ingresso, 2025-2026. (Separado de custo.diaria.economico.baixa, issue #67.)",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     }

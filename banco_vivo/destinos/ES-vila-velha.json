@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-14",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 510512,
@@ -662,7 +662,7 @@
       "sessao": "coleta-04"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 180,
+      "valor": 150,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -683,12 +683,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Orla (Praia da Costa/Itapuã): hotel 1*/kitnet R$ 180/2 (R$ 90; momondo 1* R$ 180) + comida R$ 58 (QCV Vitória, proxy) + barco às ilhas R$ 30; 2025–26.",
+      "evidencia": "Orla (Praia da Costa/Itapuã): hotel 1*/kitnet R$ 180/2 (R$ 90; momondo 1* R$ 180) + comida R$ 58 (QCV Vitória, proxy) + barco às ilhas R$ 30; 2025–26. Sem o passeio (issue #67): 180 − 30 = 150.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-04"
     },
     "custo.diaria.economico.alta": {
-      "valor": 235,
+      "valor": 205,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -709,12 +709,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Orla: hotel simples ~R$ 290/2 (R$ 145; dezembro +83% sobre agosto) + comida R$ 60 (proxy) + barco R$ 30; alta estimada; 2025–26.",
+      "evidencia": "Orla: hotel simples ~R$ 290/2 (R$ 145; dezembro +83% sobre agosto) + comida R$ 60 (proxy) + barco R$ 30; alta estimada; 2025–26. Sem o passeio (issue #67): 235 − 30 = 205.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-04"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 335,
+      "valor": 275,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -745,12 +745,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Orla: hotel 3* R$ 370/2 (R$ 185; Tulip Inn R$ 369, Hotel da Praia R$ 362) + comida R$ 90 (QCV Vitória, proxy) + Chocotour R$ 30 + barco às ilhas R$ 30; 2025–26.",
+      "evidencia": "Orla: hotel 3* R$ 370/2 (R$ 185; Tulip Inn R$ 369, Hotel da Praia R$ 362) + comida R$ 90 (QCV Vitória, proxy) + Chocotour R$ 30 + barco às ilhas R$ 30; 2025–26. Sem o passeio (issue #67): 335 − 60 = 275.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-04"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 460,
+      "valor": 400,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -776,12 +776,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Orla: hotel 3* ~R$ 600/2 (R$ 300; dezembro média R$ 691) + comida R$ 100 (proxy) + Chocotour e barco R$ 60; alta estimada; 2025–26.",
+      "evidencia": "Orla: hotel 3* ~R$ 600/2 (R$ 300; dezembro média R$ 691) + comida R$ 100 (proxy) + Chocotour e barco R$ 60; alta estimada; 2025–26. Sem o passeio (issue #67): 460 − 60 = 400.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-04"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 470,
+      "valor": 410,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -807,12 +807,12 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Topo local, não é luxo: Quality Suites/Itaparica Praia ~R$ 550/2 (R$ 275; momondo R$ 470–595) + comida R$ 135 (QCV conforto, proxy) + passeios R$ 60; 2025–26.",
+      "evidencia": "Topo local, não é luxo: Quality Suites/Itaparica Praia ~R$ 550/2 (R$ 275; momondo R$ 470–595) + comida R$ 135 (QCV conforto, proxy) + passeios R$ 60; 2025–26. Sem o passeio (issue #67): 470 − 60 = 410.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-04"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 660,
+      "valor": 600,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -833,13 +833,49 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Topo local, não é luxo: hotel de orla ~R$ 900/2 (R$ 450; alta estimada) + comida R$ 150 (proxy) + passeios R$ 60; 2025–26.",
+      "evidencia": "Topo local, não é luxo: hotel de orla ~R$ 900/2 (R$ 450; alta estimada) + comida R$ 150 (proxy) + passeios R$ 60; 2025–26. Sem o passeio (issue #67): 660 − 60 = 600.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-04"
     },
     "extra.taxas_obrigatorias": {
       "valor": null,
       "motivo": "Nenhuma taxa municipal de visitação por pessoa encontrada para Vila Velha nas fontes consultadas.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/vila-velha",
+          "titulo": "Hotéis em Vila Velha (ES) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/vila-velha/Praia-da-Costa.mhd868096.ksp",
+          "titulo": "Hotéis na Praia da Costa, Vila Velha – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+          "titulo": "Alimentação em Vitória – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodopara.com.br/diario-de-bordo/um-doce-passeio-pela-historia-dos-chocolates-garoto/",
+          "titulo": "Um doce passeio pela história dos Chocolates Garoto – Diário do Pará",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/vila-velha-es/",
+          "titulo": "O que fazer em Vila Velha ES – Viagens e Caminhos",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Chocotour (R$ 30) mais barco às ilhas (R$ 30), R$ 60 por pessoa (2025-26). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-04"
     }

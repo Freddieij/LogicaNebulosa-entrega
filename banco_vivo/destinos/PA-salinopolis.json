@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 49140,
@@ -578,7 +578,7 @@
       "sessao": "lote-09"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 185,
+      "valor": 170,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -599,12 +599,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Atalaia/sede, preços 2024-26: hotel simples ~R$ 200 p/2 (R$ 100; QVM mai/2024) + comida R$ 70 (mercado municipal) + travessia Espadarte R$ 15.",
+      "evidencia": "Atalaia/sede, preços 2024-26: hotel simples ~R$ 200 p/2 (R$ 100; QVM mai/2024) + comida R$ 70 (mercado municipal) + travessia Espadarte R$ 15. Sem o passeio (issue #67): 185 − 15 = 170.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.economico.alta": {
-      "valor": 320,
+      "valor": 305,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -625,12 +625,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Atalaia/sede, preços 2024-26: pousada no Farol Velho R$ 200–250 por pessoa no Réveillon 2025/26 (~R$ 225) + comida R$ 80 + travessia R$ 15.",
+      "evidencia": "Atalaia/sede, preços 2024-26: pousada no Farol Velho R$ 200–250 por pessoa no Réveillon 2025/26 (~R$ 225) + comida R$ 80 + travessia R$ 15. Sem o passeio (issue #67): 320 − 15 = 305.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 335,
+      "valor": 320,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -656,12 +656,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Atalaia/sede, preços 2024-26: hotel 3 estrelas/pousada ~R$ 380 p/2 (R$ 190; QVM R$ 250–410) + comida R$ 130 + travessia R$ 15.",
+      "evidencia": "Atalaia/sede, preços 2024-26: hotel 3 estrelas/pousada ~R$ 380 p/2 (R$ 190; QVM R$ 250–410) + comida R$ 130 + travessia R$ 15. Sem o passeio (issue #67): 335 − 15 = 320.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 565,
+      "valor": 550,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -682,12 +682,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Atalaia/sede, preços 2024-26: intermediárias R$ 700–900 p/casal no Réveillon (~R$ 800 → R$ 400) + comida R$ 150 (barracas caras) + travessia R$ 15.",
+      "evidencia": "Atalaia/sede, preços 2024-26: intermediárias R$ 700–900 p/casal no Réveillon (~R$ 800 → R$ 400) + comida R$ 150 (barracas caras) + travessia R$ 15. Sem o passeio (issue #67): 565 − 15 = 550.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 535,
+      "valor": 520,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -713,12 +713,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Atalaia/sede, preços 2024-26: topo local, não luxo internacional (resorts Salinas Park/Premium R$ 450–580) ~R$ 600 p/2 (R$ 300) + comida R$ 220 + travessia R$ 15.",
+      "evidencia": "Atalaia/sede, preços 2024-26: topo local, não luxo internacional (resorts Salinas Park/Premium R$ 450–580) ~R$ 600 p/2 (R$ 300) + comida R$ 220 + travessia R$ 15. Sem o passeio (issue #67): 535 − 15 = 520.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1065,
+      "valor": 1050,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -739,7 +739,7 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Atalaia/sede, preços 2024-26: alta categoria até R$ 1.600+ p/casal no Réveillon 2025/26 (R$ 800) + comida R$ 250 + travessia R$ 15.",
+      "evidencia": "Atalaia/sede, preços 2024-26: alta categoria até R$ 1.600+ p/casal no Réveillon 2025/26 (R$ 800) + comida R$ 250 + travessia R$ 15. Sem o passeio (issue #67): 1065 − 15 = 1050.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
@@ -772,6 +772,37 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=1506203. Dados OSM de 2026-07-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.passeio": {
+      "valor": 15,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-salinopolis-no-para/",
+          "titulo": "Hotéis em Salinópolis no Pará – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/salinopolis",
+          "titulo": "Hotéis em Salinópolis – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/diario-de-bordo/o-outro-lado-de-salinas-praias-quase-desertas-e-sossego-fora-de-julho/",
+          "titulo": "O outro lado de Salinas: praias quase desertas fora de julho – Diário do Pará (2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/cotidiano/ponta-do-espadarte-conquista-turistas-em-salinas-com-encontro-entre-rio-e-mar-a-apenas-7-minutos-de-barco/",
+          "titulo": "Ponta do Espadarte conquista turistas em Salinas – Diário do Pará (17/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Travessia de barco para Espadarte, R$ 15 por pessoa (2024-26). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     }

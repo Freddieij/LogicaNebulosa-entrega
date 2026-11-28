@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 32015,
@@ -618,7 +618,7 @@
       "sessao": "lote-09"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 700,
+      "valor": 270,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -639,12 +639,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Atalaia/Coqueiro, preços 2026: pousada média ~R$ 300 p/2 (R$ 150) + comida R$ 120 (Numbeo) + passeio ao Delta R$ 430 (Civitatis R$ 420 + taxa R$ 10; sai de Parnaíba).",
+      "evidencia": "Atalaia/Coqueiro, preços 2026: pousada média ~R$ 300 p/2 (R$ 150) + comida R$ 120 (Numbeo) + passeio ao Delta R$ 430 (Civitatis R$ 420 + taxa R$ 10; sai de Parnaíba). Sem o passeio (issue #67): 700 − 430 = 270.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 860,
+      "valor": 430,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -665,12 +665,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Atalaia/Coqueiro, preços 2026: pousada média ~R$ 600 p/2 em dez/jan (R$ 300) + comida R$ 130 + passeio ao Delta R$ 430.",
+      "evidencia": "Atalaia/Coqueiro, preços 2026: pousada média ~R$ 600 p/2 em dez/jan (R$ 300) + comida R$ 130 + passeio ao Delta R$ 430. Sem o passeio (issue #67): 860 − 430 = 430.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 960,
+      "valor": 530,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -691,12 +691,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Atalaia/Coqueiro, preços 2026: topo local, não luxo (Aimberê Eco Resort R$ 658) = R$ 330 + comida R$ 200 (Numbeo) + passeio ao Delta R$ 430.",
+      "evidencia": "Atalaia/Coqueiro, preços 2026: topo local, não luxo (Aimberê Eco Resort R$ 658) = R$ 330 + comida R$ 200 (Numbeo) + passeio ao Delta R$ 430. Sem o passeio (issue #67): 960 − 430 = 530.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1300,
+      "valor": 870,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -717,7 +717,7 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Atalaia/Coqueiro, preços 2026: topo local ~R$ 1.300 p/2 em dez/jan (~2x, momondo) = R$ 650 + comida R$ 220 + passeio ao Delta R$ 430.",
+      "evidencia": "Atalaia/Coqueiro, preços 2026: topo local ~R$ 1.300 p/2 em dez/jan (~2x, momondo) = R$ 650 + comida R$ 220 + passeio ao Delta R$ 430. Sem o passeio (issue #67): 1300 − 430 = 870.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     },
@@ -750,6 +750,32 @@
         }
       ],
       "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2205706. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.passeio": {
+      "valor": 430,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/luis-correia",
+          "titulo": "Hotéis em Luís Correia – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+          "titulo": "Cost of Living in Brazil – Numbeo (média nacional)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.civitatis.com/br/parnaiba/delta-parnaiba-ilha-canarias-morro-meio/",
+          "titulo": "Passeio pelo Delta do Parnaíba – Civitatis",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeio ao Delta (Civitatis R$ 420 + taxa R$ 10), R$ 430 por pessoa, saindo de Parnaíba (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     }

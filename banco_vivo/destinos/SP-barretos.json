@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 127276,
@@ -582,7 +582,7 @@
       "sessao": "lote-14"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 423,
+      "valor": 273,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -603,12 +603,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Ibis Styles R$ 236/2 (118; momondo, 2026) + alimentação R$ 155 (almoço R$ 45 + jantar médio R$ 102,50 + cappuccino; Numbeo Ribeirão Preto) + passeio R$ 150 (Barretos Country Thermas Park, inteira; preço de data não informada).",
+      "evidencia": "Ibis Styles R$ 236/2 (118; momondo, 2026) + alimentação R$ 155 (almoço R$ 45 + jantar médio R$ 102,50 + cappuccino; Numbeo Ribeirão Preto) + passeio R$ 150 (Barretos Country Thermas Park, inteira; preço de data não informada). Sem o passeio (issue #67): 423 − 150 = 273.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-14"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 716,
+      "valor": 566,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -624,12 +624,12 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local, resort: Barretos Country Park & Resort R$ 703/2 (351,5; momondo, categoria não confirmada) + alimentação R$ 214 (2 refeições médias + cappuccino; Numbeo Ribeirão Preto) + passeio R$ 150 (Thermas Park). Preços de 2026.",
+      "evidencia": "Topo local, resort: Barretos Country Park & Resort R$ 703/2 (351,5; momondo, categoria não confirmada) + alimentação R$ 214 (2 refeições médias + cappuccino; Numbeo Ribeirão Preto) + passeio R$ 150 (Thermas Park). Preços de 2026. Sem o passeio (issue #67): 716 − 150 = 566.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-14"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 1810,
+      "valor": 1660,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -650,7 +650,7 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Moderado em agosto (Festa do Peão): média de diária momondo em agosto R$ 3.010 (+495%; pode estar inflada por poucas ofertas) /2 (1.505) + alimentação R$ 155 + passeio R$ 150 (Thermas Park, sem data). Preço de 2026.",
+      "evidencia": "Moderado em agosto (Festa do Peão): média de diária momondo em agosto R$ 3.010 (+495%; pode estar inflada por poucas ofertas) /2 (1.505) + alimentação R$ 155 + passeio R$ 150 (Thermas Park, sem data). Preço de 2026. Sem o passeio (issue #67): 1810 − 150 = 1660.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-14"
     },
@@ -672,11 +672,11 @@
         }
       ],
       "evidencia": "Derivado (R3, issue #22): baixa 136 × fator 3.00 (razão alta/baixa observada no próprio destino).",
-      "coletado_em": "2026-11-27",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 2148,
+      "valor": 1698,
       "unidade": "R$_pessoa_dia",
       "metodo": "derivado",
       "confianca": 0.3,
@@ -692,9 +692,35 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Derivado (R3, issue #22): baixa 716 × fator 3.00 (razão alta/baixa observada no próprio destino).",
-      "coletado_em": "2026-11-27",
+      "evidencia": "Derivado (R3, issue #22): baixa 566 × fator 3.00 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 150,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barretos",
+          "titulo": "Hotéis em Barretos – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+          "titulo": "Custo de vida em Ribeirão Preto – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-barretos-em-sao-paulo/",
+          "titulo": "Hotéis em Barretos – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ingresso inteira do Barretos Country Thermas Park, R$ 150 por pessoa (data não informada, 2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q1637488 (P625)."

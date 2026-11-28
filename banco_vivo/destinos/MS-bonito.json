@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 25294,
@@ -578,7 +578,7 @@
       "sessao": "coleta-01"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 325,
+      "valor": 205,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.5,
@@ -599,12 +599,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Pousada R$ 271–320/noite p/2 c/ café (R$ 150) + almoço e jantar baratos R$ 55 + Gruta do Lago Azul R$ 120 (baixa 2026).",
+      "evidencia": "Pousada R$ 271–320/noite p/2 c/ café (R$ 150) + almoço e jantar baratos R$ 55 + Gruta do Lago Azul R$ 120 (baixa 2026). Sem o passeio (issue #67): 325 − 120 = 205.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.economico.alta": {
-      "valor": 425,
+      "valor": 245,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -625,12 +625,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Pousada ~R$ 380/noite p/2 na alta (R$ 190, estimado) + refeições R$ 55 + Gruta do Lago Azul R$ 180 (alta 2026).",
+      "evidencia": "Pousada ~R$ 380/noite p/2 na alta (R$ 190, estimado) + refeições R$ 55 + Gruta do Lago Azul R$ 180 (alta 2026). Sem o passeio (issue #67): 425 − 180 = 245.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 685,
+      "valor": 336,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.5,
@@ -651,12 +651,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Hotel R$ 452–573/noite p/2 (R$ 255) + refeições R$ 80 + flutuação Rio Sucuri R$ 349 (baixa 2026); transporte ao atrativo à parte.",
+      "evidencia": "Hotel R$ 452–573/noite p/2 (R$ 255) + refeições R$ 80 + flutuação Rio Sucuri R$ 349 (baixa 2026); transporte ao atrativo à parte. Sem o passeio (issue #67): 685 − 349 = 336.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 845,
+      "valor": 407,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -677,12 +677,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Hotel ~R$ 650/noite p/2 na alta (R$ 325, estimado) + refeições R$ 80 + Rio Sucuri R$ 438 (alta 2026).",
+      "evidencia": "Hotel ~R$ 650/noite p/2 na alta (R$ 325, estimado) + refeições R$ 80 + Rio Sucuri R$ 438 (alta 2026). Sem o passeio (issue #67): 845 − 438 = 407.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 1200,
+      "valor": 730,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -698,12 +698,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Resort R$ 995–1.210/noite p/2 (R$ 550) + refeições R$ 180 (julgamento) + flutuação Rio da Prata R$ 470 (baixa 2026).",
+      "evidencia": "Resort R$ 995–1.210/noite p/2 (R$ 550) + refeições R$ 180 (julgamento) + flutuação Rio da Prata R$ 470 (baixa 2026). Sem o passeio (issue #67): 1200 − 470 = 730.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1450,
+      "valor": 880,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -719,7 +719,7 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Resort ~R$ 1.400/noite p/2 na alta (R$ 700, estimado) + refeições R$ 180 + Rio da Prata R$ 570 (alta 2026).",
+      "evidencia": "Resort ~R$ 1.400/noite p/2 na alta (R$ 700, estimado) + refeições R$ 180 + Rio da Prata R$ 570 (alta 2026). Sem o passeio (issue #67): 1450 − 570 = 880.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     },
@@ -736,6 +736,32 @@
         }
       ],
       "evidencia": "Taxa de Conservação Ambiental: R$ 15 por pessoa por dia de estada desde 20/12/2025; isentos crianças até 7 anos, moradores e trabalhadores.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.passeio": {
+      "valor": 349,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://maladeaventuras.com/melhores-pousadas-em-bonito/",
+          "titulo": "Melhores Pousadas em Bonito – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/bonito/alimentacao",
+          "titulo": "Alimentação em Bonito – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/passeios-em-bonito-ms/",
+          "titulo": "Passeios em Bonito: 50 opções para seu roteiro (preços 2026) – Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Flutuação no Rio Sucuri, R$ 349 por pessoa (baixa temporada 2026); transporte ao atrativo à parte. (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     }

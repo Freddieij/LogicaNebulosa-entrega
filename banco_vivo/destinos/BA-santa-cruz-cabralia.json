@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-13",
-  "atualizado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 31148,
@@ -677,7 +677,7 @@
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.baixa": {
-      "valor": 360,
+      "valor": 167,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -698,12 +698,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Coroa Vermelha/Mutary: hotel simples R$ 180/2 (R$ 90; Porto Bali/Sued's ~R$ 175 em 2022) + comida R$ 80 + Coroa Alta R$ 193; preços 2022–2026.",
+      "evidencia": "Coroa Vermelha/Mutary: hotel simples R$ 180/2 (R$ 90; Porto Bali/Sued's ~R$ 175 em 2022) + comida R$ 80 + Coroa Alta R$ 193; preços 2022–2026. Sem o passeio (issue #67): 360 − 193 = 167.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.economico.alta": {
-      "valor": 430,
+      "valor": 237,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -719,12 +719,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Coroa Vermelha: hotel simples R$ 300/2 (R$ 150; Mundi: 3* fim de semana R$ 529) + comida R$ 90 + Coroa Alta R$ 193; preços 2026.",
+      "evidencia": "Coroa Vermelha: hotel simples R$ 300/2 (R$ 150; Mundi: 3* fim de semana R$ 529) + comida R$ 90 + Coroa Alta R$ 193; preços 2026. Sem o passeio (issue #67): 430 − 193 = 237.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.baixa": {
-      "valor": 570,
+      "valor": 377,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.4,
@@ -745,12 +745,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Santo André: pousada R$ 450/2 (R$ 225; Vila Araticum/Casa Oribá, baixa, 2026) + comida R$ 150 (R$ 100+/casal por refeição) + Coroa Alta R$ 193.",
+      "evidencia": "Santo André: pousada R$ 450/2 (R$ 225; Vila Araticum/Casa Oribá, baixa, 2026) + comida R$ 150 (R$ 100+/casal por refeição) + Coroa Alta R$ 193. Sem o passeio (issue #67): 570 − 193 = 377.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 690,
+      "valor": 497,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -771,12 +771,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Santo André/Mutá: pousada R$ 650/2 (R$ 325; Sítio das Jaqueiras 2026; Príncipe do Mutá R$ 520 em 2023) + comida R$ 170 + Coroa Alta R$ 193.",
+      "evidencia": "Santo André/Mutá: pousada R$ 650/2 (R$ 325; Sítio das Jaqueiras 2026; Príncipe do Mutá R$ 520 em 2023) + comida R$ 170 + Coroa Alta R$ 193. Sem o passeio (issue #67): 690 − 193 = 497.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.baixa": {
-      "valor": 1190,
+      "valor": 997,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -792,12 +792,12 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Santo André: Vila Angatu R$ 1.789/2 (R$ 895, meia pensão) + almoço R$ 100 + Coroa Alta R$ 193; preços 2026, temporada não informada.",
+      "evidencia": "Santo André: Vila Angatu R$ 1.789/2 (R$ 895, meia pensão) + almoço R$ 100 + Coroa Alta R$ 193; preços 2026, temporada não informada. Sem o passeio (issue #67): 1190 − 193 = 997.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 1690,
+      "valor": 1497,
       "unidade": "R$_pessoa_dia",
       "metodo": "pesquisa_web",
       "confianca": 0.3,
@@ -818,7 +818,33 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Santo André: Campo Bahia 5* 'a partir de' R$ 2.400/2 (R$ 1.200, com café) + comida R$ 300 + Coroa Alta R$ 193; 2026; alta real deve ser maior.",
+      "evidencia": "Santo André: Campo Bahia 5* 'a partir de' R$ 2.400/2 (R$ 1.200, com café) + comida R$ 300 + Coroa Alta R$ 193; 2026; alta real deve ser maior. Sem o passeio (issue #67): 1690 − 193 = 1497.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 193,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.essemundoenosso.com.br/onde-ficar-em-santo-andre-na-bahia/",
+          "titulo": "Onde ficar em Santo André na Bahia – Esse Mundo é Nosso (atualizado 08/07/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.buenasdicas.com/dicas-viagem-santo-andre-bahia-14218/",
+          "titulo": "Viagem a Santo André, Bahia – Buenas Dicas (atualizado 09/07/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.civitatis.com/pt/porto-seguro/excursao-parque-marinho-coroa-alta/",
+          "titulo": "Excursão ao Parque Marinho de Coroa Alta – Civitatis",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio à Coroa Alta, R$ 193 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }
