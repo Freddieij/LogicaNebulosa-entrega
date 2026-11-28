@@ -1,5 +1,6 @@
 ﻿destino;atributo;manual;vivo;diferenca;unidade;confianca_vivo;imputado_no_vivo
 Jericoacoara;seguranca;8,0000;3,9864;-4,0136;pontos 0-10;0,7250;False
+Chapada Diamantina;tipo.serra;8,0000;4,0000;-4,0000;pontos 0-10;0,7000;False
 Chapada Diamantina;transporte;4,0000;7,6960;3,6960;pontos 0-10;0,7500;False
 Arraial do Cabo;transporte;5,0000;8,6660;3,6660;pontos 0-10;0,7500;False
 Bonito;transporte;5,0000;8,2907;3,2907;pontos 0-10;0,7000;False
@@ -24,12 +25,12 @@ Jericoacoara;atividade.barco;6,0000;4,0000;-2,0000;pontos 0-10;0,4000;False
 Porto de Galinhas;tipo.natureza;5,0000;7,0000;2,0000;pontos 0-10;0,5000;False
 Porto de Galinhas;tipo.cidade;2,0000;4,0000;2,0000;pontos 0-10;0,4000;False
 Porto de Galinhas;atividade.noturna;5,0000;7,0000;2,0000;pontos 0-10;0,4000;False
+Paraty;tipo.serra;6,0000;4,0000;-2,0000;pontos 0-10;0,4000;False
 Paraty;tipo.cidade;7,0000;9,0000;2,0000;pontos 0-10;0,6000;False
 Rio de Janeiro;tipo.natureza;6,0000;8,0000;2,0000;pontos 0-10;0,6000;False
 Rio de Janeiro;passeio.familia;6,0000;8,0000;2,0000;pontos 0-10;0,4000;False
 Gramado;tipo.cidade;7,0000;9,0000;2,0000;pontos 0-10;0,6000;False
 Campos do Jordão;atividade.radical;5,0000;7,0000;2,0000;pontos 0-10;0,6000;False
-Chapada Diamantina;tipo.serra;8,0000;10,0000;2,0000;pontos 0-10;0,7000;False
 Chapada Diamantina;atividade.mergulho;5,0000;7,0000;2,0000;pontos 0-10;0,5000;False
 Chapada dos Veadeiros;atividade.barco;0,0000;2,0000;2,0000;pontos 0-10;0,4000;False
 Ouro Preto;atividade.radical;3,0000;5,0000;2,0000;pontos 0-10;0,4000;False
@@ -99,7 +100,6 @@ Arraial do Cabo;atividade.radical;4,0000;3,0000;-1,0000;pontos 0-10;0,3000;False
 Arraial do Cabo;atividade.noturna;5,0000;4,0000;-1,0000;pontos 0-10;0,5000;False
 Arraial do Cabo;passeio.familia;7,0000;8,0000;1,0000;pontos 0-10;0,3000;False
 Arraial do Cabo;passeio.amigos;9,0000;8,0000;-1,0000;pontos 0-10;0,3000;False
-Paraty;tipo.serra;6,0000;5,0000;-1,0000;pontos 0-10;0,4000;False
 Paraty;tipo.natureza;8,0000;9,0000;1,0000;pontos 0-10;0,6000;False
 Paraty;atividade.trilha;8,0000;7,0000;-1,0000;pontos 0-10;0,5000;False
 Paraty;atividade.mergulho;5,0000;6,0000;1,0000;pontos 0-10;0,5000;False
@@ -109,6 +109,7 @@ Paraty;passeio.sozinho;7,0000;6,0000;-1,0000;pontos 0-10;0,4000;False
 Paraty;passeio.casal;9,0000;10,0000;1,0000;pontos 0-10;0,5000;False
 Paraty;passeio.amigos;8,0000;7,0000;-1,0000;pontos 0-10;0,4000;False
 Rio de Janeiro;tipo.praia;8,0000;9,0000;1,0000;pontos 0-10;0,6000;False
+Rio de Janeiro;tipo.serra;5,0000;4,0000;-1,0000;pontos 0-10;0,4000;False
 Rio de Janeiro;beleza;9,0000;10,0000;1,0000;pontos 0-10;0,8000;False
 Rio de Janeiro;passeio.casal;8,0000;9,0000;1,0000;pontos 0-10;0,4000;False
 Gramado;tipo.serra;9,0000;10,0000;1,0000;pontos 0-10;0,7000;False
@@ -287,7 +288,6 @@ Paraty;custo.moderado.baixa;320,0000;475,0000;48,4375;% (custo);0,4000;False
 Paraty;custo.moderado.alta;448,0000;610,0000;36,1607;% (custo);0,4000;False
 Paraty;custo.luxo.baixa;750,0000;1000,0000;33,3333;% (custo);0,4000;False
 Paraty;custo.luxo.alta;1050,0000;1200,0000;14,2857;% (custo);0,4000;False
-Rio de Janeiro;tipo.serra;5,0000;5,0000;0,0000;pontos 0-10;0,4000;False
 Rio de Janeiro;tipo.cidade;10,0000;10,0000;0,0000;pontos 0-10;0,8000;False
 Rio de Janeiro;atividade.trilha;8,0000;8,0000;0,0000;pontos 0-10;0,6000;False
 Rio de Janeiro;atividade.mergulho;4,0000;4,0000;0,0000;pontos 0-10;0,5000;False

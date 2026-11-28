@@ -1,0 +1,108 @@
+﻿persona;item;id;destino;uf;ajustado;artigo;sorteado;posicao_ajustado;score_ajustado;posicao_artigo;score_artigo
+Helena;1;RS-torres;Torres;RS;não;sim;não;52;14,3946;3;15,9998
+Helena;2;MT-chapada-dos-guimaraes;Chapada dos Guimarães;MT;sim;não;não;3;16,0000;33;15,9995
+Helena;3;RJ-ilha-grande;Ilha Grande;RJ;sim;sim;não;1;16,4709;1;16,5027
+Helena;4;SP-ilhabela;Ilhabela;SP;sim;sim;não;5;16,0000;5;16,0000
+Helena;5;MT-sorriso;Sorriso;MT;não;não;sim;410;9,8523;388;8,1895
+Helena;6;MG-itajuba;Itajubá;MG;não;não;sim;234;12,2468;247;11,9634
+Helena;7;SP-salto;Salto;SP;não;não;sim;226;12,2892;264;11,8989
+Helena;8;RS-capao-da-canoa;Capão da Canoa;RS;não;não;sim;78;13,9019;292;11,6589
+Helena;9;RJ-rio-de-janeiro;Rio de Janeiro;RJ;sim;sim;não;4;16,0000;4;16,0000
+Helena;10;PE-fernando-de-noronha;Fernando de Noronha;PE;sim;sim;não;2;16,0000;2;16,0000
+Helena;11;PA-maraba;Marabá;PA;não;não;sim;374;10,4918;280;11,7535
+Rafael;1;BA-santa-cruz-cabralia;Santa Cruz Cabrália;BA;não;não;sim;394;10,5717;335;11,2276
+Rafael;2;MG-sete-lagoas;Sete Lagoas;MG;não;não;sim;123;14,3733;58;15,9982
+Rafael;3;BA-mata-de-sao-joao;Mata de São João;BA;não;não;sim;364;11,5600;145;12,0069
+Rafael;4;GO-pirenopolis;Pirenópolis;GO;não;sim;não;88;14,7085;5;16,0249
+Rafael;5;MG-santana-do-riacho;Santana do Riacho;MG;sim;não;não;5;16,3665;11;16,0000
+Rafael;6;MT-barra-do-garcas;Barra do Garças;MT;sim;sim;não;1;17,3183;3;16,0581
+Rafael;7;SP-santo-andre;Santo André;SP;não;sim;não;9;16,1709;4;16,0456
+Rafael;8;RJ-teresopolis;Teresópolis;RJ;sim;não;não;2;16,6801;8;16,0116
+Rafael;9;BA-chapada-diamantina;Chapada Diamantina;BA;sim;não;não;4;16,3863;7;16,0131
+Rafael;10;CE-sobral;Sobral;CE;não;não;sim;278;13,1313;213;12,0000
+Rafael;11;SP-mogi-das-cruzes;Mogi das Cruzes;SP;não;sim;não;15;16,0678;1;17,1139
+Rafael;12;MT-chapada-dos-guimaraes;Chapada dos Guimarães;MT;sim;não;não;3;16,4714;10;16,0000
+Rafael;13;MG-serro;Serro;MG;não;sim;não;8;16,1832;2;16,1442
+Rafael;14;PA-braganca;Bragança;PA;não;não;sim;346;11,9969;323;11,5932
+Kauã;1;SP-peruibe;Peruíbe;SP;não;não;sim;40;15,2642;82;14,9281
+Kauã;2;PE-fernando-de-noronha;Fernando de Noronha;PE;não;sim;não;11;16,0000;4;16,0000
+Kauã;3;MG-uba;Ubá;MG;não;não;sim;299;12,7014;394;8,0000
+Kauã;4;MA-lencois-maranhenses;Lençóis Maranhenses;MA;não;sim;não;12;16,0000;5;16,0000
+Kauã;5;SP-sao-bento-do-sapucai;São Bento do Sapucaí;SP;sim;não;não;1;17,5617;9;16,0000
+Kauã;6;CE-sobral;Sobral;CE;não;não;sim;109;14,7704;241;11,6341
+Kauã;7;MG-sao-thome-das-letras;São Thomé das Letras;MG;não;sim;não;34;15,6138;1;16,1442
+Kauã;8;SP-paulinia;Paulínia;SP;não;não;sim;286;12,8026;316;8,7348
+Kauã;9;SP-sao-luis-do-paraitinga;São Luís do Paraitinga;SP;não;sim;não;10;16,0000;3;16,0000
+Kauã;10;MT-chapada-dos-guimaraes;Chapada dos Guimarães;MT;não;sim;não;7;16,0000;2;16,0000
+Kauã;11;MG-ouro-preto;Ouro Preto;MG;sim;não;não;4;16,0432;58;15,9820
+Kauã;12;SC-blumenau;Blumenau;SC;sim;não;não;5;16,0273;83;14,8781
+Kauã;13;GO-pirenopolis;Pirenópolis;GO;sim;não;não;2;16,1455;23;16,0000
+Kauã;14;BA-chapada-diamantina;Chapada Diamantina;BA;sim;não;não;3;16,1191;12;16,0001
+Kauã;15;SP-piracicaba;Piracicaba;SP;não;não;sim;244;13,0890;249;11,3978
+Beatriz;1;MA-sao-luis;São Luís;MA;sim;não;não;1;17,2636;20;16,0000
+Beatriz;2;MS-tres-lagoas;Três Lagoas;MS;não;não;sim;228;13,1831;233;12,0000
+Beatriz;3;SP-avare;Avaré;SP;não;não;sim;254;12,9496;372;11,4883
+Beatriz;4;RJ-rio-de-janeiro;Rio de Janeiro;RJ;não;sim;não;10;16,0000;3;16,0000
+Beatriz;5;SC-florianopolis;Florianópolis;SC;sim;sim;não;2;17,2092;2;16,1036
+Beatriz;6;CE-aracati;Aracati;CE;não;não;sim;26;15,0781;18;16,0000
+Beatriz;7;CE-fortaleza;Fortaleza;CE;sim;não;não;5;16,2971;11;16,0000
+Beatriz;8;SC-balneario-camboriu;Balneário Camboriú;SC;sim;sim;não;4;16,3793;1;16,1796
+Beatriz;9;GO-goias;Goiás;GO;não;não;sim;34;15,0152;129;12,6024
+Beatriz;10;MG-diamantina;Diamantina;MG;não;sim;não;40;14,9129;4;15,9999
+Beatriz;11;PE-olinda;Olinda;PE;sim;não;não;3;16,5339;8;16,0000
+Beatriz;12;BA-salvador;Salvador;BA;não;sim;não;9;16,1492;5;16,0000
+Beatriz;13;MG-sao-joao-nepomuceno;São João Nepomuceno;MG;não;não;sim;384;11,6276;242;12,0000
+Cida;1;PR-sao-jose-dos-pinhais;São José dos Pinhais;PR;não;não;sim;313;13,1617;311;12,0000
+Cida;2;SP-socorro;Socorro;SP;não;sim;não;18;16,0665;5;16,0000
+Cida;3;SP-santo-antonio-do-pinhal;Santo Antônio do Pinhal;SP;sim;não;não;5;16,5106;19;16,0000
+Cida;4;SP-sao-luis-do-paraitinga;São Luís do Paraitinga;SP;não;sim;não;28;16,0000;4;16,0000
+Cida;5;SP-guaruja;Guarujá;SP;não;não;sim;269;13,7676;93;15,5513
+Cida;6;MG-sao-thome-das-letras;São Thomé das Letras;MG;não;sim;não;55;15,7444;2;16,0875
+Cida;7;BA-chapada-diamantina;Chapada Diamantina;BA;sim;não;não;3;16,6553;25;16,0000
+Cida;8;SC-blumenau;Blumenau;SC;sim;não;não;4;16,5224;13;15,9999
+Cida;9;MG-ouro-preto;Ouro Preto;MG;sim;não;não;2;16,7769;9;16,0000
+Cida;10;SP-sao-bento-do-sapucai;São Bento do Sapucaí;SP;sim;não;não;1;17,1222;14;16,0000
+Cida;11;PR-araucaria;Araucária;PR;não;não;sim;310;13,1808;349;11,9226
+Cida;12;PE-fernando-de-noronha;Fernando de Noronha;PE;não;não;sim;87;15,1500;80;15,7422
+Cida;13;RS-caxias-do-sul;Caxias do Sul;RS;não;sim;não;107;14,9323;3;16,0184
+Cida;14;BA-paulo-afonso;Paulo Afonso;BA;não;não;sim;297;13,3766;298;12,0001
+Cida;15;MG-serro;Serro;MG;não;sim;não;6;16,2430;1;16,2125
+Thiago;1;ES-linhares;Linhares;ES;sim;não;não;5;16,1545;45;16,0000
+Thiago;2;ES-vila-velha;Vila Velha;ES;não;não;sim;33;15,0875;73;15,8708
+Thiago;3;MS-corumba;Corumbá;MS;não;não;sim;12;15,6628;56;15,9992
+Thiago;4;BA-itacare;Itacaré;BA;não;sim;não;54;14,9425;3;16,4684
+Thiago;5;PE-fernando-de-noronha;Fernando de Noronha;PE;não;não;sim;55;14,9325;60;15,9966
+Thiago;6;MG-santana-do-riacho;Santana do Riacho;MG;sim;não;não;1;17,3666;15;16,0000
+Thiago;7;RS-torres;Torres;RS;não;sim;não;18;15,3451;1;17,9126
+Thiago;8;MT-pocone;Poconé;MT;sim;não;não;3;16,7368;10;16,0000
+Thiago;9;BA-chapada-diamantina;Chapada Diamantina;BA;sim;sim;não;2;16,7965;5;16,0535
+Thiago;10;BA-porto-seguro;Porto Seguro;BA;não;sim;não;25;15,1554;4;16,3986
+Thiago;11;RS-novo-hamburgo;Novo Hamburgo;RS;não;não;sim;178;13,8041;218;11,9988
+Thiago;12;RN-tibau-do-sul;Tibau do Sul;RN;não;sim;não;34;15,0836;2;16,8144
+Thiago;13;SC-garopaba;Garopaba;SC;sim;não;não;4;16,3834;61;15,9972
+Thiago;14;CE-cascavel;Cascavel;CE;não;não;sim;379;11,5971;269;11,8134
+Juliana;1;SP-bertioga;Bertioga;SP;não;sim;não;64;15,3009;4;17,8843
+Juliana;2;RJ-campos-dos-goytacazes;Campos dos Goytacazes;RJ;não;não;sim;191;14,3507;188;13,4822
+Juliana;3;SC-balneario-picarras;Balneário Piçarras;SC;sim;não;não;5;16,5905;15;16,0456
+Juliana;4;PR-guaratuba;Guaratuba;PR;não;sim;não;62;15,3271;2;18,2100
+Juliana;5;SP-guaruja;Guarujá;SP;sim;não;não;1;17,0962;6;17,1109
+Juliana;6;SC-sao-francisco-do-sul;São Francisco do Sul;SC;sim;sim;não;3;16,8126;1;18,4855
+Juliana;7;ES-cariacica;Cariacica;ES;não;não;sim;334;12,7284;410;8,0000
+Juliana;8;BA-valenca;Valença;BA;não;não;sim;378;12,2872;372;10,3235
+Juliana;9;PR-telemaco-borba;Telêmaco Borba;PR;não;não;sim;413;10,7717;420;8,0003
+Juliana;10;SC-itapema;Itapema;SC;não;sim;não;6;16,5597;5;17,1414
+Juliana;11;SP-peruibe;Peruíbe;SP;sim;sim;não;2;16,8131;3;18,0695
+Juliana;12;PA-salinopolis;Salinópolis;PA;não;não;sim;90;15,0509;38;16,0000
+Juliana;13;MT-barra-do-garcas;Barra do Garças;MT;sim;não;não;4;16,5920;14;16,0456
+Paulo;1;BA-feira-de-santana;Feira de Santana;BA;não;não;sim;190;15,1068;360;11,9405
+Paulo;2;SP-lencois-paulista;Lençóis Paulista;SP;não;não;sim;261;14,5471;295;12,0000
+Paulo;3;MG-santa-barbara;Santa Bárbara;MG;não;não;sim;6;16,9285;30;16,0000
+Paulo;4;MT-chapada-dos-guimaraes;Chapada dos Guimarães;MT;sim;sim;não;3;17,4092;3;18,3234
+Paulo;5;MG-santana-do-riacho;Santana do Riacho;MG;não;sim;não;16;16,7178;2;18,3622
+Paulo;6;SP-sao-luis-do-paraitinga;São Luís do Paraitinga;SP;sim;não;não;4;17,3666;32;16,0000
+Paulo;7;PE-porto-de-galinhas;Porto de Galinhas;PE;não;não;sim;312;14,0482;31;16,0000
+Paulo;8;RJ-petropolis;Petrópolis;RJ;sim;sim;não;2;17,5617;5;17,8224
+Paulo;9;RJ-itatiaia;Itatiaia;RJ;não;sim;não;142;15,9440;4;18,3119
+Paulo;10;BA-chapada-diamantina;Chapada Diamantina;BA;sim;sim;não;5;17,0551;1;18,5508
+Paulo;11;MG-ouro-preto;Ouro Preto;MG;sim;não;não;1;18,5745;34;16,0000
+Paulo;12;MG-bocaina-de-minas;Bocaina de Minas;MG;não;não;sim;195;15,0464;82;15,9994

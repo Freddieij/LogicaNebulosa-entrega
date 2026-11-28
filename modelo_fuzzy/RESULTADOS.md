@@ -2,7 +2,7 @@
 
 Gerado por `python experimentos.py` em 2026-11-28. Banco usado: **banco vivo (banco_vivo/destinos/)**, com **422 destinos** nos rankings (18 incompletos, com algum dado imputado) e 12 excluídos (lista em `resultados/excluidos.csv`).
 
-Os perfis de teste (4) são **inventados**, e os 100 perfis sorteados são sintéticos. Os valores do banco vivo são em parte **estimativas** (ver `metodo` e `confianca` em cada atributo). Nada aqui é uma verdade sobre os destinos: é o comportamento do modelo com esses dados.
+As 8 personas de teste são **fictícias** (`dados/perfis_teste.json`), e os 100 perfis sorteados são sintéticos. Os valores do banco vivo são em parte **estimativas** (ver `metodo` e `confianca` em cada atributo). Nada aqui é uma verdade sobre os destinos: é o comportamento do modelo com esses dados.
 
 ## O que vale para o artigo
 
@@ -23,53 +23,70 @@ Os perfis de teste (4) são **inventados**, e os 100 perfis sorteados são sint�
 
 ## O que vale para nossa leitura dele
 
-**E3:** cada alteração do grupo ligada sozinha, comparada com a variante "artigo" (104 perfis: 4 de teste + 100 sorteados; 422 destinos). Mede **quanto** cada chave muda o ranking, não se ela o melhora: não há gabarito (a única checagem de qualidade é a avaliação humana do E6).
+**E3:** cada alteração do grupo ligada sozinha, comparada com a variante "artigo" (108 perfis: 8 personas + 100 sorteados; 422 destinos). Mede **quanto** cada chave muda o ranking, não se ela o melhora: não há gabarito (quem responde isso é a avaliação cega do E6, logo abaixo).
 
 | Variante | Regras | Mesmo 1º lugar | Top-3 em comum | τ médio | Empates |
 |---|---|---|---|---|---|
-| artigo | 1215 | 100% | 100% | 1,00 | 20818 |
-| artigo + pelo_menos | 1215 | 40% | 45% | 0,66 | 30136 |
-| artigo + orcamento_pct | 1215 | 87% | 91% | 0,95 | 21046 |
-| artigo + tipo_media | 1215 | 69% | 71% | 0,88 | 21513 |
-| artigo + clima | 3645 | 41% | 44% | 0,70 | 23741 |
-| artigo + incerteza | 1215 | 30% | 37% | 0,65 | 4946 |
-| artigo + hierarquia | 60 | 29% | 36% | 0,68 | 22284 |
-| ajustado (6 chaves) | 78 | 21% | 22% | 0,42 | 11625 |
+| artigo | 1215 | 100% | 100% | 1,00 | 21588 |
+| artigo + pelo_menos | 1215 | 37% | 43% | 0,67 | 31001 |
+| artigo + orcamento_pct | 1215 | 83% | 90% | 0,94 | 21808 |
+| artigo + tipo_min | 1215 | 78% | 83% | 0,93 | 22019 |
+| artigo + tipo_veto | 1216 | 89% | 84% | 0,51 | 37650 |
+| artigo + luxo_veto | 1216 | 74% | 73% | 0,71 | 27560 |
+| artigo + clima | 3645 | 39% | 44% | 0,70 | 24671 |
+| artigo + incerteza | 1215 | 28% | 35% | 0,65 | 5094 |
+| artigo + hierarquia | 60 | 27% | 34% | 0,68 | 22887 |
+| ajustado (8 chaves) | 80 | 19% | 21% | 0,34 | 33486 |
 
 "Empates" = pares vizinhos no ranking com o mesmo score (até a 3ª casa), somados em todos os perfis; foram resolvidos pela maior confiança média e, depois, pela ordem alfabética.
+Com os vetos (`tipo_veto` e `luxo_veto`), os destinos vetados caem todos no score 4 e empatam: por isso os empates sobem, e o τ passa a comparar também a ordem desse bloco, que só o desempate define. O 1º lugar e o top-3 são as medidas mais limpas.
+
+**E6 (avaliação cega por LLM):** para cada uma das 8 personas, uma lista embaralhada com o top-5 do ajustado, o top-5 do artigo e 5 destinos sorteados (104 itens; um destino nos dois tops aparece uma vez). O avaliador vê só a persona, o nome e a UF, e dá uma nota de 1 a 5. É o único lugar onde há algo parecido com um gabarito.
+
+| Avaliador | Top-5 ajustado | Top-5 artigo | Sorteados | ajustado − sorteado | artigo − sorteado | ajustado − artigo |
+|---|---|---|---|---|---|---|
+| haiku | 4,08 | 3,67 | 1,55 | +2,52 (8/8; p = 0,008) | +2,12 (8/8; p = 0,008) | +0,40 (7/8; p = 0,039) |
+| sonnet | 3,52 | 3,02 | 1,32 | +2,20 (8/8; p = 0,008) | +1,70 (8/8; p = 0,008) | +0,50 (7/8; p = 0,016) |
+| média dos avaliadores | 3,80 | 3,35 | 1,44 | +2,36 (8/8; p = 0,008) | +1,91 (8/8; p = 0,008) | +0,45 (7/8; p = 0,016) |
+
+Nas diferenças: média por persona, quantas personas a favor e o p de um teste de permutação exato (troca de sinal entre as personas). Com 8 personas, o menor p possível é 0,008.
+- **A ordem do modelo acompanha a nota?** τ-b de Kendall médio, dentro de cada persona, entre a posição no ranking e a nota: haiku: ajustado 0,67, artigo 0,49; sonnet: ajustado 0,66, artigo 0,45; média dos avaliadores: ajustado 0,67, artigo 0,48.
+- **Concordância entre avaliadores** (haiku × sonnet, 104 itens): κ quadrático 0,85; nota igual em 48% e diferença de até 1 ponto em 96%.
+- **Quanto o avaliador conhece os destinos** (bem / pouco / não): haiku: 57 / 47 / 0; sonnet: 77 / 27 / 0.
+- **Cuidado:** o avaliador é um LLM, não uma pessoa. Parte das notas do banco também foi estimada por LLM, então a concordância pode sair inflada (o juiz e o banco podem compartilhar o mesmo viés). O juiz não vê os dados do banco nem os scores.
 
 ## O que depende do banco
 
-- **E2 (banco manual × banco vivo):** mesmo modelo (ajustado, sem clima), mesmos 20 destinos e os 4 perfis de teste. Mesmo 1º lugar em **1 de 4** perfis; top-3 em comum 42%; τ médio 0,37.
+- **E2 (banco manual × banco vivo):** mesmo modelo (ajustado, sem clima), mesmos 20 destinos e as 8 personas. Mesmo 1º lugar em **2 de 8** perfis; top-3 em comum 29%; τ médio 0,32.
   Atributos com maior diferença média (|vivo − inventado|, pontos de 0 a 10): transporte 2,2; seguranca 1,2; tipo.cidade 1,1; atividade.radical 0,9; acomodacao 0,9.
   Custos (diferença média em %): custo.economico.baixa 92%; custo.economico.alta 58%; custo.moderado.baixa 52%.
-  Maiores diferenças individuais: Jericoacoara / seguranca: 8,0 → 4,0; Chapada Diamantina / transporte: 4,0 → 7,7; Arraial do Cabo / transporte: 5,0 → 8,7; Bonito / transporte: 5,0 → 8,3; Monte Verde / transporte: 4,0 → 7,3.
+  Maiores diferenças individuais: Jericoacoara / seguranca: 8,0 → 4,0; Chapada Diamantina / tipo.serra: 8,0 → 4,0; Chapada Diamantina / transporte: 4,0 → 7,7; Arraial do Cabo / transporte: 5,0 → 8,7; Bonito / transporte: 5,0 → 8,3.
   Lista completa em `resultados/e2_diferencas_atributos.csv`.
-- **E4 (incerteza):** ligar a chave `incerteza` (com as outras 5 ligadas) mantém o mesmo 1º lugar em 43% dos perfis (τ médio 0,61); o score muda em média 1,19 ponto. Correlação entre a confiança média do destino e a variação do score: -0,27.
-  Mais sobe: Afogados da Ingazeira (96,79 posição em média, confiança 0,45). Mais desce: Mongaguá (-64,40, confiança 0,53).
-  Variação média do score (com − sem): -0,61. Mecanismo esperado: um dado incerto vira um número fuzzy largo, que "encosta" em termos vizinhos; mais regras disparam e o centróide vai para o meio da escala (10). Sem a incerteza, 94% dos scores ficam acima de 10; para esses, o esperado é que a incerteza baixe mais o score dos destinos de menor confiança (aqui isso NÃO aparece: a correlação não é positiva).
-- **E5 (banco ao longo do tempo):** 2026-11-14 → 2026-11-28: 317 destinos novos, 0 removidos, 429 valores alterados nos 105 comuns. Mesmo 1º lugar em 74% dos perfis.
-- **E6 (avaliação humana):** planilhas `resultados/avaliacao_<membro>.csv` com o top-5 de cada perfil; depois de preenchidas, `python experimentos.py resumo_avaliacao`.
+- **E4 (incerteza):** ligar a chave `incerteza` (com as outras 7 ligadas) mantém o mesmo 1º lugar em 40% dos perfis (τ médio 0,90); o score muda em média 1,04 ponto. Correlação entre a confiança média do destino e a variação do score: -0,21.
+  Mais sobe: Jundiaí (34,19 posição em média, confiança 0,49). Mais desce: Sabará (-40,93, confiança 0,56).
+  Variação média do score (com − sem): -0,99. Mecanismo esperado: um dado incerto vira um número fuzzy largo, que "encosta" em termos vizinhos; mais regras disparam e o centróide vai para o meio da escala (10). Sem a incerteza, 32% dos scores ficam acima de 10; para esses, o esperado é que a incerteza baixe mais o score dos destinos de menor confiança (aqui isso NÃO aparece: a correlação não é positiva).
+- **E5 (banco ao longo do tempo):** 2026-11-14 → 2026-11-28: 317 destinos novos, 0 removidos, 429 valores alterados nos 105 comuns. Mesmo 1º lugar em 82% dos perfis.
 
 ## O custo da hierarquia
 
-**E7:** modelo ajustado com as outras 5 chaves iguais; 104 perfis × 422 destinos.
+**E7:** modelo ajustado com as outras 5 chaves iguais; 108 perfis × 422 destinos.
 
 | Sistema | Regras | ms/destino (enumerando as regras) | ms/destino (convolução max-min) |
 |---|---|---|---|
-| único (hierarquia desligada) | 3645 | 10,36 | 1,07 |
-| hierárquico (ligada) | 78 | 1,31 | 1,29 |
+| único (hierarquia desligada) | 3647 | 11,54 | 1,12 |
+| hierárquico (ligada) | 80 | 1,32 | 1,31 |
 
-- Mesmo 1º lugar: **34%** dos perfis; top-3 em comum: **44%**; τ de Kendall médio: **0,64**.
-- Os scores não são iguais: diferença média de 0,62 ponto (média 14,08 no único × 13,99 no hierárquico; correlação 0,87). Por isso o que se compara é a **ordem**.
-- O tempo "enumerando" é o de um motor Mamdani comum, que percorre todas as regras (amostra de 80 pares). Com a convolução max-min, o sistema único também fica rápido: o ganho da hierarquia é **legibilidade** (78 regras que dá para ler e explicar), não velocidade.
+- Mesmo 1º lugar: **53%** dos perfis; top-3 em comum: **65%**; τ de Kendall médio: **0,97**.
+- Os scores não são iguais: diferença média de 0,13 ponto (média 6,81 no único × 6,77 no hierárquico; correlação 1,00). Por isso o que se compara é a **ordem**.
+- **Cuidado com o τ e a correlação:** 65% dos pares destino-perfil caem no veto (score 4 nos dois sistemas). Eles empatam e ficam na mesma ordem no fim dos dois rankings, o que infla o τ e a correlação; sem esses pares, a correlação é 0,98. Compare pelo 1º lugar e pelo top-3.
+- O tempo "enumerando" é o de um motor Mamdani comum, que percorre todas as regras (amostra de 160 pares). Com a convolução max-min, o sistema único também fica rápido: o ganho da hierarquia é **legibilidade** (80 regras que dá para ler e explicar), não velocidade.
 - **O que se perde:** só há interação entre variáveis do mesmo grupo (não dá para escrever "segurança baixa E orçamento folgado…"); o agrupamento foi escolha do grupo; e cada etapa intermediária resume a informação em 3 níveis, além de o centróide nunca chegar às pontas da escala.
 
 ## Limitações
 
 - As regras do artigo são **inferidas**; a replicação mostra que reproduzimos o nosso modelo anterior, não os números publicados.
-- Perfis **inventados** (4) e **sintéticos** (100); a avaliação humana (E6) ainda não foi feita.
+- Personas **fictícias** (8) e perfis **sintéticos** (100). A avaliação do E6 é feita por **LLM**, não por pessoas; ainda não há avaliação humana.
 - Parte dos valores do banco vivo é **estimada** por LLM, seguindo rubricas; as conversões (log das hospedagens, 300 km do aeroporto, homicídios/10) são escolhas nossas, documentadas no README.
 - Dado ausente vira a mediana do banco, com confiança 0; destinos com mais de 2 atributos imputados saem dos rankings.
 - Custo em dólar com câmbio fixo (R$ 5,50) na variante artigo; temporada sim/não.
-- As alterações (E3) mudam o ranking; sem gabarito, não dá para dizer que o melhoram.
+- O E3 mede quanto as alterações mudam o ranking; se elas o melhoram, só o E6 responde, e com um juiz LLM.
