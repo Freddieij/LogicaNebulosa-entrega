@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "C",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 49856,
@@ -551,6 +551,38 @@
       "motivo": "sem temporada de lazer",
       "coletado_em": "2026-11-27",
       "sessao": "lote-18"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 0,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass.kumi.systems/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2201200 (área encontrada; nenhum estabelecimento mapeado). Dados OSM de 2026-05-31. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "infra-osm-zero"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 0,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass.kumi.systems/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2201200 (área encontrada; nenhum estabelecimento mapeado). Dados OSM de 2026-05-31. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "infra-osm-zero"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q808836 (P625)."

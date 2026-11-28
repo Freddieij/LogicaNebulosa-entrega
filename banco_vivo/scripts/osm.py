@@ -9,6 +9,8 @@ destinos de scripts/regioes.json, o modo lá definido (município, raio em km ou
 Conta nós, vias e relações (um estabelecimento mapeado duas vezes conta duas vezes, raro).
 A cobertura do OSM varia entre cidades: o número é um indicador, não um censo; confiança 0,7.
 Tenta o servidor principal e, se falhar, espelhos públicos. Pausa de 5 s entre consultas.
+Nos modos por área, a consulta conta também a relação da área: sem relação, nada é gravado (área não
+encontrada); com relação e 0 estabelecimentos, o zero é gravado (é real, issue #65).
 """
 import argparse
 import json
@@ -39,12 +41,12 @@ def consulta(d):
         filtro = f"(around:{int(modo['km'] * 1000)},{lat},{lon})"
         cab, desc = "", f"raio de {modo['km']} km em torno de {lat}, {lon}"
     elif modo["modo"] == "relacao":
-        cab = f'rel({modo["id"]});map_to_area->.a;'
+        cab = f'rel({modo["id"]})->.r;.r out count;.r map_to_area->.a;'
         filtro, desc = "(area.a)", f"área da relação OSM {modo['id']} ({modo.get('descricao', '')})"
     else:
         # rel + map_to_area é bem mais rápido que area[...] com filtro de tag (que expirou em Foz)
         cod = d["municipio_base_ibge"]
-        cab = f'rel["IBGE:GEOCODIGO"="{cod}"]["boundary"="administrative"];map_to_area->.a;'
+        cab = f'rel["IBGE:GEOCODIGO"="{cod}"]["boundary"="administrative"]->.r;.r out count;.r map_to_area->.a;'
         filtro, desc = "(area.a)", f"limite municipal IBGE:GEOCODIGO={cod}"
     q = (f"[out:json][timeout:180];{cab}"
          f"nwr[{HOSP}]{filtro};out count;"
@@ -89,12 +91,17 @@ def main():
             continue
         contagens = [int(e["tags"]["total"]) for e in dados["elements"] if e.get("type") == "count"]
         ts = dados.get("osm3s", {}).get("timestamp_osm_base", "?")
-        if len(contagens) != 2:
+        por_area = "map_to_area" in q
+        if len(contagens) != (3 if por_area else 2):
             print(f"{i}: resposta inesperada {dados.get('elements')}")
             continue
-        if contagens == [0, 0] and "area" in q:
-            print(f"{i}: 0 e 0 — área provavelmente não encontrada no OSM; não gravado")
-            continue
+        if por_area:
+            n_rel, contagens = contagens[0], contagens[1:]
+            if n_rel == 0:
+                print(f"{i}: área não encontrada no OSM ({desc}); não gravado")
+                continue
+            if contagens == [0, 0]:
+                desc += " (área encontrada; nenhum estabelecimento mapeado)"
         f = [fonte(servidor, "OpenStreetMap via Overpass API")]
         comum = f"Área: {desc}. Dados OSM de {ts[:10]}. A cobertura do OSM varia entre cidades (indicador, não censo)."
         d["atributos"]["infra.hospedagens_osm"] = registro(
