@@ -2812,16 +2812,16 @@
   "pct_acima_meio": 31.705283482534668
  },
  "e5": {
-  "n_snapshots": 3,
-  "antes": "2026-11-14",
-  "depois": "2026-11-28",
-  "novos": 317,
+  "n_snapshots": 4,
+  "antes": "2026-11-28",
+  "depois": "2026-11-28b",
+  "novos": 0,
   "removidos": 0,
-  "comuns": 105,
-  "atributos_mudados": 429,
-  "mesmo_1o_pct": 82.4074074074074,
-  "top3_pct": 92.5925925925926,
-  "tau_medio": 0.9727207977207976
+  "comuns": 422,
+  "atributos_mudados": 49,
+  "mesmo_1o_pct": 93.51851851851852,
+  "top3_pct": 92.28395061728394,
+  "tau_medio": 0.9948122464755172
  },
  "e6": {
   "notas": true,
@@ -2875,7 +2875,7 @@
     "grupo": "top-5 do ajustado",
     "n": 40,
     "nota_media": 3.8,
-    "desvio": 1.0365128915546467
+    "desvio": 1.0365128915546464
    },
    {
     "avaliador": "média dos avaliadores",
@@ -3054,14 +3054,14 @@
    {
     "sistema": "único (hierarquia desligada)",
     "n_regras": 3647,
-    "ms_por_destino_enumerando": 11.540570624993052,
-    "ms_por_destino_convolucao": 1.1157599196945918
+    "ms_por_destino_enumerando": 11.060779375020502,
+    "ms_por_destino_convolucao": 1.1555285259785564
    },
    {
     "sistema": "hierárquico (ligada)",
     "n_regras": 80,
-    "ms_por_destino_enumerando": 1.3166281250050815,
-    "ms_por_destino_convolucao": 1.3085868110408214
+    "ms_por_destino_enumerando": 1.4119643750291289,
+    "ms_por_destino_convolucao": 1.2865208355275326
    }
   ],
   "mesmo_1o_pct": 52.77777777777778,

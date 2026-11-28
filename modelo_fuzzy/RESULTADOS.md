@@ -65,7 +65,7 @@ Nas diferenças: média por persona, quantas personas a favor e o p de um teste 
 - **E4 (incerteza):** ligar a chave `incerteza` (com as outras 7 ligadas) mantém o mesmo 1º lugar em 40% dos perfis (τ médio 0,90); o score muda em média 1,04 ponto. Correlação entre a confiança média do destino e a variação do score: -0,21.
   Mais sobe: Jundiaí (34,19 posição em média, confiança 0,49). Mais desce: Sabará (-40,93, confiança 0,56).
   Variação média do score (com − sem): -0,99. Mecanismo esperado: um dado incerto vira um número fuzzy largo, que "encosta" em termos vizinhos; mais regras disparam e o centróide vai para o meio da escala (10). Sem a incerteza, 32% dos scores ficam acima de 10; para esses, o esperado é que a incerteza baixe mais o score dos destinos de menor confiança (aqui isso NÃO aparece: a correlação não é positiva).
-- **E5 (banco ao longo do tempo):** 2026-11-14 → 2026-11-28: 317 destinos novos, 0 removidos, 429 valores alterados nos 105 comuns. Mesmo 1º lugar em 82% dos perfis.
+- **E5 (banco ao longo do tempo):** 2026-11-28 → 2026-11-28b: 0 destinos novos, 0 removidos, 49 valores alterados nos 422 comuns. Mesmo 1º lugar em 94% dos perfis.
 
 ## O custo da hierarquia
 
@@ -73,8 +73,8 @@ Nas diferenças: média por persona, quantas personas a favor e o p de um teste 
 
 | Sistema | Regras | ms/destino (enumerando as regras) | ms/destino (convolução max-min) |
 |---|---|---|---|
-| único (hierarquia desligada) | 3647 | 11,54 | 1,12 |
-| hierárquico (ligada) | 80 | 1,32 | 1,31 |
+| único (hierarquia desligada) | 3647 | 11,06 | 1,16 |
+| hierárquico (ligada) | 80 | 1,41 | 1,29 |
 
 - Mesmo 1º lugar: **53%** dos perfis; top-3 em comum: **65%**; τ de Kendall médio: **0,97**.
 - Os scores não são iguais: diferença média de 0,13 ponto (média 6,81 no único × 6,77 no hierárquico; correlação 1,00). Por isso o que se compara é a **ordem**.
