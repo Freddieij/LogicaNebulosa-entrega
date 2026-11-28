@@ -35,6 +35,7 @@ CAMPOS_REGISTRO = ["valor", "unidade", "metodo", "confianca", "fontes", "evidenc
 UFS = set("AC AL AP AM BA CE DF ES GO MA MT MS MG PA PB PR PE PI RJ RN RS RO RR SC SP SE TO".split())
 SEM_LITORAL = set("AC AM RO RR TO MT MS GO DF MG".split())
 TETO_PRAIA_FLUVIAL = 4        # issue #80: tipo.praia mede praia de mar
+TETO_SERRA_QUENTE, LIMITE_SERRA_C = 4, 20.0   # issue #86: serra pede mês mais frio abaixo de 20 °C
 DATA = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 ID = re.compile(r"^[A-Z]{2}-[a-z0-9]+(-[a-z0-9]+)*$")
 
@@ -150,6 +151,12 @@ def validar_destino(arq):
         if d["uf"] in SEM_LITORAL and num(praia) and praia > TETO_PRAIA_FLUVIAL:
             erros.append(f"tipo.praia = {praia} numa UF sem litoral: praia de rio, lago ou represa vale no máximo "
                          f"{TETO_PRAIA_FLUVIAL}, e a nota dela vai em extra.praia_fluvial (issue #80)")
+        serra = (d["atributos"].get("tipo.serra") or {}).get("valor")
+        temp = (d["atributos"].get("clima.temp_media_mensal") or {}).get("valor")
+        if num(serra) and serra > TETO_SERRA_QUENTE and isinstance(temp, list) and temp and min(temp) >= LIMITE_SERRA_C:
+            erros.append(f"tipo.serra = {serra} com o mês mais frio a {min(temp):.1f} °C: sem clima de serra "
+                         f"({LIMITE_SERRA_C:.0f} °C ou mais), tipo.serra vale no máximo {TETO_SERRA_QUENTE}, e a nota do "
+                         "relevo vai em extra.serra_relevo (issue #86)")
     return erros, avisos
 
 

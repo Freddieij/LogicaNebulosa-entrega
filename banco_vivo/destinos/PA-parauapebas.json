@@ -232,7 +232,7 @@
       "sessao": "lote-09"
     },
     "tipo.serra": {
-      "valor": 6,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.4,
@@ -253,9 +253,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Serra dos Carajás, no município, é 'o principal atrativo da região', com mirantes e canga; visitas só guiadas e agendadas.",
+      "evidencia": "Serra dos Carajás, no município, é 'o principal atrativo da região', com mirantes e canga; visitas só guiadas e agendadas. Sem clima de serra (mês mais frio com média de 25,1 °C, ≥ 20 °C): teto 4 em tipo.serra (issue #86); a nota do relevo (6) está em extra.serra_relevo.",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-09"
+      "sessao": "migrar_serra_clima"
     },
     "tipo.natureza": {
       "valor": 7,
@@ -792,6 +792,32 @@
         }
       ],
       "evidencia": "Passeio gratuito (nov/2026); Zoobotânico citado como gratuito na faixa econômica. (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "extra.serra_relevo": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://diariodopara.com.br/encartes/na-estrada-com-o-diario/parauapebas-a-terra-da-mineracao/",
+          "titulo": "Parauapebas, a terra da mineração – Diário do Pará (12/06/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parauapebas",
+          "titulo": "Parauapebas – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.itatiaia.com.br/turismo/viagem-e-gastronomia/mosaico-de-carajas-como-conservacao-e-mineracao-coexistem-na-amazonia/",
+          "titulo": "Mosaico de Carajás: como conservação e mineração coexistem na Amazônia – Itatiaia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Serra dos Carajás, no município, é 'o principal atrativo da região', com mirantes e canga; visitas só guiadas e agendadas.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-09"
     }

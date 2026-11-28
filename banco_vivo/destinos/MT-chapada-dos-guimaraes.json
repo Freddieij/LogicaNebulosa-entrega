@@ -232,7 +232,7 @@
       "sessao": "lote-08"
     },
     "tipo.serra": {
-      "valor": 10,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.8,
@@ -248,9 +248,9 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Principal atrativo do destino: paredões de arenito avermelhado, chapadões, mirantes (Cidade de Pedra, Morro de São Jerônimo, Portão do Inferno) e clima ameno.",
+      "evidencia": "Principal atrativo do destino: paredões de arenito avermelhado, chapadões, mirantes (Cidade de Pedra, Morro de São Jerônimo, Portão do Inferno) e clima ameno. Sem clima de serra (mês mais frio com média de 21,0 °C, ≥ 20 °C): teto 4 em tipo.serra (issue #86); a nota do relevo (10) está em extra.serra_relevo.",
       "coletado_em": "2026-11-26",
-      "sessao": "lote-08"
+      "sessao": "migrar_serra_clima"
     },
     "tipo.natureza": {
       "valor": 10,
@@ -756,6 +756,27 @@
       "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio de agência de ~R$ 180 sem passeio nem operador nomeado (2025/2026); não é preço observado.",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "extra.serra_relevo": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.8,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_da_Chapada_dos_Guimar%C3%A3es",
+          "titulo": "Parque Nacional da Chapada dos Guimarães – Wikipédia",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.chapadadosguimaraes.mt.gov.br/Turismo/Atrativos-Turistico/18/",
+          "titulo": "Atrativos Turísticos – Prefeitura de Chapada dos Guimarães",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Principal atrativo do destino: paredões de arenito avermelhado, chapadões, mirantes (Cidade de Pedra, Morro de São Jerônimo, Portão do Inferno) e clima ameno.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q986247 (P625)."

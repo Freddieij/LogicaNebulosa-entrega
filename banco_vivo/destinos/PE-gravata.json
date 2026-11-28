@@ -142,7 +142,7 @@
       "sessao": "lote-09"
     },
     "tipo.serra": {
-      "valor": 8,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.5,
@@ -163,9 +163,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Serra e clima ameno são o apelo central: sede a ~447 m, Serra das Russas, do Maroto e Alto do Cruzeiro; mínimas de ~15 °C no inverno.",
+      "evidencia": "Serra e clima ameno são o apelo central: sede a ~447 m, Serra das Russas, do Maroto e Alto do Cruzeiro; mínimas de ~15 °C no inverno. Sem clima de serra (mês mais frio com média de 21,3 °C, ≥ 20 °C): teto 4 em tipo.serra (issue #86); a nota do relevo (8) está em extra.serra_relevo.",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-09"
+      "sessao": "migrar_serra_clima"
     },
     "tipo.natureza": {
       "valor": 6,
@@ -812,6 +812,32 @@
       "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio de ~R$ 80 marcado como estimado, sem serviço nomeado; não é preço observado.",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "extra.serra_relevo": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Gravatá_(Pernambuco)",
+          "titulo": "Gravatá (Pernambuco) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Gravatá",
+          "titulo": "Gravatá – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portaldeprefeitura.com.br/dicas-do-portal/o-que-fazer-em-gravata-ecoturismo-aventura-e-cultura-no-interior-de/594845/",
+          "titulo": "O que fazer em Gravatá: ecoturismo, aventura e cultura – Portal de Prefeitura (13/05/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Serra e clima ameno são o apelo central: sede a ~447 m, Serra das Russas, do Maroto e Alto do Cruzeiro; mínimas de ~15 °C no inverno.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q535373 (P625)."

@@ -266,7 +266,7 @@
       "sessao": "migrar_praia_fluvial"
     },
     "tipo.serra": {
-      "valor": 9,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.7,
@@ -282,9 +282,9 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Parque Estadual da Serra Azul (paredões de arenito, mirante do Cristo, Discoporto) e acesso à Serra do Roncador são atrativos centrais do destino.",
+      "evidencia": "Parque Estadual da Serra Azul (paredões de arenito, mirante do Cristo, Discoporto) e acesso à Serra do Roncador são atrativos centrais do destino. Sem clima de serra (mês mais frio com média de 24,3 °C, ≥ 20 °C): teto 4 em tipo.serra (issue #86); a nota do relevo (9) está em extra.serra_relevo.",
       "coletado_em": "2026-11-26",
-      "sessao": "lote-08"
+      "sessao": "migrar_serra_clima"
     },
     "tipo.natureza": {
       "valor": 9,
@@ -778,6 +778,27 @@
         }
       ],
       "evidencia": "Praias de água doce de areia branca no Rio Araguaia (Praia do Bosque, Quarto Crescente) na seca (maio–setembro), com barracas, shows e grande procura em julho.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "extra.serra_relevo": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Estadual_da_Serra_Azul",
+          "titulo": "Parque Estadual da Serra Azul – Wikipédia",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://barraturismo.com/pontos-turisticos",
+          "titulo": "Pontos Turísticos – Barra Turismo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Parque Estadual da Serra Azul (paredões de arenito, mirante do Cristo, Discoporto) e acesso à Serra do Roncador são atrativos centrais do destino.",
       "coletado_em": "2026-11-26",
       "sessao": "lote-08"
     }

@@ -195,7 +195,7 @@
       "sessao": "lote-09"
     },
     "tipo.serra": {
-      "valor": 5,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.4,
@@ -211,9 +211,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "A serra que dá nome à cidade tem trilhas até o cruzeiro, com vista do Vale do Pajeú; não é destino de clima serrano (Triunfo, fora).",
+      "evidencia": "A serra que dá nome à cidade tem trilhas até o cruzeiro, com vista do Vale do Pajeú; não é destino de clima serrano (Triunfo, fora). Sem clima de serra (mês mais frio com média de 23,3 °C, ≥ 20 °C): teto 4 em tipo.serra (issue #86); a nota do relevo (5) está em extra.serra_relevo.",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-09"
+      "sessao": "migrar_serra_clima"
     },
     "tipo.natureza": {
       "valor": 4,
@@ -783,6 +783,27 @@
       "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Museu e transporte local em ~R$ 40, marcado como estimado; não é preço observado.",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "extra.serra_relevo": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.osecretariodopovo.com/2026/08/serra-talhada-preserva-historia-do.html",
+          "titulo": "Serra Talhada preserva história do cangaço e ostenta título de Capital do Xaxado – O Secretário do Povo, reprod. Gazeta de São Paulo (28/08/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Serra_Talhada",
+          "titulo": "Serra Talhada – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "A serra que dá nome à cidade tem trilhas até o cruzeiro, com vista do Vale do Pajeú; não é destino de clima serrano (Triunfo, fora).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q2000133 (P625)."

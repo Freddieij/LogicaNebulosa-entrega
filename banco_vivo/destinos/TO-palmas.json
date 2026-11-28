@@ -271,7 +271,7 @@
       "sessao": "migrar_praia_fluvial"
     },
     "tipo.serra": {
-      "valor": 5,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.4,
@@ -287,9 +287,9 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Distrito de Taquaruçu (~30 km do centro, no município) tem serras, paredões e mirantes; atrativo relevante, mas complementar às praias.",
+      "evidencia": "Distrito de Taquaruçu (~30 km do centro, no município) tem serras, paredões e mirantes; atrativo relevante, mas complementar às praias. Sem clima de serra (mês mais frio com média de 25,8 °C, ≥ 20 °C): teto 4 em tipo.serra (issue #86); a nota do relevo (5) está em extra.serra_relevo.",
       "coletado_em": "2026-11-13",
-      "sessao": "coleta-02"
+      "sessao": "migrar_serra_clima"
     },
     "tipo.natureza": {
       "valor": 7,
@@ -900,6 +900,27 @@
         }
       ],
       "evidencia": "Seis praias de água doce no lago da UHE Lajeado (Graciosa, Prata, Arnos, Buritis...) com estrutura, abertas o ano todo; doce, não mar: âncora 7, não 10.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.serra_relevo": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Palmas",
+          "titulo": "Palmas - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/taquarucu/",
+          "titulo": "Taquaruçu, Tocantins: cachoeiras e atrações - Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Distrito de Taquaruçu (~30 km do centro, no município) tem serras, paredões e mirantes; atrativo relevante, mas complementar às praias.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

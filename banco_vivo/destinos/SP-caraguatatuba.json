@@ -237,7 +237,7 @@
       "sessao": "lote-14"
     },
     "tipo.serra": {
-      "valor": 6,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.4,
@@ -258,9 +258,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Parque Estadual da Serra do Mar, maior do estado, com trilhas; Morro Santo Antônio (325 m) com mirante: presente e relevante, mas secundário.",
+      "evidencia": "Parque Estadual da Serra do Mar, maior do estado, com trilhas; Morro Santo Antônio (325 m) com mirante: presente e relevante, mas secundário. Sem clima de serra (mês mais frio com média de 20,1 °C, ≥ 20 °C): teto 4 em tipo.serra (issue #86); a nota do relevo (6) está em extra.serra_relevo.",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-14"
+      "sessao": "migrar_serra_clima"
     },
     "tipo.natureza": {
       "valor": 7,
@@ -738,6 +738,32 @@
       "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Escuna, piso do preço em Ubatuba, R$ 100 por pessoa (2026); proxy, sem preço local; preço de outro município, não observado no destino.",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "extra.serra_relevo": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/caraguatatuba-sp/",
+          "titulo": "Caraguatatuba: guia de praias e atrações – Viagens e Caminhos (atual. 22/04/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caraguatatuba",
+          "titulo": "Caraguatatuba – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Caraguatatuba",
+          "titulo": "Caraguatatuba – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque Estadual da Serra do Mar, maior do estado, com trilhas; Morro Santo Antônio (325 m) com mirante: presente e relevante, mas secundário.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q983498 (P625)."

@@ -266,7 +266,7 @@
       "sessao": "lote-19"
     },
     "tipo.serra": {
-      "valor": 7,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.5,
@@ -282,9 +282,9 @@
           "acesso": "2026-11-28"
         }
       ],
-      "evidencia": "Cidade na encosta da Chapada do Araripe, com FLONA Araripe, mata nativa, Caldas a mais de 700 m e Arajara a ~920 m, dentro do município.",
+      "evidencia": "Cidade na encosta da Chapada do Araripe, com FLONA Araripe, mata nativa, Caldas a mais de 700 m e Arajara a ~920 m, dentro do município. Sem clima de serra (mês mais frio com média de 24,3 °C, ≥ 20 °C): teto 4 em tipo.serra (issue #86); a nota do relevo (7) está em extra.serra_relevo.",
       "coletado_em": "2026-11-28",
-      "sessao": "lote-19"
+      "sessao": "migrar_serra_clima"
     },
     "tipo.natureza": {
       "valor": 7,
@@ -794,6 +794,27 @@
         }
       ],
       "evidencia": "Trilhas e centro livres, sem ingresso lido (2026). (Separado de custo.diaria.economico.baixa, issue #67.)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "extra.serra_relevo": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barbalha",
+          "titulo": "Barbalha – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://bahia.ws/en/cariri-e-chapada-do-araripe-ceara/",
+          "titulo": "Cariri in Ceará: A Comprehensive Guide to Tourism and Culture – bahia.ws",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cidade na encosta da Chapada do Araripe, com FLONA Araripe, mata nativa, Caldas a mais de 700 m e Arajara a ~920 m, dentro do município.",
       "coletado_em": "2026-11-28",
       "sessao": "lote-19"
     }

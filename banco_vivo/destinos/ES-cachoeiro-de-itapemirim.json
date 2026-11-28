@@ -200,7 +200,7 @@
       "sessao": "coleta-03"
     },
     "tipo.serra": {
-      "valor": 6,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.5,
@@ -221,9 +221,9 @@
           "acesso": "2026-11-14"
         }
       ],
-      "evidencia": "Pico do Itabira (~700 m), Frade e a Freira, Pedra da Penha (ponto mais alto) e Pedra da Ema: formações rochosas são o principal atrativo natural.",
+      "evidencia": "Pico do Itabira (~700 m), Frade e a Freira, Pedra da Penha (ponto mais alto) e Pedra da Ema: formações rochosas são o principal atrativo natural. Sem clima de serra (mês mais frio com média de 21,4 °C, ≥ 20 °C): teto 4 em tipo.serra (issue #86); a nota do relevo (6) está em extra.serra_relevo.",
       "coletado_em": "2026-11-14",
-      "sessao": "coleta-03"
+      "sessao": "migrar_serra_clima"
     },
     "tipo.natureza": {
       "valor": 6,
@@ -782,6 +782,32 @@
         }
       ],
       "evidencia": "Atrativos gratuitos (Pedra da Penha e Bom Jardim), 2026. (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "extra.serra_relevo": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cachoeiro_de_Itapemirim",
+          "titulo": "Cachoeiro de Itapemirim – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/cachoeiro-de-itapemirim/",
+          "titulo": "O que fazer em Cachoeiro de Itapemirim – ES – Viagens e Caminhos (09/12/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/pico-do-itabira-conheca-a-rota-recheada-de-paisagens-e-doces-artesanais-0423",
+          "titulo": "Pico do Itabira: conheça a rota recheada de paisagens e doces artesanais – A Gazeta (17/04/2023)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Pico do Itabira (~700 m), Frade e a Freira, Pedra da Penha (ponto mais alto) e Pedra da Ema: formações rochosas são o principal atrativo natural.",
       "coletado_em": "2026-11-14",
       "sessao": "coleta-03"
     }

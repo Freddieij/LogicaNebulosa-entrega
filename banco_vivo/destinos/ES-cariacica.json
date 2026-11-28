@@ -229,7 +229,7 @@
       "sessao": "lote-18"
     },
     "tipo.serra": {
-      "valor": 5,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.4,
@@ -240,9 +240,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Monte Mochuara, maciço de granito de ~718 m dentro do parque natural municipal, e circuitos rurais de Terras Altas; secundário frente às montanhas capixabas de Domingos Martins (fora).",
+      "evidencia": "Monte Mochuara, maciço de granito de ~718 m dentro do parque natural municipal, e circuitos rurais de Terras Altas; secundário frente às montanhas capixabas de Domingos Martins (fora). Sem clima de serra (mês mais frio com média de 21,1 °C, ≥ 20 °C): teto 4 em tipo.serra (issue #86); a nota do relevo (5) está em extra.serra_relevo.",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-18"
+      "sessao": "migrar_serra_clima"
     },
     "tipo.natureza": {
       "valor": 6,
@@ -723,6 +723,22 @@
       "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Sem passeio pago na conta; só hospedagem e alimentação (2026). Sem preço observado.",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "extra.serra_relevo": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cariacica",
+          "titulo": "Cariacica – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Monte Mochuara, maciço de granito de ~718 m dentro do parque natural municipal, e circuitos rurais de Terras Altas; secundário frente às montanhas capixabas de Domingos Martins (fora).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q841222 (P625)."

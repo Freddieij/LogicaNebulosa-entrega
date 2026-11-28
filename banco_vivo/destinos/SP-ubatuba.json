@@ -237,7 +237,7 @@
       "sessao": "coleta-02"
     },
     "tipo.serra": {
-      "valor": 6,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.5,
@@ -253,9 +253,9 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Serra do Mar desce até o mar; trilha do Pico do Corcovado (guia recomendado) e cachoeiras nos rios da serra; secundário à praia.",
+      "evidencia": "Serra do Mar desce até o mar; trilha do Pico do Corcovado (guia recomendado) e cachoeiras nos rios da serra; secundário à praia. Sem clima de serra (mês mais frio com média de 20,1 °C, ≥ 20 °C): teto 4 em tipo.serra (issue #86); a nota do relevo (6) está em extra.serra_relevo.",
       "coletado_em": "2026-11-13",
-      "sessao": "coleta-02"
+      "sessao": "migrar_serra_clima"
     },
     "tipo.natureza": {
       "valor": 9,
@@ -771,6 +771,27 @@
         }
       ],
       "evidencia": "Passeio de escuna, R$ 140 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.serra_relevo": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ubatuba",
+          "titulo": "Ubatuba – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ubatuba",
+          "titulo": "Ubatuba – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Serra do Mar desce até o mar; trilha do Pico do Corcovado (guia recomendado) e cachoeiras nos rios da serra; secundário à praia.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

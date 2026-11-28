@@ -200,7 +200,7 @@
       "sessao": "lote-17"
     },
     "tipo.serra": {
-      "valor": 6,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.4,
@@ -216,9 +216,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Região do Caparaó capixaba: Pedra do Pombal a 997 m, mirante Alto da Serra a 600 m e relevo de cachoeiras e paredões.",
+      "evidencia": "Região do Caparaó capixaba: Pedra do Pombal a 997 m, mirante Alto da Serra a 600 m e relevo de cachoeiras e paredões. Sem clima de serra (mês mais frio com média de 20,1 °C, ≥ 20 °C): teto 4 em tipo.serra (issue #86); a nota do relevo (6) está em extra.serra_relevo.",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-17"
+      "sessao": "migrar_serra_clima"
     },
     "tipo.natureza": {
       "valor": 7,
@@ -702,6 +702,27 @@
         }
       ],
       "evidencia": "Parque da Fumaça com entrada gratuita (2026). (Separado de custo.diaria.economico.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "extra.serra_relevo": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Alegre_(Espírito_Santo)",
+          "titulo": "Alegre (Espírito Santo) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://tribunaonline.com.br/cacadoresdedestinos/alegre/com-144-metros-cachoeira-da-fumaca-em-alegre-e-a-maior-do-es-180948",
+          "titulo": "Com 144 metros, Cachoeira da Fumaça em Alegre é a maior do ES – Tribuna Online (mai/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Região do Caparaó capixaba: Pedra do Pombal a 997 m, mirante Alto da Serra a 600 m e relevo de cachoeiras e paredões.",
       "coletado_em": "2026-11-27",
       "sessao": "lote-17"
     }

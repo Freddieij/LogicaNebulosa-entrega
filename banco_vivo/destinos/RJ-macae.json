@@ -232,7 +232,7 @@
       "sessao": "coleta-02"
     },
     "tipo.serra": {
-      "valor": 6,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.5,
@@ -253,9 +253,9 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Distrito serrano do Sana (~40 km do centro), Serra de Macaé e Pedra do Peito de Pombo (~1.400 m); dentro do município, mas distante da cidade.",
+      "evidencia": "Distrito serrano do Sana (~40 km do centro), Serra de Macaé e Pedra do Peito de Pombo (~1.400 m); dentro do município, mas distante da cidade. Sem clima de serra (mês mais frio com média de 21,1 °C, ≥ 20 °C): teto 4 em tipo.serra (issue #86); a nota do relevo (6) está em extra.serra_relevo.",
       "coletado_em": "2026-11-13",
-      "sessao": "coleta-02"
+      "sessao": "migrar_serra_clima"
     },
     "tipo.natureza": {
       "valor": 7,
@@ -771,6 +771,32 @@
         }
       ],
       "evidencia": "Parques e praias gratuitos; passeio R$ 0 (2026). (Separado de custo.diaria.economico.baixa, issue #67.)",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.serra_relevo": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://blog.blablacar.com.br/destinos/sana-rj",
+          "titulo": "Sana (RJ): o que fazer, cachoeiras e como chegar – BlaBlaCar Blog (jul/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.quintoandar.com.br/guias/?p=2475170",
+          "titulo": "O que fazer em Macaé: 14 dicas de lazer – QuintoAndar Guias (jul/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Maca%C3%A9",
+          "titulo": "Macaé – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Distrito serrano do Sana (~40 km do centro), Serra de Macaé e Pedra do Peito de Pombo (~1.400 m); dentro do município, mas distante da cidade.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-02"
     }

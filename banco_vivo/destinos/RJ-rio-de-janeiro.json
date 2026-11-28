@@ -232,7 +232,7 @@
       "sessao": "coleta-01"
     },
     "tipo.serra": {
-      "valor": 5,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.4,
@@ -243,9 +243,9 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Morros urbanos (Corcovado 704 m, maciço da Tijuca até 1.021 m) são marcantes, mas não é destino de serra/clima de montanha.",
+      "evidencia": "Morros urbanos (Corcovado 704 m, maciço da Tijuca até 1.021 m) são marcantes, mas não é destino de serra/clima de montanha. Sem clima de serra (mês mais frio com média de 20,8 °C, ≥ 20 °C): teto 4 em tipo.serra (issue #86); a nota do relevo (5) está em extra.serra_relevo.",
       "coletado_em": "2026-11-13",
-      "sessao": "coleta-01"
+      "sessao": "migrar_serra_clima"
     },
     "tipo.natureza": {
       "valor": 8,
@@ -787,6 +787,22 @@
         }
       ],
       "evidencia": "Bondinho do Pão de Açúcar, R$ 195 por pessoa (2025–2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "extra.serra_relevo": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Morros urbanos (Corcovado 704 m, maciço da Tijuca até 1.021 m) são marcantes, mas não é destino de serra/clima de montanha.",
       "coletado_em": "2026-11-13",
       "sessao": "coleta-01"
     }

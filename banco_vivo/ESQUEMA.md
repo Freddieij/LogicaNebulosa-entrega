@@ -117,6 +117,10 @@ o que não conhece.
   - `tipo.praia` mede **praia de mar**. Se o destino só tem praia de rio, lago ou represa, `tipo.praia` vale no
     máximo 4, e a nota que a praia fluvial teria vai em `extra.praia_fluvial` (nota_0_10, R1, com as mesmas
     fontes). Numa UF sem litoral (AC, AM, RO, RR, TO, MT, MS, GO, DF, MG), o `validar.py` recusa `tipo.praia` > 4.
+  - `tipo.serra` mede **destino de serra**: relevo de montanha **e** clima de montanha. Se a temperatura média do mês
+    mais frio (`clima.temp_media_mensal`) é de 20 °C ou mais, o destino tem relevo, mas não clima de serra:
+    `tipo.serra` vale no máximo 4, e a nota do relevo vai em `extra.serra_relevo` (nota_0_10, R1, com as mesmas
+    fontes). O relevo continua contando em `tipo.natureza`. O `validar.py` recusa `tipo.serra` > 4 nesse caso.
 - **R2 — beleza:** 10 = reconhecimento internacional (Patrimônio Natural da UNESCO, presença
   recorrente em listas internacionais); 8 = destaque nacional; 6 = destaque regional; 4 = interesse
   local; 2 = pouco atrativo. Não confundir beleza com fama de vida noturna ou com infraestrutura.
@@ -195,3 +199,8 @@ A `evidencia` traz o valor original e a conta; a confiança é 0,3. Só o coorde
 - 2026-11-28 — praia fluvial (issue #80): `tipo.praia` mede praia de mar; só praia de rio, lago ou represa vale no
   máximo 4, com a nota anterior em `extra.praia_fluvial`. Motivo: o E6 (issue #77) mostrou Barra do Garças (praias do
   Araguaia, nota 7) no top-5 de quem pede praia. 23 destinos migrados (`scripts/migrar_praia_fluvial.py`).
+- 2026-11-28 — serra pede clima de montanha (issue #86): com o mês mais frio de 20 °C ou mais, `tipo.serra` vale no
+  máximo 4, com a nota do relevo em `extra.serra_relevo`. Motivo: o E6 mostrou Barra do Garças (paredões da Serra Azul,
+  nota 9, mês mais frio a 24,3 °C) em 1º para quem pede serra no inverno. O limite de Köppen para clima tropical é
+  18 °C; usamos 20 °C porque a temperatura do banco é a da sede, e serras clássicas aparecem com 18,3–19,8 °C
+  (Domingos Martins, Itatiaia, Serra do Cipó). Migração automática (`scripts/migrar_serra_clima.py`).

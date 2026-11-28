@@ -195,7 +195,7 @@
       "sessao": "lote-07"
     },
     "tipo.serra": {
-      "valor": 6,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.6,
@@ -211,9 +211,9 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Pico da Ibituruna (1.123 m) domina a paisagem e é o principal marco geográfico; a sede fica no vale quente do Rio Doce.",
+      "evidencia": "Pico da Ibituruna (1.123 m) domina a paisagem e é o principal marco geográfico; a sede fica no vale quente do Rio Doce. Sem clima de serra (mês mais frio com média de 22,1 °C, ≥ 20 °C): teto 4 em tipo.serra (issue #86); a nota do relevo (6) está em extra.serra_relevo.",
       "coletado_em": "2026-11-26",
-      "sessao": "lote-07"
+      "sessao": "migrar_serra_clima"
     },
     "tipo.natureza": {
       "valor": 7,
@@ -708,6 +708,27 @@
       "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Trilha/passeio guiado ~R$ 70 sem atrativo nomeado; não é preço observado (2026).",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "extra.serra_relevo": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://trilhasdoriodoce.com.br/cidades/governdaor-valadares/",
+          "titulo": "Governador Valadares – Trilhas do Rio Doce",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/a-capital-mundial-do-voo-livre-com-1-123-metros-de-montanhas-e-termicas-que-chegam-a-10-m-s-e-o-destino-perfeito-para-corajosos-em-busca-de-aventura/",
+          "titulo": "A capital mundial do voo livre com 1.123 m – Correio Braziliense",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Pico da Ibituruna (1.123 m) domina a paisagem e é o principal marco geográfico; a sede fica no vale quente do Rio Doce.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q462218 (P625)."

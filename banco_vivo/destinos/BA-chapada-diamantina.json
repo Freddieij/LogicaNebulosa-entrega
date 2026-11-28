@@ -237,7 +237,7 @@
       "sessao": "coleta-01"
     },
     "tipo.serra": {
-      "valor": 10,
+      "valor": 4,
       "unidade": "nota_0_10",
       "metodo": "estimado_llm",
       "confianca": 0.7,
@@ -253,9 +253,9 @@
           "acesso": "2026-11-13"
         }
       ],
-      "evidencia": "Planalto de serras e mesas (Serra do Sincorá) com partes acima de 2.000 m; relevo é o atrativo central.",
+      "evidencia": "Planalto de serras e mesas (Serra do Sincorá) com partes acima de 2.000 m; relevo é o atrativo central. Sem clima de serra (mês mais frio com média de 21,1 °C, ≥ 20 °C): teto 4 em tipo.serra (issue #86); a nota do relevo (10) está em extra.serra_relevo.",
       "coletado_em": "2026-11-13",
-      "sessao": "coleta-01"
+      "sessao": "migrar_serra_clima"
     },
     "tipo.natureza": {
       "valor": 10,
@@ -802,6 +802,27 @@
       "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio guiado de R$ 250 sem dizer qual atrativo ou operador; não é preço observado de serviço nomeado.",
       "coletado_em": "2026-11-28",
       "sessao": "derivar_custos"
+    },
+    "extra.serra_relevo": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Chapada_Diamantina_National_Park",
+          "titulo": "Chapada Diamantina National Park - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_da_Chapada_Diamantina",
+          "titulo": "Parque Nacional da Chapada Diamantina - Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Planalto de serras e mesas (Serra do Sincorá) com partes acima de 2.000 m; relevo é o atrativo central.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
     }
   },
   "observacoes": "Região do Parque Nacional da Chapada Diamantina. Base: Lençóis-BA. Municípios: Andaraí, Ibicoara, Itaetê, Lençóis, Mucugê, Palmeiras, conforme o Cadastro Nacional de Unidades de Conservação (MMA/CNUC, https://cnuc-backend.mma.gov.br/api/v1/report/uc/137, acesso 2026-11-13); a Wikipédia pt cita só 5 (sem Itaetê). Raio de 25 km em torno de Lençóis cobre Lençóis e o Vale do Capão. Coordenadas: Wikidata Q1762223 (P625)."
