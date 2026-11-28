@@ -22,6 +22,7 @@ PASTA_SNAPSHOTS = RAIZ / "banco_vivo" / "snapshots"
 ARQ_MANUAL = RAIZ / "parte2_versao_completa" / "prototipo" / "dados" / "destinos.json"
 PASTA_FIXTURE = Path(__file__).resolve().parent / "testes" / "fixtures"
 ARQ_PERFIS = Path(__file__).resolve().parent / "dados" / "perfis_teste.json"
+ARQ_VALIDACAO = Path(__file__).resolve().parent / "dados" / "personas_validacao.json"   # E6-V (issue #91)
 
 TIPOS = ["praia", "serra", "natureza", "cidade"]
 ATIVIDADES = ["trilha", "mergulho", "barco", "radical", "noturna"]

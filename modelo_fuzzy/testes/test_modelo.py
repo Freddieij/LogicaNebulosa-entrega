@@ -283,3 +283,19 @@ def test_e6_estatisticas():
     assert abs(experimentos._kappa_quadratico([1, 2, 3, 4, 5], [1, 2, 3, 4, 5]) - 1) < 1e-12
     assert experimentos._p_permutacao([1.0] * 8) == 2 / 256
     assert experimentos._p_permutacao([1.0, -1.0]) == 1.0
+
+
+def test_personas_de_validacao():
+    """E6-V (issue #91): 8 personas novas, diferentes das de ajuste, cobrindo tipos, estilos, passeios e atividades."""
+    val, ajuste = banco.carregar_perfis(banco.ARQ_VALIDACAO), banco.carregar_perfis()
+    assert len(val) == 8 and len({p["nome"] for p in val}) == 8
+    assert not {p["nome"] for p in val} & {p["nome"] for p in ajuste}
+    for p in val:
+        for campo in ("tipos", "beleza", "seguranca", "acomodacao", "transporte", "atividades", "orcamento",
+                      "dias", "pessoas", "mes", "estilo", "tipo_passeio", "bio"):
+            assert campo in p, (p["nome"], campo)
+    assert {t for p in val for t in p["tipos"]} == set(banco.TIPOS)
+    assert {p["estilo"] for p in val} == set(banco.ESTILOS)
+    assert {p["tipo_passeio"] for p in val} == set(banco.PASSEIOS)
+    assert {a for p in val for a in p["atividades"]} == set(banco.ATIVIDADES)
+    assert set(experimentos.CONJUNTOS_E6) == {"e6", "e6v"}

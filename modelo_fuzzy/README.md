@@ -199,6 +199,7 @@ entradas e, depois, pela ordem alfabética. O E3 informa quantos empates houve.
 | E4 | Ajustado com e sem `incerteza`: quem sobe, quem desce e com que confiança | `e4_incerteza.csv`, `f5` |
 | E5 | Compara os 2 snapshots mais recentes de `banco_vivo/snapshots/`; com menos de 2, avisa e sai | `e5_*.csv` |
 | E6 | Avaliação cega (ver abaixo): para cada persona, o top-5 do ajustado, o top-5 do artigo e 5 sorteados, embaralhados | `e6/*`, `f7` |
+| E6-V | O mesmo do E6, com as 8 personas de **validação** (`dados/personas_validacao.json`), que nunca foram usadas para ajustar nada | `e6_validacao/*`, `f8` |
 | E7 | Ajustado com `hierarquia` desligada (3645 regras) × ligada (78), nos mesmos destinos e perfis do E3 | `e7_hierarquia.csv`, `f6` |
 
 - O τ de Kendall é calculado sobre as posições finais, depois do desempate.
@@ -229,6 +230,12 @@ O E3 mede quanto cada alteração muda o ranking, mas não diz se ela o melhora.
    - a concordância entre avaliadores (κ quadrático).
 4. Enquanto existir algum `notas_*.csv`, a chave **não** é refeita, para as notas não perderem o par.
    Para refazer com um banco novo, apague as notas.
+
+**E6-V (validação, issue #91):** as correções #80, #81, #84, #86 e #88 saíram de erros vistos nas 8 personas do E6.
+Reavaliar com elas superestima o ganho. Por isso, há um segundo conjunto, `dados/personas_validacao.json`, com 8
+personas novas gravadas num commit próprio (2f5f33b) **antes** de o modelo rodar com elas. Nada do modelo ou do banco
+é ajustado com base nelas. `python experimentos.py e6v` gera as listas em `resultados/e6_validacao/`, com o mesmo
+desenho do E6. O número do E6-V é o que vale para dizer se o ajustado supera o artigo.
 
 Os avaliadores atuais são **LLMs** (Sonnet e Haiku), cada um num subagente que lê só `fichas.md`. Não é
 uma avaliação humana. Como parte das notas do banco também foi estimada por LLM, a concordância entre o

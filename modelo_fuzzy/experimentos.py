@@ -3,7 +3,8 @@
     python experimentos.py                    # roda tudo e gera RESULTADOS.md
     python experimentos.py e3 e7              # só alguns
     python experimentos.py --fixture          # força a fixture fictícia
-    python experimentos.py resumo_avaliacao   # resume as notas do E6 (resultados/e6/notas_*.csv)
+    python experimentos.py e6v                # E6-V: o E6 com as personas de validação
+    python experimentos.py resumo_avaliacao   # resume as notas do E6 e do E6-V (notas_*.csv)
 
 Usa banco_vivo/destinos/ se houver arquivos; se não, a fixture fictícia de
 testes/fixtures/ (com aviso). Grava CSVs em resultados/ e figuras em resultados/figuras/.
@@ -392,8 +393,18 @@ def e5():
 # Para cada persona, uma lista embaralhada com o top-5 do modelo ajustado, o top-5 da variante "artigo"
 # e 5 destinos sorteados fora dos dois (um destino nos dois tops entra uma vez só). O avaliador vê só a
 # persona, o nome e a UF de cada destino (fichas.md / planilha.csv); a chave (chave.csv) diz de que grupo
-# veio cada item. Cada avaliador grava as notas em resultados/e6/notas_<avaliador>.csv.
-E6 = RES / "e6"
+# veio cada item. Cada avaliador grava as notas em resultados/<pasta>/notas_<avaliador>.csv.
+# Dois conjuntos de personas: as de ajuste (E6; as correções #80-#88 saíram dos erros vistos nelas) e as de
+# validação (E6-V; gravadas antes de o modelo rodar com elas e nunca usadas para ajustar nada, issue #91).
+CONJUNTOS_E6 = {
+    "e6": {"pasta": "e6", "titulo": "E6", "arquivo": None, "fig": "f7_e6_avaliacao.png"},
+    "e6v": {"pasta": "e6_validacao", "titulo": "E6-V", "arquivo": banco.ARQ_VALIDACAO, "fig": "f8_e6v_validacao.png"},
+}
+
+
+def perfis_e6(conj):
+    arq = CONJUNTOS_E6[conj]["arquivo"]
+    return banco.carregar_perfis(arq) if arq else banco.carregar_perfis()
 N_TOP, N_SORTEADOS = 5, 5
 GRUPOS_E6 = [("ajustado", "top-5 do ajustado"), ("artigo", "top-5 do artigo"), ("sorteado", "sorteados")]
 ESCALA_E6 = ["5 = excelente para essa pessoa: eu recomendaria com entusiasmo",
@@ -453,8 +464,9 @@ def ficha_persona(p):
             f"hospedagem ≥ {p['acomodacao']}, acesso e transporte ≥ {p['transporte']}.", ""]
 
 
-def escrever_fichas(perfis, itens):
-    L = ["# E6: fichas para a avaliação cega", "",
+def escrever_fichas(perfis, itens, conj="e6"):
+    c = CONJUNTOS_E6[conj]
+    L = [f"# {c['titulo']}: fichas para a avaliação cega", "",
          "Para cada persona abaixo, dê uma nota de 1 a 5 a cada destino da lista, pensando só em quanto ele "
          "combina com ESSA pessoa nessa viagem:", ""] + [f"- {e}" for e in ESCALA_E6] + [
          "", "Regras:",
@@ -464,32 +476,39 @@ def escrever_fichas(perfis, itens):
          "- Avalie cada destino por si: as notas podem se repetir. A ordem da lista é aleatória.",
          "- Em `conhece`, diga se você conhece o destino: `bem`, `pouco` ou `nao`. Se não conhece, dê a nota "
          "pelo que sabe da região e marque `nao`.",
-         "- As notas vão em `resultados/e6/notas_<avaliador>.csv` (copie `planilha.csv`).", ""]
+         f"- As notas vão em `resultados/{c['pasta']}/notas_<avaliador>.csv` (copie `planilha.csv`).", ""]
     for p in perfis:
         L += ficha_persona(p) + ["| item | destino | UF |", "|---|---|---|"]
         L += [f"| {x['item']} | {x['destino']} | {x['uf']} |" for x in itens if x["persona"] == p["nome"]]
         L += [""]
-    (E6 / "fichas.md").write_text("\n".join(L), encoding="utf-8")
+    (RES / c["pasta"] / "fichas.md").write_text("\n".join(L), encoding="utf-8")
 
 
-def e6():
-    notas = sorted(E6.glob("notas_*.csv"))
+def e6(conj="e6"):
+    c = CONJUNTOS_E6[conj]
+    pasta = RES / c["pasta"]
+    notas = sorted(pasta.glob("notas_*.csv"))
     if notas:
-        print(f"E6: já há notas ({', '.join(a.name for a in notas)}); a chave e a planilha NÃO foram refeitas "
-              "(apague as notas para refazer com o banco de hoje).")
-        resumo_avaliacao()
+        print(f"{c['titulo']}: já há notas ({', '.join(a.name for a in notas)}); a chave e a planilha NÃO foram "
+              "refeitas (apague as notas para refazer com o banco de hoje).")
+        resumo_avaliacao(conj)
         return
-    destinos, perfis = carregar_banco(), banco.carregar_perfis()
+    destinos, perfis = carregar_banco(), perfis_e6(conj)
     m_aj, m_ar = Modelo(AJUSTADO), Modelo(ARTIGO)
     itens = [x for p in perfis for x in itens_e6(destinos, p, m_aj, m_ar)]
     sn = lambda b: "sim" if b else "não"                                          # noqa: E731
-    gravar_csv("e6/chave.csv", [{**x, "ajustado": sn(x["ajustado"]), "artigo": sn(x["artigo"]),
+    gravar_csv(f"{c['pasta']}/chave.csv", [{**x, "ajustado": sn(x["ajustado"]), "artigo": sn(x["artigo"]),
                                  "sorteado": sn(x["sorteado"])} for x in itens])
-    gravar_csv("e6/planilha.csv", [{"persona": x["persona"], "item": x["item"], "destino": x["destino"],
+    gravar_csv(f"{c['pasta']}/planilha.csv", [{"persona": x["persona"], "item": x["item"], "destino": x["destino"],
                                     "uf": x["uf"], "nota_1a5": "", "conhece": "", "comentario": ""} for x in itens])
-    escrever_fichas(perfis, itens)
-    RESUMO["e6"] = {"n_personas": len(perfis), "n_itens": len(itens), "notas": False}
-    print(f"E6: {len(itens)} itens cegos para {len(perfis)} personas em resultados/e6/ (sem notas ainda)")
+    escrever_fichas(perfis, itens, conj)
+    RESUMO[conj] = {"n_personas": len(perfis), "n_itens": len(itens), "notas": False}
+    print(f"{c['titulo']}: {len(itens)} itens cegos para {len(perfis)} personas em resultados/{c['pasta']}/ "
+          "(sem notas ainda)")
+
+
+def e6v():
+    e6("e6v")
 
 
 def _kappa_quadratico(a, b, k=5):
@@ -512,11 +531,14 @@ def _p_permutacao(difs):
     return float(np.mean(np.abs((sinais * d).mean(1)) >= obs - 1e-12))
 
 
-def resumo_avaliacao():
-    """Lê resultados/e6/notas_*.csv, liga à chave e compara ajustado x artigo x sorteado."""
-    chave = {(x["persona"], int(x["item"])): x for x in _ler_csv(E6 / "chave.csv")} if (E6 / "chave.csv").exists() else {}
+def resumo_avaliacao(conj="e6"):
+    """Lê resultados/<pasta>/notas_*.csv, liga à chave e compara ajustado x artigo x sorteado."""
+    c0 = CONJUNTOS_E6[conj]
+    pasta = RES / c0["pasta"]
+    chave = ({(x["persona"], int(x["item"])): x for x in _ler_csv(pasta / "chave.csv")}
+             if (pasta / "chave.csv").exists() else {})
     avaliacoes = {}
-    for arq in sorted(E6.glob("notas_*.csv")):
+    for arq in sorted(pasta.glob("notas_*.csv")):
         notas = {}
         for ln in _ler_csv(arq):
             if ln.get("nota_1a5", "").strip():
@@ -527,8 +549,8 @@ def resumo_avaliacao():
             print(f"AVISO: {arq.name} sem nota em {len(faltam)} item(ns); eles ficam de fora.")
         avaliacoes[arq.stem.replace("notas_", "")] = notas
     if not chave or not avaliacoes:
-        print("E6: nenhuma nota em resultados/e6/notas_*.csv ainda.")
-        RESUMO["e6"] = {"notas": False}
+        print(f"{c0['titulo']}: nenhuma nota em resultados/{c0['pasta']}/notas_*.csv ainda.")
+        RESUMO[conj] = {"notas": False}
         return
     personas = list(dict.fromkeys(p for p, _ in chave))
     if len(avaliacoes) > 1:                    # média dos avaliadores, item a item
@@ -570,15 +592,15 @@ def resumo_avaliacao():
                             "ate_1_ponto_pct": 100 * float(np.mean([abs(x - y) <= 1 for x, y in zip(a, b)]))})
     conhece = [{"avaliador": av, "conhece": c, "n": sum(v["conhece"] == c for v in notas.values())}
                for av, notas in avaliacoes.items() if av != "média dos avaliadores" for c in ("bem", "pouco", "nao")]
-    gravar_csv("e6/resumo_medias.csv", medias)
-    gravar_csv("e6/resumo_comparacoes.csv", comparacoes)
-    gravar_csv("e6/resumo_ordem.csv", correl)
-    gravar_csv("e6/resumo_concordancia.csv", concord)
-    gravar_csv("e6/resumo_conhece.csv", conhece)
-    RESUMO["e6"] = {"notas": True, "n_personas": len(personas), "n_itens": len(chave), "medias": medias,
+    gravar_csv(f"{c0['pasta']}/resumo_medias.csv", medias)
+    gravar_csv(f"{c0['pasta']}/resumo_comparacoes.csv", comparacoes)
+    gravar_csv(f"{c0['pasta']}/resumo_ordem.csv", correl)
+    gravar_csv(f"{c0['pasta']}/resumo_concordancia.csv", concord)
+    gravar_csv(f"{c0['pasta']}/resumo_conhece.csv", conhece)
+    RESUMO[conj] = {"notas": True, "n_personas": len(personas), "n_itens": len(chave), "medias": medias,
                     "comparacoes": comparacoes, "ordem": correl, "concordancia": concord, "conhece": conhece}
     for c in comparacoes:
-        print(f"E6 {c['avaliador']}: {c['comparacao']} = {c['dif_media']:+.2f} "
+        print(f"{c0['titulo']} {c['avaliador']}: {c['comparacao']} = {c['dif_media']:+.2f} "
               f"({c['personas_a_favor']}/{c['n_personas']} personas; p = {c['p_permutacao']:.3f})")
 
     avs = list(avaliacoes)
@@ -594,8 +616,8 @@ def resumo_avaliacao():
     ax.set_ylim(1, 5.3)
     ax.set_ylabel("nota média (1 a 5)")
     ax.legend(frameon=False, ncol=3, loc="upper center", bbox_to_anchor=(0.5, -0.1))
-    ax.set_title(f"E6: notas às cegas de {len(personas)} personas (avaliadores LLM)")
-    salvar_fig(fig, "f7_e6_avaliacao.png")
+    ax.set_title(f"{c0['titulo']}: notas às cegas de {len(personas)} personas (avaliadores LLM)")
+    salvar_fig(fig, c0["fig"])
 
 
 # ---------------------------------------------------------------------------
@@ -651,20 +673,31 @@ def e7():
 # ---------------------------------------------------------------------------
 # RESULTADOS.md (gerado a partir dos números)
 # ---------------------------------------------------------------------------
-def secao_e6():
-    r = RESUMO.get("e6", {})
+def secao_e6(conj="e6"):
+    c0 = CONJUNTOS_E6[conj]
+    r = RESUMO.get(conj, {})
+    if not r:
+        return []
     if not r.get("notas"):
-        return ["**E6 (avaliação cega):** listas geradas em `resultados/e6/` (fichas, planilha e chave), ainda sem "
-                "notas. Cada avaliador grava `resultados/e6/notas_<avaliador>.csv`; depois, "
-                "`python experimentos.py resumo_avaliacao`.", ""]
+        return [f"**{c0['titulo']} (avaliação cega):** listas geradas em `resultados/{c0['pasta']}/` (fichas, planilha "
+                f"e chave), ainda sem notas. Cada avaliador grava `resultados/{c0['pasta']}/notas_<avaliador>.csv`; "
+                "depois, `python experimentos.py resumo_avaliacao`.", ""]
     avs = list(dict.fromkeys(m["avaliador"] for m in r["medias"]))
     nota = lambda av, g: next(m for m in r["medias"] if m["avaliador"] == av and m["grupo"] == g)   # noqa: E731
     comp = lambda av, c: next(x for x in r["comparacoes"] if x["avaliador"] == av and x["comparacao"] == c)  # noqa: E731
     tau = lambda av, v: next(x["tau_medio"] for x in r["ordem"] if x["avaliador"] == av and x["variante"] == v)  # noqa: E731
-    L = [f"**E6 (avaliação cega por LLM):** para cada uma das {r['n_personas']} personas, uma lista embaralhada "
-         f"com o top-5 do ajustado, o top-5 do artigo e 5 destinos sorteados ({r['n_itens']} itens; um destino nos "
-         "dois tops aparece uma vez). O avaliador vê só a persona, o nome e a UF, e dá uma nota de 1 a 5. "
-         "É o único lugar onde há algo parecido com um gabarito.", "",
+    if conj == "e6":
+        quem = ("**Personas de ajuste** (`dados/perfis_teste.json`): as correções #80, #81, #84, #86 e #88 foram "
+                "motivadas por erros vistos nelas, então o ganho do ajustado aqui está **inflado**. O número sem esse "
+                "viés é o do E6-V, logo abaixo.")
+    else:
+        quem = ("**Personas de validação** (`dados/personas_validacao.json`, gravadas no commit 2f5f33b antes de o "
+                "modelo rodar com elas; nada do modelo ou do banco foi ajustado com base nelas). **É o número para "
+                "apresentar.**")
+    L = [f"**{c0['titulo']} (avaliação cega por LLM):** para cada uma das {r['n_personas']} personas, uma lista "
+         f"embaralhada com o top-5 do ajustado, o top-5 do artigo e 5 destinos sorteados ({r['n_itens']} itens; um "
+         "destino nos dois tops aparece uma vez). O avaliador vê só a persona, o nome e a UF, e dá uma nota de 1 a 5. "
+         + quem, "",
          "| Avaliador | Top-5 ajustado | Top-5 artigo | Sorteados | ajustado − sorteado | artigo − sorteado | ajustado − artigo |",
          "|---|---|---|---|---|---|---|"]
     for av in avs:
@@ -744,7 +777,7 @@ def escrever_resultados():
                   "o top-3 são as medidas mais limpas."]
         L += [""]
 
-    L += secao_e6()
+    L += secao_e6("e6") + secao_e6("e6v")
     L += ["## O que depende do banco", ""]
     r2 = RESUMO.get("e2", {})
     if r2.get("n_comuns", 0) >= 2:
@@ -817,25 +850,27 @@ def escrever_resultados():
     L += ["## Limitações", "",
           "- As regras do artigo são **inferidas**; a replicação mostra que reproduzimos o nosso modelo anterior, "
           "não os números publicados.",
-          f"- Personas **fictícias** ({n_pers}) e perfis **sintéticos** (100). A avaliação do E6 é feita por **LLM**, não por "
-          "pessoas; ainda não há avaliação humana.",
+          f"- Personas **fictícias** ({n_pers} de ajuste e 8 de validação) e perfis **sintéticos** (100). A avaliação "
+          "do E6 e do E6-V é feita por **LLM**, não por pessoas; ainda não há avaliação humana.",
           "- Parte dos valores do banco vivo é **estimada** por LLM, seguindo rubricas; as conversões "
           "(log das hospedagens, 300 km do aeroporto, homicídios/10) são escolhas nossas, documentadas no README.",
           "- Dado ausente vira a mediana do banco, com confiança 0; destinos com mais de 2 atributos imputados saem "
           "dos rankings.",
           "- Custo em dólar com câmbio fixo (R$ 5,50) na variante artigo; temporada sim/não.",
-          "- O E3 mede quanto as alterações mudam o ranking; se elas o melhoram, só o E6 responde, e com um juiz LLM.", ""]
+          "- O E3 mede quanto as alterações mudam o ranking; se elas o melhoram, só o E6-V responde sem o viés do "
+          "ajuste, e com um juiz LLM.", ""]
     (PASTA / "RESULTADOS.md").write_text("\n".join(L), encoding="utf-8")
     (RES / "resumo.json").write_text(json.dumps(RESUMO, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
 
 
-EXPERIMENTOS = {"e1": e1, "e2": e2, "e3": e3, "e4": e4, "e5": e5, "e6": e6, "e7": e7}
+EXPERIMENTOS = {"e1": e1, "e2": e2, "e3": e3, "e4": e4, "e5": e5, "e6": e6, "e6v": e6v, "e7": e7}
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")    # console do Windows
     args =[a for a in sys.argv[1:] if not a.startswith("--")]
     if "resumo_avaliacao" in args:
-        resumo_avaliacao()
+        resumo_avaliacao("e6")
+        resumo_avaliacao("e6v")
         sys.exit(0)
     carregar_banco(forcar_fixture="--fixture" in sys.argv)
     escolhidos = args or list(EXPERIMENTOS)
