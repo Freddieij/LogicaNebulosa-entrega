@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 235264,
@@ -543,10 +543,30 @@
       "sessao": "lote-15"
     },
     "temporada.meses_alta": {
-      "valor": null,
-      "motivo": "Polo regional de serviços, comércio, negócios e universidades, sem alta temporada turística de lazer definida nas fontes (momondo aponta pico moderado em junho, +21%, ligado à demanda corporativa).",
-      "coletado_em": "2026-11-27",
-      "sessao": "lote-15"
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://turismopp.sp.gov.br/",
+          "titulo": "Secretaria de Turismo de Presidente Prudente",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Presidente_Prudente",
+          "titulo": "Presidente Prudente – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.presidenteprudente.sp.gov.br/",
+          "titulo": "Prefeitura Municipal de Presidente Prudente",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Polo regional de serviços, comércio, negócios e universidades, sem alta temporada turística de lazer definida nas fontes (momondo aponta pico moderado em junho, +21%, ligado à demanda corporativa).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     },
     "custo.diaria.economico.baixa": {
       "valor": 155,
@@ -570,9 +590,9 @@
       "sessao": "lote-15"
     },
     "custo.diaria.economico.alta": {
-      "valor": 180,
+      "valor": 155,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -586,9 +606,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pico junho (+21%, momondo): hotel simples R$ 180/2 (R$ 90) + comida R$ 75 + transporte/passeio R$ 15; 2026.",
-      "coletado_em": "2026-11-27",
-      "sessao": "lote-15"
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (155). Valor anterior 180 (pesquisa_web, sessão lote-15).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
       "valor": 265,
@@ -612,9 +632,9 @@
       "sessao": "lote-15"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 315,
+      "valor": 265,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -628,9 +648,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Pico junho (+21%, momondo média R$ 395): hotel intermediário R$ 330/2 (R$ 165) + comida R$ 125 + lazer/bar R$ 25; 2026.",
-      "coletado_em": "2026-11-27",
-      "sessao": "lote-15"
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (265). Valor anterior 315 (pesquisa_web, sessão lote-15).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
       "valor": 435,
@@ -659,9 +679,9 @@
       "sessao": "lote-15"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 515,
+      "valor": 435,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -680,9 +700,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local, pico junho (+21%, momondo): Aruá Hotel 4* R$ 600/2 (R$ 300) + comida R$ 170 + lazer R$ 45; 2026.",
-      "coletado_em": "2026-11-27",
-      "sessao": "lote-15"
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (435). Valor anterior 515 (pesquisa_web, sessão lote-15).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q525618 (P625)."

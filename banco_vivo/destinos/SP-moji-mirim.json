@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 95929,
@@ -533,10 +533,25 @@
       "sessao": "lote-15"
     },
     "temporada.meses_alta": {
-      "valor": null,
-      "motivo": "Cidade industrial e de serviços; fontes citam Semana do Turismo em setembro e eventos pontuais, mas não definem alta temporada de lazer.",
-      "coletado_em": "2026-11-27",
-      "sessao": "lote-15"
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://plataforma.turismo.sp.gov.br/conheca-o-municipio-turistico-de-mogi-mirim",
+          "titulo": "Conheça o município turístico de Mogi Mirim – Turismo SP",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.mogimirim.sp.gov.br/turismo/filtro?TurismoSearch%5Bid_turismo_categoria%5D=15",
+          "titulo": "Turismo em Mogi Mirim – Prefeitura Municipal",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Cidade industrial e de serviços; fontes citam Semana do Turismo em setembro e eventos pontuais, mas não definem alta temporada de lazer.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     },
     "custo.diaria.economico.baixa": {
       "valor": 160,
@@ -560,9 +575,9 @@
       "sessao": "lote-15"
     },
     "custo.diaria.economico.alta": {
-      "valor": 185,
+      "valor": 160,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -576,9 +591,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Feriados/eventos regionais: hotel simples R$ 190/2 (R$ 95) + alimentação R$ 75 + transporte/parques R$ 15; 2026.",
-      "coletado_em": "2026-11-27",
-      "sessao": "lote-15"
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (160). Valor anterior 185 (pesquisa_web, sessão lote-15).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
       "valor": 255,
@@ -607,9 +622,9 @@
       "sessao": "lote-15"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 305,
+      "valor": 255,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -618,14 +633,19 @@
           "acesso": "2026-11-27"
         },
         {
+          "url": "https://www.trivago.com.br/pt-BR/odr/hot%C3%A9is-mogi-mirim-brasil?search=200-60479",
+          "titulo": "Hotéis em Mogi Mirim – trivago",
+          "acesso": "2026-11-27"
+        },
+        {
           "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
           "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Feriados/eventos regionais: hotel 3* R$ 310/2 (R$ 155) + alimentação R$ 125 + transporte/passeio R$ 25; 2026.",
-      "coletado_em": "2026-11-27",
-      "sessao": "lote-15"
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (255). Valor anterior 305 (pesquisa_web, sessão lote-15).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
       "valor": 340,
@@ -649,9 +669,9 @@
       "sessao": "lote-15"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 390,
+      "valor": 340,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -665,9 +685,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local em feriados/eventos, não é luxo 5*: Bristol Zaniboni R$ 380/2 (R$ 190) + alimentação R$ 170 + transporte/passeio R$ 30; 2026.",
-      "coletado_em": "2026-11-27",
-      "sessao": "lote-15"
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (340). Valor anterior 390 (pesquisa_web, sessão lote-15).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q600310 (P625)."

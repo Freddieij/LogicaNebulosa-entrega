@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-26",
-  "atualizado_em": "2026-11-26",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 144503,
@@ -553,10 +553,30 @@
       "sessao": "lote-08"
     },
     "temporada.meses_alta": {
-      "valor": null,
-      "motivo": "Cidade predominantemente comercial e cafeeira: o principal pico hoteleiro (maio) é corporativo (colheita e feiras de café) e as fontes não definem alta temporada consolidada de lazer.",
-      "coletado_em": "2026-11-26",
-      "sessao": "lote-08"
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://g1.globo.com/mg/sul-de-minas/noticia/2023/06/23/tour-do-et-de-varginha-veja-locais-para-conhecer-em-alusao-a-criatura-na-cidade-da-suposta-aparicao.ghtml",
+          "titulo": "Tour do ET de Varginha: locais para conhecer – g1 Sul de Minas",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://memorialdoet.com.br/memorial-do-et-e-planetario-em-varginha-tem-novo-horario-para-visitas/",
+          "titulo": "Memorial do ET e Planetário Digital – Memorial do ET",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.temporadalivre.com/blog/varginha-em-minas-gerais-como-chegar-melhores-atrativos-e-mais",
+          "titulo": "Varginha em Minas Gerais: como chegar e atrativos – TemporadaLivre",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Cidade predominantemente comercial e cafeeira: o principal pico hoteleiro (maio) é corporativo (colheita e feiras de café) e as fontes não definem alta temporada consolidada de lazer.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     },
     "custo.diaria.economico.baixa": {
       "valor": 140,
@@ -580,9 +600,9 @@
       "sessao": "lote-08"
     },
     "custo.diaria.economico.alta": {
-      "valor": 170,
+      "valor": 140,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -596,9 +616,9 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Preços 2025–2026 (pico de eventos/feriados): hotel econômico R$ 180/2 (R$ 90) + alimentação R$ 70 + Memorial do ET/deslocamento R$ 10.",
-      "coletado_em": "2026-11-26",
-      "sessao": "lote-08"
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (140). Valor anterior 170 (pesquisa_web, sessão lote-08).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
       "valor": 250,
@@ -622,9 +642,9 @@
       "sessao": "lote-08"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 315,
+      "valor": 250,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -638,9 +658,9 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Preços 2025–2026 (pico corporativo/feriados): hotel 3* R$ 340/2 (R$ 170) + alimentação R$ 125 + passeio/cafeterias R$ 20.",
-      "coletado_em": "2026-11-26",
-      "sessao": "lote-08"
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (250). Valor anterior 315 (pesquisa_web, sessão lote-08).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
       "valor": 395,
@@ -664,9 +684,9 @@
       "sessao": "lote-08"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 465,
+      "valor": 395,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -680,9 +700,9 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Topo local, sem hotel 5* de luxo (pico/maio 2025–2026): hotel 4* R$ 460/2 (R$ 230) + comida R$ 175 + coffee tour/passeio R$ 60.",
-      "coletado_em": "2026-11-26",
-      "sessao": "lote-08"
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (395). Valor anterior 465 (pesquisa_web, sessão lote-08).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q983524 (P625)."

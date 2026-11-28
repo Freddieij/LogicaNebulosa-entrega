@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-26",
-  "atualizado_em": "2026-11-26",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 234930,
@@ -521,10 +521,30 @@
       "sessao": "lote-07"
     },
     "temporada.meses_alta": {
-      "valor": null,
-      "motivo": "Cidade industrial e de turismo de negócios (Usiminas); fontes indicam oscilações de preço ligadas a eventos corporativos e feriados, sem alta temporada de lazer definida.",
-      "coletado_em": "2026-11-26",
-      "sessao": "lote-07"
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ipatinga",
+          "titulo": "Ipatinga – Wikivoyage (pt)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ipatinga",
+          "titulo": "Ipatinga – Wikipédia",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://g1.globo.com/mg/vales-mg/noticia/2018/10/12/em-ipatinga-parque-ipanema-recebe-feira-de-artesanato-e-encontro-de-motociclistas.ghtml",
+          "titulo": "Parque Ipanema recebe feira e encontro – G1 Vales MG",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Cidade industrial e de turismo de negócios (Usiminas); fontes indicam oscilações de preço ligadas a eventos corporativos e feriados, sem alta temporada de lazer definida.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     },
     "custo.diaria.economico.baixa": {
       "valor": 190,
@@ -543,9 +563,9 @@
       "sessao": "lote-07"
     },
     "custo.diaria.economico.alta": {
-      "valor": 240,
+      "valor": 190,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -554,9 +574,9 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Ipatinga em eventos corporativos/feriados (2025–2026): hotel econômico R$ 260/2 (R$ 130) + alimentação R$ 80 + lazer/deslocamento R$ 30.",
-      "coletado_em": "2026-11-26",
-      "sessao": "lote-07"
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (190). Valor anterior 240 (pesquisa_web, sessão lote-07).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
       "valor": 290,
@@ -575,9 +595,9 @@
       "sessao": "lote-07"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 340,
+      "valor": 290,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -586,9 +606,9 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Ipatinga em eventos corporativos/feriados (2025–2026): hotel 3* R$ 360/2 (R$ 180) + alimentação R$ 110 + passeio/lazer R$ 50.",
-      "coletado_em": "2026-11-26",
-      "sessao": "lote-07"
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (290). Valor anterior 340 (pesquisa_web, sessão lote-07).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
       "valor": 410,
@@ -607,9 +627,9 @@
       "sessao": "lote-07"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 480,
+      "valor": 410,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -618,9 +638,9 @@
           "acesso": "2026-11-26"
         }
       ],
-      "evidencia": "Topo local 4* executivo em pico/feriado, não há luxo 5* (2025–2026): hotel 4* R$ 480/2 (R$ 240) + comida R$ 150 + passeio R$ 90.",
-      "coletado_em": "2026-11-26",
-      "sessao": "lote-07"
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (410). Valor anterior 480 (pesquisa_web, sessão lote-07).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     },
     "infra.hospedagens_osm": {
       "valor": 2,

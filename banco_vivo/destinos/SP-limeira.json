@@ -13,7 +13,7 @@
   },
   "mtur_categoria": "B",
   "criado_em": "2026-11-27",
-  "atualizado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
   "atributos": {
     "populacao": {
       "valor": 301780,
@@ -558,10 +558,30 @@
       "sessao": "lote-15"
     },
     "temporada.meses_alta": {
-      "valor": null,
-      "motivo": "Cidade de perfil industrial, corporativo e de turismo de compras (feiras como ALJOIAS); fontes não definem alta temporada de lazer.",
-      "coletado_em": "2026-11-27",
-      "sessao": "lote-15"
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://plataforma.turismo.sp.gov.br/conheca-o-municipio-turistico-de-limeira",
+          "titulo": "Conheça o município turístico de Limeira – Turismo SP",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://serradoitaqueri.com.br/municipios/limeira/",
+          "titulo": "Limeira – Serra do Itaqueri",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://g1.globo.com/sp/sao-carlos-regiao/video/limeira-chega-aos-200-anos-como-capital-nacional-da-joia-e-semijoia-14977082.ghtml",
+          "titulo": "Limeira chega aos 200 anos como capital nacional da joia e semijoia – g1",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Cidade de perfil industrial, corporativo e de turismo de compras (feiras como ALJOIAS); fontes não definem alta temporada de lazer.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     },
     "custo.diaria.economico.baixa": {
       "valor": 160,
@@ -585,9 +605,9 @@
       "sessao": "lote-15"
     },
     "custo.diaria.economico.alta": {
-      "valor": 185,
+      "valor": 160,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -601,9 +621,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Semanas de feiras/eventos: hotel simples R$ 170/2 (R$ 85) + alimentação R$ 80 (proxy QCV Campinas) + transporte/parques R$ 20; 2026.",
-      "coletado_em": "2026-11-27",
-      "sessao": "lote-15"
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (160). Valor anterior 185 (pesquisa_web, sessão lote-15).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     },
     "custo.diaria.moderado.baixa": {
       "valor": 280,
@@ -627,9 +647,9 @@
       "sessao": "lote-15"
     },
     "custo.diaria.moderado.alta": {
-      "valor": 330,
+      "valor": 280,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -643,9 +663,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Semanas de feiras/eventos: hotel 3* R$ 340/2 (R$ 170) + alimentação R$ 130 + passeio/transporte R$ 30; 2026.",
-      "coletado_em": "2026-11-27",
-      "sessao": "lote-15"
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (280). Valor anterior 330 (pesquisa_web, sessão lote-15).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     },
     "custo.diaria.luxo.baixa": {
       "valor": 390,
@@ -669,9 +689,9 @@
       "sessao": "lote-15"
     },
     "custo.diaria.luxo.alta": {
-      "valor": 455,
+      "valor": 390,
       "unidade": "R$_pessoa_dia",
-      "metodo": "pesquisa_web",
+      "metodo": "derivado",
       "confianca": 0.3,
       "fontes": [
         {
@@ -685,9 +705,9 @@
           "acesso": "2026-11-27"
         }
       ],
-      "evidencia": "Topo local em eventos, não é luxo 5*: executivo superior R$ 450/2 (R$ 225) + alimentação R$ 190 + passeio/transporte R$ 40; 2026.",
-      "coletado_em": "2026-11-27",
-      "sessao": "lote-15"
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (390). Valor anterior 455 (pesquisa_web, sessão lote-15).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q841241 (P625)."
