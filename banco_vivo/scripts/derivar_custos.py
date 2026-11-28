@@ -20,6 +20,10 @@ Regras, nesta ordem (só preenchem valores nulos ou já derivados; um valor obse
           em F_BANCO_FIXO (assim um lote não reescreve destinos de outros lotes).
       f é limitado a [1, 3].
   R3. Alta ausente: custo.diaria.<faixa>.alta = <faixa>.baixa × f.
+  R5. Sem temporada de lazer (temporada.meses_alta null): temporada.meses_alta = [] (nenhum mês de alta).
+      É a mesma premissa de R2/R4 (f = 1, alta = baixa) escrita no próprio atributo, para que o modelo não
+      conte a temporada como imputada (o que excluía dos rankings cidades de negócios com mais 2 faltas).
+      O motivo original fica na evidência; as fontes são as gerais do destino (tipo.cidade, beleza).
   R4. Sem temporada de lazer, uma alta observada (o "preço alto da faixa" ou o pico de feira dos lotes
       06/10) é trocada por alta = baixa (f = 1): o modelo trataria esses preços como sazonais nos meses de
       temporada imputados. O valor anterior fica na evidência.
@@ -128,6 +132,22 @@ def derivar(d, F_BANCO, n_banco):
         if a.get(k("luxo", "baixa")) != novo:
             a[k("luxo", "baixa")] = novo
             mudou.append(k("luxo", "baixa"))
+
+    # R5 — sem temporada de lazer: temporada.meses_alta = [] (nenhum mês de alta; coerente com R4, alta = baixa)
+    tp = a.get("temporada.meses_alta")
+    if tp is None or tp.get("valor") is None or (tp.get("metodo") == "derivado" and tp.get("valor") == []):
+        motivo = (tp or {}).get("motivo") or ""
+        if tp and tp.get("metodo") == "derivado":
+            motivo = tp.get("evidencia", "").split("Motivo original: ", 1)[-1]
+        fontes = _fontes(*(a.get(n) for n in ("tipo.cidade", "beleza", "temporada.meses_alta")))[:3]
+        if fontes:
+            novo = {"valor": [], "unidade": "meses", "metodo": "derivado", "confianca": CONF, "fontes": fontes,
+                    "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia "
+                                 "(nenhum mês de alta; com R4, alta = baixa). Motivo original: " + motivo[:200],
+                    "coletado_em": HOJE, "sessao": SESSAO}
+            if tp != novo:
+                a["temporada.meses_alta"] = novo
+                mudou.append("temporada.meses_alta")
 
     # R2 — fator de alta
     if not tem_temporada(a):

@@ -704,10 +704,25 @@
       "sessao": "derivar_custos"
     },
     "temporada.meses_alta": {
-      "valor": null,
-      "motivo": "sem temporada de lazer: nenhuma fonte lida define meses de alta de lazer em Itu; o mês mais caro de Kayak e momondo (outubro) serve só de apoio",
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itu",
+          "titulo": "Itu - Wikipedia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Itu",
+          "titulo": "Itu - Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: sem temporada de lazer: nenhuma fonte lida define meses de alta de lazer em Itu; o mês mais caro de Kayak e momondo (outubro) serve só de apoio",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-14"
+      "sessao": "derivar_custos"
     }
   },
   "observacoes": "Coordenadas: Wikidata Q957653 (P625)."

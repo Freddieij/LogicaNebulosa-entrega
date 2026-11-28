@@ -583,10 +583,30 @@
       "sessao": "coleta-02"
     },
     "temporada.meses_alta": {
-      "valor": null,
-      "motivo": "Cidade de comércio e serviços sem temporada de lazer nas fontes; momondo aponta novembro como mês mais caro e março o mais barato, padrão de demanda de negócios, não de lazer.",
-      "coletado_em": "2026-11-13",
-      "sessao": "coleta-02"
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/essa-cidade-surpreende-com-reestruturacao-urbana-que-vem-melhorando-a-qualidade-de-vida/",
+          "titulo": "Essa cidade surpreende com reestruturação urbana – Correio Braziliense (mai/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Cidade de comércio e serviços sem temporada de lazer nas fontes; momondo aponta novembro como mês mais caro e março o mais barato, padrão de demanda de negócios, não de lazer.",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
     },
     "custo.diaria.economico.baixa": {
       "valor": 120,

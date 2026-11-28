@@ -155,6 +155,10 @@ A regra é a mesma para todos os destinos, para que a comparação entre eles se
 4. **Sem temporada de lazer**, a alta é igual à baixa, mesmo que uma alta tenha sido observada (o
    modelo aplicaria esse preço nos meses de temporada imputados). O valor anterior fica na `evidencia`.
 
+5. **Sem temporada de lazer**, `temporada.meses_alta` = `[]` (nenhum mês de alta), com o motivo original
+   na `evidencia`. É a mesma premissa da regra 4, escrita no atributo, para que o modelo não conte a
+   temporada como dado imputado.
+
 Valores derivados: `metodo` "derivado", `confianca` 0,3, as fontes dos registros de origem e a conta em
 `evidencia`. Um destino com custos derivados pode ficar `completo` na fila.
 
@@ -164,3 +168,5 @@ Valores derivados: `metodo` "derivado", `confianca` 0,3, as fontes dos registros
 - 2026-11-27 — método `derivado` e seção "Custos derivados" (issue #22). Motivo: sem tarifa de alta
   observada, 45 dos 231 destinos saíam dos rankings do modelo, e os que ficavam recebiam a mediana do
   banco como preço. Aprovado pelo coordenador.
+- 2026-11-27 — regra 5 (temporada vazia sem temporada de lazer): cidades de negócios com mais 2 faltas saíam
+  dos rankings por uma temporada imputada que não afetava o custo (alta = baixa).

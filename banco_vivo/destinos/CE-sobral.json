@@ -542,10 +542,30 @@
       "sessao": "coleta-03"
     },
     "temporada.meses_alta": {
-      "valor": null,
-      "motivo": "Cidade de serviços e negócios; nenhuma fonte cita temporada de lazer. momondo aponta maio como mês mais caro (R$ 304) e novembro o mais barato (R$ 133), sem explicação turística.",
-      "coletado_em": "2026-11-14",
-      "sessao": "coleta-03"
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Sobral_(Ceará)",
+          "titulo": "Sobral (Ceará) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/a-cidade-do-interior-do-nordeste-que-ficou-famosa-quando-cientistas-comprovaram-uma-teoria-de-einstein-durante-um-eclipse-solar/",
+          "titulo": "A cidade do interior do Nordeste que ficou famosa com o eclipse de Einstein – Correio Braziliense",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/ceara/sobral-veja-historia-da-cidade-o-que-fazer-e-por-que-ela-e-a-princesinha-do-norte-1.3383950",
+          "titulo": "Sobral: história, o que fazer, Princesinha do Norte – Diário do Nordeste (jul/2023)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Cidade de serviços e negócios; nenhuma fonte cita temporada de lazer. momondo aponta maio como mês mais caro (R$ 304) e novembro o mais barato (R$ 133), sem explicação turística.",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
     },
     "custo.diaria.economico.baixa": {
       "valor": 145,

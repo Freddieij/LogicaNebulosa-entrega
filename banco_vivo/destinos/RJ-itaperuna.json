@@ -540,10 +540,25 @@
       "sessao": "lote-10"
     },
     "temporada.meses_alta": {
-      "valor": null,
-      "motivo": "Guia aponta verão/primavera como melhores épocas para as águas de Raposo, mas isso não é temporada alta de preços ou ocupação; momondo dá maio como mais caro e janeiro como mais barato, contradizendo o guia.",
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaperuna",
+          "titulo": "Itaperuna – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Guia aponta verão/primavera como melhores épocas para as águas de Raposo, mas isso não é temporada alta de preços ou ocupação; momondo dá maio como mais caro e janeiro como mais barato, contradizendo ",
       "coletado_em": "2026-11-27",
-      "sessao": "lote-10"
+      "sessao": "derivar_custos"
     },
     "custo.diaria.economico.baixa": {
       "valor": 205,
