@@ -493,11 +493,11 @@ MG-sao-francisco,São Francisco,MG,3161106,C,4,completo,lote-38,2026-11-28,MTur 
 MG-sao-gotardo,São Gotardo,MG,3162104,C,4,completo,lote-38,2026-11-28,MTur 2026: Município turístico
 MG-sao-joao-nepomuceno,São João Nepomuceno,MG,3162906,C,4,completo,lote-38,2026-11-28,MTur 2026: Município turístico
 MG-sao-thome-das-letras,São Thomé das Letras,MG,3165206,C,4,completo,lote-38,2026-11-28,MTur 2026: Município turístico
-MG-timoteo,Timóteo,MG,3168705,C,4,pendente,,,MTur 2026: Município turístico
-MG-tres-coracoes,Três Corações,MG,3169307,C,4,pendente,,,MTur 2026: Município turístico
-MG-tres-marias,Três Marias,MG,3169356,C,4,pendente,,,MTur 2026: Município turístico
-MG-uba,Ubá,MG,3169901,C,4,pendente,,,MTur 2026: Município turístico
-MG-vicosa,Viçosa,MG,3171303,C,4,pendente,,,MTur 2026: Município turístico
+MG-timoteo,Timóteo,MG,3168705,C,4,completo,lote-39,2026-11-28,MTur 2026: Município turístico
+MG-tres-coracoes,Três Corações,MG,3169307,C,4,completo,lote-39,2026-11-28,MTur 2026: Município turístico
+MG-tres-marias,Três Marias,MG,3169356,C,4,completo,lote-39,2026-11-28,MTur 2026: Município turístico
+MG-uba,Ubá,MG,3169901,C,4,completo,lote-39,2026-11-28,MTur 2026: Município turístico
+MG-vicosa,Viçosa,MG,3171303,C,4,completo,lote-39,2026-11-28,MTur 2026: Município turístico
 MS-aparecida-do-taboado,Aparecida do Taboado,MS,5001003,C,4,parcial,lote-17,2026-11-27,MTur 2026: Município com oferta turística complementar
 MS-aquidauana,Aquidauana,MS,5001102,C,4,parcial,lote-18,2026-11-27,MTur 2026: Município com oferta turística complementar
 MS-costa-rica,Costa Rica,MS,5003256,C,4,pendente,,,MTur 2026: Município turístico
@@ -766,21 +766,21 @@ SP-nazare-paulista,Nazaré Paulista,SP,3532405,C,4,completo,lote-38,2026-11-28,M
 SP-nova-odessa,Nova Odessa,SP,3533403,C,4,completo,lote-38,2026-11-28,fora do Mapa do Turismo 2026
 SP-panorama,Panorama,SP,3535408,C,4,completo,lote-38,2026-11-28,fora do Mapa do Turismo 2026
 SP-paraguacu-paulista,Paraguaçu Paulista,SP,3535507,C,4,completo,lote-38,2026-11-28,fora do Mapa do Turismo 2026
-SP-pauliceia,Paulicéia,SP,3536406,C,4,pendente,,,MTur 2026: Município turístico
-SP-paulinia,Paulínia,SP,3536505,C,4,pendente,,,fora do Mapa do Turismo 2026
-SP-penapolis,Penápolis,SP,3537305,C,4,pendente,,,fora do Mapa do Turismo 2026
-SP-pereira-barreto,Pereira Barreto,SP,3537404,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
-SP-pirassununga,Pirassununga,SP,3539301,C,4,pendente,,,fora do Mapa do Turismo 2026
-SP-porto-feliz,Porto Feliz,SP,3540606,C,4,pendente,,,MTur 2026: Município turístico
-SP-porto-ferreira,Porto Ferreira,SP,3540705,C,4,pendente,,,MTur 2026: Município turístico
-SP-presidente-epitacio,Presidente Epitácio,SP,3541307,C,4,pendente,,,MTur 2026: Município turístico
-SP-registro,Registro,SP,3542602,C,4,pendente,,,MTur 2026: Município turístico
-SP-ribeirao-pires,Ribeirão Pires,SP,3543303,C,4,pendente,,,MTur 2026: Município turístico
-SP-rosana,Rosana,SP,3544251,C,4,pendente,,,fora do Mapa do Turismo 2026
-SP-salto,Salto,SP,3545209,C,4,pendente,,,MTur 2026: Município turístico
-SP-santa-barbara-doeste,Santa Bárbara dOeste,SP,3545803,C,4,pendente,,,MTur 2026: Município turístico
-SP-santa-fe-do-sul,Santa Fé do Sul,SP,3546603,C,4,pendente,,,MTur 2026: Município turístico
-SP-sertaozinho,Sertãozinho,SP,3551702,C,4,pendente,,,MTur 2026: Município turístico
+SP-pauliceia,Paulicéia,SP,3536406,C,4,completo,lote-39,2026-11-28,MTur 2026: Município turístico
+SP-paulinia,Paulínia,SP,3536505,C,4,completo,lote-39,2026-11-28,fora do Mapa do Turismo 2026
+SP-penapolis,Penápolis,SP,3537305,C,4,completo,lote-39,2026-11-28,fora do Mapa do Turismo 2026
+SP-pereira-barreto,Pereira Barreto,SP,3537404,C,4,parcial,lote-39,2026-11-28,MTur 2026: Município com oferta turística complementar
+SP-pirassununga,Pirassununga,SP,3539301,C,4,completo,lote-39,2026-11-28,fora do Mapa do Turismo 2026
+SP-porto-feliz,Porto Feliz,SP,3540606,C,4,completo,lote-39,2026-11-28,MTur 2026: Município turístico
+SP-porto-ferreira,Porto Ferreira,SP,3540705,C,4,completo,lote-39,2026-11-28,MTur 2026: Município turístico
+SP-presidente-epitacio,Presidente Epitácio,SP,3541307,C,4,completo,lote-39,2026-11-28,MTur 2026: Município turístico
+SP-registro,Registro,SP,3542602,C,4,completo,lote-39,2026-11-28,MTur 2026: Município turístico
+SP-ribeirao-pires,Ribeirão Pires,SP,3543303,C,4,completo,lote-39,2026-11-28,MTur 2026: Município turístico
+SP-rosana,Rosana,SP,3544251,C,4,completo,lote-39,2026-11-28,fora do Mapa do Turismo 2026
+SP-salto,Salto,SP,3545209,C,4,completo,lote-39,2026-11-28,MTur 2026: Município turístico
+SP-santa-barbara-doeste,Santa Bárbara dOeste,SP,3545803,C,4,completo,lote-39,2026-11-28,MTur 2026: Município turístico
+SP-santa-fe-do-sul,Santa Fé do Sul,SP,3546603,C,4,completo,lote-39,2026-11-28,MTur 2026: Município turístico
+SP-sertaozinho,Sertãozinho,SP,3551702,C,4,completo,lote-39,2026-11-28,MTur 2026: Município turístico
 SP-suzano,Suzano,SP,3552502,C,4,pendente,,,fora do Mapa do Turismo 2026
 SP-sao-bento-do-sapucai,São Bento do Sapucaí,SP,3548609,C,4,pendente,,,MTur 2026: Município turístico
 SP-sao-caetano-do-sul,São Caetano do Sul,SP,3548807,C,4,pendente,,,MTur 2026: Município turístico
