@@ -1,81 +1,81 @@
 ﻿perfil;posicao;manual;score_manual;vivo;score_vivo
-Frederico;1;Arraial do Cabo;18,6733;Ilha Grande;18,2526
+Frederico;1;Arraial do Cabo;18,6733;Ilha Grande;18,3378
 Frederico;2;Foz do Iguaçu;18,6733;Paraty;18,2067
 Frederico;3;Ilha Grande;18,6733;Florianópolis;18,1886
 Frederico;4;Maragogi;18,5259;Porto de Galinhas;17,6271
-Frederico;5;Paraty;18,5259;Arraial do Cabo;17,1972
-Frederico;6;Porto de Galinhas;18,5132;Maragogi;16,9894
-Frederico;7;Salvador;18,3526;Rio de Janeiro;16,6152
-Frederico;8;Florianópolis;17,9665;Foz do Iguaçu;16,6065
-Frederico;9;Bonito;17,8829;Fernando de Noronha;16,0000
-Frederico;10;Balneário Camboriú;16,0000;Ouro Preto;16,0000
-Frederico;11;Campos do Jordão;16,0000;Lençóis Maranhenses;16,0000
-Frederico;12;Chapada Diamantina;16,0000;Chapada dos Veadeiros;16,0000
-Frederico;13;Chapada dos Veadeiros;16,0000;Jericoacoara;16,0000
-Frederico;14;Fernando de Noronha;16,0000;Gramado;16,0000
-Frederico;15;Gramado;16,0000;Campos do Jordão;16,0000
-Frederico;16;Jericoacoara;16,0000;Monte Verde;16,0000
-Frederico;17;Lençóis Maranhenses;16,0000;Salvador;15,9802
-Frederico;18;Monte Verde;16,0000;Balneário Camboriú;15,4145
-Frederico;19;Ouro Preto;16,0000;Chapada Diamantina;15,2532
-Frederico;20;Rio de Janeiro;16,0000;Bonito;15,2254
+Frederico;5;Paraty;18,5259;Arraial do Cabo;17,2554
+Frederico;6;Porto de Galinhas;18,5132;Maragogi;16,9789
+Frederico;7;Salvador;18,3526;Rio de Janeiro;16,6158
+Frederico;8;Florianópolis;17,9665;Foz do Iguaçu;16,6007
+Frederico;9;Bonito;17,8829;Salvador;16,2708
+Frederico;10;Balneário Camboriú;16,0000;Fernando de Noronha;16,0000
+Frederico;11;Campos do Jordão;16,0000;Ouro Preto;16,0000
+Frederico;12;Chapada Diamantina;16,0000;Lençóis Maranhenses;16,0000
+Frederico;13;Chapada dos Veadeiros;16,0000;Chapada dos Veadeiros;16,0000
+Frederico;14;Fernando de Noronha;16,0000;Jericoacoara;16,0000
+Frederico;15;Gramado;16,0000;Gramado;16,0000
+Frederico;16;Jericoacoara;16,0000;Campos do Jordão;16,0000
+Frederico;17;Lençóis Maranhenses;16,0000;Monte Verde;16,0000
+Frederico;18;Monte Verde;16,0000;Chapada Diamantina;15,9660
+Frederico;19;Ouro Preto;16,0000;Bonito;15,4861
+Frederico;20;Rio de Janeiro;16,0000;Balneário Camboriú;15,4145
 Guilherme;1;Chapada Diamantina;16,0177;Florianópolis;16,5340
 Guilherme;2;Bonito;16,0000;Chapada Diamantina;16,3863
-Guilherme;3;Campos do Jordão;16,0000;Campos do Jordão;16,2551
-Guilherme;4;Chapada dos Veadeiros;16,0000;Ouro Preto;16,2352
+Guilherme;3;Campos do Jordão;16,0000;Campos do Jordão;16,2663
+Guilherme;4;Chapada dos Veadeiros;16,0000;Ouro Preto;16,2339
 Guilherme;5;Fernando de Noronha;16,0000;Chapada dos Veadeiros;16,2113
-Guilherme;6;Florianópolis;16,0000;Gramado;16,0589
+Guilherme;6;Florianópolis;16,0000;Gramado;16,0588
 Guilherme;7;Foz do Iguaçu;16,0000;Bonito;16,0000
 Guilherme;8;Gramado;16,0000;Balneário Camboriú;15,2904
 Guilherme;9;Ilha Grande;16,0000;Fernando de Noronha;15,1500
 Guilherme;10;Monte Verde;16,0000;Paraty;15,0839
-Guilherme;11;Ouro Preto;16,0000;Rio de Janeiro;15,0634
-Guilherme;12;Paraty;16,0004;Foz do Iguaçu;15,0467
-Guilherme;13;Porto de Galinhas;16,0000;Monte Verde;14,8815
-Guilherme;14;Rio de Janeiro;16,0000;Arraial do Cabo;14,6264
-Guilherme;15;Balneário Camboriú;15,7270;Ilha Grande;14,6233
+Guilherme;11;Ouro Preto;16,0000;Foz do Iguaçu;15,0800
+Guilherme;12;Paraty;16,0004;Rio de Janeiro;15,0634
+Guilherme;13;Porto de Galinhas;16,0000;Ilha Grande;15,0448
+Guilherme;14;Rio de Janeiro;16,0000;Monte Verde;14,8851
+Guilherme;15;Balneário Camboriú;15,7270;Arraial do Cabo;14,6264
 Guilherme;16;Lençóis Maranhenses;15,5667;Lençóis Maranhenses;14,2676
-Guilherme;17;Maragogi;15,5667;Jericoacoara;13,4537
+Guilherme;17;Maragogi;15,5667;Jericoacoara;13,4550
 Guilherme;18;Arraial do Cabo;15,3480;Maragogi;13,4113
 Guilherme;19;Jericoacoara;13,7495;Salvador;12,5322
 Guilherme;20;Salvador;12,0884;Porto de Galinhas;11,3196
-Luiz Henrique;1;Chapada Diamantina;18,6733;Chapada dos Veadeiros;17,3666
-Luiz Henrique;2;Rio de Janeiro;18,6733;Florianópolis;17,1448
-Luiz Henrique;3;Chapada dos Veadeiros;18,6283;Ouro Preto;16,8818
-Luiz Henrique;4;Campos do Jordão;18,2690;Salvador;16,1184
-Luiz Henrique;5;Florianópolis;18,0638;Lençóis Maranhenses;16,0245
-Luiz Henrique;6;Foz do Iguaçu;18,0638;Balneário Camboriú;16,0118
-Luiz Henrique;7;Monte Verde;17,9878;Rio de Janeiro;16,0000
-Luiz Henrique;8;Paraty;17,8021;Fernando de Noronha;16,0000
-Luiz Henrique;9;Bonito;17,1203;Foz do Iguaçu;16,0000
-Luiz Henrique;10;Arraial do Cabo;16,0000;Ilha Grande;16,0000
+Luiz Henrique;1;Chapada Diamantina;18,6733;Chapada Diamantina;16,5384
+Luiz Henrique;2;Rio de Janeiro;18,6733;Ouro Preto;16,3210
+Luiz Henrique;3;Chapada dos Veadeiros;18,6283;Balneário Camboriú;16,0059
+Luiz Henrique;4;Campos do Jordão;18,2690;Rio de Janeiro;16,0000
+Luiz Henrique;5;Florianópolis;18,0638;Fernando de Noronha;16,0000
+Luiz Henrique;6;Foz do Iguaçu;18,0638;Lençóis Maranhenses;16,0000
+Luiz Henrique;7;Monte Verde;17,9878;Chapada dos Veadeiros;16,0000
+Luiz Henrique;8;Paraty;17,8021;Foz do Iguaçu;16,0000
+Luiz Henrique;9;Bonito;17,1203;Ilha Grande;16,0000
+Luiz Henrique;10;Arraial do Cabo;16,0000;Florianópolis;16,0000
 Luiz Henrique;11;Balneário Camboriú;16,0000;Jericoacoara;16,0000
 Luiz Henrique;12;Fernando de Noronha;16,0000;Paraty;16,0000
-Luiz Henrique;13;Gramado;16,0000;Chapada Diamantina;15,6628
-Luiz Henrique;14;Ilha Grande;16,0000;Monte Verde;15,2096
-Luiz Henrique;15;Jericoacoara;16,0000;Campos do Jordão;15,1979
-Luiz Henrique;16;Lençóis Maranhenses;16,0000;Bonito;15,1741
-Luiz Henrique;17;Maragogi;16,0000;Porto de Galinhas;15,0874
-Luiz Henrique;18;Ouro Preto;16,0000;Gramado;15,0587
+Luiz Henrique;13;Gramado;16,0000;Salvador;15,7745
+Luiz Henrique;14;Ilha Grande;16,0000;Bonito;15,1741
+Luiz Henrique;15;Jericoacoara;16,0000;Porto de Galinhas;15,0874
+Luiz Henrique;16;Lençóis Maranhenses;16,0000;Gramado;15,0587
+Luiz Henrique;17;Maragogi;16,0000;Campos do Jordão;14,8407
+Luiz Henrique;18;Ouro Preto;16,0000;Monte Verde;14,8177
 Luiz Henrique;19;Porto de Galinhas;16,0000;Arraial do Cabo;13,7763
-Luiz Henrique;20;Salvador;16,0000;Maragogi;13,2903
+Luiz Henrique;20;Salvador;16,0000;Maragogi;13,2009
 Maurício;1;Ouro Preto;18,6733;Balneário Camboriú;17,2764
-Maurício;2;Porto de Galinhas;18,6053;Ouro Preto;16,4527
-Maurício;3;Paraty;18,4095;Jericoacoara;16,2248
-Maurício;4;Salvador;18,0451;Porto de Galinhas;16,1236
-Maurício;5;Florianópolis;17,0655;Salvador;16,0940
-Maurício;6;Gramado;16,3961;Florianópolis;16,0010
+Maurício;2;Porto de Galinhas;18,6053;Ouro Preto;16,5471
+Maurício;3;Paraty;18,4095;Salvador;16,3850
+Maurício;4;Salvador;18,0451;Porto de Galinhas;16,2615
+Maurício;5;Florianópolis;17,0655;Florianópolis;16,2019
+Maurício;6;Gramado;16,3961;Jericoacoara;16,0418
 Maurício;7;Arraial do Cabo;16,0000;Rio de Janeiro;16,0000
-Maurício;8;Balneário Camboriú;16,0000;Paraty;15,7872
-Maurício;9;Bonito;16,0000;Arraial do Cabo;15,3769
-Maurício;10;Campos do Jordão;16,0000;Campos do Jordão;15,2576
-Maurício;11;Chapada Diamantina;16,0000;Foz do Iguaçu;15,2456
-Maurício;12;Chapada dos Veadeiros;16,0000;Gramado;15,2345
-Maurício;13;Fernando de Noronha;16,0000;Chapada Diamantina;15,2271
-Maurício;14;Foz do Iguaçu;16,0000;Ilha Grande;14,9795
-Maurício;15;Ilha Grande;16,0000;Lençóis Maranhenses;14,8342
-Maurício;16;Jericoacoara;16,0000;Fernando de Noronha;14,7200
-Maurício;17;Lençóis Maranhenses;16,0000;Chapada dos Veadeiros;14,3808
-Maurício;18;Maragogi;16,0000;Monte Verde;14,3718
-Maurício;19;Monte Verde;16,0000;Bonito;13,9163
+Maurício;8;Balneário Camboriú;16,0000;Ilha Grande;16,0000
+Maurício;9;Bonito;16,0000;Paraty;15,8070
+Maurício;10;Campos do Jordão;16,0000;Arraial do Cabo;15,7449
+Maurício;11;Chapada Diamantina;16,0000;Foz do Iguaçu;15,4653
+Maurício;12;Chapada dos Veadeiros;16,0000;Campos do Jordão;15,3804
+Maurício;13;Fernando de Noronha;16,0000;Gramado;15,2794
+Maurício;14;Foz do Iguaçu;16,0000;Chapada Diamantina;15,0753
+Maurício;15;Ilha Grande;16,0000;Bonito;15,0447
+Maurício;16;Jericoacoara;16,0000;Lençóis Maranhenses;14,8342
+Maurício;17;Lençóis Maranhenses;16,0000;Fernando de Noronha;14,7200
+Maurício;18;Maragogi;16,0000;Chapada dos Veadeiros;14,3808
+Maurício;19;Monte Verde;16,0000;Monte Verde;14,3718
 Maurício;20;Rio de Janeiro;16,0000;Maragogi;13,3365

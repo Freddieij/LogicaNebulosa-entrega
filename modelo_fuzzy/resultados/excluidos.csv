@@ -1,4 +1,13 @@
 ﻿id;nome;motivo
-BA-alagoinhas;Alagoinhas;3 atributos imputados: custo.luxo.baixa, custo.luxo.alta, temporada.meses_alta
-BA-teixeira-de-freitas;Teixeira de Freitas;4 atributos imputados: atividade.noturna, custo.luxo.baixa, custo.luxo.alta, temporada.meses_alta
-BA-una;Una;5 atributos imputados: custo.economico.baixa, custo.economico.alta, custo.moderado.baixa, custo.moderado.alta, custo.luxo.alta
+AM-iranduba;Iranduba;4 atributos imputados: custo.moderado.baixa, custo.moderado.alta, custo.luxo.baixa, custo.luxo.alta
+AP-ferreira-gomes;Ferreira Gomes;6 atributos imputados: custo.economico.baixa, custo.economico.alta, custo.moderado.baixa, custo.moderado.alta, custo.luxo.baixa, custo.luxo.alta
+BA-una;Una;4 atributos imputados: custo.economico.baixa, custo.economico.alta, custo.moderado.baixa, custo.moderado.alta
+ES-alegre;Alegre;4 atributos imputados: custo.moderado.baixa, custo.moderado.alta, custo.luxo.baixa, custo.luxo.alta
+MG-aimores;Aimorés;6 atributos imputados: custo.economico.baixa, custo.economico.alta, custo.moderado.baixa, custo.moderado.alta, custo.luxo.baixa, custo.luxo.alta
+PA-redencao;Redenção;7 atributos imputados: beleza, custo.economico.baixa, custo.economico.alta, custo.moderado.baixa, custo.moderado.alta, custo.luxo.baixa, custo.luxo.alta
+PB-caapora;Caaporã;6 atributos imputados: custo.economico.baixa, custo.economico.alta, custo.moderado.baixa, custo.moderado.alta, custo.luxo.baixa, custo.luxo.alta
+PI-barras;Barras;6 atributos imputados: custo.economico.baixa, custo.economico.alta, custo.moderado.baixa, custo.moderado.alta, custo.luxo.baixa, custo.luxo.alta
+RJ-sao-joao-de-meriti;São João de Meriti;6 atributos imputados: custo.economico.baixa, custo.economico.alta, custo.moderado.baixa, custo.moderado.alta, custo.luxo.baixa, custo.luxo.alta
+RN-apodi;Apodi;6 atributos imputados: custo.economico.baixa, custo.economico.alta, custo.moderado.baixa, custo.moderado.alta, custo.luxo.baixa, custo.luxo.alta
+SC-palhoca;Palhoça;3 atributos imputados: atividade.noturna, custo.luxo.baixa, custo.luxo.alta
+SP-pereira-barreto;Pereira Barreto;6 atributos imputados: custo.economico.baixa, custo.economico.alta, custo.moderado.baixa, custo.moderado.alta, custo.luxo.baixa, custo.luxo.alta

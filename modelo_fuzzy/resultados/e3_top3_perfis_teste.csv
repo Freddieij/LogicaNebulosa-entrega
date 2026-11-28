@@ -1,25 +1,25 @@
 ﻿perfil;variante;posicao;destino;score;confianca
-Frederico;artigo;1;Maragogi;18,3427;0,5521
-Frederico;artigo;2;Ilha Grande;18,3225;0,6083
-Frederico;artigo;3;Bombinhas;18,1809;0,5479
-Frederico;ajustado;1;Porto de Galinhas;17,2238;0,6250
-Frederico;ajustado;2;Arraial do Cabo;17,1972;0,5768
-Frederico;ajustado;3;Porto Seguro;17,1144;0,5893
-Guilherme;artigo;1;Petrópolis;16,5311;0,5681
-Guilherme;artigo;2;Florianópolis;16,4026;0,5486
-Guilherme;artigo;3;Campos do Jordão;16,0000;0,5903
-Guilherme;ajustado;1;Petrópolis;17,1532;0,6083
-Guilherme;ajustado;2;Florianópolis;16,5340;0,5917
-Guilherme;ajustado;3;Chapada Diamantina;16,3863;0,6226
-Luiz Henrique;artigo;1;Chapada dos Veadeiros;18,0207;0,6167
-Luiz Henrique;artigo;2;Tibau do Sul;16,0241;0,5333
-Luiz Henrique;artigo;3;Fernando de Noronha;16,0000;0,6271
-Luiz Henrique;ajustado;1;Chapada dos Veadeiros;17,3666;0,6500
-Luiz Henrique;ajustado;2;Ouro Preto;16,8818;0,6000
-Luiz Henrique;ajustado;3;Florianópolis;16,5495;0,6179
-Maurício;artigo;1;Florianópolis;16,0000;0,5819
-Maurício;artigo;2;Balneário Camboriú;16,0000;0,5542
-Maurício;artigo;3;Porto Seguro;15,9998;0,5514
-Maurício;ajustado;1;Cabo Frio;16,9861;0,5583
-Maurício;ajustado;2;Balneário Camboriú;16,7332;0,5964
-Maurício;ajustado;3;Brasília;16,1428;0,5750
+Frederico;artigo;1;Ilha Grande;18,4662;0,6102
+Frederico;artigo;2;Maragogi;18,3427;0,5544
+Frederico;artigo;3;Ubatuba;18,2634;0,5385
+Frederico;ajustado;1;Arraial do Cabo;17,2554;0,5780
+Frederico;ajustado;2;Porto de Galinhas;17,2238;0,6250
+Frederico;ajustado;3;Porto Seguro;17,1596;0,5906
+Guilherme;artigo;1;Barra do Garças;18,5029;0,6279
+Guilherme;artigo;2;Teresópolis;18,4165;0,5153
+Guilherme;artigo;3;Santana do Riacho;18,3966;0,6337
+Guilherme;ajustado;1;Santana do Riacho;17,5617;0,6646
+Guilherme;ajustado;2;Petrópolis;17,1532;0,6089
+Guilherme;ajustado;3;Barra do Garças;16,8881;0,6596
+Luiz Henrique;artigo;1;São Thomé das Letras;16,1706;0,5458
+Luiz Henrique;artigo;2;Chapada dos Guimarães;16,0000;0,6397
+Luiz Henrique;artigo;3;São Luís do Paraitinga;16,0000;0,6375
+Luiz Henrique;ajustado;1;São Bento do Sapucaí;17,5617;0,6393
+Luiz Henrique;ajustado;2;Pirenópolis;16,7765;0,6000
+Luiz Henrique;ajustado;3;Chapada Diamantina;16,5384;0,6265
+Maurício;artigo;1;Blumenau;16,0000;0,5903
+Maurício;artigo;2;Florianópolis;16,0004;0,5819
+Maurício;artigo;3;Piracicaba;16,0000;0,5772
+Maurício;ajustado;1;Cabo Frio;17,1085;0,5597
+Maurício;ajustado;2;Niterói;17,0175;0,4964
+Maurício;ajustado;3;Balneário Camboriú;16,7332;0,5971
