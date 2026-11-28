@@ -9,7 +9,11 @@ fontes. Regras (limiares escolhidos por nós, ajustáveis aqui):
   R-HOSPEDAGEM infra.acomodacao_qualidade >= 7 com infra.hospedagens_osm < 30
   R-SEGURANCA  |percepcao_turista - (10 - taxa_homicidios/10)| >= 4  (a mesma conversão que o
                modelo usa em modelo_fuzzy/banco.py; a taxa é do município inteiro e a percepção é
-               do turista, então diferença não é erro, mas merece justificativa)
+               do turista, então diferença não é erro, mas merece justificativa) E a percepção pesa
+               de fato no modelo: confiança >= 0,5, ou a nota combinada (média das duas ponderada
+               pela confiança, como em banco.py) fica a >= 2 da nota da taxa. Uma percepção de
+               confiança 0,3 (só ausência de alertas) quase não move a nota combinada e não gera alerta.
+               A percepção NÃO é limitada pela taxa: a taxa já entra no modelo; limitar contaria duas vezes.
   R-CUSTO      custo alta < custo baixa, ou economico > moderado > luxo fora de ordem
 Alertas já registrados (mesmo id + regra) mantêm o status e a resolução escritos à mão.
 """
@@ -30,6 +34,11 @@ def v(d, nome):
     return None if not r else r.get("valor")
 
 
+def c(d, nome):
+    r = d["atributos"].get(nome)
+    return 0.0 if not r or r.get("valor") is None else float(r.get("confianca") or 0.0)
+
+
 def alertas(d):
     out = []
     mer, praia = v(d, "atividade.mergulho"), v(d, "tipo.praia")
@@ -41,8 +50,11 @@ def alertas(d):
     per, tx = v(d, "seguranca.percepcao_turista"), v(d, "seguranca.taxa_homicidios")
     if per is not None and tx is not None:
         esperado = max(0.0, min(10.0, 10 - tx / 10))
-        if abs(per - esperado) >= 4:
-            out.append(("R-SEGURANCA", f"percepcao={per}; taxa={tx} -> nota implícita {esperado:.1f} (dif. {per - esperado:+.1f})"))
+        cp, ct = c(d, "seguranca.percepcao_turista"), c(d, "seguranca.taxa_homicidios")
+        combinada = (per * cp + esperado * ct) / (cp + ct) if cp + ct > 0 else per   # como em banco.py
+        if abs(per - esperado) >= 4 and (cp >= 0.5 or abs(combinada - esperado) >= 2):
+            out.append(("R-SEGURANCA", f"percepcao={per} (conf {cp}); taxa={tx} -> nota implícita {esperado:.1f} "
+                                       f"(dif. {per - esperado:+.1f}); nota combinada no modelo {combinada:.1f}"))
     for e in ("economico", "moderado", "luxo"):
         b, a = v(d, f"custo.diaria.{e}.baixa"), v(d, f"custo.diaria.{e}.alta")
         if b is not None and a is not None and a < b:

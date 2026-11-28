@@ -162,6 +162,12 @@ A regra é a mesma para todos os destinos, para que a comparação entre eles se
 Valores derivados: `metodo` "derivado", `confianca` 0,3, as fontes dos registros de origem e a conta em
 `evidencia`. Um destino com custos derivados pode ficar `completo` na fila.
 
+## Preços em moeda estrangeira (desde 2026-11-27)
+
+Preço lido em US$ é convertido com uma **cotação de referência única** para todo o banco: o dólar PTAX
+de venda do Banco Central em 2026-11-27 (R$ 5,5430; `scripts/cambio.py`, cache em `brutos/cambio/`).
+A `evidencia` traz o valor original e a conta; a confiança é 0,3. Só o coordenador muda a data de referência.
+
 ## Histórico
 
 - 2026-11-13 — versão inicial.
@@ -170,3 +176,4 @@ Valores derivados: `metodo` "derivado", `confianca` 0,3, as fontes dos registros
   banco como preço. Aprovado pelo coordenador.
 - 2026-11-27 — regra 5 (temporada vazia sem temporada de lazer): cidades de negócios com mais 2 faltas saíam
   dos rankings por uma temporada imputada que não afetava o custo (alta = baixa).
+- 2026-11-27 — cotação de referência do dólar (PTAX de venda BCB, 2026-11-27) para preços em US$. Aprovado pelo coordenador.
