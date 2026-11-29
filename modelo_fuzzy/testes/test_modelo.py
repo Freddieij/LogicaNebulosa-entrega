@@ -253,6 +253,24 @@ def test_veto_de_luxo():
     assert Modelo(com).avaliar(sem_luxo, moderado)[0] == Modelo(sem).avaliar(sem_luxo, moderado)[0]
     sem_dado = _destino(tipo__praia=9)                                        # sem oferta_luxo: sem veto
     assert Modelo(com).avaliar(sem_dado, luxo)[0] == Modelo(sem).avaliar(sem_dado, luxo)[0]
+
+
+def test_servidor_igual_ao_modelo():
+    """O Raio-X do frontend refaz a inferência passo a passo; o score tem de ser o do Modelo, com veto (issue #98)."""
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "frontend"))
+    import servidor
+    luxo = dict(PERFIL, tipos=["praia"], estilo="luxo")
+    casos = [(d, p) for d in destinos_fixture() for p in banco.carregar_perfis()]
+    casos += [(_destino(tipo__praia=0, beleza=10, seguranca=10, passeio__casal=10), dict(PERFIL, tipos=["praia"])),
+              (_destino(tipo__praia=9, beleza=10, seguranca=10, passeio__casal=10, oferta_luxo=0), luxo)]
+    vetados = 0
+    for cfg in (AJUSTADO, ARTIGO, config(AJUSTADO, hierarquia=False), config(AJUSTADO, incerteza=False)):
+        m = Modelo(cfg)
+        for d, p in casos:
+            exp = servidor.ESTADO.explicar_destino(m, d, p)
+            assert abs(exp["score"] - m.avaliar(d, p)[0]) < 1e-9, (cfg, d["id"], p["nome"] if "nome" in p else p)
+            vetados += max(exp.get("veto", {"tipo": 0.0}).values()) > 0.99
+    assert vetados >= 2      # os dois casos montados disparam o veto (tipo e luxo) no ajustado
 # --- Personas e E6 ---------------------------------------------------------------
 def test_personas_completas():
     perfis = banco.carregar_perfis()

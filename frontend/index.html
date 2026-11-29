@@ -1308,7 +1308,7 @@
         </div>
         <div class="strip-item">
           <span class="strip-label">Regras Ativas</span>
-          <div class="strip-val" id="kpi-sim-regras">78 regras</div>
+          <div class="strip-val" id="kpi-sim-regras">— regras</div>
           <span class="strip-sub" id="kpi-sim-arquitetura">Hierárquico (3 subsistemas)</span>
         </div>
         <div class="strip-item">
@@ -1324,7 +1324,7 @@
       </div>
 
       <div class="sim-layout">
-        <!-- Coluna Esquerda Enxuta: Perfil + 6 Chaves -->
+        <!-- Coluna Esquerda Enxuta: Perfil + Chaves -->
         <aside class="sidebar-stack">
           <div class="card">
             <h2 class="card-title">
@@ -1439,16 +1439,16 @@
             </div>
           </div>
 
-          <!-- Card enxuto das 6 Chaves -->
+          <!-- Card enxuto das Chaves -->
           <div class="card">
             <h2 class="card-title">
-              <span>Chaves do Modelo (6)</span>
-              <span class="subtle-tag" id="contador-chaves-ativas">6/6 ativas</span>
+              <span id="titulo-chaves">Chaves do Modelo</span>
+              <span class="subtle-tag" id="contador-chaves-ativas">—</span>
             </h2>
             <p class="card-sub" style="margin-bottom:12px;">Clique em <b>?</b> para ver a formulação matemática de cada alteração.</p>
 
             <div class="preset-grid" style="margin-bottom:10px;">
-              <button type="button" class="chip-btn active" id="btn-cfg-ajustado" onclick="definirTodasChaves(true)">Ajustada (6)</button>
+              <button type="button" class="chip-btn active" id="btn-cfg-ajustado" onclick="definirTodasChaves(true)">Ajustada</button>
               <button type="button" class="chip-btn" id="btn-cfg-artigo" onclick="definirTodasChaves(false)">Artigo (0)</button>
             </div>
 
@@ -1522,15 +1522,15 @@
             <div style="display:flex;flex-direction:column;gap:12px;font-size:13.5px;color:var(--text-secondary);">
               <div style="padding:12px 14px;background:var(--bg);border-radius:var(--radius-sm);border:1px solid var(--border);">
                 <b style="color:var(--navy);">1. Validação de Base (E1 & E2):</b>
-                Confirma a reprodução fiel do motor Mamdani de Khan et al. (2017) e mede o impacto real de substituir notas manuais por dados auditáveis do Banco Vivo.
+                Confere que o motor reproduz o M1 da Parte 2 (as regras do artigo não foram publicadas, então os números do artigo não são reproduzíveis) e mede o impacto de substituir as notas inventadas na Parte 2 por dados auditáveis do Banco Vivo.
               </div>
               <div style="padding:12px 14px;background:var(--bg);border-radius:var(--radius-sm);border:1px solid var(--border);">
                 <b style="color:var(--navy);">2. Evolução da Modelagem (E3 & E4):</b>
-                Isola o efeito de cada uma das 8 alterações propostas em 104 perfis sintéticos + 4 perfis reais do grupo, além da abertura não-singleton guiada pela confiança <code>c</code>.
+                Isola o efeito de cada uma das 8 chaves em 100 perfis sintéticos + 8 personas fictícias, além da abertura não-singleton guiada pela confiança <code>c</code>. Mede quanto o ranking muda, não se ele melhora (isso é o E6-V).
               </div>
               <div style="padding:12px 14px;background:var(--bg);border-radius:var(--radius-sm);border:1px solid var(--border);">
                 <b style="color:var(--navy);">3. Escalabilidade e Interpretabilidade (E7):</b>
-                Demonstra como a decomposição hierárquica reduz a base de 3.645 para 78 regras mantendo alta concordância de ranking, acelerada por convolução max-min.
+                Mostra quanto a decomposição hierárquica reduz a base de regras (<span class="e7-unico">—</span> → <span class="e7-hier">—</span>) e quanto o ranking muda. O ganho é legibilidade: com a convolução max-min, o sistema único também é rápido.
               </div>
             </div>
           </div>
@@ -1547,7 +1547,7 @@
       <!-- Sub-aba: E1 -->
       <div id="exp-pane-e1" class="exp-pane">
         <div class="conclusion-callout">
-          <strong>O que este experimento mostra:</strong> Na variante <code>artigo</code> (1.215 regras geradas por soma de pesos), nosso motor reproduz <b>8 de 8 casos</b> do modelo de referência M1 (±0,05 ponto). A diferença residual frente ao texto original decorre de uma inconsistência nos dados publicados por Khan et al. (2017), onde <i>Bandarban</i> recebe 11,54 e 9,47 sob entradas idênticas.
+          <strong>O que este experimento mostra:</strong> Na variante <code>artigo</code> (1.215 regras geradas por soma de pesos), nosso motor reproduz <b>8 de 8 casos</b> do modelo de referência M1 (±0,05 ponto). Os números do artigo <b>não</b> são reproduzidos (erro médio de <span class="e1-rmse">—</span> pontos): as 1.215 regras não foram publicadas, e o consequente de cada uma é uma hipótese nossa (soma dos pesos). Além disso, o próprio artigo dá a <i>Bandarban</i> 11,54 e 9,47 sob entradas idênticas, o que nenhum sistema fuzzy fixo produz.
         </div>
         <div class="exp-side-by-side">
           <div class="card">
@@ -1626,8 +1626,8 @@
         <div class="exp-side-by-side">
           <div class="card">
             <h2 class="card-title">
-              <span>E3 — Estudo de Ablação das 6 Chaves</span>
-              <span class="subtle-tag blue" id="badge-e3-escopo">104 perfis</span>
+              <span>E3 — Estudo de Ablação das Chaves</span>
+              <span class="subtle-tag blue" id="badge-e3-escopo">—</span>
             </h2>
             <p class="card-sub">Cada chave ativada isoladamente sobre a variante <code>artigo</code>, mais a combinação completa <code>ajustado</code>.</p>
             <div class="table-wrap">
@@ -1655,15 +1655,15 @@
         </div>
 
         <details class="accordion-card">
-          <summary>Ver mudança do Top-3 nos 4 perfis reais do grupo (Variante Artigo × Variante Ajustada)</summary>
+          <summary>Ver mudança do Top-3 nas 8 personas de teste (Variante Artigo × Variante Ajustada)</summary>
           <div class="accordion-body">
             <div class="table-wrap">
               <table>
                 <thead>
                   <tr>
-                    <th style="width:160px;">Integrante</th>
-                    <th>Top-3 Variante Artigo (1.215 regras)</th>
-                    <th>Top-3 Variante Ajustada (78 regras)</th>
+                    <th style="width:160px;">Persona</th>
+                    <th>Top-3 Variante Artigo (<span class="e3-regras-artigo">—</span> regras)</th>
+                    <th>Top-3 Variante Ajustada (<span class="e3-regras-ajustado">—</span> regras)</th>
                   </tr>
                 </thead>
                 <tbody id="tbody-e3-perfis"></tbody>
@@ -1682,7 +1682,7 @@
           <div class="card">
             <h2 class="card-title">
               <span>E4 — Destinos Mais Sensíveis à Incerteza</span>
-              <span class="subtle-tag">Extremos nos 104 perfis</span>
+              <span class="subtle-tag">Extremos nos perfis do E3</span>
             </h2>
             <p class="card-sub">Destinos que mais sobem ou descem em média quando a largura <code>w = 30% · U · (1 − c)</code> é ativada.</p>
             <div class="table-wrap" style="max-height:460px;">
@@ -1711,12 +1711,12 @@
       <!-- Sub-aba: E7 -->
       <div id="exp-pane-e7" class="exp-pane">
         <div class="conclusion-callout">
-          <strong>O que este experimento mostra:</strong> Agrupar as 7 entradas em 3 subsistemas interpretáveis (<i>Atratividade</i>, <i>Viabilidade</i> e <i>Bem-Estar</i>) reduz a base de <b>3.645 para 78 regras</b> mantendo forte concordância com o sistema monolítico, enquanto a avaliação por convolução max-min acelera drasticamente a inferência em tempo real.
+          <strong>O que este experimento mostra:</strong> Agrupar as 7 entradas em 3 subsistemas interpretáveis (<i>Atratividade</i>, <i>Viabilidade</i> e <i>Bem-Estar</i>) reduz a base de <b><span class="e7-unico">—</span> para <span class="e7-hier">—</span> regras</b>, que dá para ler e explicar. O ranking muda: o 1º lugar coincide com o do sistema único em <b><span class="e7-mesmo1">—</span></b> dos perfis. O ganho é <b>legibilidade, não velocidade</b>: com a convolução max-min, o sistema único também avalia um destino em cerca de 1 ms.
         </div>
         <div class="exp-side-by-side">
           <div class="card">
             <h2 class="card-title">
-              <span>E7 — Sistema Único (3.645) × Hierárquico (78)</span>
+              <span>E7 — Sistema Único (<span class="e7-unico">—</span>) × Hierárquico (<span class="e7-hier">—</span>)</span>
             </h2>
             <p class="card-sub">Tempo por destino avaliado (enumeração explícita de regras vs convolução max-min) e fidelidade do ranking.</p>
             <div class="table-wrap" style="margin-bottom:16px;">
@@ -1738,7 +1738,7 @@
           <div class="fig-card">
             <img src="/figuras/f6_e7_hierarquia.png" alt="Figura 6 — Hierarquia E7" onclick="abrirModalImg(this.src)" />
             <div class="fig-caption">
-              <b>Figura 6 (E7) —</b> Dispersão de scores e concordância de ranking entre o sistema plano (3.645 regras) e o sistema hierárquico (78 regras). Clique para ampliar.
+              <b>Figura 6 (E7) —</b> Dispersão de scores e concordância de ranking entre o sistema plano (<span class="e7-unico">—</span> regras) e o sistema hierárquico (<span class="e7-hier">—</span> regras). Clique para ampliar.
             </div>
           </div>
         </div>
@@ -2317,8 +2317,11 @@
 
     function atualizarBotoesPresetChaves() {
       const nAtivas = Object.values(CFG_ATUAL).filter(Boolean).length;
-      document.getElementById("contador-chaves-ativas").textContent = `${nAtivas}/6 ativas`;
-      document.getElementById("btn-cfg-ajustado").classList.toggle("active", nAtivas === 6);
+      const nChaves = Object.keys(CFG_ATUAL).length;
+      document.getElementById("titulo-chaves").textContent = `Chaves do Modelo (${nChaves})`;
+      document.getElementById("btn-cfg-ajustado").textContent = `Ajustada (${nChaves})`;
+      document.getElementById("contador-chaves-ativas").textContent = `${nAtivas}/${nChaves} ativas`;
+      document.getElementById("btn-cfg-ajustado").classList.toggle("active", nAtivas === nChaves);
       document.getElementById("btn-cfg-artigo").classList.toggle("active", nAtivas === 0);
     }
 
@@ -2627,6 +2630,11 @@
             <div style="margin-top:10px;font-size:12px;color:var(--muted);">
               Agregação por máximo e defuzzificação por centróide → <b>${fmtNum(item.score, 4)}</b>.
             </div>
+            ${item.veto && Math.max(item.veto.tipo, item.veto.luxo) > 0.001 ? `
+            <div style="margin-top:10px;font-size:12px;color:#b91c1c;">
+              <b>Veto</b> (grau g = ${fmtNum(Math.max(item.veto.tipo, item.veto.luxo), 2)}; tipo ${fmtNum(item.veto.tipo, 2)}, luxo ${fmtNum(item.veto.luxo, 2)}):
+              as regras normais ficam com força mín(f, 1 − g), e a regra do veto dá força g a <i>MuitoBaixo</i>.
+            </div>` : ""}
           </div>
         </details>
       `;
@@ -2679,7 +2687,7 @@
         </div>
         <div class="overview-kpi-card" onclick="trocarSubAbaExp('e7')">
           <div class="strip-label">E7 · Hierarquia</div>
-          <div class="overview-kpi-val">78 vs 3.645</div>
+          <div class="overview-kpi-val">${res.e7.linhas[1].n_regras.toLocaleString("pt-BR")} vs ${res.e7.linhas[0].n_regras.toLocaleString("pt-BR")}</div>
           <div class="strip-sub">τ = ${fmtNum(res.e7.tau_medio, 2)} · Corr. = ${fmtNum(res.e7.corr, 2)} →</div>
         </div>
       `;
@@ -2765,6 +2773,15 @@
           </tr>
         `;
       }).join("");
+
+      // Números de regras e concordância nos textos fixos (lidos de resumo.json, para não envelhecerem)
+      const preencher = (cls, txt) => document.querySelectorAll("." + cls).forEach(el => { el.textContent = txt; });
+      preencher("e1-rmse", fmtNum(res.e1.rmse_artigo, 2));
+      preencher("e7-unico", res.e7.linhas[0].n_regras.toLocaleString("pt-BR"));
+      preencher("e7-hier", res.e7.linhas[1].n_regras.toLocaleString("pt-BR"));
+      preencher("e7-mesmo1", `${fmtNum(res.e7.mesmo_1o_pct, 0)}%`);
+      preencher("e3-regras-artigo", res.e3.linhas[0].n_regras.toLocaleString("pt-BR"));
+      preencher("e3-regras-ajustado", res.e3.linhas[res.e3.linhas.length - 1].n_regras.toLocaleString("pt-BR"));
 
       // E7
       document.getElementById("tbody-e7").innerHTML = res.e7.linhas.map(ln => {

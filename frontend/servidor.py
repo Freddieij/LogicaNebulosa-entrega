@@ -232,6 +232,12 @@ class EstadoFrontend:
                 "termos": {rot: round(float(grau), 4) for rot, grau in zip(var.rotulos, g)},
             }
 
+        # Veto (tipo_veto e luxo_veto), como em Modelo.avaliar_entradas: as duas condições se juntam pelo OU
+        # fuzzy (máximo) e agem sobre o score final (issue #98: antes, o servidor não aplicava o veto).
+        veto_tipo = modelo.grau_veto(entradas_calc, larguras)
+        veto_luxo = modelo.grau_veto_luxo(dest, perfil)
+        veto = max(veto_tipo, veto_luxo)
+
         intermediarios = {}
         if cfg["hierarquia"]:
             inter_val = {}
@@ -242,9 +248,9 @@ class EstadoFrontend:
                     "score": round(float(sc_sub), 4),
                     "termos_saida": {rot: round(float(f), 4) for rot, f in zip(sub.saida.rotulos, forca_sub)},
                 }
-            score_final, forca_final = modelo.final.avaliar(inter_val)
+            score_final, forca_final = modelo.final.avaliar(inter_val, veto=veto)
         else:
-            score_final, forca_final = modelo.unico.avaliar(valores, larguras)
+            score_final, forca_final = modelo.unico.avaliar(valores, larguras, veto=veto)
 
         custo_tot, c_custo = custo_viagem(dest, perfil)
         meses_alta = dest["valores"]["temporada.meses_alta"][0]
@@ -262,6 +268,7 @@ class EstadoFrontend:
             "chuva_mes_mm": round(float(chuva_mes), 1),
             "entradas": detalhe_entradas,
             "intermediarios": intermediarios,
+            "veto": {"tipo": round(float(veto_tipo), 4), "luxo": round(float(veto_luxo), 4)},
             "saida_termos": {rot: round(float(f), 4) for rot, f in zip(SAIDA.rotulos, forca_final)},
         }
 
