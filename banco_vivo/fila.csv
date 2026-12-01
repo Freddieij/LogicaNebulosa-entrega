@@ -333,7 +333,7 @@ AL-delmiro-gouveia,Delmiro Gouveia,AL,2702405,C,4,completo,lote-19,2026-11-28,MT
 AL-marechal-deodoro,Marechal Deodoro,AL,2704708,C,4,pendente,,,MTur 2026: Município turístico
 AL-palmeira-dos-indios,Palmeira dos Índios,AL,2706307,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
 AL-penedo,Penedo,AL,2706703,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
-AL-piranhas,Piranhas,AL,2707107,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
+AL-piranhas,Piranhas,AL,2707107,C,4,completo,lote-23,2026-11-30,MTur 2026: Município com oferta turística complementar
 AL-porto-de-pedras,Porto de Pedras,AL,2707404,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
 AL-sao-miguel-dos-milagres,São Miguel dos Milagres,AL,2708709,C,4,parcial,lote-25,2026-11-28,MTur 2026: Município turístico
 AM-iranduba,Iranduba,AM,1301852,C,4,parcial,lote-17,2026-11-27,MTur 2026: Município com oferta turística complementar
@@ -341,7 +341,7 @@ AM-itacoatiara,Itacoatiara,AM,1301902,C,4,completo,lote-18,2026-11-27,MTur 2026:
 AM-manacapuru,Manacapuru,AM,1302504,C,4,completo,lote-19,2026-11-28,MTur 2026: Município com oferta turística complementar
 AM-maues,Maués,AM,1302900,C,4,pendente,,,MTur 2026: Município de apoio ao turismo
 AM-parintins,Parintins,AM,1303403,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
-AM-presidente-figueiredo,Presidente Figueiredo,AM,1303536,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
+AM-presidente-figueiredo,Presidente Figueiredo,AM,1303536,C,4,completo,lote-23,2026-11-30,MTur 2026: Município com oferta turística complementar
 AM-rio-preto-da-eva,Rio Preto da Eva,AM,1303569,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
 AM-tabatinga,Tabatinga,AM,1304062,C,4,parcial,lote-25,2026-11-28,MTur 2026: Município com oferta turística complementar
 AM-tefe,Tefé,AM,1304203,C,4,parcial,lote-25,2026-11-28,MTur 2026: Município com oferta turística complementar
@@ -353,7 +353,7 @@ BA-amargosa,Amargosa,BA,2901007,C,4,completo,lote-18,2026-11-27,MTur 2026: Munic
 BA-cachoeira,Cachoeira,BA,2904902,C,4,completo,lote-19,2026-11-28,MTur 2026: Município de apoio ao turismo
 BA-canavieiras,Canavieiras,BA,2906303,C,4,pendente,,,MTur 2026: Município de apoio ao turismo
 BA-conde,Conde,BA,2908606,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
-BA-correntina,Correntina,BA,2909307,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
+BA-correntina,Correntina,BA,2909307,C,4,completo,lote-23,2026-11-30,MTur 2026: Município com oferta turística complementar
 BA-cruz-das-almas,Cruz das Almas,BA,2909802,C,4,pendente,,,fora do Mapa do Turismo 2026
 BA-dias-d-avila,Dias d'Ávila,BA,2910057,C,4,parcial,lote-25,2026-11-28,MTur 2026: Município com oferta turística complementar
 BA-entre-rios,Entre Rios,BA,2910503,C,4,completo,lote-25,2026-11-28,fora do Mapa do Turismo 2026
@@ -382,7 +382,7 @@ CE-amontada,Amontada,CE,2300754,C,4,completo,lote-18,2026-11-27,MTur 2026: Munic
 CE-barbalha,Barbalha,CE,2301901,C,4,completo,lote-19,2026-11-28,MTur 2026: Município com oferta turística complementar
 CE-baturite,Baturité,CE,2302107,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
 CE-crateus,Crateús,CE,2304103,C,4,pendente,,,fora do Mapa do Turismo 2026
-CE-crato,Crato,CE,2304202,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
+CE-crato,Crato,CE,2304202,C,4,completo,lote-23,2026-11-30,MTur 2026: Município com oferta turística complementar
 CE-cruz,Cruz,CE,2304251,C,4,pendente,,,MTur 2026: Município turístico
 CE-eusebio,Eusébio,CE,2304285,C,4,parcial,lote-25,2026-11-28,fora do Mapa do Turismo 2026
 CE-fortim,Fortim,CE,2304459,C,4,completo,lote-26,2026-11-28,fora do Mapa do Turismo 2026
@@ -416,7 +416,7 @@ GO-aparecida-de-goiania,Aparecida de Goiânia,GO,5201405,C,4,completo,lote-18,20
 GO-aragarcas,Aragarças,GO,5201702,C,4,completo,lote-19,2026-11-28,MTur 2026: Município com oferta turística complementar
 GO-aruana,Aruanã,GO,5202502,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
 GO-cristalina,Cristalina,GO,5206206,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
-GO-jaragua,Jaraguá,GO,5211800,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
+GO-jaragua,Jaraguá,GO,5211800,C,4,parcial,lote-23,2026-11-30,MTur 2026: Município com oferta turística complementar
 GO-lagoa-santa,Lagoa Santa,GO,5212253,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
 GO-minacu,Minaçu,GO,5213087,C,4,parcial,lote-25,2026-11-28,MTur 2026: Município com oferta turística complementar
 GO-mineiros,Mineiros,GO,5213103,C,4,completo,lote-26,2026-11-28,MTur 2026: Município turístico
@@ -432,7 +432,7 @@ MA-bacabal,Bacabal,MA,2101202,C,4,completo,lote-19,2026-11-28,fora do Mapa do Tu
 MA-barra-do-corda,Barra do Corda,MA,2101608,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
 MA-carolina,Carolina,MA,2102804,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
 MA-chapadinha,Chapadinha,MA,2103208,C,4,pendente,,,fora do Mapa do Turismo 2026
-MA-grajau,Grajaú,MA,2104800,C,4,pendente,,,fora do Mapa do Turismo 2026
+MA-grajau,Grajaú,MA,2104800,C,4,parcial,lote-23,2026-11-30,fora do Mapa do Turismo 2026
 MA-pedreiras,Pedreiras,MA,2108207,C,4,pendente,,,fora do Mapa do Turismo 2026
 MA-sao-jose-de-ribamar,São José de Ribamar,MA,2111201,C,4,parcial,lote-25,2026-11-28,MTur 2026: Município turístico
 MG-aimores,Aimorés,MG,3101102,C,4,parcial,lote-17,2026-11-27,MTur 2026: Município com oferta turística complementar
@@ -440,7 +440,7 @@ MG-alfenas,Alfenas,MG,3101607,C,4,completo,lote-18,2026-11-27,MTur 2026: Municí
 MG-andradas,Andradas,MG,3102605,C,4,completo,lote-19,2026-11-28,MTur 2026: Município turístico
 MG-arcos,Arcos,MG,3104205,C,4,pendente,,,MTur 2026: Município turístico
 MG-arinos,Arinos,MG,3104502,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
-MG-baependi,Baependi,MG,3104908,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
+MG-baependi,Baependi,MG,3104908,C,4,parcial,lote-23,2026-11-30,MTur 2026: Município com oferta turística complementar
 MG-barao-de-cocais,Barão de Cocais,MG,3105400,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
 MG-boa-esperanca,Boa Esperança,MG,3107109,C,4,completo,lote-25,2026-11-28,MTur 2026: Município com oferta turística complementar
 MG-bonfinopolis-de-minas,Bonfinópolis de Minas,MG,3108206,C,4,parcial,lote-26,2026-11-28,MTur 2026: Município de apoio ao turismo
@@ -503,7 +503,7 @@ MS-aquidauana,Aquidauana,MS,5001102,C,4,parcial,lote-18,2026-11-27,MTur 2026: Mu
 MS-costa-rica,Costa Rica,MS,5003256,C,4,pendente,,,MTur 2026: Município turístico
 MS-jardim,Jardim,MS,5005004,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
 MS-maracaju,Maracaju,MS,5005400,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
-MS-miranda,Miranda,MS,5005608,C,4,pendente,,,fora do Mapa do Turismo 2026
+MS-miranda,Miranda,MS,5005608,C,4,parcial,lote-23,2026-11-30,fora do Mapa do Turismo 2026
 MS-mundo-novo,Mundo Novo,MS,5005681,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
 MS-navirai,Naviraí,MS,5005707,C,4,completo,lote-25,2026-11-28,MTur 2026: Município turístico
 MS-nova-alvorada-do-sul,Nova Alvorada do Sul,MS,5006002,C,4,parcial,lote-26,2026-11-28,fora do Mapa do Turismo 2026
@@ -516,7 +516,7 @@ MT-barao-de-melgaco,Barão de Melgaço,MT,5101605,C,4,parcial,lote-19,2026-11-28
 MT-campo-novo-do-parecis,Campo Novo do Parecis,MT,5102637,C,4,pendente,,,MTur 2026: Município turístico
 MT-campo-verde,Campo Verde,MT,5102678,C,4,pendente,,,fora do Mapa do Turismo 2026
 MT-campos-de-julio,Campos de Júlio,MT,5102686,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
-MT-canarana,Canarana,MT,5102702,C,4,pendente,,,MTur 2026: Município turístico
+MT-canarana,Canarana,MT,5102702,C,4,completo,lote-23,2026-11-30,MTur 2026: Município turístico
 MT-colider,Colíder,MT,5103205,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
 MT-confresa,Confresa,MT,5103353,C,4,completo,lote-25,2026-11-28,fora do Mapa do Turismo 2026
 MT-diamantino,Diamantino,MT,5103502,C,4,parcial,lote-26,2026-11-28,MTur 2026: Município com oferta turística complementar
@@ -535,7 +535,7 @@ PA-braganca,Bragança,PA,1501709,C,4,completo,lote-18,2026-11-27,MTur 2026: Muni
 PA-cameta,Cametá,PA,1502103,C,4,pendente,,,MTur 2026: Município de apoio ao turismo
 PA-canaa-dos-carajas,Canaã dos Carajás,PA,1502152,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
 PA-castanhal,Castanhal,PA,1502400,C,4,pendente,,,fora do Mapa do Turismo 2026
-PA-conceicao-do-araguaia,Conceição do Araguaia,PA,1502707,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
+PA-conceicao-do-araguaia,Conceição do Araguaia,PA,1502707,C,4,completo,lote-23,2026-11-30,MTur 2026: Município com oferta turística complementar
 PA-dom-eliseu,Dom Eliseu,PA,1502939,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
 PA-itaituba,Itaituba,PA,1503606,C,4,completo,lote-25,2026-11-28,fora do Mapa do Turismo 2026
 PA-marapanim,Marapanim,PA,1504406,C,4,parcial,lote-26,2026-11-28,fora do Mapa do Turismo 2026
@@ -555,7 +555,7 @@ PE-belo-jardim,Belo Jardim,PE,2601706,C,4,completo,lote-19,2026-11-28,MTur 2026:
 PE-bezerros,Bezerros,PE,2601904,C,4,pendente,,,MTur 2026: Município turístico
 PE-bonito,Bonito,PE,2602308,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
 PE-goiana,Goiana,PE,2606200,C,4,pendente,,,MTur 2026: Município turístico
-PE-ilha-de-itamaraca,Ilha de Itamaracá,PE,2607604,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
+PE-ilha-de-itamaraca,Ilha de Itamaracá,PE,2607604,C,4,completo,lote-23,2026-11-30,MTur 2026: Município com oferta turística complementar
 PE-paulista,Paulista,PE,2610707,C,4,pendente,,,fora do Mapa do Turismo 2026
 PE-pesqueira,Pesqueira,PE,2610905,C,4,completo,lote-25,2026-11-28,MTur 2026: Município com oferta turística complementar
 PE-santa-cruz-do-capibaribe,Santa Cruz do Capibaribe,PE,2612505,C,4,completo,lote-26,2026-11-28,MTur 2026: Município com oferta turística complementar
@@ -566,13 +566,13 @@ PI-bom-jesus,Bom Jesus,PI,2201903,C,4,completo,lote-19,2026-11-28,MTur 2026: Mun
 PI-cajueiro-da-praia,Cajueiro da Praia,PI,2202083,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
 PI-gilbues,Gilbués,PI,2204402,C,4,pendente,,,fora do Mapa do Turismo 2026
 PI-oeiras,Oeiras,PI,2207009,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
-PI-sao-raimundo-nonato,São Raimundo Nonato,PI,2210607,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
+PI-sao-raimundo-nonato,São Raimundo Nonato,PI,2210607,C,4,completo,lote-23,2026-11-30,MTur 2026: Município com oferta turística complementar
 PR-apucarana,Apucarana,PR,4101408,C,4,completo,lote-17,2026-11-27,MTur 2026: Município turístico
 PR-arapongas,Arapongas,PR,4101507,C,4,completo,lote-18,2026-11-27,fora do Mapa do Turismo 2026
 PR-araucaria,Araucária,PR,4101804,C,4,completo,lote-19,2026-11-28,MTur 2026: Município turístico
 PR-cambara,Cambará,PR,4103602,C,4,pendente,,,fora do Mapa do Turismo 2026
 PR-campina-grande-do-sul,Campina Grande do Sul,PR,4104006,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
-PR-campo-largo,Campo Largo,PR,4104204,C,4,pendente,,,MTur 2026: Município turístico
+PR-campo-largo,Campo Largo,PR,4104204,C,4,completo,lote-23,2026-11-30,MTur 2026: Município turístico
 PR-castro,Castro,PR,4104907,C,4,pendente,,,fora do Mapa do Turismo 2026
 PR-cianorte,Cianorte,PR,4105508,C,4,pendente,,,fora do Mapa do Turismo 2026
 PR-colombo,Colombo,PR,4105805,C,4,completo,lote-25,2026-11-28,MTur 2026: Município turístico
@@ -601,7 +601,7 @@ RJ-cachoeiras-de-macacu,Cachoeiras de Macacu,RJ,3300803,C,4,completo,lote-18,202
 RJ-cantagalo,Cantagalo,RJ,3301108,C,4,pendente,,,fora do Mapa do Turismo 2026
 RJ-casimiro-de-abreu,Casimiro de Abreu,RJ,3301306,C,4,pendente,,,fora do Mapa do Turismo 2026
 RJ-engenheiro-paulo-de-frontin,Engenheiro Paulo de Frontin,RJ,3301801,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
-RJ-iguaba-grande,Iguaba Grande,RJ,3301876,C,4,pendente,,,fora do Mapa do Turismo 2026
+RJ-iguaba-grande,Iguaba Grande,RJ,3301876,C,4,completo,lote-23,2026-11-30,fora do Mapa do Turismo 2026
 RJ-itaborai,Itaboraí,RJ,3301900,C,4,pendente,,,fora do Mapa do Turismo 2026
 RJ-italva,Italva,RJ,3302056,C,4,parcial,lote-25,2026-11-28,MTur 2026: Município com oferta turística complementar
 RJ-mage,Magé,RJ,3302502,C,4,completo,lote-26,2026-11-28,fora do Mapa do Turismo 2026
@@ -624,7 +624,7 @@ RN-areia-branca,Areia Branca,RN,2401107,C,4,completo,lote-19,2026-11-28,MTur 202
 RN-acu,Açu,RN,2400208,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
 RN-baia-formosa,Baía Formosa,RN,2401404,C,4,pendente,,,MTur 2026: Município turístico
 RN-canguaretama,Canguaretama,RN,2402204,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
-RN-caraubas,Caraúbas,RN,2402303,C,4,pendente,,,MTur 2026: Município de apoio ao turismo
+RN-caraubas,Caraúbas,RN,2402303,C,4,parcial,lote-23,2026-11-30,MTur 2026: Município de apoio ao turismo
 RN-currais-novos,Currais Novos,RN,2403103,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
 RN-guamare,Guamaré,RN,2404507,C,4,completo,lote-25,2026-11-28,MTur 2026: Município com oferta turística complementar
 RN-martins,Martins,RN,2407401,C,4,completo,lote-26,2026-11-28,MTur 2026: Município com oferta turística complementar
@@ -642,7 +642,7 @@ RS-arroio-do-sal,Arroio do Sal,RS,4301057,C,4,completo,lote-18,2026-11-27,MTur 2
 RS-cachoeira-do-sul,Cachoeira do Sul,RS,4303004,C,4,completo,lote-19,2026-11-28,MTur 2026: Município turístico
 RS-camaqua,Camaquã,RS,4303509,C,4,pendente,,,MTur 2026: Município turístico
 RS-cambara-do-sul,Cambará do Sul,RS,4303608,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
-RS-cangucu,Canguçu,RS,4304507,C,4,pendente,,,MTur 2026: Município de apoio ao turismo
+RS-cangucu,Canguçu,RS,4304507,C,4,completo,lote-23,2026-11-30,MTur 2026: Município de apoio ao turismo
 RS-cacapava-do-sul,Caçapava do Sul,RS,4302808,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
 RS-chui,Chuí,RS,4305439,C,4,completo,lote-25,2026-11-28,fora do Mapa do Turismo 2026
 RS-cidreira,Cidreira,RS,4305454,C,4,completo,lote-26,2026-11-28,MTur 2026: Município de apoio ao turismo
@@ -682,7 +682,7 @@ SC-brusque,Brusque,SC,4202909,C,4,completo,lote-18,2026-11-27,MTur 2026: Municí
 SC-cacador,Caçador,SC,4203006,C,4,pendente,,,MTur 2026: Município turístico
 SC-concordia,Concórdia,SC,4204301,C,4,pendente,,,fora do Mapa do Turismo 2026
 SC-curitibanos,Curitibanos,SC,4204806,C,4,pendente,,,MTur 2026: Município turístico
-SC-fraiburgo,Fraiburgo,SC,4205506,C,4,pendente,,,MTur 2026: Município turístico
+SC-fraiburgo,Fraiburgo,SC,4205506,C,4,completo,lote-23,2026-11-30,MTur 2026: Município turístico
 SC-governador-celso-ramos,Governador Celso Ramos,SC,4206009,C,4,pendente,,,MTur 2026: Município turístico
 SC-ita,Itá,SC,4208005,C,4,completo,lote-25,2026-11-28,MTur 2026: Município turístico
 SC-joacaba,Joaçaba,SC,4209003,C,4,completo,lote-26,2026-11-28,MTur 2026: Município turístico
@@ -707,13 +707,13 @@ SE-estancia,Estância,SE,2802106,C,4,completo,lote-19,2026-11-28,MTur 2026: Muni
 SE-itabaiana,Itabaiana,SE,2802908,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
 SE-lagarto,Lagarto,SE,2803500,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
 SE-nossa-senhora-do-socorro,Nossa Senhora do Socorro,SE,2804805,C,4,pendente,,,MTur 2026: Município turístico
-SE-propria,Propriá,SE,2805703,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
+SE-propria,Propriá,SE,2805703,C,4,completo,lote-23,2026-11-30,MTur 2026: Município com oferta turística complementar
 SP-amparo,Amparo,SP,3501905,C,4,completo,lote-17,2026-11-27,fora do Mapa do Turismo 2026
 SP-andradina,Andradina,SP,3502101,C,4,completo,lote-19,2026-11-28,MTur 2026: Município turístico
 SP-apiai,Apiaí,SP,3502705,C,4,pendente,,,fora do Mapa do Turismo 2026
 SP-araras,Araras,SP,3503307,C,4,pendente,,,MTur 2026: Município turístico
 SP-aruja,Arujá,SP,3503901,C,4,pendente,,,MTur 2026: Município turístico
-SP-bananal,Bananal,SP,3504909,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
+SP-bananal,Bananal,SP,3504909,C,4,completo,lote-23,2026-11-30,MTur 2026: Município com oferta turística complementar
 SP-barra-bonita,Barra Bonita,SP,3505302,C,4,pendente,,,fora do Mapa do Turismo 2026
 SP-batatais,Batatais,SP,3505906,C,4,completo,lote-25,2026-11-28,fora do Mapa do Turismo 2026
 SP-bebedouro,Bebedouro,SP,3506102,C,4,completo,lote-26,2026-11-28,MTur 2026: Município turístico
@@ -800,7 +800,7 @@ TO-dianopolis,Dianópolis,TO,1707009,C,4,completo,lote-19,2026-11-28,MTur 2026: 
 TO-guarai,Guaraí,TO,1709302,C,4,pendente,,,fora do Mapa do Turismo 2026
 TO-paraiso-do-tocantins,Paraíso do Tocantins,TO,1716109,C,4,pendente,,,MTur 2026: Município turístico
 TO-pedro-afonso,Pedro Afonso,TO,1716505,C,4,pendente,,,MTur 2026: Município com oferta turística complementar
-TO-porto-nacional,Porto Nacional,TO,1718204,C,4,pendente,,,MTur 2026: Município turístico
+TO-porto-nacional,Porto Nacional,TO,1718204,C,4,completo,lote-23,2026-11-30,MTur 2026: Município turístico
 AC-assis-brasil,Assis Brasil,AC,1200054,D,5,pendente,,,fora do Mapa do Turismo 2026
 AC-brasileia,Brasiléia,AC,1200104,D,5,pendente,,,fora do Mapa do Turismo 2026
 AC-capixaba,Capixaba,AC,1200179,D,5,pendente,,,fora do Mapa do Turismo 2026
