@@ -32,17 +32,17 @@ Trabalha num estúdio e tira uma semana em abril para viajar sozinha. Gosta de c
 |---|---|---|
 | 1 | Ouro Preto | MG |
 | 2 | Diamantina | MG |
-| 3 | Juiz de Fora | MG |
-| 4 | Águas de Lindóia | SP |
-| 5 | Pelotas | RS |
-| 6 | Chapada dos Guimarães | MT |
-| 7 | São José dos Campos | SP |
+| 3 | Vassouras | RJ |
+| 4 | Guajará-Mirim | RO |
+| 5 | Cachoeiras de Macacu | RJ |
+| 6 | Sete Lagoas | MG |
+| 7 | Atibaia | SP |
 | 8 | São Thomé das Letras | MG |
-| 9 | Belo Horizonte | MG |
-| 10 | Três Corações | MG |
-| 11 | Blumenau | SC |
-| 12 | Olinda | PE |
-| 13 | Porto Alegre | RS |
+| 9 | Crato | CE |
+| 10 | Monte Verde | MG |
+| 11 | Juiz de Fora | MG |
+| 12 | Porto Alegre | RS |
+| 13 | Belo Horizonte | MG |
 | 14 | Caxias do Sul | RS |
 
 ## Sérgio: Sérgio Andrade, 51 anos, gerente de banco, de Ribeirão Preto (SP)
@@ -61,20 +61,20 @@ Casado, com dois filhos adolescentes. Quer passar o fim de dezembro num destino 
 | item | destino | UF |
 |---|---|---|
 | 1 | Porto de Galinhas | PE |
-| 2 | Fernando de Noronha | PE |
-| 3 | Barbalha | CE |
+| 2 | Presidente Epitácio | SP |
+| 3 | Poconé | MT |
 | 4 | Rio de Janeiro | RJ |
-| 5 | Porto Seguro | BA |
-| 6 | Foz do Iguaçu | PR |
-| 7 | Presidente Epitácio | SP |
-| 8 | Barra do Garças | MT |
-| 9 | Mata de São João | BA |
-| 10 | Uberlândia | MG |
-| 11 | Sobral | CE |
-| 12 | Poconé | MT |
-| 13 | Florianópolis | SC |
-| 14 | Niterói | RJ |
-| 15 | Aparecida de Goiânia | GO |
+| 5 | Miranda | MS |
+| 6 | Mata de São João | BA |
+| 7 | Cachoeiro de Itapemirim | ES |
+| 8 | Fernando de Noronha | PE |
+| 9 | Saubara | BA |
+| 10 | Barra do Garças | MT |
+| 11 | Vinhedo | SP |
+| 12 | Bom Jesus | PI |
+| 13 | Santos | SP |
+| 14 | Porto Seguro | BA |
+| 15 | Florianópolis | SC |
 
 ## Larissa: Larissa Monteiro, 30 anos, publicitária, de Rio de Janeiro (RJ)
 
@@ -91,17 +91,17 @@ Junta quatro amigas todo ano para o carnaval fora do Rio. Quer praia animada, bl
 
 | item | destino | UF |
 |---|---|---|
-| 1 | Ponta Porã | MS |
-| 2 | Araçatuba | SP |
-| 3 | Timóteo | MG |
+| 1 | São Francisco | MG |
+| 2 | Bento Gonçalves | RS |
+| 3 | Juiz de Fora | MG |
 | 4 | Niterói | RJ |
 | 5 | Itacaré | BA |
 | 6 | Caucaia | CE |
 | 7 | Barra de São Miguel | AL |
-| 8 | Pouso Alegre | MG |
+| 8 | Boa Esperança | MG |
 | 9 | Tibau do Sul | RN |
 | 10 | São Luís | MA |
-| 11 | Penha | SC |
+| 11 | Mossoró | RN |
 | 12 | Conceição da Barra | ES |
 | 13 | Aracati | CE |
 | 14 | Balneário Camboriú | SC |
@@ -121,21 +121,21 @@ Aposentou-se depois de uma vida no campo e viaja com a esposa, Fátima, duas vez
 
 | item | destino | UF |
 |---|---|---|
-| 1 | São Francisco | MG |
-| 2 | Caldas Novas | GO |
-| 3 | Santa Bárbara | MG |
-| 4 | São Pedro | SP |
-| 5 | Serro | MG |
-| 6 | Itatiaia | RJ |
-| 7 | Atibaia | SP |
+| 1 | Caxambu | MG |
+| 2 | Colatina | ES |
+| 3 | Extrema | MG |
+| 4 | Baependi | MG |
+| 5 | Morretes | PR |
+| 6 | Diamantina | MG |
+| 7 | Canguçu | RS |
 | 8 | São Bento do Sapucaí | SP |
-| 9 | Itumbiara | GO |
-| 10 | Paracuru | CE |
+| 9 | Serra | ES |
+| 10 | Aracati | CE |
 | 11 | Caeté | MG |
 | 12 | São Thomé das Letras | MG |
-| 13 | Petrópolis | RJ |
+| 13 | Venda Nova do Imigrante | ES |
 | 14 | Ouro Preto | MG |
-| 15 | Diamantina | MG |
+| 15 | São Pedro | SP |
 
 ## Priscila: Priscila Nakamura, 34 anos, bióloga, de Campo Grande (MS)
 
@@ -154,15 +154,15 @@ Trabalha com monitoramento de fauna e tira férias em outubro, fora da alta temp
 |---|---|---|
 | 1 | Chapada dos Guimarães | MT |
 | 2 | Florianópolis | SC |
-| 3 | Caeté | MG |
+| 3 | Niquelândia | GO |
 | 4 | Porto Seguro | BA |
-| 5 | Piracicaba | SP |
-| 6 | Camaçari | BA |
+| 5 | Laguna | SC |
+| 6 | Barreiras | BA |
 | 7 | Rio de Janeiro | RJ |
 | 8 | Bombinhas | SC |
 | 9 | Itacaré | BA |
-| 10 | Presidente Prudente | SP |
-| 11 | Araguaína | TO |
+| 10 | São Francisco do Sul | SC |
+| 11 | Guaratinguetá | SP |
 | 12 | Ilha Grande | RJ |
 | 13 | Arraial do Cabo | RJ |
 | 14 | Fernando de Noronha | PE |
@@ -182,20 +182,19 @@ Viaja nas férias de julho com a esposa e a filha de 10 anos. Gosta de cidades h
 
 | item | destino | UF |
 |---|---|---|
-| 1 | Mogi das Cruzes | SP |
-| 2 | São Bernardo do Campo | SP |
-| 3 | Caxias do Sul | RS |
-| 4 | Anápolis | GO |
-| 5 | Bento Gonçalves | RS |
-| 6 | Alexânia | GO |
-| 7 | Chapada dos Guimarães | MT |
-| 8 | Santa Maria | RS |
-| 9 | Ouro Preto | MG |
-| 10 | Petrópolis | RJ |
-| 11 | Teresópolis | RJ |
-| 12 | Tiradentes | MG |
-| 13 | Jundiaí | SP |
-| 14 | Ribeirão Preto | SP |
+| 1 | Timbó | SC |
+| 2 | Caxias do Sul | RS |
+| 3 | Duque de Caxias | RJ |
+| 4 | Jundiaí | SP |
+| 5 | Sertãozinho | SP |
+| 6 | Anchieta | ES |
+| 7 | Baependi | MG |
+| 8 | Petrópolis | RJ |
+| 9 | Teresópolis | RJ |
+| 10 | Tiradentes | MG |
+| 11 | Ouro Preto | MG |
+| 12 | Pitanga | PR |
+| 13 | Mogi das Cruzes | SP |
 
 ## Renata: Renata Costa, 33 anos, dentista, de Goiânia (GO)
 
@@ -213,19 +212,19 @@ Casa-se em maio com o Igor e quer uma lua de mel de praia, com água clara para 
 | item | destino | UF |
 |---|---|---|
 | 1 | Balneário Camboriú | SC |
-| 2 | Florianópolis | SC |
-| 3 | Brotas | SP |
+| 2 | Balsas | MA |
+| 3 | Caxias do Sul | RS |
 | 4 | Torres | RS |
 | 5 | Porto Seguro | BA |
 | 6 | Arraial do Cabo | RJ |
-| 7 | Salto | SP |
-| 8 | Acaraú | CE |
+| 7 | Aracaju | SE |
+| 8 | Valparaíso | SP |
 | 9 | Armação dos Búzios | RJ |
 | 10 | Ilha Grande | RJ |
 | 11 | Rio de Janeiro | RJ |
 | 12 | Fernando de Noronha | PE |
-| 13 | Itajubá | MG |
-| 14 | Pirenópolis | GO |
+| 13 | Vila Velha | ES |
+| 14 | Florianópolis | SC |
 
 ## Diego: Diego Alencar, 21 anos, estudante de engenharia, de Teresina (PI)
 
@@ -242,16 +241,16 @@ Vai com dois colegas da faculdade nas férias de janeiro. Quer natureza com espo
 
 | item | destino | UF |
 |---|---|---|
-| 1 | Rio de Janeiro | RJ |
-| 2 | Sumaré | SP |
-| 3 | São José da Coroa Grande | PE |
-| 4 | Chapada dos Guimarães | MT |
-| 5 | Socorro | SP |
-| 6 | Timóteo | MG |
-| 7 | Poconé | MT |
-| 8 | Fernando de Noronha | PE |
-| 9 | Santana do Riacho | MG |
+| 1 | Santana do Riacho | MG |
+| 2 | Botucatu | SP |
+| 3 | Chapada dos Guimarães | MT |
+| 4 | Poconé | MT |
+| 5 | Rio de Janeiro | RJ |
+| 6 | Monte Verde | MG |
+| 7 | Presidente Figueiredo | AM |
+| 8 | Socorro | SP |
+| 9 | Fortim | CE |
 | 10 | Governador Valadares | MG |
 | 11 | Barra de São Miguel | AL |
-| 12 | Praia Grande | SP |
-| 13 | Teixeira de Freitas | BA |
+| 12 | Penha | SC |
+| 13 | Mata de São João | BA |

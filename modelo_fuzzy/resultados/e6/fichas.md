@@ -34,13 +34,13 @@ Atende numa clínica de reabilitação esportiva e passa o ano contando os dias 
 | 2 | Rio de Janeiro | RJ |
 | 3 | Ilha Grande | RJ |
 | 4 | Florianópolis | SC |
-| 5 | Sinop | MT |
-| 6 | Itajubá | MG |
-| 7 | Salto | SP |
-| 8 | Canoas | RS |
+| 5 | Tiradentes | MG |
+| 6 | Balsas | MA |
+| 7 | Urubici | SC |
+| 8 | São José dos Pinhais | PR |
 | 9 | Ilhabela | SP |
 | 10 | Fernando de Noronha | PE |
-| 11 | Bragança | PA |
+| 11 | Varginha | MG |
 
 ## Rafael: Rafael Nogueira, 42 anos, engenheiro civil, de Campinas (SP)
 
@@ -57,19 +57,20 @@ Pai do Davi (9) e da Lívia (6), casado com a Renata, que é professora. Gosta d
 
 | item | destino | UF |
 |---|---|---|
-| 1 | Serro | MG |
-| 2 | São Lourenço | MG |
-| 3 | Salvador | BA |
-| 4 | Caxias do Sul | RS |
-| 5 | Várzea Grande | MT |
-| 6 | Santana do Riacho | MG |
-| 7 | Teresópolis | RJ |
-| 8 | Itatiaia | RJ |
-| 9 | Quixadá | CE |
-| 10 | Mogi das Cruzes | SP |
-| 11 | Petrópolis | RJ |
-| 12 | Santo André | SP |
-| 13 | Maraú | BA |
+| 1 | Jequié | BA |
+| 2 | Extrema | MG |
+| 3 | Euclides da Cunha | BA |
+| 4 | Santo André | SP |
+| 5 | Serro | MG |
+| 6 | Teresópolis | RJ |
+| 7 | Bananal | SP |
+| 8 | Santana do Riacho | MG |
+| 9 | Itatiaia | RJ |
+| 10 | Barbalha | CE |
+| 11 | Baependi | MG |
+| 12 | Petrópolis | RJ |
+| 13 | Mogi das Cruzes | SP |
+| 14 | Uberaba | MG |
 
 ## Kauã: Kauã Ferreira, 23 anos, estudante de educação física, de Recife (PE)
 
@@ -86,21 +87,21 @@ Está no último ano da faculdade e trabalha como monitor numa academia de escal
 
 | item | destino | UF |
 |---|---|---|
-| 1 | Peruíbe | SP |
+| 1 | Salto | SP |
 | 2 | Fernando de Noronha | PE |
-| 3 | Uberaba | MG |
-| 4 | Lençóis Maranhenses | MA |
-| 5 | São Bento do Sapucaí | SP |
-| 6 | Sobral | CE |
-| 7 | São Thomé das Letras | MG |
-| 8 | Paulínia | SP |
-| 9 | São Luís do Paraitinga | SP |
-| 10 | Chapada dos Guimarães | MT |
-| 11 | Ouro Preto | MG |
-| 12 | Santana do Riacho | MG |
+| 3 | Camocim | CE |
+| 4 | São Bento do Sapucaí | SP |
+| 5 | São Luís do Paraitinga | SP |
+| 6 | Presidente Figueiredo | AM |
+| 7 | Laguna | SC |
+| 8 | Chapada dos Guimarães | MT |
+| 9 | São Thomé das Letras | MG |
+| 10 | Chapada Diamantina | BA |
+| 11 | Brumadinho | MG |
+| 12 | Baependi | MG |
 | 13 | Pirenópolis | GO |
-| 14 | Chapada Diamantina | BA |
-| 15 | Piracicaba | SP |
+| 14 | Jaraguá do Sul | SC |
+| 15 | Ouro Preto | MG |
 
 ## Beatriz: Beatriz Sato, 38 anos, advogada tributarista, de Curitiba (PR)
 
@@ -117,17 +118,18 @@ Sócia de um escritório, trabalha muito e viaja sozinha uma vez por ano para de
 
 | item | destino | UF |
 |---|---|---|
-| 1 | Barbalha | CE |
-| 2 | Goiás | GO |
-| 3 | Salvador | BA |
-| 4 | Diamantina | MG |
-| 5 | Rio de Janeiro | RJ |
-| 6 | Balneário Camboriú | SC |
-| 7 | Porto Seguro | BA |
-| 8 | São João del Rei | MG |
-| 9 | Florianópolis | SC |
-| 10 | Ponta Porã | MS |
-| 11 | Araraquara | SP |
+| 1 | Salvador | BA |
+| 2 | Cachoeira do Sul | RS |
+| 3 | Piranhas | AL |
+| 4 | Seabra | BA |
+| 5 | Balneário Camboriú | SC |
+| 6 | Porto Seguro | BA |
+| 7 | Rio de Janeiro | RJ |
+| 8 | Serra | ES |
+| 9 | Diamantina | MG |
+| 10 | Florianópolis | SC |
+| 11 | Divinópolis | MG |
+| 12 | São Gotardo | MG |
 
 ## Cida: Aparecida (Cida) Moraes, 67 anos, professora de história aposentada, de Goiânia (GO)
 
@@ -144,20 +146,20 @@ Deu aula de história por 35 anos e agora viaja com duas amigas do coral. Adora 
 
 | item | destino | UF |
 |---|---|---|
-| 1 | Gravatá | PE |
-| 2 | Telêmaco Borba | PR |
+| 1 | Caxias do Sul | RS |
+| 2 | São Luís do Paraitinga | SP |
 | 3 | Bento Gonçalves | RS |
-| 4 | Socorro | SP |
-| 5 | Guarulhos | SP |
-| 6 | Caxias do Sul | RS |
-| 7 | Sete Lagoas | MG |
-| 8 | Diamantina | MG |
-| 9 | Serro | MG |
-| 10 | Ouro Preto | MG |
-| 11 | Campo Mourão | PR |
-| 12 | São Luís do Paraitinga | SP |
-| 13 | Mucuri | BA |
-| 14 | São Thomé das Letras | MG |
+| 4 | Diamantina | MG |
+| 5 | Arcoverde | PE |
+| 6 | Sete Lagoas | MG |
+| 7 | Alta Floresta | MT |
+| 8 | Barcarena | PA |
+| 9 | Ouro Preto | MG |
+| 10 | Palmas | TO |
+| 11 | Morretes | PR |
+| 12 | Porto Alegre | RS |
+| 13 | São Thomé das Letras | MG |
+| 14 | Serro | MG |
 
 ## Thiago: Thiago Ramos, 29 anos, desenvolvedor de software (remoto), de Porto Alegre (RS)
 
@@ -174,20 +176,20 @@ Trabalha remoto e aproveita a baixa temporada para viajar sozinho e barato. Pref
 
 | item | destino | UF |
 |---|---|---|
-| 1 | Linhares | ES |
-| 2 | Vila Velha | ES |
-| 3 | Corumbá | MS |
-| 4 | Itacaré | BA |
-| 5 | Fernando de Noronha | PE |
-| 6 | Santana do Riacho | MG |
-| 7 | Torres | RS |
-| 8 | Poconé | MT |
-| 9 | Chapada Diamantina | BA |
-| 10 | Porto Seguro | BA |
-| 11 | Novo Hamburgo | RS |
-| 12 | Tibau do Sul | RN |
-| 13 | Garopaba | SC |
-| 14 | Cascavel | CE |
+| 1 | Vinhedo | SP |
+| 2 | Barra Mansa | RJ |
+| 3 | Santo André | SP |
+| 4 | Torres | RS |
+| 5 | Santana do Riacho | MG |
+| 6 | Itacaré | BA |
+| 7 | Vera Cruz | BA |
+| 8 | Chapada Diamantina | BA |
+| 9 | Porto Seguro | BA |
+| 10 | Tibau do Sul | RN |
+| 11 | Garopaba | SC |
+| 12 | Ponta Porã | MS |
+| 13 | Linhares | ES |
+| 14 | Poconé | MT |
 
 ## Juliana: Juliana Oliveira, 36 anos, enfermeira, de Manaus (AM)
 
@@ -204,18 +206,19 @@ Trabalha em plantões e junta as folgas para levar o marido, a mãe e os dois fi
 
 | item | destino | UF |
 |---|---|---|
-| 1 | Valença | BA |
-| 2 | Itapema | SC |
-| 3 | Guarujá | SP |
-| 4 | São Francisco do Sul | SC |
-| 5 | Guaratuba | PR |
-| 6 | Cariacica | ES |
-| 7 | Bertioga | SP |
-| 8 | Cachoeiras de Macacu | RJ |
-| 9 | Parauapebas | PA |
-| 10 | Peruíbe | SP |
-| 11 | São José dos Pinhais | PR |
-| 12 | Balneário Piçarras | SC |
+| 1 | Fortim | CE |
+| 2 | Pesqueira | PE |
+| 3 | Itapema | SC |
+| 4 | Guaratuba | PR |
+| 5 | Guarujá | SP |
+| 6 | São Francisco do Sul | SC |
+| 7 | Eusébio | CE |
+| 8 | Mata de São João | BA |
+| 9 | Afogados da Ingazeira | PE |
+| 10 | Maricá | RJ |
+| 11 | Peruíbe | SP |
+| 12 | Aquidauana | MS |
+| 13 | Balneário Piçarras | SC |
 
 ## Paulo: Paulo Henrique Lima, 55 anos, cardiologista, de Brasília (DF)
 
@@ -232,17 +235,18 @@ Comemora 30 anos de casado e quer um refúgio de serra em junho, com hotel bouti
 
 | item | destino | UF |
 |---|---|---|
-| 1 | Sabará | MG |
-| 2 | Lins | SP |
-| 3 | Chapada Diamantina | BA |
+| 1 | Barra do Garças | MT |
+| 2 | Uruguaiana | RS |
+| 3 | Mineiros | GO |
 | 4 | Campos do Jordão | SP |
-| 5 | Santana do Riacho | MG |
+| 5 | Morretes | PR |
 | 6 | Mairiporã | SP |
-| 7 | Petrópolis | RJ |
+| 7 | Itatiaia | RJ |
 | 8 | Gramado | RS |
-| 9 | Urubici | SC |
-| 10 | Itatiaia | RJ |
-| 11 | Bento Gonçalves | RS |
-| 12 | Belo Horizonte | MG |
-| 13 | Tiradentes | MG |
-| 14 | Olinda | PE |
+| 9 | Brumadinho | MG |
+| 10 | Petrópolis | RJ |
+| 11 | Santana do Riacho | MG |
+| 12 | Bento Gonçalves | RS |
+| 13 | Bom Jesus da Lapa | BA |
+| 14 | Tiradentes | MG |
+| 15 | Urubici | SC |

@@ -1,0 +1,105 @@
+persona;item;destino;uf;nota_1a5;conhece;comentario
+Helena;1;Torres;RS;2;pouco;praia com mar agitado e água turva, sem visibilidade para mergulho
+Helena;2;Rio de Janeiro;RJ;3;bem;cidade grande com mergulho limitado e água turva na baía
+Helena;3;Ilha Grande;RJ;5;bem;água clara, mergulho e passeios de barco, praias calmas em janeiro
+Helena;4;Florianópolis;SC;3;bem;praias boas e algum mergulho, mas janeiro é movimentado e água irregular
+Helena;5;Sinop;MT;1;pouco;cidade do interior sem mar, sem mergulho
+Helena;6;Itajubá;MG;1;pouco;cidade do interior de Minas, sem mar nem mergulho
+Helena;7;Salto;SP;1;pouco;cidade do interior paulista, sem mar nem mergulho
+Helena;8;Canoas;RS;1;bem;cidade da região metropolitana de Porto Alegre, sem mar
+Helena;9;Ilhabela;SP;5;bem;águas claras, mergulho com barco e praias ideais para o perfil
+Helena;10;Fernando de Noronha;PE;4;bem;visibilidade excelente e barcos, mas caro para o orçamento
+Helena;11;Bragança;PA;1;pouco;litoral de águas barrentas e acesso longo, sem mergulho
+Rafael;1;Serro;MG;3;pouco;serra fria e tranquila, mas poucos recursos de saúde e acesso por estrada ruim
+Rafael;2;São Lourenço;MG;4;bem;cidade de serra com frio, hotéis estruturados e acesso fácil
+Rafael;3;Salvador;BA;2;bem;calor o ano todo, sem serra nem frio para a família
+Rafael;4;Caxias do Sul;RS;3;bem;frio de julho e boa estrutura urbana, mas trilhas pouco leves
+Rafael;5;Várzea Grande;MT;1;pouco;região quente de Cuiabá, sem serra nem frio
+Rafael;6;Santana do Riacho;MG;3;pouco;Serra do Cipó com trilhas leves, mas infraestrutura modesta e estrada de terra
+Rafael;7;Teresópolis;RJ;5;bem;serra fria em julho, trilhas leves, hospital e acesso bom
+Rafael;8;Itatiaia;RJ;4;bem;serra fria com trilha leve e parque, porém pouca estrutura médica
+Rafael;9;Quixadá;CE;1;pouco;sertão quente sem serra, sem frio e sem estrutura para a família
+Rafael;10;Mogi das Cruzes;SP;2;bem;cidade urbana sem serra nem trilhas para a família
+Rafael;11;Petrópolis;RJ;5;bem;serra fria em julho, hospital, trilhas curtas e estrada boa
+Rafael;12;Santo André;SP;1;bem;área urbana do ABC, sem serra nem natureza
+Rafael;13;Maraú;BA;1;pouco;litoral quente, sem serra e com acesso difícil
+Kauã;1;Peruíbe;SP;3;pouco;praias e trilhas próximas, econômico, mas pouca adrenalina
+Kauã;2;Fernando de Noronha;PE;3;bem;trilhas e mergulho de sobra, mas custo incompatível com o orçamento
+Kauã;3;Uberaba;MG;1;pouco;cidade urbana sem natureza nem esporte radical
+Kauã;4;Lençóis Maranhenses;MA;4;bem;dunas e lagoas com trilhas, setembro seco, acesso longo
+Kauã;5;São Bento do Sapucaí;SP;5;pouco;serra com trilhas fortes, Pedra do Baú e escalada, barato
+Kauã;6;Sobral;CE;1;pouco;cidade urbana no sertão, sem natureza para aventura
+Kauã;7;São Thomé das Letras;MG;4;pouco;trilhas, rapel e cachoeiras com hospedagem barata
+Kauã;8;Paulínia;SP;1;bem;cidade urbana e industrial, sem natureza
+Kauã;9;São Luís do Paraitinga;SP;2;pouco;cidade histórica pequena, pouca atividade radical
+Kauã;10;Chapada dos Guimarães;MT;5;bem;cachoeiras, trilhas, rapel e setembro seco com hospedagem barata
+Kauã;11;Ouro Preto;MG;2;bem;cidade histórica com pouca aventura e muito movimento turístico
+Kauã;12;Santana do Riacho;MG;5;pouco;trilhas, cachoeiras e rapel na Serra do Cipó, muito econômico
+Kauã;13;Pirenópolis;GO;4;bem;cachoeiras, trilhas e tirolesa com preço acessível
+Kauã;14;Chapada Diamantina;BA;5;bem;trilhas longas, cachoeiras e rapel, hospedagem econômica e setembro bom
+Kauã;15;Piracicaba;SP;1;bem;cidade do interior com pouca natureza e nada radical
+Beatriz;1;Barbalha;CE;1;pouco;cidade pequena sem vida noturna nem hotel de luxo
+Beatriz;2;Goiás;GO;2;bem;cidade histórica bonita, mas sem praia, vida noturna fraca e acesso difícil
+Beatriz;3;Salvador;BA;5;bem;gastronomia, vida noturna, praia urbana, hotéis de luxo e voo direto
+Beatriz;4;Diamantina;MG;2;pouco;cidade histórica com pouca vida noturna e acesso por estrada difícil
+Beatriz;5;Rio de Janeiro;RJ;5;bem;praias urbanas, gastronomia, vida noturna, hotéis de luxo e voo direto
+Beatriz;6;Balneário Camboriú;SC;5;bem;praia urbana, vida noturna, hotéis de luxo e voo direto em novembro
+Beatriz;7;Porto Seguro;BA;3;bem;praia e vida noturna, mas luxo menor e acesso mais trabalhoso
+Beatriz;8;São João del Rei;MG;2;pouco;cidade histórica com gastronomia modesta e acesso por estrada
+Beatriz;9;Florianópolis;SC;5;bem;praias urbanas, gastronomia, hotéis de luxo e voos diretos
+Beatriz;10;Ponta Porã;MS;1;pouco;cidade de fronteira sem praia, sem luxo e sem vida noturna
+Beatriz;11;Araraquara;SP;1;bem;cidade do interior sem praia nem atrativos de luxo
+Cida;1;Gravatá;PE;3;pouco;cidade de serra com clima ameno, mas oferta cultural limitada
+Cida;2;Telêmaco Borba;PR;1;pouco;cidade industrial sem atrativos históricos
+Cida;3;Bento Gonçalves;RS;4;bem;clima frio em maio, cultura italiana, vinho e cidade segura
+Cida;4;Socorro;SP;3;pouco;serra com friozinho e cidade calma, mas pouco atrativo histórico
+Cida;5;Guarulhos;SP;1;bem;cidade grande e barulhenta, sem atrativos históricos
+Cida;6;Caxias do Sul;RS;4;bem;frio de maio, museus, cultura italiana e cidade segura
+Cida;7;Sete Lagoas;MG;1;pouco;cidade do interior sem patrimônio histórico relevante
+Cida;8;Diamantina;MG;5;bem;cidade histórica, igrejas, doces caseiros, friozinho em maio e centro seguro
+Cida;9;Serro;MG;4;pouco;cidade colonial com igrejas, queijo e doce, acesso por estrada modesta
+Cida;10;Ouro Preto;MG;5;bem;patrimônio barroco, igrejas, ladeiras de pedra, frio em maio e centro seguro
+Cida;11;Campo Mourão;PR;1;pouco;cidade do interior sem atrativos históricos
+Cida;12;São Luís do Paraitinga;SP;4;bem;cidade histórica com igrejas, doces, festas e frio de serra
+Cida;13;Mucuri;BA;1;pouco;vila de praia quente, sem patrimônio histórico nem frio
+Cida;14;São Thomé das Letras;MG;3;bem;vila com ladeiras de pedra e frio, mas acesso ruim e pouca estrutura
+Thiago;1;Linhares;ES;2;pouco;lagoas e praias tranquilas, mas poucas trilhas e natureza menos marcante
+Thiago;2;Vila Velha;ES;1;pouco;cidade urbana e movimentada, contra o roteiro de natureza
+Thiago;3;Corumbá;MS;4;bem;Pantanal com passeios de barco e trilhas, março acessível e barato
+Thiago;4;Itacaré;BA;4;bem;trilhas, cachoeiras e surfe com hospedagem econômica, acesso um pouco difícil
+Thiago;5;Fernando de Noronha;PE;2;bem;trilhas e barcos excelentes, mas custo muito acima do orçamento
+Thiago;6;Santana do Riacho;MG;5;pouco;Serra do Cipó com trilhas longas, cachoeiras e hospedagem barata em março
+Thiago;7;Torres;RS;2;bem;praia com pouca natureza selvagem e trilhas curtas
+Thiago;8;Poconé;MT;4;pouco;porta de entrada do Pantanal com trilhas e barcos, acesso pelo interior
+Thiago;9;Chapada Diamantina;BA;5;bem;trilhas longas, cachoeiras, hospedagem econômica e março bom
+Thiago;10;Porto Seguro;BA;2;bem;praia movimentada com passeios de barco, pouca natureza isolada
+Thiago;11;Novo Hamburgo;RS;1;bem;cidade urbana sem natureza para trilhas
+Thiago;12;Tibau do Sul;RN;3;pouco;dunas e passeios de barco, mas poucas trilhas longas
+Thiago;13;Garopaba;SC;3;pouco;vila de praia tranquila com trilhas curtas e barato, pouca profundidade
+Thiago;14;Cascavel;CE;2;pouco;praia pequena e pouco atrativa para trilhas longas
+Juliana;1;Valença;BA;3;pouco;passeios de barco na Ilha de Tinharé, mas mar aberto e custo variável
+Juliana;2;Itapema;SC;3;bem;praia urbana com movimento, em julho fica mais calma, custo médio
+Juliana;3;Guarujá;SP;4;bem;praias de mar calmo em algumas baías, passeios de barco e boa estrutura
+Juliana;4;São Francisco do Sul;SC;4;pouco;baías calmas com passeios de barco e pousadas econômicas
+Juliana;5;Guaratuba;PR;4;pouco;baía tranquila com passeios de barco e hospedagem econômica
+Juliana;6;Cariacica;ES;1;pouco;cidade urbana sem praia de lazer para família
+Juliana;7;Bertioga;SP;4;bem;mar calmo, passeios de barco e ambiente familiar perto de Santos
+Juliana;8;Cachoeiras de Macacu;RJ;2;pouco;região serrana sem praia para o passeio de barco
+Juliana;9;Parauapebas;PA;1;pouco;cidade de mineração sem praia nem barco
+Juliana;10;Peruíbe;SP;4;bem;praias calmas para família, barco e opções econômicas
+Juliana;11;São José dos Pinhais;PR;1;bem;cidade urbana sem praia
+Juliana;12;Balneário Piçarras;SC;3;pouco;praia calma e familiar, mas poucos passeios de barco
+Paulo;1;Sabará;MG;2;pouco;cidade histórica perto de BH, sem serra de luxo nem vista de montanha
+Paulo;2;Lins;SP;1;pouco;cidade plana do interior paulista, sem serra nem refúgio
+Paulo;3;Chapada Diamantina;BA;3;bem;vistas de montanha e natureza, mas poucos hotéis de luxo e estradas ruins
+Paulo;4;Campos do Jordão;SP;5;bem;serra fria em junho, hotéis de luxo, gastronomia, vinho e estrada boa
+Paulo;5;Santana do Riacho;MG;3;pouco;serra com natureza bonita, mas pouco luxo e estrada de terra
+Paulo;6;Mairiporã;SP;3;pouco;serra perto de São Paulo, poucos hotéis de luxo
+Paulo;7;Petrópolis;RJ;4;bem;serra fria em junho, hotéis charmosos, gastronomia e estrada boa
+Paulo;8;Gramado;RS;5;bem;serra gaúcha, hotéis boutique, vinho e chocolate em junho
+Paulo;9;Urubici;SC;5;pouco;serra com vista de montanha, pousadas boutique e silêncio em junho
+Paulo;10;Itatiaia;RJ;4;bem;serra e parque com vista de montanha, mas luxo limitado
+Paulo;11;Bento Gonçalves;RS;5;bem;vinícolas, hotéis boutique, clima frio em junho e serra gaúcha
+Paulo;12;Belo Horizonte;MG;1;bem;capital urbana sem serra nem refúgio de natureza
+Paulo;13;Tiradentes;MG;5;bem;hotéis boutique, gastronomia, serra de São José e estrada boa
+Paulo;14;Olinda;PE;2;bem;cidade histórica litorânea e quente, sem serra nem vinho
