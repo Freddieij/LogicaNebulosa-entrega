@@ -2022,7 +2022,7 @@
       marcarPerfilPersonalizado();
       renderizarPillsTiposAtividades();
       atualizarResumoPerfilUI();
-      executarSimulacao();
+      agendarSimulacao();
     }
 
     function alternarAtividade(id, ev) {
@@ -2036,7 +2036,7 @@
       marcarPerfilPersonalizado();
       renderizarPillsTiposAtividades();
       atualizarResumoPerfilUI();
-      executarSimulacao();
+      agendarSimulacao();
     }
 
     function selecionarPerfilPreset(idx) {
@@ -2112,14 +2112,14 @@
       PERFIL_ATUAL.tipo_passeio = document.getElementById("sel-passeio").value;
 
       atualizarResumoPerfilUI();
-      executarSimulacao();
+      agendarSimulacao();
     }
 
     function alternarChave(id, valor) {
       CFG_ATUAL[id] = Boolean(valor);
       document.getElementById(`card-key-${id}`).classList.toggle("active", Boolean(valor));
       atualizarBotoesPresetChaves();
-      executarSimulacao();
+      agendarSimulacao();
     }
 
     function definirTodasChaves(valor) {
@@ -2131,7 +2131,7 @@
         if (card) card.classList.toggle("active", valor);
       });
       atualizarBotoesPresetChaves();
-      executarSimulacao();
+      agendarSimulacao();
     }
 
     function atualizarBotoesPresetChaves() {
@@ -2147,6 +2147,19 @@
     // Cada pedido ganha um número; só a resposta do pedido mais recente é desenhada. O servidor é
     // multi-thread, então dois cliques seguidos podem responder fora de ordem.
     let SEQ_SIMULACAO = 0;
+    // Uma simulação leva uns 2 s. Arrastar um slider de 0 a 10 disparava 11 delas, e a tela ficava
+    // quase um minuto em "Calculando…". Agora: espera a pessoa parar de mexer (ESPERA_MS), cancela o
+    // pedido anterior, e o servidor pula os pedidos já superados desta aba (CLIENTE_ID).
+    const ESPERA_MS = 400;
+    const CLIENTE_ID = Math.random().toString(36).slice(2) + Date.now().toString(36);
+    let TIMER_SIMULACAO = null;
+    let PEDIDO_EM_CURSO = null;
+
+    function agendarSimulacao() {
+      marcarSimulando(true);
+      clearTimeout(TIMER_SIMULACAO);
+      TIMER_SIMULACAO = setTimeout(executarSimulacao, ESPERA_MS);
+    }
 
     function marcarSimulando(ativo, erro) {
       document.getElementById("area-resultados").classList.toggle("calculando", ativo);
@@ -2157,20 +2170,29 @@
     }
 
     async function executarSimulacao() {
+      clearTimeout(TIMER_SIMULACAO);
       const seq = ++SEQ_SIMULACAO;
+      if (PEDIDO_EM_CURSO) PEDIDO_EM_CURSO.abort();
+      const pedido = new AbortController();
+      PEDIDO_EM_CURSO = pedido;
       marcarSimulando(true);
       let dados;
       try {
         const resp = await fetch("/api/simular", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ perfil: PERFIL_ATUAL, cfg: CFG_ATUAL }),
+          body: JSON.stringify({ perfil: PERFIL_ATUAL, cfg: CFG_ATUAL, cliente: CLIENTE_ID }),
+          signal: pedido.signal,
         });
         dados = await resp.json();
+        if (dados.superado) return;   // o servidor pulou: já existe um pedido mais novo desta aba
         if (!resp.ok || dados.erro) throw new Error(dados.erro || `HTTP ${resp.status}`);
       } catch (e) {
+        if (e.name === "AbortError") return;   // cancelado por um pedido mais novo
         if (seq === SEQ_SIMULACAO) marcarSimulando(false, `Erro na simulação: ${e.message}`);
         return;
+      } finally {
+        if (PEDIDO_EM_CURSO === pedido) PEDIDO_EM_CURSO = null;
       }
       if (seq !== SEQ_SIMULACAO) return;   // resposta de um clique anterior: descarta
       ULTIMA_SIMULACAO = dados;

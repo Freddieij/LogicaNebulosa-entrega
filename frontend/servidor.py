@@ -9,6 +9,7 @@ import argparse
 import csv
 import json
 import sys
+import threading
 import time
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -97,7 +98,22 @@ class EstadoFrontend:
 
     def __init__(self):
         self.modelos = {}
+        # Uma simulação por vez (o cálculo é Python puro: em paralelo, as simulações só disputam o processador).
+        # Cada aba manda um id; se a aba já mandou um pedido mais novo, o antigo é pulado sem calcular.
+        self.trava_simulacao = threading.Lock()
+        self.trava_pedidos = threading.Lock()
+        self.ultimo_pedido = {}
         self.recarregar()
+
+    def registrar_pedido(self, cliente):
+        with self.trava_pedidos:
+            n = self.ultimo_pedido.get(cliente, 0) + 1
+            self.ultimo_pedido[cliente] = n
+            return n
+
+    def pedido_superado(self, cliente, n):
+        with self.trava_pedidos:
+            return self.ultimo_pedido.get(cliente, 0) != n
 
     def obter_modelo(self, cfg):
         chave = tuple((k, bool(cfg.get(k, False))) for k in CHAVES)
@@ -359,12 +375,16 @@ class Handler(BaseHTTPRequestHandler):
 
     def _enviar_json(self, dados, status=HTTPStatus.OK):
         corpo = json.dumps(dados, ensure_ascii=False).encode("utf-8")
-        self.send_response(status)
-        self.send_header("Content-Type", "application/json; charset=utf-8")
-        self.send_header("Content-Length", str(len(corpo)))
-        self.send_header("Cache-Control", "no-store")
-        self.end_headers()
-        self.wfile.write(corpo)
+        try:
+            self.send_response(status)
+            self.send_header("Content-Type", "application/json; charset=utf-8")
+            self.send_header("Content-Length", str(len(corpo)))
+            self.send_header("Cache-Control", "no-store")
+            self.end_headers()
+            self.wfile.write(corpo)
+        except (ConnectionAbortedError, ConnectionResetError, BrokenPipeError):
+            # O navegador desistiu do pedido (a página cancelou ou foi recarregada): não há a quem responder.
+            self.close_connection = True
 
     def _enviar_arquivo(self, caminho, content_type):
         if not caminho.is_file():
@@ -420,7 +440,13 @@ class Handler(BaseHTTPRequestHandler):
                 corpo = json.loads(self.rfile.read(tam).decode("utf-8"))
                 perfil = corpo.get("perfil") or ESTADO.perfis_teste[0]
                 cfg = corpo.get("cfg") or AJUSTADO
-                resultado = ESTADO.simular(perfil, cfg)
+                cliente = str(corpo.get("cliente") or self.client_address[0])
+                n = ESTADO.registrar_pedido(cliente)
+                with ESTADO.trava_simulacao:
+                    if ESTADO.pedido_superado(cliente, n):
+                        # A mesma aba já pediu outra simulação: esta resposta seria descartada.
+                        return self._enviar_json({"superado": True}, status=HTTPStatus.CONFLICT)
+                    resultado = ESTADO.simular(perfil, cfg)
                 return self._enviar_json(resultado)
             except Exception as exc:
                 return self._enviar_json({"erro": str(exc)}, status=HTTPStatus.BAD_REQUEST)
