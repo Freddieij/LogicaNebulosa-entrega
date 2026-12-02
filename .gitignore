@@ -18,3 +18,6 @@ desktop.ini
 
 # Configuração local do Claude Code (a de projeto, .claude/settings.json, pode ir para o repo)
 .claude/settings.local.json
+
+# HTML intermediário do relatório (tem caminhos absolutos da máquina; o que vale é o PDF)
+relatorio/*.html
