@@ -53,10 +53,11 @@
       background: var(--navy);
       color: #fff;
       padding: 14px 28px;
-      display: flex;
+      /* 3 colunas: título | abas | ações. As laterais têm a mesma largura (1fr), então as abas
+         ficam no centro exato da barra, qualquer que seja a largura do título. */
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
       align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
       gap: 16px;
       position: sticky;
       top: 0;
@@ -115,7 +116,13 @@
       color: var(--navy);
     }
 
+    @media (max-width: 760px) {
+      header { grid-template-columns: minmax(0, 1fr) auto; }
+      header .nav-tabs { grid-column: 1 / -1; grid-row: 2; justify-self: center; }
+    }
+
     .header-actions {
+      justify-self: end;
       display: flex;
       align-items: center;
       gap: 12px;
@@ -139,8 +146,8 @@
        CONTAINERS & CARDS
        ========================================================================= */
     main {
-      max-width: 1400px;
-      margin: 0 auto;
+      /* Ocupa a largura toda da janela (antes: máx. 1400 px, que sobrava dos lados em telas largas). */
+      width: 100%;
       padding: 28px 28px 64px;
     }
     .tab-pane { display: none; }
@@ -170,72 +177,42 @@
     }
 
     /* =========================================================================
-       COMPACT SUMMARY STRIP
+       ABA 1: SIMULADOR (2 COLUMNS)
        ========================================================================= */
-    .summary-strip {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 14px 22px;
-      margin-bottom: 22px;
-      display: grid;
-      grid-template-columns: 1.4fr 1fr 1.1fr 0.9fr;
-      gap: 20px;
-      align-items: center;
-      box-shadow: var(--shadow-sm);
-    }
-    @media (max-width: 980px) {
-      .summary-strip { grid-template-columns: 1fr 1fr; gap: 14px; }
-    }
-    @media (max-width: 560px) {
-      .summary-strip { grid-template-columns: 1fr; }
-    }
-    .strip-item {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-      border-right: 1px solid var(--border);
-      padding-right: 16px;
-    }
-    .strip-item:last-child {
-      border-right: none;
-      padding-right: 0;
-    }
-    @media (max-width: 980px) {
-      .strip-item { border-right: none; padding-right: 0; }
-    }
-    .strip-label {
-      font-size: 11px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--muted);
-    }
-    .strip-val {
-      font-size: 16px;
-      font-weight: 700;
-      color: var(--navy);
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    .strip-sub {
+    /* Simulação em andamento (~1 s no servidor): resultados esmaecidos + aviso, para o clique não parecer ignorado. */
+    .area-resultados { transition: opacity 0.15s ease; }
+    .area-resultados.calculando { opacity: 0.45; }
+    .chaves-rodape {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border-strong);
       font-size: 12px;
       color: var(--muted);
     }
+    .chaves-rodape b { color: var(--navy); }
+    .ranking-n { font-size: 12.5px; font-weight: 500; color: var(--muted); margin-right: 6px; }
 
-    /* =========================================================================
-       ABA 1: SIMULADOR (2 COLUMNS)
-       ========================================================================= */
+    .status-simulacao {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--blue-soft);
+      color: #0369a1;
+      white-space: nowrap;
+    }
+    .status-simulacao.erro { background: var(--red-soft); color: var(--red); white-space: normal; }
+
     .sim-layout {
       display: grid;
-      grid-template-columns: 340px 1fr;
+      /* minmax(0, ...): sem isso a coluna estica até a largura mínima da tabela e a página
+         passa da borda em telas estreitas (a tabela já rola dentro de .table-wrap). */
+      grid-template-columns: 340px minmax(0, 1fr);
       gap: 24px;
       align-items: start;
     }
     @media (max-width: 960px) {
-      .sim-layout { grid-template-columns: 1fr; }
+      .sim-layout { grid-template-columns: minmax(0, 1fr); }
     }
 
     .sidebar-stack {
@@ -302,6 +279,19 @@
     .persona-card .persona-nome { font-weight: 700; color: var(--text); font-size: 13px; }
     .persona-card .persona-meta { color: var(--muted); font-size: 11.5px; margin-bottom: 4px; }
     .persona-card .persona-frase { font-style: italic; margin-bottom: 4px; }
+    /* Bio recolhida: com ela aberta, as Chaves do Modelo caíam abaixo da dobra. */
+    .persona-bio > summary {
+      cursor: pointer;
+      color: var(--blue);
+      font-weight: 600;
+      font-size: 12px;
+      list-style: none;
+      user-select: none;
+    }
+    .persona-bio > summary::-webkit-details-marker { display: none; }
+    .persona-bio > summary::after { content: " ▾"; }
+    .persona-bio[open] > summary { margin-bottom: 4px; }
+    .persona-bio[open] > summary::after { content: " ▴"; }
 
     .profile-summary-box {
       background: var(--surface);
@@ -857,14 +847,138 @@
     /* =========================================================================
        ABA 3: EXPLORADOR DO BANCO VIVO
        ========================================================================= */
-    .banco-layout {
-      display: grid;
-      grid-template-columns: 430px 1fr;
-      gap: 24px;
-      align-items: start;
+    /* Barra única do Banco Vivo: filtros à esquerda, números do banco à direita */
+    .banco-barra {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
     }
-    @media (max-width: 980px) {
-      .banco-layout { grid-template-columns: 1fr; }
+    .banco-barra input[type="text"] { flex: 1 1 240px; max-width: 360px; }
+    .banco-barra select { width: auto; }
+    .banco-kpis { margin-left: auto; display: flex; flex-wrap: wrap; gap: 6px; }
+    .banco-kpi {
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+    .banco-kpi b { color: var(--navy); }
+    .banco-kpi.destaque { background: var(--teal-soft); border-color: transparent; color: #0f766e; }
+    .banco-kpi.destaque b { color: #0f766e; }
+    .banco-vista { display: none; border: 1px solid var(--border-strong); border-radius: var(--radius-sm); overflow: hidden; }
+    .banco-vista button { border: none; background: #fff; padding: 7px 14px; font-size: 12.5px; font-weight: 600; color: var(--text-secondary); cursor: pointer; }
+    .banco-vista button.ativo { background: var(--navy); color: #fff; }
+
+    /* Mapa + lista na altura da tela */
+    .banco-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1.75fr) minmax(320px, 1fr);
+      height: clamp(480px, calc(100vh - 205px), 1000px);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+    .mapa-card { position: relative; min-width: 0; height: 100%; }
+    .mapa-card .map-container { height: 100%; border: none; border-radius: 0; }
+    .mapa-reset { position: absolute; top: 12px; right: 12px; z-index: 2; background: #fff; box-shadow: var(--shadow); }
+    .mapa-legenda {
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      z-index: 2;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 6px 10px;
+      font-size: 11.5px;
+      color: var(--text-secondary);
+      box-shadow: var(--shadow);
+    }
+    .mapa-legenda i {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      margin-right: 5px;
+      vertical-align: -1px;
+      box-sizing: border-box;
+    }
+
+    .banco-lista {
+      display: grid;
+      grid-template-rows: auto minmax(0, 1fr) auto;
+      min-width: 0;
+      min-height: 0;
+      border-left: 1px solid var(--border);
+    }
+    .banco-lista-topo {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      color: var(--navy);
+    }
+    .banco-lista-topo select { width: auto; font-size: 12px; padding: 4px 8px; }
+    .banco-itens { overflow-y: auto; min-height: 0; }
+    .banco-item {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 3px 10px;
+      width: 100%;
+      padding: 9px 14px;
+      border: none;
+      border-bottom: 1px solid var(--border);
+      background: #fff;
+      text-align: left;
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+    }
+    .banco-item:hover, .banco-item.hover { background: var(--surface); }
+    .banco-item:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; }
+    .banco-item.sel { background: var(--blue-soft); box-shadow: inset 3px 0 0 var(--blue); }
+    .banco-item-nome { font-weight: 600; color: var(--navy); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .banco-item-nome span { font-weight: 400; color: var(--muted); }
+    .banco-item-meta { grid-column: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: 12px; color: var(--muted); }
+    .banco-item-meta .status-dot { font-size: 12px; }
+    .banco-item-conf { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-size: 12.5px; font-variant-numeric: tabular-nums; }
+    .banco-item .bar-track, .banco-item .bar-fill-conf { display: block; }
+    .selo { font-size: 11px; font-weight: 600; padding: 1px 7px; border-radius: 999px; }
+    .selo.fora { background: #f1f5f9; color: var(--muted); }
+    .selo.estimado { background: var(--amber-soft); color: #92400e; }
+    .banco-vazio { padding: 28px 14px; text-align: center; color: var(--muted); }
+    .banco-so-visiveis {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      cursor: pointer;
+    }
+
+    /* Telas estreitas: uma vista por vez, alternada pelo botão Mapa | Lista */
+    @media (max-width: 900px) {
+      .banco-vista { display: inline-flex; }
+      .banco-kpis { margin-left: 0; width: 100%; }
+      .banco-split { grid-template-columns: minmax(0, 1fr); height: 70vh; min-height: 420px; }
+      .banco-split[data-vista="mapa"] .banco-lista { display: none; }
+      .banco-split[data-vista="lista"] .mapa-card { display: none; }
+      .banco-lista { border-left: none; }
     }
 
     .map-container {
@@ -962,14 +1076,19 @@
       width: min(560px, 95vw);
       background: var(--card);
       z-index: 100;
-      box-shadow: var(--shadow-drawer);
+      /* Fechada: sem sombra (a sombra de -12px vazava na borda direita) e fora da ordem do Tab. */
+      box-shadow: none;
+      visibility: hidden;
       transform: translateX(100%);
-      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), visibility 0s linear 0.25s;
       display: flex;
       flex-direction: column;
     }
     .drawer.open {
       transform: translateX(0);
+      box-shadow: var(--shadow-drawer);
+      visibility: visible;
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     .drawer-header {
@@ -1148,6 +1267,10 @@
       color: #fff;
       font-weight: 600;
     }
+    /* Cor pela posição do termo (do pior para o melhor, ordem de modelo.py). */
+    .term-chip.active.ruim { background: var(--red-soft); color: #b91c1c; }
+    .term-chip.active.neutro { background: var(--amber-soft); color: #92400e; }
+    .term-chip.active.bom { background: var(--teal-soft); color: #0f766e; }
 
     /* Ficha Auditável Tabs & Expandable Attributes */
     .drawer-tabs {
@@ -1156,9 +1279,10 @@
       padding: 10px 24px 0;
       border-bottom: 1px solid var(--border);
       background: #f8fafc;
-      overflow-x: auto;
     }
     .drawer-tab-btn {
+      flex: 1 1 0;
+      text-align: center;
       background: transparent;
       border: none;
       border-bottom: 2px solid transparent;
@@ -1307,33 +1431,6 @@
          ABA 1: SIMULADOR INTERATIVO EM TEMPO REAL (2 COLUNAS + DRAWER RAIO-X)
          ===================================================================== -->
     <section id="aba-simulador" class="tab-pane active">
-      <!-- Barra compacta de resumo em linha única -->
-      <div class="summary-strip" id="sim-kpis">
-        <div class="strip-item">
-          <span class="strip-label">1º Colocado</span>
-          <div class="strip-val">
-            <span id="kpi-sim-top1">—</span>
-            <button type="button" class="subtle-tag blue" style="border:none;cursor:pointer;" onclick="abrirRaioXTop1()">Raio-X →</button>
-          </div>
-          <span class="strip-sub" id="kpi-sim-top1-sub">Score —</span>
-        </div>
-        <div class="strip-item">
-          <span class="strip-label">Regras Ativas</span>
-          <div class="strip-val" id="kpi-sim-regras">— regras</div>
-          <span class="strip-sub" id="kpi-sim-arquitetura">Hierárquico (3 subsistemas)</span>
-        </div>
-        <div class="strip-item">
-          <span class="strip-label">Comparação com Modelo Base</span>
-          <div class="strip-val" id="kpi-sim-tau-art" title="Correlação de ordem (τ de Kendall) entre o ranking atual e o modelo base">τ = —</div>
-          <span class="strip-sub" id="kpi-sim-top3-art">—</span>
-        </div>
-        <div class="strip-item">
-          <span class="strip-label">Tempo de Inferência</span>
-          <div class="strip-val" id="kpi-sim-tempo">— ms</div>
-          <span class="strip-sub" id="kpi-sim-destinos">Avaliando — destinos</span>
-        </div>
-      </div>
-
       <div class="sim-layout">
         <!-- Coluna Esquerda Enxuta: Perfil + Chaves -->
         <aside class="sidebar-stack">
@@ -1464,22 +1561,31 @@
             </div>
 
             <div class="keys-list" id="lista-chaves"></div>
+
+            <!-- Números do cálculo: dependem das chaves, por isso ficam aqui (antes: faixa no topo) -->
+            <div class="chaves-rodape">
+              <b id="kpi-sim-regras">— regras</b> · <span id="kpi-sim-arquitetura">—</span> · <span id="kpi-sim-tempo" title="Tempo de inferência no servidor">—</span>
+            </div>
           </div>
         </aside>
 
         <!-- Área Central: Pódio Top-3 + Tabela de Ranking -->
-        <div>
+        <div class="area-resultados" id="area-resultados">
           <div class="podium-grid" id="podium-top3"></div>
 
           <div class="card">
             <div class="card-title" style="flex-wrap:wrap;">
               <div>
                 <span>Ranking de Destinos Recomendados</span>
+                <span class="ranking-n" id="kpi-sim-destinos"></span>
+                <span class="subtle-tag blue" id="kpi-sim-tau-art"
+                      title="τ de Kendall: concordância de ordem entre este ranking e o do modelo base (1 = mesma ordem, 0 = sem relação).">τ —</span>
                 <div style="font-size:12.5px;font-weight:400;color:var(--muted);margin-top:2px;">
                   Clique em qualquer destino para abrir o <b>Raio-X</b> com os detalhes do cálculo.
                 </div>
               </div>
               <div style="display:flex;gap:8px;align-items:center;">
+                <span class="status-simulacao" id="status-simulacao" role="status" aria-live="polite" hidden></span>
                 <input type="text" id="busca-ranking" placeholder="Filtrar destino ou UF..." style="width:220px;" oninput="renderizarTabelaRanking()" />
               </div>
             </div>
@@ -1511,59 +1617,55 @@
          ABA 2: EXPLORADOR DO BANCO VIVO (MAPA + TABELA + FICHA EM DRAWER)
          ===================================================================== -->
     <section id="aba-banco" class="tab-pane">
-      <div class="summary-strip" id="banco-kpis"></div>
+      <!-- Uma barra só: busca, filtros e os números do banco valem para o mapa e para a lista -->
+      <div class="card banco-barra">
+        <input type="text" id="busca-banco" placeholder="Buscar destino ou UF..." oninput="aplicarFiltrosBanco(true)" aria-label="Buscar destino ou UF" />
+        <select id="filtro-status-banco" onchange="aplicarFiltrosBanco()" aria-label="Filtrar por status da coleta">
+          <option value="">Todos os status</option>
+          <option value="completo">Completo</option>
+          <option value="parcial">Parcial</option>
+        </select>
+        <select id="filtro-modelo-banco" onchange="aplicarFiltrosBanco()" aria-label="Filtrar por situação no modelo">
+          <option value="">Todas as situações</option>
+          <option value="valido">Válidos no modelo</option>
+          <option value="incompleto">Com dados estimados</option>
+          <option value="excluido">Fora do modelo</option>
+        </select>
+        <div class="banco-vista" role="group" aria-label="Alternar entre mapa e lista">
+          <button type="button" class="ativo" data-vista="mapa" onclick="trocarVistaBanco('mapa')">Mapa</button>
+          <button type="button" data-vista="lista" onclick="trocarVistaBanco('lista')">Lista</button>
+        </div>
+        <div class="banco-kpis" id="banco-kpis"></div>
+      </div>
 
-      <div class="banco-layout">
-        <!-- Coluna Esquerda: Mapa Interativo -->
-        <div class="card">
-          <h2 class="card-title" style="margin-bottom:14px;">
-            <span id="titulo-mapa-banco">Mapa de Destinos</span>
-            <button type="button" class="chip-btn" style="padding:4px 10px;font-size:11.5px;" onclick="resetarZoomMapa()" title="Voltar à visão completa do Brasil">Resetar zoom</button>
-          </h2>
+      <!-- Mapa e lista lado a lado, na altura da tela: só a lista rola -->
+      <div class="banco-split" id="banco-split" data-vista="mapa">
+        <div class="mapa-card">
           <div class="map-container" id="mapa-brasil"></div>
-        </div>
-
-        <!-- Coluna Direita: Busca + Tabela Limpa de Destinos -->
-        <div class="card">
-          <div class="card-title" style="flex-wrap:wrap;margin-bottom:14px;">
-            <div>
-              <span id="titulo-tabela-banco">Destinos Cadastrados</span>
-              <div style="font-size:12.5px;font-weight:400;color:var(--muted);margin-top:2px;">
-                Clique em uma linha para inspecionar atributos, confiança e fontes.
-              </div>
-            </div>
-          </div>
-
-          <div style="display:grid;grid-template-columns:1fr 165px 185px;gap:10px;margin-bottom:16px;">
-            <input type="text" id="busca-banco" placeholder="Buscar por nome ou UF..." oninput="renderizarTabelaBanco()" />
-            <select id="filtro-status-banco" onchange="renderizarTabelaBanco()">
-              <option value="">Todos os status</option>
-              <option value="completo">Completo</option>
-              <option value="parcial">Parcial</option>
-            </select>
-            <select id="filtro-modelo-banco" onchange="renderizarTabelaBanco()">
-              <option value="">Todas as situações</option>
-              <option value="valido">Válidos no modelo</option>
-              <option value="incompleto">Com dados estimados</option>
-              <option value="excluido">Fora do modelo</option>
-            </select>
-          </div>
-
-          <div class="table-wrap" style="max-height:540px;overflow-y:auto;">
-            <table>
-              <thead>
-                <tr>
-                  <th>Destino</th>
-                  <th>Categoria MTur</th>
-                  <th>Status</th>
-                  <th>Situação</th>
-                  <th>Confiança</th>
-                </tr>
-              </thead>
-              <tbody id="tbody-banco"></tbody>
-            </table>
+          <button type="button" class="chip-btn mapa-reset" onclick="resetarZoomMapa()" title="Voltar à visão completa do Brasil">Resetar zoom</button>
+          <div class="mapa-legenda" aria-label="Legenda do mapa">
+            <span><i style="background:#0d9488;"></i>Completo</span>
+            <span><i style="background:#d97706;"></i>Parcial</span>
+            <span><i style="background:#fff;border:2px solid #64748b;"></i>Fora do modelo</span>
           </div>
         </div>
+
+        <aside class="banco-lista" aria-label="Lista de destinos">
+          <div class="banco-lista-topo">
+            <b id="titulo-tabela-banco">Destinos</b>
+            <select id="ordem-banco" onchange="renderizarTabelaBanco()" aria-label="Ordenar a lista">
+              <option value="uf">UF e nome</option>
+              <option value="nome">Nome</option>
+              <option value="conf-desc">Maior confiança</option>
+              <option value="conf-asc">Menor confiança</option>
+            </select>
+          </div>
+          <div class="banco-itens" id="lista-banco"></div>
+          <label class="banco-so-visiveis">
+            <input type="checkbox" id="so-visiveis-banco" onchange="renderizarTabelaBanco()" />
+            Só o que está visível no mapa
+          </label>
+        </aside>
       </div>
     </section>
   </main>
@@ -1611,10 +1713,10 @@
     </div>
 
     <div class="drawer-tabs" id="ficha-abas">
-      <button type="button" class="drawer-tab-btn active" data-ficha-tab="geral" onclick="trocarAbaFicha('geral', this)">Visão Geral & Alertas</button>
-      <button type="button" class="drawer-tab-btn" data-ficha-tab="notas" onclick="trocarAbaFicha('notas', this)">Notas Turísticas</button>
-      <button type="button" class="drawer-tab-btn" data-ficha-tab="custos" onclick="trocarAbaFicha('custos', this)">Custos & Temporada</button>
-      <button type="button" class="drawer-tab-btn" data-ficha-tab="clima" onclick="trocarAbaFicha('clima', this)">Clima & Infra Medida</button>
+      <button type="button" class="drawer-tab-btn active" data-ficha-tab="geral" title="Visão geral e alertas" onclick="trocarAbaFicha('geral', this)">Geral</button>
+      <button type="button" class="drawer-tab-btn" data-ficha-tab="notas" title="Notas turísticas" onclick="trocarAbaFicha('notas', this)">Notas</button>
+      <button type="button" class="drawer-tab-btn" data-ficha-tab="custos" title="Custos e temporada" onclick="trocarAbaFicha('custos', this)">Custos</button>
+      <button type="button" class="drawer-tab-btn" data-ficha-tab="clima" title="Clima e infraestrutura medida" onclick="trocarAbaFicha('clima', this)">Clima e infra</button>
     </div>
 
     <div class="drawer-body" id="ficha-destino-conteudo"></div>
@@ -1668,6 +1770,14 @@
       "custo.diaria.moderado.alta": "Diária Moderada (Alta Temp.)",
       "custo.diaria.luxo.baixa": "Diária Luxo (Baixa Temp.)",
       "custo.diaria.luxo.alta": "Diária Luxo (Alta Temp.)",
+      "custo.passeio": "Passeio Médio Pago",
+      "extra.taxas_obrigatorias": "Taxas Obrigatórias de Visitação",
+      "extra.patrimonio_unesco": "Patrimônio da UNESCO",
+      "extra.praia_fluvial": "Vocação: Praia de Rio / Lago",
+      "extra.serra_relevo": "Vocação: Relevo de Serra",
+      "extra.tipo_religioso": "Vocação: Turismo Religioso",
+      "extra.tipo_termal": "Vocação: Águas Termais",
+      "extra.parque_tematico": "Vocação: Parque Temático",
       "populacao": "População Residente (IBGE)",
       "clima.chuva_mm_mensal": "Precipitação Mensal (Open-Meteo 10a)",
       "clima.temp_media_mensal": "Temperatura Média Mensal",
@@ -1730,6 +1840,8 @@
     let MAPA_INICIALIZADO_VISIVEL = false;
     const BRASIL_CENTRO = [-14.2, -52.5];
     const BRASIL_ZOOM = 4;
+    // Com o mapa em largura total, o zoom fixo mostrava até a África: enquadra pelos limites do país.
+    const BRASIL_LIMITES = [[-33.8, -74.0], [5.3, -34.8]];
 
     function trocarAba(nome, btn) {
       fecharDrawers();
@@ -1742,7 +1854,7 @@
           if (MAPA_LEAFLET) {
             MAPA_LEAFLET.invalidateSize();
             if (!MAPA_INICIALIZADO_VISIVEL) {
-              MAPA_LEAFLET.setView(BRASIL_CENTRO, BRASIL_ZOOM, { animate: false });
+              MAPA_LEAFLET.fitBounds(BRASIL_LIMITES, { padding: [20, 20], animate: false });
               MAPA_INICIALIZADO_VISIVEL = true;
             }
           }
@@ -1975,7 +2087,8 @@
         + `<div><div class="persona-nome">${escapaHtml(p.nome_completo || p.nome)}</div>`
         + `<div class="persona-meta">${escapaHtml(meta)}</div>`
         + (p.frase ? `<div class="persona-frase">“${escapaHtml(p.frase)}”</div>` : "")
-        + `<div>${escapaHtml(p.bio)}</div></div>`;
+        + `<details class="persona-bio"><summary>Sobre ${escapaHtml(p.nome)}</summary>`
+        + `<div>${escapaHtml(p.bio)}</div></details></div>`;
       cartao.classList.add("visivel");
     }
 
@@ -2031,33 +2144,51 @@
       document.getElementById("btn-cfg-artigo").classList.toggle("active", nAtivas === 0);
     }
 
+    // Cada pedido ganha um número; só a resposta do pedido mais recente é desenhada. O servidor é
+    // multi-thread, então dois cliques seguidos podem responder fora de ordem.
+    let SEQ_SIMULACAO = 0;
+
+    function marcarSimulando(ativo, erro) {
+      document.getElementById("area-resultados").classList.toggle("calculando", ativo);
+      const st = document.getElementById("status-simulacao");
+      st.classList.toggle("erro", Boolean(erro));
+      st.textContent = erro || (ativo ? "Calculando…" : "");
+      st.hidden = !ativo && !erro;
+    }
+
     async function executarSimulacao() {
-      const resp = await fetch("/api/simular", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ perfil: PERFIL_ATUAL, cfg: CFG_ATUAL }),
-      });
-      ULTIMA_SIMULACAO = await resp.json();
+      const seq = ++SEQ_SIMULACAO;
+      marcarSimulando(true);
+      let dados;
+      try {
+        const resp = await fetch("/api/simular", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ perfil: PERFIL_ATUAL, cfg: CFG_ATUAL }),
+        });
+        dados = await resp.json();
+        if (!resp.ok || dados.erro) throw new Error(dados.erro || `HTTP ${resp.status}`);
+      } catch (e) {
+        if (seq === SEQ_SIMULACAO) marcarSimulando(false, `Erro na simulação: ${e.message}`);
+        return;
+      }
+      if (seq !== SEQ_SIMULACAO) return;   // resposta de um clique anterior: descarta
+      ULTIMA_SIMULACAO = dados;
+      marcarSimulando(false);
 
+      // O 1º colocado já aparece no pódio; os demais números ficam junto do que descrevem.
       const top1 = ULTIMA_SIMULACAO.ranking[0];
-      document.getElementById("kpi-sim-top1").textContent = top1 ? `${top1.nome} (${top1.uf})` : "—";
-      document.getElementById("kpi-sim-top1-sub").textContent = top1
-        ? `Score ${fmtNum(top1.score, 2)} / 20 · Confiança ${fmtNum(top1.confianca, 2)}`
-        : "—";
-
       document.getElementById("kpi-sim-regras").textContent = `${ULTIMA_SIMULACAO.n_regras.toLocaleString("pt-BR")} regras`;
       document.getElementById("kpi-sim-arquitetura").textContent = CFG_ATUAL.hierarquia
         ? "Hierárquico (3 subsistemas)"
         : `Bloco único (${ULTIMA_SIMULACAO.empates} empate${ULTIMA_SIMULACAO.empates === 1 ? "" : "s"})`;
 
       const cArt = ULTIMA_SIMULACAO.comparacao_artigo;
-      document.getElementById("kpi-sim-tau-art").textContent = `τ = ${fmtNum(cArt.tau, 2)}`;
-      document.getElementById("kpi-sim-top3-art").textContent = cArt.mesmo_1o
-        ? "Mesmo 1º colocado do modelo base"
-        : `1º no modelo base: ${cArt.primeiro_artigo}`;
+      document.getElementById("kpi-sim-tau-art").textContent = `τ ${fmtNum(cArt.tau, 2)} vs modelo base · `
+        + (cArt.mesmo_1o ? "mesmo 1º" : `1º lá: ${cArt.primeiro_artigo}`);
 
-      document.getElementById("kpi-sim-tempo").textContent = `${fmtNum(ULTIMA_SIMULACAO.tempo_ms, 1)} ms`;
-      document.getElementById("kpi-sim-destinos").textContent = `${ULTIMA_SIMULACAO.n_destinos} destinos avaliados`;
+      document.getElementById("kpi-sim-tempo").textContent = `${fmtNum(ULTIMA_SIMULACAO.tempo_ms / 1000, 1)} s`;
+      document.getElementById("kpi-sim-destinos").textContent = `· ${ULTIMA_SIMULACAO.n_destinos} destinos avaliados`;
 
       if (DESTINO_SIM_SELECIONADO && !ULTIMA_SIMULACAO.ranking.some(r => r.id === DESTINO_SIM_SELECIONADO)) {
         DESTINO_SIM_SELECIONADO = top1 ? top1.id : null;
@@ -2181,11 +2312,6 @@
       }
     }
 
-    function abrirRaioXTop1() {
-      if (!ULTIMA_SIMULACAO || !ULTIMA_SIMULACAO.ranking.length) return;
-      selecionarDestinoSim(ULTIMA_SIMULACAO.ranking[0].id);
-    }
-
     function selecionarDestinoSim(id) {
       DESTINO_SIM_SELECIONADO = id;
       renderizarRaioX();
@@ -2213,16 +2339,17 @@
       document.getElementById("xray-pos-badge").textContent = `#${item.posicao} de ${ULTIMA_SIMULACAO.n_destinos}`;
       document.getElementById("xray-titulo-destino").textContent = `${item.nome} (${item.uf})`;
       document.getElementById("xray-subtitulo-destino").textContent =
-        `Confiança média dos dados: ${Math.round(item.confianca * 100)}%`;
+        `Confiança das entradas do modelo: ${fmtNum(item.confianca, 2)}`;
 
       document.getElementById("btn-xray-ant").disabled = idx <= 0;
       document.getElementById("btn-xray-prox").disabled = idx >= ULTIMA_SIMULACAO.ranking.length - 1;
       document.getElementById("btn-xray-abrir-ficha").onclick = () => abrirDestinoNoBanco(item.id);
 
       const diffOrc = PERFIL_ATUAL.orcamento - item.custo_total;
+      const pctOrc = Math.round(Math.abs(diffOrc) / PERFIL_ATUAL.orcamento * 100);
       const orcStatusTxt = diffOrc >= 0
-        ? `Folga de ${fmtReais(diffOrc)}`
-        : `Excede em ${fmtReais(Math.abs(diffOrc))}`;
+        ? `Folga de ${fmtReais(diffOrc)} (${pctOrc}%)`
+        : `Excede em ${fmtReais(Math.abs(diffOrc))} (${pctOrc}%)`;
       const mesNome = MESES_ROTULO[(Number(PERFIL_ATUAL.mes) || 1) - 1] || "";
 
       // Dimensões (Subsistemas Hierárquicos, barras 0-10)
@@ -2304,26 +2431,34 @@
       };
 
       function resumirMetaEntrada(chave, info) {
-        const confTxt = `Confiança: ${Math.round(info.confianca * 100)}%`;
+        const confTxt = `Confiança ${fmtNum(info.confianca, 2)}`;
         if (chave === "passeio" || chave === "clima") {
           return `Nota ${fmtNum(info.valor, 1)}/10 · ${confTxt}`;
         }
         if (chave === "orcamento") {
           if (CFG_ATUAL.orcamento_pct) {
-            const pct = Math.round(info.valor * 100);
-            const sinal = pct > 0 ? "+" : "";
-            return `${sinal}${pct}% do orçamento · ${confTxt}`;
+            // info.valor = (orçamento - custo) / orçamento: negativo = passou do orçamento.
+            const pct = Math.round(Math.abs(info.valor) * 100);
+            const txt = info.valor < 0 ? `${pct}% acima do orçamento` : `folga de ${pct}%`;
+            return `${txt} · ${confTxt}`;
           }
           return confTxt;
         }
         return confTxt;
       }
 
+      // Os termos chegam do PIOR para o MELHOR (ordem de TERMOS em modelo.py): a posição define a cor.
+      function classeTermo(termos, rot) {
+        const ordem = Object.keys(termos);
+        const t = ordem.length > 1 ? ordem.indexOf(rot) / (ordem.length - 1) : 1;
+        return t < 0.34 ? "ruim" : t > 0.66 ? "bom" : "neutro";
+      }
+
       const entradasHtml = Object.entries(item.entradas).map(([chave, info]) => {
         const ativos = Object.entries(info.termos).filter(([, grau]) => grau > 0.01);
         const termosHtml = ativos.length > 0
           ? ativos.map(([rot, grau]) =>
-              `<span class="term-chip active">${escapaHtml(rotulosTermos[rot] || rot)}: ${Math.round(grau * 100)}%</span>`
+              `<span class="term-chip active ${classeTermo(info.termos, rot)}">${escapaHtml(rotulosTermos[rot] || rot)}: ${Math.round(grau * 100)}%</span>`
             ).join("")
           : `<span class="term-chip">Sem classificação ativa</span>`;
 
@@ -2340,7 +2475,7 @@
 
       const saidasAtivas = Object.entries(item.saida_termos).filter(([, f]) => f > 0.01);
       const saidaHtml = saidasAtivas.map(([rot, f]) =>
-        `<span class="term-chip active">${escapaHtml(rotulosTermos[rot] || rot)}: ${Math.round(f * 100)}%</span>`
+        `<span class="term-chip active ${classeTermo(item.saida_termos, rot)}">${escapaHtml(rotulosTermos[rot] || rot)}: ${Math.round(f * 100)}%</span>`
       ).join("");
 
       cont.innerHTML = `
@@ -2421,39 +2556,83 @@
         ? DADOS.destinos.reduce((acc, d) => acc + (Number(d.confianca_media_bruta) || 0), 0) / nTotal
         : 0;
 
-      document.getElementById("titulo-mapa-banco").textContent = "Mapa de Destinos";
-      document.getElementById("titulo-tabela-banco").textContent = `Destinos Cadastrados (${nTotal})`;
-
+      // Números do banco como chips na barra de filtros (antes: faixa no topo da aba).
       document.getElementById("banco-kpis").innerHTML = `
-        <div class="strip-item">
-          <span class="strip-label">Destinos no Modelo</span>
-          <div class="strip-val">${nValidos} destinos</div>
-          <span class="strip-sub">Aptos para recomendação</span>
-        </div>
-        <div class="strip-item">
-          <span class="strip-label">Base Cadastrada</span>
-          <div class="strip-val" style="color:var(--teal);">${nTotal} destinos</div>
-          <span class="strip-sub">${nCompletos} completos · ${nParciais} parciais</span>
-        </div>
-        <div class="strip-item">
-          <span class="strip-label">Cobertura Nacional</span>
-          <div class="strip-val">${nEstados} estados</div>
-          <span class="strip-sub">Destinos distribuídos pelo Brasil</span>
-        </div>
-        <div class="strip-item">
-          <span class="strip-label">Confiança Média</span>
-          <div class="strip-val">${fmtNum(mediaConf, 2)}</div>
-          <span class="strip-sub">Média geral da base (escala 0 a 1)</span>
-        </div>
+        <span class="banco-kpi destaque" title="Destinos aptos para recomendação"><b>${nValidos}</b> no modelo</span>
+        <span class="banco-kpi" title="${nCompletos} completos · ${nParciais} parciais"><b>${nTotal}</b> cadastrados</span>
+        <span class="banco-kpi" title="Unidades da federação com pelo menos um destino"><b>${nEstados}</b> UFs</span>
+        <span class="banco-kpi" title="Média geral da base, escala de 0 a 1">confiança média <b>${fmtNum(mediaConf, 2)}</b></span>
       `;
 
       renderizarMapaBrasil();
       renderizarTabelaBanco();
     }
 
+    // Busca e filtros do Banco Vivo: a mesma lista alimenta o mapa e a lista lateral.
+    function destinosFiltradosBanco() {
+      const busca = (document.getElementById("busca-banco").value || "").trim().toLowerCase();
+      const fStatus = document.getElementById("filtro-status-banco").value;
+      const fModelo = document.getElementById("filtro-modelo-banco").value;
+      // Duas letras que formam uma UF ("ba", "rj") filtram só pela UF; senão "ba" pegaria "Iranduba".
+      const buscaUf = busca.length === 2 && DADOS.destinos.some(d => (d.uf || "").toLowerCase() === busca);
+      return DADOS.destinos.filter(d => {
+        if (buscaUf) {
+          if ((d.uf || "").toLowerCase() !== busca) return false;
+        } else if (busca && !d.nome.toLowerCase().includes(busca) && !d.id.toLowerCase().includes(busca) && !d.uf.toLowerCase().includes(busca)) {
+          return false;
+        }
+        if (fStatus && d.status_fila !== fStatus) return false;
+        if (fModelo === "valido" && !d.no_modelo) return false;
+        if (fModelo === "incompleto" && !d.incompleto_no_modelo) return false;
+        if (fModelo === "excluido" && d.no_modelo) return false;
+        return true;
+      });
+    }
+
+    function aplicarFiltrosBanco(veioDaBusca) {
+      renderizarMapaBrasil();
+      renderizarTabelaBanco();
+      if (!veioDaBusca || !MAPA_LEAFLET) return;
+      // Busca: leva o mapa até o que sobrou (um destino, ou o conjunto, como uma UF).
+      const busca = (document.getElementById("busca-banco").value || "").trim();
+      const pontos = destinosFiltradosBanco()
+        .filter(d => d.coordenadas && d.coordenadas.lat != null && d.coordenadas.lon != null)
+        .map(d => [d.coordenadas.lat, d.coordenadas.lon]);
+      if (!busca) {
+        resetarZoomMapa();
+      } else if (pontos.length === 1) {
+        MAPA_LEAFLET.setView(pontos[0], 10, { animate: true });
+      } else if (pontos.length > 1) {
+        MAPA_LEAFLET.fitBounds(pontos, { padding: [50, 50], maxZoom: 10 });
+      }
+    }
+
+    // Telas estreitas: alterna entre o mapa e a lista.
+    function trocarVistaBanco(vista) {
+      document.getElementById("banco-split").dataset.vista = vista;
+      document.querySelectorAll(".banco-vista button").forEach(b => b.classList.toggle("ativo", b.dataset.vista === vista));
+      if (vista === "mapa" && MAPA_LEAFLET) setTimeout(() => MAPA_LEAFLET.invalidateSize(), 50);
+    }
+
+    // Ligação mapa <-> lista: passar o mouse numa linha acende o ponto, e vice-versa.
+    function destacarMarcadorBanco(id, ligado) {
+      const m = MARCADORES_POR_ID[id];
+      if (!m) return;
+      if (ligado) {
+        m.setStyle({ radius: 9, weight: 3, color: "#0f172a", fillOpacity: 1 });
+        m.bringToFront();
+      } else {
+        m.setStyle(m.estiloBase);
+      }
+    }
+    function destacarItemBanco(id, ligado) {
+      const item = document.querySelector(`#lista-banco .banco-item[data-id="${id}"]`);
+      if (item) item.classList.toggle("hover", ligado);
+    }
+
     function resetarZoomMapa() {
       if (MAPA_LEAFLET) {
-        MAPA_LEAFLET.setView(BRASIL_CENTRO, BRASIL_ZOOM, { animate: true });
+        MAPA_LEAFLET.fitBounds(BRASIL_LIMITES, { padding: [20, 20], animate: true });
       }
     }
 
@@ -2471,15 +2650,21 @@
         zoom: BRASIL_ZOOM,
         minZoom: 3,
         maxZoom: 16,
-        zoomControl: true,
+        zoomControl: false,
+        zoomSnap: 0.25,       // zoom fracionado: o Brasil preenche o mapa
         preferCanvas: true,
       });
+      L.control.zoom({ position: "bottomright" }).addTo(MAPA_LEAFLET);
       L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
         attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',
         maxZoom: 18,
       }).addTo(MAPA_LEAFLET);
       RENDERER_MAPA = L.canvas({ padding: 0.5 });
       CAMADA_MARCADORES = L.layerGroup().addTo(MAPA_LEAFLET);
+      // "Só o que está visível no mapa": a lista acompanha zoom e arrasto.
+      MAPA_LEAFLET.on("moveend", () => {
+        if (document.getElementById("so-visiveis-banco").checked) renderizarTabelaBanco();
+      });
       return true;
     }
 
@@ -2491,28 +2676,39 @@
       MARCADORES_POR_ID = {};
 
       let marcadorSelecionado = null;
-      DADOS.destinos
+      const filtrados = destinosFiltradosBanco();
+      // O destino com a ficha aberta fica no mapa mesmo que o filtro o esconda.
+      if (drawerAberto && !filtrados.some(d => d.id === DESTINO_BANCO_SELECIONADO)) {
+        const selecionado = DADOS.destinos.find(d => d.id === DESTINO_BANCO_SELECIONADO);
+        if (selecionado) filtrados.push(selecionado);
+      }
+
+      filtrados
         .filter(d => d.coordenadas && d.coordenadas.lat != null && d.coordenadas.lon != null)
         .forEach(d => {
           let cor = "#0284c7";
           if (d.status_fila === "completo") cor = "#0d9488";
           else if (d.status_fila === "parcial") cor = "#d97706";
           const sel = drawerAberto && d.id === DESTINO_BANCO_SELECIONADO;
+          const fora = !d.no_modelo;   // fora do modelo: ponto vazado com contorno cinza
 
-          const marcador = L.circleMarker([d.coordenadas.lat, d.coordenadas.lon], {
-            renderer: RENDERER_MAPA,
+          const estilo = {
             radius: sel ? 8 : 5,
-            fillColor: cor,
-            color: sel ? "#0f172a" : "#ffffff",
-            weight: sel ? 2.5 : 1.2,
-            fillOpacity: sel ? 1 : 0.88,
-          });
+            fillColor: fora ? "#ffffff" : cor,
+            color: sel ? "#0f172a" : (fora ? "#64748b" : "#ffffff"),
+            weight: sel ? 2.5 : (fora ? 2 : 1.2),
+            fillOpacity: sel || fora ? 1 : 0.88,
+          };
+          const marcador = L.circleMarker([d.coordenadas.lat, d.coordenadas.lon], { renderer: RENDERER_MAPA, ...estilo });
+          marcador.estiloBase = estilo;
 
-          marcador.bindTooltip(`${escapaHtml(d.nome)} (${escapaHtml(d.uf)})`, {
+          marcador.bindTooltip(`${escapaHtml(d.nome)} (${escapaHtml(d.uf)})${fora ? " · fora do modelo" : ""}`, {
             direction: "top",
             offset: [0, -6],
           });
           marcador.on("click", () => selecionarDestinoBanco(d.id));
+          marcador.on("mouseover", () => destacarItemBanco(d.id, true));
+          marcador.on("mouseout", () => destacarItemBanco(d.id, false));
           marcador.addTo(CAMADA_MARCADORES);
           MARCADORES_POR_ID[d.id] = marcador;
           if (sel) marcadorSelecionado = marcador;
@@ -2526,57 +2722,74 @@
       }
     }
 
+    // Lista lateral (antes: tabela recolhível abaixo do mapa).
     function renderizarTabelaBanco() {
-      const busca = (document.getElementById("busca-banco").value || "").trim().toLowerCase();
-      const fStatus = document.getElementById("filtro-status-banco").value;
-      const fModelo = document.getElementById("filtro-modelo-banco").value;
       const drawerAberto = document.getElementById("drawer-ficha").classList.contains("open");
+      const nTotal = DADOS.destinos.length;
+      let lista = destinosFiltradosBanco();
 
-      const filtrados = DADOS.destinos.filter(d => {
-        if (busca && !d.nome.toLowerCase().includes(busca) && !d.id.toLowerCase().includes(busca) && !d.uf.toLowerCase().includes(busca)) {
-          return false;
-        }
-        if (fStatus && d.status_fila !== fStatus) return false;
-        if (fModelo === "valido" && !d.no_modelo) return false;
-        if (fModelo === "incompleto" && !d.incompleto_no_modelo) return false;
-        if (fModelo === "excluido" && d.no_modelo) return false;
-        return true;
-      });
+      if (document.getElementById("so-visiveis-banco").checked && MAPA_LEAFLET) {
+        const limites = MAPA_LEAFLET.getBounds();
+        lista = lista.filter(d => d.coordenadas && d.coordenadas.lat != null && d.coordenadas.lon != null
+          && limites.contains([d.coordenadas.lat, d.coordenadas.lon]));
+      }
 
-      document.getElementById("tbody-banco").innerHTML = filtrados.map(d => {
-        const sel = drawerAberto && d.id === DESTINO_BANCO_SELECIONADO ? "selected" : "";
+      const ordem = document.getElementById("ordem-banco").value;
+      const porNome = (a, b) => a.nome.localeCompare(b.nome, "pt-BR");
+      const conf = d => Number(d.confianca_media_bruta) || 0;
+      if (ordem === "nome") lista.sort(porNome);
+      else if (ordem === "conf-desc") lista.sort((a, b) => conf(b) - conf(a) || porNome(a, b));
+      else if (ordem === "conf-asc") lista.sort((a, b) => conf(a) - conf(b) || porNome(a, b));
+      else lista.sort((a, b) => (a.uf || "").localeCompare(b.uf || "") || porNome(a, b));
+
+      document.getElementById("titulo-tabela-banco").textContent = lista.length === nTotal
+        ? `${nTotal} destinos`
+        : `${lista.length} de ${nTotal} destinos`;
+
+      const el = document.getElementById("lista-banco");
+      if (lista.length === 0) {
+        el.innerHTML = `<div class="banco-vazio">Nenhum destino com esses filtros.</div>`;
+        return;
+      }
+
+      el.innerHTML = lista.map(d => {
+        const sel = drawerAberto && d.id === DESTINO_BANCO_SELECIONADO ? "sel" : "";
         let clsSt = "blue";
         let txtSt = "Em andamento";
         if (d.status_fila === "completo") { clsSt = "green"; txtSt = "Completo"; }
         else if (d.status_fila === "parcial") { clsSt = "amber"; txtSt = "Parcial"; }
 
-        let txtMod = `<span style="color:#0f766e;font-weight:600;">Válido</span>`;
+        // A coluna "Situação" virou um selo, só nas linhas que precisam.
+        let selo = "";
         if (!d.no_modelo) {
-          txtMod = `<span style="color:var(--muted);" title="${escapaHtml(d.motivo_exclusao || '')}">Fora do modelo</span>`;
+          selo = `<span class="selo fora" title="${escapaHtml(d.motivo_exclusao || '')}">Fora do modelo</span>`;
         } else if (d.incompleto_no_modelo) {
-          txtMod = `<span style="color:var(--amber);font-weight:600;" title="Atributos estimados: ${escapaHtml(d.imputados_no_modelo.join(', '))}">Estimado (${d.imputados_no_modelo.length})</span>`;
+          selo = `<span class="selo estimado" title="Atributos estimados: ${escapaHtml(d.imputados_no_modelo.join(', '))}">Estimado (${d.imputados_no_modelo.length})</span>`;
         }
 
-        const pctConf = Math.min(100, Math.max(0, d.confianca_media_bruta * 100));
-
+        const c = conf(d);
+        const pctConf = Math.min(100, Math.max(0, c * 100));
         return `
-          <tr class="clickable-row ${sel}" onclick="selecionarDestinoBanco('${d.id}')">
-            <td>
-              <b style="color:var(--navy);">${escapaHtml(d.nome)}</b>
-              <span style="color:var(--muted);">(${escapaHtml(d.uf)})</span>
-            </td>
-            <td style="color:var(--text-secondary);">Cat. ${escapaHtml(d.mtur_categoria || "—")}</td>
-            <td><span class="status-dot ${clsSt}">${txtSt}</span></td>
-            <td style="font-size:12.5px;">${txtMod}</td>
-            <td>
-              <div class="bar-inline">
-                <div class="bar-track sm"><div class="bar-fill-conf ${classeBarraConf(d.confianca_media_bruta)}" style="width:${pctConf}%;"></div></div>
-                <span>${fmtNum(d.confianca_media_bruta, 2)}</span>
-              </div>
-            </td>
-          </tr>
+          <button type="button" class="banco-item ${sel}" data-id="${d.id}"
+                  onclick="selecionarDestinoBanco('${d.id}')"
+                  onmouseenter="destacarMarcadorBanco('${d.id}', true)" onmouseleave="destacarMarcadorBanco('${d.id}', false)">
+            <span class="banco-item-nome">${escapaHtml(d.nome)} <span>(${escapaHtml(d.uf)})</span></span>
+            <span class="banco-item-conf bar-inline" title="Confiança média do cadastro">
+              <span class="bar-track sm"><span class="bar-fill-conf ${classeBarraConf(c)}" style="width:${pctConf}%;"></span></span>
+              <span>${fmtNum(c, 2)}</span>
+            </span>
+            <span class="banco-item-meta">
+              <span class="status-dot ${clsSt}">${txtSt}</span>
+              <span>Cat. ${escapaHtml(d.mtur_categoria || "—")}</span>
+              ${selo}
+            </span>
+          </button>
         `;
       }).join("");
+
+      // Ponto clicado no mapa: a lista vai até a linha dele.
+      const itemSel = el.querySelector(".banco-item.sel");
+      if (itemSel) itemSel.scrollIntoView({ block: "nearest" });
     }
 
     function selecionarDestinoBanco(id) {
@@ -2613,6 +2826,21 @@
       return "clima";
     }
 
+    // Unidade do banco (ESQUEMA.md) -> sufixo legível na ficha. "" = só o número.
+    const UNIDADES_LEGIVEIS = {
+      nota_0_10: "/10",
+      contagem: "",
+      por_100mil_hab: " por 100 mil hab.",
+      graus_C_jan_dez: " °C",
+      mm_mes_jan_dez: " mm",
+      km: " km",
+      habitantes: " hab.",
+    };
+    function sufixoUnidade(unidade) {
+      if (!unidade) return "";
+      return unidade in UNIDADES_LEGIVEIS ? UNIDADES_LEGIVEIS[unidade] : ` ${unidade}`;
+    }
+
     function formatarValorResumoAtributo(chave, reg) {
       if (!reg || reg.valor === null || reg.valor === undefined) {
         return { texto: "Não disponível (nulo)", nulo: true, extraHtml: "" };
@@ -2640,7 +2868,7 @@
           return { texto: `${Math.round(soma).toLocaleString("pt-BR")} mm/ano`, nulo: false, extraHtml: gradeHtml };
         }
         const media = nums.length ? nums.reduce((a, b) => a + b, 0) / nums.length : 0;
-        return { texto: `Média ${fmtNum(media, 1)} ${reg.unidade || "°C"}`, nulo: false, extraHtml: gradeHtml };
+        return { texto: `Média ${fmtNum(media, 1)}${sufixoUnidade(reg.unidade || "graus_C_jan_dez")}`, nulo: false, extraHtml: gradeHtml };
       }
       if (Array.isArray(val)) {
         return { texto: val.join(", "), nulo: false, extraHtml: "" };
@@ -2651,10 +2879,15 @@
       if (chave === "populacao") {
         return { texto: `${Math.round(Number(val)).toLocaleString("pt-BR")} hab.`, nulo: false, extraHtml: "" };
       }
+      if (reg.unidade === "booleano_0_1") {
+        return { texto: Number(val) ? "Sim" : "Não", nulo: false, extraHtml: "" };
+      }
+      if (reg.unidade === "R$_pessoa") {
+        return { texto: `${fmtReais(val)} por pessoa`, nulo: false, extraHtml: "" };
+      }
       if (typeof val === "number") {
         const casas = Number.isInteger(val) ? 0 : 1;
-        const sufixo = reg.unidade ? ` ${reg.unidade}` : "";
-        return { texto: `${fmtNum(val, casas)}${sufixo}`, nulo: false, extraHtml: "" };
+        return { texto: `${fmtNum(val, casas)}${sufixoUnidade(reg.unidade)}`, nulo: false, extraHtml: "" };
       }
       return { texto: String(val), nulo: false, extraHtml: "" };
     }
@@ -2725,7 +2958,7 @@
 
       document.getElementById("ficha-titulo-destino").textContent = `${d.nome} (${d.uf})`;
       document.getElementById("ficha-subtitulo-destino").textContent =
-        `Categoria MTur ${d.mtur_categoria || "—"} · Confiança média ${fmtNum(d.confianca_media_bruta, 2)}`;
+        `Categoria MTur ${d.mtur_categoria || "—"} · Confiança média do cadastro ${fmtNum(d.confianca_media_bruta, 2)}`;
 
       document.querySelectorAll("#ficha-abas .drawer-tab-btn").forEach(b => {
         b.classList.toggle("active", b.getAttribute("data-ficha-tab") === ABA_FICHA_ATUAL);
@@ -2779,9 +3012,9 @@
               <div class="xray-stat-foot">${d.n_atributos_nulos} não informado(s)</div>
             </div>
             <div class="xray-stat-card">
-              <div class="xray-stat-label">Confiança Média</div>
+              <div class="xray-stat-label">Confiança do cadastro</div>
               <div class="xray-stat-val">${fmtNum(d.confianca_media_bruta, 2)}</div>
-              <div class="xray-stat-foot">Escala de 0 a 1</div>
+              <div class="xray-stat-foot">Média de ${d.n_atributos_preenchidos} atributos (0 a 1)</div>
             </div>
             <div class="xray-stat-card">
               <div class="xray-stat-label">Uso no Modelo</div>
