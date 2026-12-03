@@ -104,7 +104,7 @@ faixas iguais:
 
 ```math
 S_r = \sum_{i} w_i(r), \qquad
-k_r = \operatorname{arred}\!\left(4 \cdot \frac{S_r - S_{\min}}{S_{\max} - S_{\min}}\right),
+k_r = \mathrm{arred}\!\left(4 \cdot \frac{S_r - S_{\min}}{S_{\max} - S_{\min}}\right),
 ```
 
 e a regra $`r`$ conclui o $`k_r`$-ésimo termo da saída (de MuitoBaixo a MuitoAlto). A inferência segue Mamdani: a
@@ -145,7 +145,7 @@ de cada alteração pode ser medido isoladamente.
 | `tipo_min` | Com dois tipos pedidos, vale o mais fraco: $`10 - \min(o_1, o_2)`$ (E fuzzy) | erro observado |
 | `tipo_veto` | Regra de veto: SE tipo é BaixaSim ENTÃO score é MuitoBaixo | erro observado |
 | `luxo_veto` | Para quem pede luxo, destino sem oferta de luxo é vetado | erro observado |
-| `clima` | Nova entrada: $`\operatorname{clip}(10 - \text{chuva}_m/30,\ 0,\ 10)`$, chuva do mês da viagem | dado novo do banco |
+| `clima` | Nova entrada: $`\mathrm{clip}(10 - \text{chuva}_m/30,\ 0,\ 10)`$, chuva do mês da viagem | dado novo do banco |
 | `incerteza` | A confiança do dado vira a largura do número fuzzy de entrada | dado novo do banco |
 | `hierarquia` | Três subsistemas e um final (80 regras) no lugar do sistema único | legibilidade |
 
@@ -280,13 +280,13 @@ A Tabela 4 mostra a composição do banco por método de obtenção. Os 16.870 v
 Algumas ofertas $`o`$ combinam uma nota com um dado medido, pela média ponderada pela confiança:
 
 ```math
-o_{\text{seg}} = \operatorname{comb}\Bigl(\text{percepção},\ 10 - \tfrac{h}{10}\Bigr), \quad
-o_{\text{ac}} = \operatorname{comb}\Bigl(\text{qualidade},\ \tfrac{10 \log_{10}(1 + n_h)}{\log_{10} 1001}\Bigr), \quad
-o_{\text{tr}} = \operatorname{comb}\Bigl(\text{acesso},\ 10 \bigl(1 - \tfrac{\text{km}}{300}\bigr)\Bigr),
+o_{\text{seg}} = \mathrm{comb}\Bigl(\text{percepção},\ 10 - \tfrac{h}{10}\Bigr), \quad
+o_{\text{ac}} = \mathrm{comb}\Bigl(\text{qualidade},\ \tfrac{10 \log_{10}(1 + n_h)}{\log_{10} 1001}\Bigr), \quad
+o_{\text{tr}} = \mathrm{comb}\Bigl(\text{acesso},\ 10 \bigl(1 - \tfrac{\text{km}}{300}\bigr)\Bigr),
 ```
 
 em que $`h`$ é a taxa de homicídios por 100 mil habitantes, $`n_h`$ o número de hospedagens no OpenStreetMap e km a
-distância ao aeroporto, todos limitados a [0, 10], e $`\operatorname{comb}(v_1, v_2) = (c_1 v_1 + c_2 v_2)/(c_1 + c_2)`$.
+distância ao aeroporto, todos limitados a [0, 10], e $`\mathrm{comb}(v_1, v_2) = (c_1 v_1 + c_2 v_2)/(c_1 + c_2)`$.
 A confiança da entrada é a média das confianças usadas; um dado ausente vira a mediana do banco com confiança 0, ou
 seja, o número fuzzy mais largo possível. Dos 534 destinos, 31 ficam fora do ranking por terem dados
 ausentes demais (quase sempre o preço da hospedagem), e entram 503.
