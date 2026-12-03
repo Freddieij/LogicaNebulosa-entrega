@@ -11,7 +11,7 @@ Frederico José Poli Antunes · Guilherme Pacheco Mendonça · Luiz Henrique Gom
 
 Lógica Nebulosa — Parte 2 · Dezembro de 2026
 
-📄 [**Versão em PDF**](Relatorio_Resumido.pdf) · [Relatório completo (artigo ABNT)](relatorio/Relatorio_Parte2.pdf) · [Slides da apresentação](apresentacao/Apresentacao_Final.pdf)
+📄 [**Versão em PDF**](Relatorio_Resumido.pdf) · [Slides da apresentação](apresentacao/Apresentacao_Final.pdf)
 
 </div>
 
@@ -329,8 +329,8 @@ modelo olhando aqueles casos.
 
 ### 4.3 Demais experimentos
 
-A Tabela 6 resume os sete experimentos. Os detalhes, com tabelas e figuras, estão no
-[relatório completo](relatorio/Relatorio_Parte2.pdf) e em [`modelo_fuzzy/RESULTADOS.md`](modelo_fuzzy/RESULTADOS.md).
+A Tabela 6 resume os sete experimentos. Os detalhes, com tabelas e figuras, estão em
+[`modelo_fuzzy/RESULTADOS.md`](modelo_fuzzy/RESULTADOS.md).
 
 **Tabela 6.** Os sete experimentos.
 
@@ -382,7 +382,7 @@ python experimentos.py                   # E1 a E7: tabelas, figuras e RESULTADO
 | [`banco_vivo/`](banco_vivo/) | Os destinos, a fila, os scripts de coleta e validação, o controle de qualidade, as cópias datadas do banco (`snapshots/`) e o cache das fontes (`brutos/`); contrato em [`ESQUEMA.md`](banco_vivo/ESQUEMA.md) |
 | [`modelo_fuzzy/`](modelo_fuzzy/) | Motor Mamdani (`fuzzy.py`), modelo e chaves (`modelo.py`), leitura do banco (`banco.py`), experimentos, testes e resultados |
 | [`frontend/`](frontend/) | Interface web: simulador com as chaves, painel dos experimentos e explorador do banco com mapa |
-| [`relatorio/`](relatorio/) | Relatório completo (artigo, ABNT) e os geradores dos dois relatórios |
+| [`relatorio/`](relatorio/) | O gerador deste relatório e os modelos do texto (LaTeX e Markdown) |
 | [`apresentacao/`](apresentacao/) | Slides da apresentação final |
 | [`prompts/`](prompts/) | O prompt fixo usado na coleta |
 | [`parte1/`](parte1/), [`parte2_versao_completa/`](parte2_versao_completa/) | Entregas anteriores: o artigo, os slides e o protótipo M1–M4 |

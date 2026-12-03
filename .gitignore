@@ -15,6 +15,3 @@ node_modules/
 Thumbs.db
 desktop.ini
 ~$*
-
-# HTML intermediário do relatório (tem caminhos absolutos da máquina; o que vale é o PDF)
-relatorio/*.html
