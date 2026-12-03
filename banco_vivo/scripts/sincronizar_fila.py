@@ -2,7 +2,7 @@
 
 Por que existe: cada lote muda só as suas linhas de fila.csv, mas lotes vizinhos ocupam linhas
 vizinhas, e o git acusa conflito em linhas adjacentes. A saída é não resolver o conflito à mão:
-pegue a fila do main e reaplique as linhas do seu lote com este script (ver CONTRIBUTING.md).
+pegue a fila do main e reaplique as linhas do seu lote com este script.
 
 Regras do status, por destino do lote:
   - sem destinos/<id>.json                            -> mantém a linha como está

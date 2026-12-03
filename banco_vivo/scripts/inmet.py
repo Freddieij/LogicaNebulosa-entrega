@@ -33,7 +33,7 @@ CACHE_PREC = "inmet/Normal-Climatologica-PREC_1991-2020.xlsx"
 CACHE_EST = "inmet/Normal-Climatologica-ESTACOES_1991-2020.xlsx"
 ATRIB = "extra.chuva_normal_inmet_mm_mensal"
 
-# Estações próximas que não representam o destino (decisão registrada no PROGRESSO.md).
+# Estações próximas que não representam o destino (decisão de método do grupo).
 EXCLUIR = {
     "RJ-rio-de-janeiro": {"83007": "Alto da Boa Vista, 366 m, dentro da Floresta da Tijuca: chove ~2x a cidade"},
 }

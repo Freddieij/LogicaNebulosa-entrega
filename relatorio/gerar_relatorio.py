@@ -36,10 +36,11 @@ NAVEGADORES = [r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
                r"C:\Program Files\Google\Chrome\Application\chrome.exe"]
 
 # ---- Constantes com origem fora dos resultados ----
-DECISOES = 40          # banco_vivo/PROGRESSO.md: decisões numeradas de 1 a 40
-DECISOES_ABERTAS = 17  # PROGRESSO.md, "Com o grupo": 33–38 e 2, 3, 4b, 7, 8, 13, 15–17, 19 e 20
+DECISOES = 40          # decisões de método numeradas pelo grupo, de 1 a 40
+DECISOES_ABERTAS = 17  # em aberto: 33–38 e 2, 3, 4b, 7, 8, 13, 15–17, 19 e 20
 SESSOES_INICIAIS = 3   # coleta-01 a coleta-03, anteriores aos lotes
 COLETORES = 2          # autores dos PRs de lote mesclados até 2026-12-01 (gh pr list)
+LOTES = 22             # lotes de coleta mesclados até 2026-12-01 (06–19, 23, 25–27, 33, 38–40)
 N_PRAIA, N_SERRA = 23, 29  # decisões 39 e 40 (migrar_praia_fluvial.py, migrar_serra_clima.py)
 # Protótipo da primeira etapa (parte2_versao_completa/Trabalho_Logica_Nebulosa_Parte2.pdf, tabelas 8 e 9).
 ABLACAO = [("M1 → M2", "Correção das entradas", 39, 54, "0,42"),
@@ -139,7 +140,7 @@ def estat_banco():
                     dominios.add(m.group(1))
     fila = ler_csv(BANCO / "fila.csv", sep=",")
     status = Counter(x["status"] for x in fila)
-    lotes = len(list((BANCO / "sessoes").glob("lote-*.md")))
+    lotes = LOTES
     reav = ler_csv(BANCO / "qualidade" / "reavaliacao.csv", sep=",")
     difs = [abs(float(x["diferenca"])) for x in reav if str(x["diferenca"]).strip() not in ("", "None")]
     alertas = ler_csv(BANCO / "qualidade" / "alertas.csv", sep=",")

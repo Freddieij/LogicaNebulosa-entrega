@@ -10,7 +10,6 @@ motivo em "Histórico" no fim deste arquivo.
 banco_vivo/
   ESQUEMA.md              <- este arquivo
   exemplo_destino.json    <- exemplo do formato (valores ILUSTRATIVOS, não usar como dado)
-  PROGRESSO.md            <- diário da coleta: o que foi feito, o que falta, problemas
   fila.csv                <- lista de destinos e status de coleta
   destinos/<id>.json      <- UM arquivo por destino (o banco em si)
   brutos/                 <- respostas cruas de APIs e downloads (cache, para reprocessar)

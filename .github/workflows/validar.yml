@@ -21,12 +21,12 @@ jobs:
       - name: Fonte proibida (O Povo veda uso por IA)
         run: |
           if grep -rIlE "https?://([a-z0-9-]+\.)?opovo\.com\.br" banco_vivo/destinos banco_vivo/brutos/web; then
-            echo "::error::arquivos acima usam opovo.com.br como fonte (fonte proibida; ver PROGRESSO.md)"; exit 1
+            echo "::error::arquivos acima usam opovo.com.br como fonte (fonte proibida: o jornal veda o uso do seu conteúdo por IA)"; exit 1
           fi
       - name: Fonte a evitar (A União traz instruções embutidas para IA)
         run: |
           if grep -rIlE "https?://([a-z0-9-]+\.)?auniao\.pb\.gov\.br" banco_vivo/destinos banco_vivo/brutos/web; then
-            echo "::warning::arquivos acima citam auniao.pb.gov.br (fonte a evitar; ver briefing_pesquisa_web.md). Troque a fonte quando revisar o destino."
+            echo "::warning::arquivos acima citam auniao.pb.gov.br (fonte a evitar: as páginas trazem instruções embutidas para IA). Troque a fonte quando revisar o destino."
           fi
       - name: Testes do modelo
         working-directory: modelo_fuzzy

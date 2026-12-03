@@ -1,30 +1,41 @@
-# Lógica Nebulosa: recomendação turística fuzzy com um banco vivo de destinos
+# Recomendação turística com lógica fuzzy e um banco vivo de destinos brasileiros
 
-Trabalho de graduação em Lógica Nebulosa. Parte do artigo de Khan et al. (2017), *Tourist Spot
-Recommendation System Using Fuzzy Inference System*, e substitui o banco de 20 destinos compilados à
-mão por um **banco vivo** de destinos brasileiros, em que cada valor tem fonte, data e grau de
-confiança.
+### 📄 [Relatório resumido (PDF)](Relatorio_Resumido.pdf): estrutura do modelo, coleta de dados e resultados, em 7 páginas
+
+Trabalho da disciplina de Lógica Nebulosa, Parte 2. Frederico José Poli Antunes, Guilherme Pacheco Mendonça,
+Luiz Henrique Gomes de Oliveira e Maurício Pollis Davis, dezembro de 2026.
+
+Partimos do recomendador fuzzy de Khan et al. (2017), *Tourist Spot Recommendation System Using Fuzzy Inference
+System*. Reimplementamos o modelo, trocamos os 20 destinos com notas inventadas por um **banco de 534 destinos
+brasileiros reais**, em que cada valor tem fonte, data e grau de confiança, e testamos oito ajustes ao modelo numa
+avaliação às cegas. O modelo recomenda bem acima do sorteio, mas os nossos ajustes empataram com o modelo original.
+
+Outros documentos:
+
+- [Relatório completo](relatorio/Relatorio_Parte2.pdf), em formato de artigo (ABNT, 23 páginas)
+- [Slides da apresentação final](apresentacao/Apresentacao_Final.pdf)
+
+## Organização
 
 | Pasta | Conteúdo |
 |---|---|
-| `banco_vivo/` | O banco de destinos: `destinos/*.json`, a fila de coleta (`fila.csv`), os lotes (`lotes.csv`), os scripts reexecutáveis e o controle de qualidade. Contrato: `ESQUEMA.md`. Situação: `PROGRESSO.md` e `sessoes/`. |
-| `modelo_fuzzy/` | O modelo do artigo, com chaves liga/desliga para as alterações do grupo, e os experimentos E1–E7. Ver `README.md` e `RESULTADOS.md`. |
-| `prompts/` | Os prompts das sessões do Claude Code (coleta e modelo). |
-| `relatorio/` | O relatório final da Parte 2 em formato de artigo (ABNT), `Relatorio_Parte2.pdf`, e o gerador que lê os números dos resultados e do banco. |
-| `apresentacao/` | O gerador da apresentação final (`.pptx`, no estilo da Parte 1), que lê os números dos resultados e do banco. |
-| `parte1/` | O artigo e a apresentação da Parte 1 (entregue). |
-| `parte2_versao_completa/` | O protótipo anterior e as entregas da Parte 2 (só leitura). |
+| [`banco_vivo/`](banco_vivo/) | O banco de destinos (`destinos/*.json`), a fila de coleta, os scripts de coleta e validação, o controle de qualidade, as fotografias datadas do banco (`snapshots/`) e o cache das fontes (`brutos/`). Contrato do formato: [`ESQUEMA.md`](banco_vivo/ESQUEMA.md) |
+| [`modelo_fuzzy/`](modelo_fuzzy/) | O motor Mamdani, o modelo do artigo com as 8 chaves liga/desliga, os experimentos E1–E7, os testes e os resultados. Ver [`README.md`](modelo_fuzzy/README.md) e [`RESULTADOS.md`](modelo_fuzzy/RESULTADOS.md) |
+| [`frontend/`](frontend/) | Interface web: simulador, painel dos experimentos e explorador do banco com mapa |
+| [`relatorio/`](relatorio/) | O relatório completo e os geradores dos dois relatórios |
+| [`apresentacao/`](apresentacao/) | Os slides da apresentação final |
+| [`prompts/`](prompts/) | O prompt fixo usado na coleta |
+| [`parte1/`](parte1/), [`parte2_versao_completa/`](parte2_versao_completa/) | Entregas anteriores: o artigo, os slides e o protótipo M1–M4 |
 
-## Quero participar
+## Como rodar
 
-Leia o **[CONTRIBUTING.md](CONTRIBUTING.md)**. Em resumo: pegue uma issue (para a coleta, uma
-issue com a etiqueta `lote`), trabalhe num ramo próprio e entregue por PR.
-
-## Rodar
+Python 3.12 ou mais novo, com numpy e matplotlib (`pip install numpy matplotlib`).
 
 ```
-python banco_vivo/scripts/validar.py                 # valida o banco contra o ESQUEMA
-python banco_vivo/scripts/relatorio.py               # status da fila e cobertura por atributo
-python banco_vivo/scripts/montar_lotes.py --listar   # andamento dos lotes
-cd modelo_fuzzy && python testes/rodar_testes.py && python experimentos.py
+python frontend/servidor.py                 # interface em http://127.0.0.1:8000
+python banco_vivo/scripts/validar.py        # valida o banco contra o ESQUEMA
+python banco_vivo/scripts/relatorio.py      # status da fila e cobertura por atributo
+cd modelo_fuzzy
+python testes/rodar_testes.py               # testes do modelo
+python experimentos.py                      # E1 a E7: CSVs, figuras e RESULTADOS.md
 ```

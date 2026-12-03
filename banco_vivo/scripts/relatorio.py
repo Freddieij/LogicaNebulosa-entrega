@@ -1,6 +1,6 @@
 """Resumo do banco: destinos por status na fila e cobertura por atributo (% com valor não nulo).
 
-Uso:  python scripts/relatorio.py            (texto em Markdown, para colar no PROGRESSO.md)
+Uso:  python scripts/relatorio.py            (texto em Markdown)
 """
 import sys
 from collections import Counter
