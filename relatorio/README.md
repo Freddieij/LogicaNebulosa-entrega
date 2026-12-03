@@ -25,10 +25,16 @@ abaixo, e referências pela NBR 6023.
 
 ## Relatório resumido
 
-`Relatorio_Resumido.pdf`, na raiz do repositório, é a versão curta (7 páginas): estrutura do modelo, coleta de dados e
-resultado principal. Também lê os números dos resultados e do banco, e para com erro se uma conclusão do texto deixar de
-valer.
+`Relatorio_Resumido.pdf`, na raiz do repositório, é a versão curta (10 páginas, em LaTeX): o modelo, a coleta de dados
+e os resultados. O mesmo texto é a página inicial do repositório (`README.md`).
 
 ```
 python relatorio/gerar_resumo.py
 ```
+
+O texto fica em dois modelos com o mesmo conteúdo, `resumo/modelo.tex` (o PDF) e `resumo/modelo.md` (o README): ao
+mudar um, mude o outro. O gerador troca os marcadores pelos números lidos dos resultados e do banco, grava
+`resumo/Relatorio_Resumido.tex` e compila o PDF com o [Tectonic](https://tectonic-typesetting.github.io) (ou com o
+`latexmk`/`pdflatex`, se houver uma distribuição LaTeX). O `.tex` preenchido também compila no Overleaf, enviado junto
+com as figuras de `modelo_fuzzy/resultados/figuras/`. Como o relatório completo, ele para com erro se uma conclusão do
+texto deixar de valer.

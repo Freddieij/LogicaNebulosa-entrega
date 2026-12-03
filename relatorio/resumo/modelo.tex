@@ -1,0 +1,526 @@
+% Modelo do relatório resumido. NÃO edite Relatorio_Resumido.tex: ele é gerado a partir deste arquivo por
+% relatorio/gerar_resumo.py, que troca cada marcador (nome entre sinais duplos de menor e maior) pelo número
+% lido dos resultados e do banco.
+% O mesmo conteúdo está em relatorio/resumo/modelo.md (o README.md da raiz): mude os dois juntos.
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}
+\fi
+\usepackage[brazil]{babel}
+\usepackage[a4paper,top=2.5cm,bottom=2.5cm,left=2.6cm,right=2.6cm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx,array}
+\usepackage{graphicx}
+\usepackage[font=small,labelfont=bf,labelsep=period,skip=4pt]{caption}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,calc}
+\usepackage[section]{placeins}  % figuras e tabelas não passam para a seção seguinte
+\usepackage[hidelinks]{hyperref}
+
+\setlist{itemsep=1pt,topsep=3pt}
+\linespread{1.04}
+\setlength{\parskip}{2pt}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\graphicspath{{../../modelo_fuzzy/resultados/figuras/}}
+\newcommand{\arq}[1]{\texttt{\small #1}}
+\newcommand{\chave}[1]{\texttt{#1}}
+
+\lstset{basicstyle=\ttfamily\scriptsize,breaklines=true,columns=fullflexible,keepspaces=true,frame=tb,
+  framerule=0.4pt,aboveskip=6pt,belowskip=4pt,xleftmargin=4pt,xrightmargin=4pt,
+  literate={á}{{\'a}}1 {é}{{\'e}}1 {í}{{\'i}}1 {ó}{{\'o}}1 {ú}{{\'u}}1 {ã}{{\~a}}1 {õ}{{\~o}}1
+           {ç}{{\c{c}}}1 {ê}{{\^e}}1 {ô}{{\^o}}1 {â}{{\^a}}1 {à}{{\`a}}1 {Á}{{\'A}}1 {É}{{\'E}}1
+           {–}{{\textendash}}1 {—}{{\textemdash}}1}
+
+\title{\textbf{Recomendação turística com lógica fuzzy\\e um banco vivo de destinos brasileiros}\\[4pt]
+  \large Relatório resumido}
+\author{Frederico José Poli Antunes \and Guilherme Pacheco Mendonça \and
+  Luiz Henrique Gomes de Oliveira \and Maurício Pollis Davis}
+\date{Lógica Nebulosa --- Parte 2\\Dezembro de 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Este trabalho parte do sistema de recomendação turística de Khan et al.\ (2017), que usa inferência fuzzy
+de Mamdani para comparar o que o viajante pede com o que cada destino oferece em seis critérios. O sistema foi
+reimplementado do zero, e os 20 destinos com notas compiladas à mão foram substituídos por um \emph{banco vivo} de
+<<destinos>> destinos brasileiros, em <<ufs>> unidades da federação, em que cada um dos <<valores>> valores registra
+fonte, método, evidência e grau de confiança. Ao modelo do artigo foram acrescentadas oito alterações, cada uma com uma
+chave liga/desliga, entre elas a fuzzificação não singleton guiada pela confiança do dado, regras de veto e uma
+versão hierárquica com <<r_ajustado>> regras. Numa avaliação às cegas com personas registradas antes do teste, o
+modelo do artigo e o modelo ajustado recomendaram cerca de <<media_sort>> ponto acima de destinos sorteados (escala
+de 1 a 5), mas empataram entre si (<<e6v_aj_art>>; $p = <<e6v_p>>$).
+
+\medskip\noindent\textbf{Palavras-chave:} lógica fuzzy; inferência de Mamdani; sistemas de recomendação; turismo;
+qualidade de dados.
+\end{abstract}
+
+% ------------------------------------------------------------------------------------------------
+\section{Introdução}
+
+Recomendar um destino turístico é um problema de decisão com critérios vagos: o viajante quer um lugar
+``bonito'', ``seguro'' e ``que caiba no orçamento'', e cada destino atende a esses critérios em algum grau. A lógica
+fuzzy \cite{zadeh} é adequada a esse tipo de problema porque representa termos como ``seguro'' ou ``barato'' por
+funções de pertinência e combina os critérios por regras linguísticas.
+
+Khan et al.\ (2017) \cite{khan} propuseram um sistema desse tipo: seis entradas, inferência de Mamdani \cite{mamdani} e uma
+saída de 0 a 20, testado com 20 destinos de Bangladesh cujas notas foram compiladas à mão a partir de fóruns e
+contatos. A Parte~1 deste trabalho apresentou o artigo; a primeira etapa da Parte~2 o reimplementou e propôs versões
+alteradas (M1 a M4). O limite dessa etapa estava nos dados: com 20 destinos de notas inventadas, os testes mostravam
+quanto os modelos diferiam, mas não se recomendavam bem.
+
+Esta segunda etapa responde a uma pergunta mais simples: \emph{o método do artigo funciona com destinos de verdade?}
+Para isso, o trabalho tem três frentes:
+\begin{enumerate}
+  \item um \textbf{banco vivo} de destinos brasileiros, em que nenhum valor é inventado (Seção~\ref{sec:banco});
+  \item o \textbf{modelo do artigo} reimplementado, com oito alterações que podem ser ligadas e desligadas uma a uma
+        (Seção~\ref{sec:modelo});
+  \item uma \textbf{avaliação às cegas}, que mede se as recomendações são boas, e não apenas diferentes
+        (Seção~\ref{sec:avaliacao}).
+\end{enumerate}
+
+% ------------------------------------------------------------------------------------------------
+\section{O modelo fuzzy}\label{sec:modelo}
+
+\subsection{Variáveis de entrada e saída}
+
+Cada entrada mede a \emph{distância} entre o que o viajante pede ($p$) e o que o destino oferece ($o$), em escalas
+de 0 a 10. Quanto menor a distância, melhor o destino para aquela pessoa:
+\begin{gather}
+  x_{\text{tipo}} = 10 - o_{\text{tipo}}, \qquad
+  x_{\text{bel}} = \lvert p_{\text{bel}} - o_{\text{bel}} \rvert, \qquad
+  x_{\text{seg}} = \lvert p_{\text{seg}} - o_{\text{seg}} \rvert, \\
+  x_{\text{inf}} = \Bigl\lvert \bigl(p_{\text{ac}} + p_{\text{tr}} + 10k\bigr)
+      - \Bigl(o_{\text{ac}} + o_{\text{tr}} + \sum_{j=1}^{k} o_{\text{at},j}\Bigr) \Bigr\rvert, \\
+  x_{\text{orç}} = \frac{B - C}{\text{câmbio}}, \qquad
+  x_{\text{pas}} = o_{\text{pas},m},
+\end{gather}
+em que $o_{\text{tipo}}$ é a nota do destino no tipo pedido (praia, serra, natureza ou cidade), ``ac'' e ``tr'' são
+acomodação e transporte, $k$ é o número de atividades pedidas (trilha, mergulho, barco, esporte radical, vida
+noturna), $B$ é o orçamento, $C = (d + q)\cdot D \cdot P$ é o custo da viagem (diária $d$ mais passeio $q$, por
+$D$ dias e $P$ pessoas) e $o_{\text{pas},m}$ é a nota do destino para a modalidade de viagem $m$ (sozinho, casal,
+família ou amigos). A Tabela~\ref{tab:variaveis} resume as variáveis, e a Figura~\ref{fig:pertinencias} mostra as
+funções de pertinência publicadas no artigo.
+
+\begin{table}[htbp]
+\centering
+\caption{Variáveis do modelo. Os termos vão do pior para o melhor, e o peso de cada termo é a sua posição.}
+\label{tab:variaveis}
+\small
+\begin{tabularx}{\linewidth}{@{}l l L c@{}}
+\toprule
+Variável & Universo & Termos linguísticos & Pesos \\
+\midrule
+Tipo & $[0, 10]$ & BaixaSim, Moderada, AltaSim & 1--3 \\
+Beleza & $[0, 10]$ & Baixa, Moderada, Alta & 1--3 \\
+Segurança & $[0, 10]$ & ExtInseguro, AltInseguro, ModSeguro, AltSeguro, ExtSeguro & 1--5 \\
+Orçamento & $[-500, 500]$ US\$ & Inacessível, Moderado, Altamente & 1--3 \\
+Infraestrutura & $[0, 10]$ & Baixa, Média, Alta & 1--3 \\
+Passeio & $[0, 10]$ & Pouco, Compatível, Perfeito & 1--3 \\
+\midrule
+Score (saída) & $[0, 20]$ & MuitoBaixo, Baixo, Médio, Alto, MuitoAlto & --- \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{f1_pertinencias.png}
+\caption{Funções de pertinência das seis entradas e da saída (do artigo) e da entrada de clima (acrescentada pelo
+grupo).}
+\label{fig:pertinencias}
+\end{figure}
+
+\subsection{Base de regras e inferência}
+
+Com cinco entradas de três termos e a segurança com cinco, a base completa tem $3^5 \times 5 = <<r_artigo>>$ regras.
+O artigo publica as variáveis, as funções de pertinência e os pesos, mas \textbf{não publica as regras}. O consequente
+de cada regra $r$ foi inferido pela soma dos pesos $w_i$ dos termos do antecedente, dividida em cinco faixas iguais:
+\begin{equation}
+  S_r = \sum_{i} w_i(r), \qquad
+  k_r = \operatorname{arred}\!\left(4 \cdot \frac{S_r - S_{\min}}{S_{\max} - S_{\min}}\right),
+\end{equation}
+e a regra $r$ conclui o $k_r$-ésimo termo da saída (de MuitoBaixo a MuitoAlto). A inferência segue Mamdani: a força
+de cada regra é o mínimo das pertinências do antecedente, a implicação corta o termo de saída nessa altura, a
+agregação toma o máximo e a saída é defuzzificada pelo centróide:
+\begin{equation}
+  \alpha_r = \min_i \mu_{A_i^r}(x_i), \qquad
+  \mu(y) = \max_r \min\bigl(\alpha_r, \mu_{B_{k_r}}(y)\bigr), \qquad
+  y^{*} = \frac{\int y\, \mu(y)\, dy}{\int \mu(y)\, dy}.
+\end{equation}
+
+O motor foi escrito do zero em Python e NumPy, sem biblioteca de lógica fuzzy, para que cada passo possa ser
+conferido (Figura~\ref{fig:fluxo}). A hipótese do consequente reproduz a replicação da primeira etapa em
+<<e1_bate>> de <<e1_n>> casos; contra os scores publicados no artigo, o erro quadrático médio é de <<e1_rmse>> pontos
+na escala de 0 a 20.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[node distance=7mm, every node/.style={font=\small},
+  passo/.style={draw, rounded corners=2pt, minimum height=11mm, text width=24mm, align=center},
+  seta/.style={-{Stealth[length=2mm]}}]
+  \node[passo] (e) {Preferências\\e destino};
+  \node[passo, right=of e] (f) {Fuzzificação\\\footnotesize (graus nos termos)};
+  \node[passo, right=of f] (r) {<<r_artigo>> regras\\\footnotesize (mínimo, máximo)};
+  \node[passo, right=of r] (d) {Centróide\\\footnotesize score de 0 a 20};
+  \draw[seta] (e) -- (f); \draw[seta] (f) -- (r); \draw[seta] (r) -- (d);
+\end{tikzpicture}
+\caption{Fluxo de uma recomendação: cada destino recebe um score, e o ranking ordena os destinos por ele.}
+\label{fig:fluxo}
+\end{figure}
+
+\subsection{As oito alterações}
+
+O modelo final é o do artigo mais oito alterações, cada uma com uma chave liga/desliga
+(Tabela~\ref{tab:chaves}). Com todas desligadas tem-se a variante \textbf{artigo}, que é a replicação; com todas
+ligadas, a variante \textbf{ajustado}. Assim, o efeito de cada alteração pode ser medido isoladamente.
+
+\begin{table}[htbp]
+\centering
+\caption{Alterações propostas pelo grupo e a sua motivação.}
+\label{tab:chaves}
+\small
+\begin{tabularx}{\linewidth}{@{}l L l@{}}
+\toprule
+Chave & O que muda & Motivação \\
+\midrule
+\chave{pelo\_menos} & Beleza, segurança e infraestrutura usam $\max(0, p - o)$: superar o pedido não tira pontos
+  & falha do artigo \\
+\chave{orcamento\_pct} & Folga do orçamento em proporção, $(B - C)/B$, e não em dólares & falha do artigo \\
+\chave{tipo\_min} & Com dois tipos pedidos, vale o mais fraco: $10 - \min(o_1, o_2)$ (E fuzzy) & erro observado \\
+\chave{tipo\_veto} & Regra de veto: SE tipo é BaixaSim ENTÃO score é MuitoBaixo & erro observado \\
+\chave{luxo\_veto} & Para quem pede luxo, destino sem oferta de luxo é vetado & erro observado \\
+\chave{clima} & Nova entrada: $\operatorname{clip}(10 - \text{chuva}_m/30,\ 0,\ 10)$, chuva do mês da viagem
+  & dado novo do banco \\
+\chave{incerteza} & A confiança do dado vira a largura do número fuzzy de entrada & dado novo do banco \\
+\chave{hierarquia} & Três subsistemas e um final (<<r_ajustado>> regras) no lugar do sistema único & legibilidade \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Incerteza.} Cada valor do banco tem uma confiança $c \in [0, 1]$. Com a chave \chave{incerteza}, uma
+entrada de valor $v$ deixa de ser um número exato (singleton) e vira o número fuzzy triangular
+$\tilde{x} = (v - w,\ v,\ v + w)$, cujo grau em cada termo $A$ é calculado pela fuzzificação não singleton
+\cite{mouzouris}:
+\begin{equation}
+  w = 0{,}3\,(u_{\max} - u_{\min})(1 - c), \qquad
+  \mu_A(\tilde{x}) = \sup_{x} \min\bigl(\mu_{\tilde{x}}(x), \mu_A(x)\bigr).
+\end{equation}
+Um dado oficial ($c \approx 1$) entra como no artigo; uma nota estimada com confiança 0,4 entra como uma faixa de
+$\pm 1{,}8$ ponto na escala de 0 a 10.
+
+\paragraph{Vetos.} Na soma dos pesos, critérios fortes compensam um critério ausente: um destino sem praia, mas
+bonito e seguro, aparecia no topo para quem pedia praia. Com \chave{tipo\_veto}, toda regra ganha a condição ``E tipo
+NÃO é BaixaSim'', e uma regra nova leva o score a MuitoBaixo quando o tipo pedido falta. O \chave{luxo\_veto} faz o
+mesmo para quem pede luxo num destino sem hospedagem de luxo; as duas condições se combinam pelo OU fuzzy (máximo).
+
+\paragraph{Hierarquia.} Como a lógica inferida é uma soma de pesos, ela pode ser feita por partes
+\cite{raju}. As entradas se agrupam em três perguntas, cada subsistema devolve uma nota de 0 a 10 em três níveis, e
+a etapa final dá a cada grupo um peso proporcional ao que ele somava no artigo, o que preserva o peso maior da
+segurança (Figura~\ref{fig:hierarquia}). São $27 + 9 + 15 + 27 = 78$ regras, mais as duas de veto, contra
+<<r_unico>> num sistema único com clima. O custo é que só há interação entre variáveis do mesmo grupo.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[every node/.style={font=\small},
+  ent/.style={draw, rounded corners=2pt, minimum width=24mm, minimum height=5mm, inner sep=2pt},
+  sub/.style={draw, thick, rounded corners=2pt, text width=40mm, align=center, minimum height=11mm},
+  seta/.style={-{Stealth[length=2mm]}}]
+  \node[ent] (tipo) at (0, 2.6) {tipo};
+  \node[ent] (bel)  at (0, 2.0) {beleza};
+  \node[ent] (cli)  at (0, 1.4) {clima};
+  \node[ent] (orc)  at (0, 0.3) {orçamento};
+  \node[ent] (inf)  at (0, -0.3) {infraestrutura};
+  \node[ent] (seg)  at (0, -1.4) {segurança};
+  \node[ent] (pas)  at (0, -2.0) {passeio};
+  \node[sub] (A) at (4.6, 2.0) {\textbf{Atratividade} (27 regras)\\\footnotesize é o que eu quero, no mês que vou?};
+  \node[sub] (V) at (4.6, 0.0) {\textbf{Viabilidade} (9 regras)\\\footnotesize dá para pagar e tem estrutura?};
+  \node[sub] (W) at (4.6, -1.7) {\textbf{Bem-estar} (15 regras)\\\footnotesize é seguro e combina comigo?};
+  \node[sub, text width=20mm] (F) at (8.7, 0.15) {\textbf{Final}\\\footnotesize (27 regras)};
+  \node[draw, rounded corners=2pt, text width=14mm, align=center, minimum height=11mm] (S) at (11.0, 0.15)
+       {score\\\footnotesize 0 a 20};
+  \foreach \e in {tipo, bel, cli} \draw[seta] (\e.east) -- (A.west);
+  \foreach \e in {orc, inf} \draw[seta] (\e.east) -- (V.west);
+  \foreach \e in {seg, pas} \draw[seta] (\e.east) -- (W.west);
+  \foreach \s in {A, V, W} \draw[seta] (\s.east) -- (F.west);
+  \draw[seta] (F) -- (S);
+\end{tikzpicture}
+\caption{Modelo hierárquico: três subsistemas de primeira etapa e um final.}
+\label{fig:hierarquia}
+\end{figure}
+
+% ------------------------------------------------------------------------------------------------
+\section{Coleta de dados: o banco vivo}\label{sec:banco}
+
+O banco tem <<destinos>> destinos em <<ufs>> unidades da federação, tirados de uma fila de <<fila>> municípios do
+Mapa do Turismo Brasileiro, em ordem de prioridade. Ele segue três princípios:
+\begin{itemize}
+  \item \textbf{nada é inventado}: todo valor tem fonte, ou o campo fica vazio, com o motivo registrado;
+  \item \textbf{o que pode ser medido é medido}, por scripts que podem ser rodados de novo, com as respostas das APIs
+        guardadas em cache;
+  \item \textbf{tudo é datado}, para que o banco possa ser revisto e comparado ao longo do tempo (por isso ``vivo'').
+\end{itemize}
+
+\subsection{Formato}
+
+Cada destino é um arquivo JSON (\arq{banco\_vivo/destinos/<UF>-<nome>.json}) com cerca de 30 atributos. Cada
+atributo guarda o valor, a unidade, o método de obtenção, a confiança, as fontes e uma evidência curta. Um exemplo
+real, a beleza de <<ex_nome>> (<<ex_uf>>):
+\begin{lstlisting}
+<<ex_json>>
+\end{lstlisting}
+A confiança segue uma escala fixa: de 0,9 a 1,0 para dado oficial ou medido sem ambiguidade; de 0,6 a 0,8 para duas
+ou mais fontes consistentes; de 0,3 a 0,5 para uma única fonte ou julgamento a partir de descrições. Abaixo de 0,3, o
+valor não é registrado. As notas de 0 a 10 seguem rubricas escritas no contrato do banco (\arq{banco\_vivo/ESQUEMA.md});
+na rubrica de presença, por exemplo, 10 significa ``principal atrativo'', 7 ``presente e relevante'', 4
+``secundário'' e 0 ``ausente''.
+
+\subsection{Fontes}
+
+A Tabela~\ref{tab:fontes} mostra de onde vem cada grupo de atributos. Os dados medidos vêm de APIs abertas; as notas
+são dadas pela rubrica a partir de páginas da web citadas; os preços são os observados na web.
+
+\begin{table}[htbp]
+\centering
+\caption{Atributos do banco e a sua origem.}
+\label{tab:fontes}
+\small
+\begin{tabularx}{\linewidth}{@{}L L@{}}
+\toprule
+Atributos & Origem \\
+\midrule
+População, homicídios por 100 mil habitantes, categoria turística & IBGE, Ipea, Ministério do Turismo \\
+Chuva e temperatura mensais & Open-Meteo e INMET (médias de 10 anos ou mais) \\
+Distância ao aeroporto; número de hospedagens e restaurantes & ANAC; OpenStreetMap \\
+Tipo (praia, serra, natureza, cidade), beleza, segurança percebida, qualidade da hospedagem, acesso, atividades,
+  adequação a cada modalidade de viagem & Notas pela rubrica, a partir de páginas da web citadas \\
+Diárias (econômico, moderado e luxo; baixa e alta temporada), preço de passeio, meses de alta temporada
+  & Preços observados na web; os ausentes são completados por seis regras fixas \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Processo de coleta}
+
+A fila foi dividida em lotes de 20 destinos. Cada lote foi coletado por uma sessão de um assistente de IA (modelo de
+linguagem) guiada por um prompt fixo (\arq{prompts/prompt\_coleta.md}), em quatro passos:
+\begin{enumerate}
+  \item \textbf{dados medidos}: scripts Python consultam as APIs e guardam as respostas cruas em cache
+        (\arq{banco\_vivo/brutos/}), para reprocessar sem baixar de novo;
+  \item \textbf{pesquisa web}: leitura de páginas sobre cada destino, com as notas dadas pela rubrica e os preços
+        observados, sempre com fonte e evidência;
+  \item \textbf{custos derivados}: um script completa os preços ausentes com regras iguais para todos os destinos;
+        por exemplo, a diária de alta temporada ausente é a de baixa multiplicada pela razão entre alta e baixa do
+        próprio destino ou, na falta dela, pela mediana do banco;
+  \item \textbf{controle de qualidade} e entrega por \emph{pull request}, com validação automática.
+\end{enumerate}
+
+A Tabela~\ref{tab:metodos} mostra a composição do banco por método de obtenção. Os <<valores>> valores somam
+<<citacoes>> citações de <<dominios>> sites diferentes.
+
+\begin{table}[htbp]
+\centering
+\caption{Valores do banco por método de obtenção.}
+\label{tab:metodos}
+\small
+\begin{tabularx}{\linewidth}{@{}l L r r c@{}}
+\toprule
+Método & Descrição & Valores & \% & Confiança média \\
+\midrule
+<<metodos_tex>>
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Controle de qualidade}
+
+\begin{itemize}
+  \item \textbf{Validador} (\arq{validar.py}): confere cada arquivo contra o contrato do banco (atributos, unidades,
+        faixas de confiança, fontes, regras de rubrica) e roda automaticamente antes de qualquer alteração entrar no
+        repositório.
+  \item \textbf{Alertas de coerência} (\arq{qualidade.py}): cruzam uma nota estimada com um dado medido, como segurança
+        percebida alta num município com taxa de homicídios alta. Os <<alertas>> alertas foram revisados um a um.
+  \item \textbf{Reavaliação às cegas} (\arq{reavaliar.py}): atributos sorteados foram avaliados de novo sem acesso à
+        nota original. Em <<reav_n>> reavaliações, a diferença média foi de <<reav_media>> ponto, e <<reav_ate1>>
+        ficaram a até 1 ponto. Isso mede a consistência da rubrica, não o acerto.
+  \item \textbf{Fontes proibidas}: o jornal O Povo veda o uso do seu conteúdo por IA; os registros que o citavam
+        foram refeitos, e a validação automática recusa qualquer nova citação a ele.
+\end{itemize}
+
+\subsection{Do banco às entradas do modelo}
+
+Algumas ofertas $o$ combinam uma nota com um dado medido, pela média ponderada pela confiança:
+\begin{align}
+  o_{\text{seg}} &= \operatorname{comb}\Bigl(\text{percepção},\ 10 - \frac{h}{10}\Bigr), \\
+  o_{\text{ac}}  &= \operatorname{comb}\Bigl(\text{qualidade},\ \frac{10 \log_{10}(1 + n_h)}{\log_{10} 1001}\Bigr), \\
+  o_{\text{tr}}  &= \operatorname{comb}\Bigl(\text{acesso},\ 10 \Bigl(1 - \frac{\text{km}}{300}\Bigr)\Bigr),
+\end{align}
+em que $h$ é a taxa de homicídios por 100 mil habitantes, $n_h$ o número de hospedagens no OpenStreetMap e km a
+distância ao aeroporto, todos limitados a $[0, 10]$, e $\operatorname{comb}(v_1, v_2) = (c_1 v_1 + c_2 v_2)/(c_1 +
+c_2)$. A confiança da entrada é a média das confianças usadas; um dado ausente vira a mediana do banco com confiança
+0, ou seja, o número fuzzy mais largo possível. Dos <<destinos>> destinos, <<excluidos>> ficam fora do ranking por
+terem dados ausentes demais (quase sempre o preço da hospedagem), e entram <<validos>>.
+
+% ------------------------------------------------------------------------------------------------
+\section{Avaliação}\label{sec:avaliacao}
+
+\subsection{Protocolo}
+
+Os testes usam os <<validos>> destinos válidos e três conjuntos de viajantes: 8 personas fictícias de
+desenvolvimento, com história e preferências; 8 personas de validação; e 100 perfis sorteados. As personas de
+validação foram registradas no repositório \emph{antes} de o modelo rodar com elas, para que os ajustes não fossem
+feitos sob medida para o teste.
+
+Medir se dois modelos dão rankings diferentes é fácil; o difícil é saber qual recomenda melhor. Para isso foi feita
+uma \textbf{avaliação às cegas}: para cada persona, juntam-se o top-5 do modelo ajustado, o top-5 do modelo do artigo
+e cinco destinos sorteados, embaralhados. Um avaliador vê apenas a descrição da persona e o nome e a UF de cada
+destino, sem saber de onde ele veio, e dá uma nota de 1 a 5. Os avaliadores são dois modelos de linguagem de
+tamanhos diferentes \cite{zheng}, que concordam bem entre si (kappa ponderado quadrático \cite{cohen} de <<kappa>>;
+<<ate1>> das notas a até 1 ponto). As diferenças são testadas por permutação pareada por persona \cite{good}.
+
+\subsection{Resultado principal}
+
+A Tabela~\ref{tab:e6v} e a Figura~\ref{fig:e6v} mostram as notas nas personas de validação. Os dois modelos ficam
+cerca de <<media_sort>> ponto acima dos destinos sorteados (<<aj_sort>>, $p = <<aj_sort_p>>$, e <<art_sort>>,
+$p = <<art_sort_p>>$), mas a diferença entre eles é pequena e não significativa. Nas personas de desenvolvimento, o
+modelo ajustado tinha ficado <<e6_aj_art>> ponto à frente ($p = <<e6_p>>$); nas de validação, a vantagem
+desapareceu. Ela era, portanto, efeito de ter ajustado o modelo olhando aqueles casos.
+
+\begin{table}[htbp]
+\centering
+\caption{Nota média às cegas nas personas de validação (escala de 1 a 5).}
+\label{tab:e6v}
+\small
+\begin{tabular}{@{}l c c c c@{}}
+\toprule
+Avaliador & Top-5 ajustado & Top-5 artigo & Sorteados & Ajustado $-$ artigo \\
+\midrule
+<<e6v_tex>>
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.68\linewidth]{f8_e6v_validacao.png}
+\caption{Notas às cegas nas personas de validação, por avaliador.}
+\label{fig:e6v}
+\end{figure}
+
+\subsection{Demais experimentos}
+
+A Tabela~\ref{tab:experimentos} resume os sete experimentos. Os detalhes, com tabelas e figuras, estão no relatório
+completo e em \arq{modelo\_fuzzy/RESULTADOS.md}.
+
+\begin{table}[htbp]
+\centering
+\caption{Os sete experimentos.}
+\label{tab:experimentos}
+\small
+\begin{tabularx}{\linewidth}{@{}l L L@{}}
+\toprule
+& Pergunta & Resultado \\
+\midrule
+E1 & O código reproduz a replicação anterior? & <<e1_bate>> de <<e1_n>> casos iguais \\
+E2 & Dados reais mudam a resposta? & Com os mesmos 20 destinos, o 1º lugar mudou em <<e2_mudou>> de <<e2_n>> personas \\
+E3 & Quanto cada alteração muda o ranking? & As oito juntas mudam o 1º lugar em <<e3_muda>> dos perfis \\
+E4 & O que a incerteza faz? & Muda o 1º lugar em <<e4_muda>> dos perfis, mas não pune sozinha o dado incerto
+  (correlação de <<e4_corr>>) \\
+E5 & O banco muda com o tempo? & Após duas correções de rubrica, <<e5_mudados>> valores mudaram, e o 1º lugar se
+  manteve em <<e5_mesmo>> dos perfis \\
+E6 & Avaliação às cegas, personas de desenvolvimento & Ajustado $-$ artigo $=$ <<e6_aj_art>> ($p = <<e6_p>>$) \\
+E6-V & Avaliação às cegas, personas de validação & Empate: <<e6v_aj_art>> ($p = <<e6v_p>>$) \\
+E7 & Quanto custa a hierarquia? & <<r_ajustado>> regras contra <<r_unico>>, com ordem quase igual ($\tau$ de Kendall
+  médio de <<e7_tau>>) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ------------------------------------------------------------------------------------------------
+\section{Conclusões e limitações}
+
+O método do artigo funciona com destinos reais: recomenda bem acima do acaso. Também é viável montar um banco de
+centenas de destinos com fonte e confiança em cada valor. Não há evidência, porém, de que as alterações do grupo
+melhorem a recomendação: elas corrigem erros concretos, mas empataram com o modelo original no teste justo. As
+principais limitações são:
+\begin{itemize}
+  \item <<pct_llm>> dos valores são notas estimadas a partir de textos, com confiança média de <<conf_llm>>;
+  \item os modelos de linguagem que estimaram as notas são da mesma família dos que julgaram as recomendações e podem
+        repetir os mesmos erros; ainda não houve avaliação com pessoas;
+  \item as personas são fictícias, oito por teste;
+  \item as regras do artigo foram inferidas, e as conversões (por exemplo, os 300 km até o aeroporto) são escolhas do
+        grupo;
+  \item só <<pct_fila>> da fila foi coletada.
+\end{itemize}
+Os próximos passos naturais são testar com pessoas, criar personas novas a cada rodada de ajustes, continuar a coleta
+e acrescentar atributos que hoje faltam, como ``cidade histórica'' e ``mar de águas claras''.
+
+% ------------------------------------------------------------------------------------------------
+\section{Reprodução}
+
+Todo o trabalho está no repositório, e os números deste relatório são lidos dos resultados e do banco pelo gerador
+(\arq{relatorio/gerar\_resumo.py}). A Tabela~\ref{tab:repo} mostra a organização. Com Python 3.12 ou mais novo,
+NumPy e Matplotlib, os principais comandos são:
+\begin{lstlisting}
+python frontend/servidor.py              # interface web em http://127.0.0.1:8000
+python banco_vivo/scripts/validar.py     # valida o banco contra o ESQUEMA
+cd modelo_fuzzy
+python testes/rodar_testes.py            # testes do modelo
+python experimentos.py                   # E1 a E7: tabelas, figuras e RESULTADOS.md
+\end{lstlisting}
+
+\begin{table}[htbp]
+\centering
+\caption{Organização do repositório.}
+\label{tab:repo}
+\small
+\begin{tabularx}{\linewidth}{@{}l L@{}}
+\toprule
+Pasta & Conteúdo \\
+\midrule
+\arq{banco\_vivo/} & Os destinos, a fila, os scripts de coleta e validação, o controle de qualidade, as cópias
+  datadas do banco (\arq{snapshots/}) e o cache das fontes (\arq{brutos/}); contrato em \arq{ESQUEMA.md} \\
+\arq{modelo\_fuzzy/} & Motor Mamdani (\arq{fuzzy.py}), modelo e chaves (\arq{modelo.py}), leitura do banco
+  (\arq{banco.py}), experimentos, testes e resultados \\
+\arq{frontend/} & Interface web: simulador com as chaves, painel dos experimentos e explorador do banco com mapa \\
+\arq{relatorio/} & Relatório completo (artigo, ABNT) e os geradores dos dois relatórios \\
+\arq{apresentacao/} & Slides da apresentação final \\
+\arq{prompts/} & O prompt fixo usado na coleta \\
+\arq{parte1/}, \arq{parte2\_versao\_completa/} & Entregas anteriores: o artigo, os slides e o protótipo M1--M4 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ------------------------------------------------------------------------------------------------
+\begin{thebibliography}{9}
+\small
+\bibitem{cohen} COHEN, J. Weighted kappa: nominal scale agreement provision for scaled disagreement or partial
+  credit. \textbf{Psychological Bulletin}, v. 70, n. 4, p. 213--220, 1968.
+\bibitem{good} GOOD, P. I. \textbf{Permutation, parametric and bootstrap tests of hypotheses}. 3. ed. New York:
+  Springer, 2005.
+\bibitem{khan} KHAN, H. et al. Tourist spot recommendation system using fuzzy inference system. In: INTERNATIONAL
+  CONFERENCE ON NATURAL COMPUTATION, FUZZY SYSTEMS AND KNOWLEDGE DISCOVERY, 13., 2017, Guilin.
+  \textbf{Proceedings} [...]. Piscataway: IEEE, 2017. p. 1532--1539.
+\bibitem{mamdani} MAMDANI, E. H.; ASSILIAN, S. An experiment in linguistic synthesis with a fuzzy logic controller.
+  \textbf{International Journal of Man-Machine Studies}, v. 7, n. 1, p. 1--13, 1975.
+\bibitem{mouzouris} MOUZOURIS, G. C.; MENDEL, J. M. Nonsingleton fuzzy logic systems: theory and application.
+  \textbf{IEEE Transactions on Fuzzy Systems}, v. 5, n. 1, p. 56--71, 1997.
+\bibitem{raju} RAJU, G. V. S.; ZHOU, J.; KISNER, R. A. Hierarchical fuzzy control. \textbf{International Journal of
+  Control}, v. 54, n. 5, p. 1201--1216, 1991.
+\bibitem{zadeh} ZADEH, L. A. Fuzzy sets. \textbf{Information and Control}, v. 8, n. 3, p. 338--353, 1965.
+\bibitem{zheng} ZHENG, L. et al. Judging LLM-as-a-judge with MT-Bench and Chatbot Arena. In: CONFERENCE ON NEURAL
+  INFORMATION PROCESSING SYSTEMS, 37., 2023, New Orleans. \textbf{Advances in Neural Information Processing Systems}
+  36. [S. l.]: Curran Associates, 2023.
+\end{thebibliography}
+
+\end{document}
